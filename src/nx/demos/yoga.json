@@ -132,8 +132,8 @@
     {
       "id": "about",
       "label": {
-        "en": "More Than Yoga.A Journey Towards Balance",
-        "bn": "More Than Yoga.A Journey Towards Balance"
+        "en": "Come As You Are. Leave Calmer.",
+        "bn": "Come As You Are. Leave Calmer."
       },
       "fields": [
         {
@@ -712,8 +712,8 @@
     {
       "id": "section-7",
       "label": {
-        "en": "Begin Your Journey in Three Simple Steps",
-        "bn": "Begin Your Journey in Three Simple Steps"
+        "en": "How to Start, in Three Steps",
+        "bn": "How to Start, in Three Steps"
       },
       "fields": [
         {
@@ -737,8 +737,8 @@
         {
           "key": "steps",
           "label": {
-            "en": "Begin Your Journey in Three Simple Steps",
-            "bn": "Begin Your Journey in Three Simple Steps"
+            "en": "How to Start, in Three Steps",
+            "bn": "How to Start, in Three Steps"
           },
           "min": 1,
           "max": 12,
@@ -1370,10 +1370,10 @@
     },
     "about": {
       "eyebrow": "A Space For Your Practice",
-      "h2": "More Than Yoga.<span class=\"accent\">A Journey Towards Balance.</span>",
-      "p": "At Wellness Yoga Studio, we believe yoga is more than physical exercise.",
-      "p2": "It is a journey towards better movement, greater awareness and a calmer mind.",
-      "p3": "Whether you are beginning your yoga journey or looking to deepen your practice, explore a class that suits your needs.",
+      "h2": "Come As You Are.<span class=\"accent\">Leave Calmer.</span>",
+      "p": "At Wellness Yoga Studio the batches are small and the teacher knows every student by name.",
+      "p2": "You learn to move better, breathe slower and switch off for an hour.",
+      "p3": "New to yoga or practising for years, there is a batch for you. Ask us which one.",
       "photo": {
         "src": "/demo/yoga/images/about-class-stretch.jpg",
         "alt": "A teacher adjusting students' overhead stretch during class"
@@ -1508,13 +1508,13 @@
     },
     "section-7": {
       "eyebrow": "Your Practice. Your Pace.",
-      "h2": "Begin Your Journey in Three Simple Steps",
+      "h2": "How to Start, in Three Steps",
       "steps": {
         "items": [
           {
             "span": "01",
             "h3": "Choose Your Practice",
-            "p": "Explore the available yoga programs and find what suits you."
+            "p": "Look through the classes and pick the one that suits you."
           },
           {
             "span": "02",
@@ -1524,7 +1524,7 @@
           {
             "span": "03",
             "h3": "Begin Your Practice",
-            "p": "Start your journey towards better movement, awareness and balance."
+            "p": "Come for your first class in comfortable clothes. Bring water."
           }
         ]
       }
