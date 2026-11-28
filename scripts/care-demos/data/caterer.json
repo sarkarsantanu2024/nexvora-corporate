@@ -1,0 +1,64 @@
+{
+  "slug": "caterer",
+  "name": "Sreemoyee Caterers",
+  "short": "Catering · Behala",
+  "variant": "stack",
+  "theme": {
+    "accent": "#6B1F2E",
+    "accentDark": "#4A1320",
+    "soft": "#EFD9DD",
+    "bg": "#FBF8F1",
+    "ink": "#2A1A1C",
+    "muted": "#6E5A5E",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Prata&family=Hind:wght@400;500;600;700&display=swap",
+    "display": "\"Prata\",Georgia,serif",
+    "body": "\"Hind\",\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Weddings · Annaprashan · Birthdays · Office lunches",
+    "h1": "Food for the whole hall, served hot by our own people.",
+    "p": "Per-plate packages with the price written down before you book. Cooks, servers, crockery and live counters all come with us, so on the day you only sit with your guests.",
+    "photo": "/demo/caterer/images/hero.jpg",
+    "alt": "A buffet counter with steel chafing dishes of curry in a decorated hall"
+  },
+  "about": {
+    "h2": "21 years of weddings from one kitchen in Behala",
+    "p": [
+      "We cater weddings, annaprashan, birthdays and office lunches anywhere in Kolkata, Howrah and the 24 Parganas, cooked by our own cooks.",
+      "We arrive four hours before the first guest. We set up, cook, serve, clear and wash, and you get a written bill with every item listed."
+    ],
+    "photo": "/demo/caterer/images/serving.jpg",
+    "alt": "A server in a kurta placing a thali on a decorated table",
+    "facts": [
+      { "b": "21", "span": "Years of weddings" },
+      { "b": "50", "span": "Plates minimum" },
+      { "b": "4 hours", "span": "We arrive before the first guest" }
+    ]
+  },
+  "services": {
+    "h2": "Per-plate packages",
+    "lead": "Prices are per plate for 100 guests or more. Between 50 and 99 plates add ₹40 a plate, and GST is added to the final bill.",
+    "items": [
+      { "t": "Veg package", "d": "Two starters, basanti pulao or fried rice, luchi, dal, two sabzi, a paneer dish, dhokar dalna, rosogolla and mishti doi.", "price": "₹450 a plate" },
+      { "t": "Non-veg package", "d": "Three starters, pulao, luchi, fish kalia, chicken kosha, two sweets, mishti doi and ice cream.", "price": "₹650 a plate" },
+      { "t": "Premium package", "d": "Four starters, two live counters, biryani, bhetki paturi or chingri malai curry, mutton kosha and a paan counter at the exit.", "price": "₹950 a plate" },
+      { "t": "Live counters", "d": "Chaat and phuchka, kathi roll and tandoor, and hot sweets with a paan counter, each with its own cook.", "price": "From ₹50 a plate" },
+      { "t": "Office lunch and puja", "d": "Packed boxes reach your office by 12:30, and puja bhog is cooked without onion and garlic on leaf plates.", "price": "Box ₹180 to ₹260" },
+      { "t": "Included with every plate", "d": "Serving staff, crockery, buffet counters, tables and chairs, cooking on site, clearing and washing, and a GST bill." }
+    ]
+  },
+  "contact": {
+    "h2": "On Diamond Harbour Road, near Behala Tram Depot",
+    "address": "212 Diamond Harbour Road, Behala, Kolkata 700034",
+    "mapQuery": "212 Diamond Harbour Road, Behala, Kolkata 700034",
+    "hours": [
+      { "d": "Monday to Saturday", "t": "10:00 am – 7:00 pm" },
+      { "d": "Sunday", "t": "By appointment" },
+      { "d": "Tastings, Saturday", "t": "3:00 pm – 6:00 pm" }
+    ]
+  },
+  "seo": {
+    "title": "Sreemoyee Caterers | Wedding and Event Catering in Behala",
+    "description": "Per-plate catering for weddings, annaprashan, birthdays and office lunches in Kolkata. Veg from ₹450, non-veg from ₹650. Minimum 50 plates."
+  }
+}

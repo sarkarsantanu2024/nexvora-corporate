@@ -1,0 +1,64 @@
+{
+  "slug": "yoga",
+  "name": "Wellness Yoga Studio",
+  "short": "Yoga · Gariahat",
+  "variant": "stack",
+  "theme": {
+    "accent": "#22402F",
+    "accentDark": "#16281D",
+    "soft": "#E6EBE0",
+    "bg": "#FBF7F0",
+    "ink": "#2B2721",
+    "muted": "#665F55",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&family=Inter:wght@400;500;600;700&display=swap",
+    "display": "\"Poppins\",\"Segoe UI\",Helvetica,Arial,sans-serif",
+    "body": "\"Inter\",-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Mindfulness · Movement · Balance",
+    "h1": "Find your balance. Strengthen your mind and body.",
+    "p": "Guided yoga classes for strength, flexibility and rest, in the studio in Gariahat and online. Never more than 12 students in a class.",
+    "photo": "/demo/yoga/images/hero-balance-pose.jpg",
+    "alt": "A woman holding tree pose beside a forest stream"
+  },
+  "about": {
+    "h2": "A quiet place to practise",
+    "p": [
+      "At Wellness Yoga Studio we believe yoga is more than exercise. It is a way to move better, stay aware and keep a calmer mind.",
+      "Whether you are just starting or want to go deeper, there is a class that suits you. We have taught in Gariahat since 2014."
+    ],
+    "photo": "/demo/yoga/images/about-class-stretch.jpg",
+    "alt": "A teacher adjusting students' overhead stretch during class",
+    "facts": [
+      { "b": "2014", "span": "Teaching in Gariahat" },
+      { "b": "12", "span": "Students in a class, at most" },
+      { "b": "7", "span": "Practices, Hatha to Iyengar" }
+    ]
+  },
+  "services": {
+    "h2": "Find a practice that suits you",
+    "lead": "Hot yoga and family yoga are on the list too. Message us to check which practices are running now.",
+    "items": [
+      { "t": "Group lessons", "d": "Guided group sessions for different levels, in a small and friendly class." },
+      { "t": "Hatha yoga", "d": "Build strength, flexibility and awareness through traditional postures worked through slowly." },
+      { "t": "Ashtanga yoga", "d": "A lively practice that joins movement, breath and focus." },
+      { "t": "Iyengar yoga", "d": "A careful approach that is all about alignment." },
+      { "t": "Bhakti yoga", "d": "A quiet, seated practice built around stillness and the breath." },
+      { "t": "Online classes", "d": "Follow a class from your own living room, wherever you are." }
+    ]
+  },
+  "contact": {
+    "h2": "Find us in Gariahat",
+    "address": "14 Hindusthan Park, Gariahat, Kolkata 700029",
+    "mapQuery": "14 Hindusthan Park, Gariahat, Kolkata 700029",
+    "hours": [
+      { "d": "Monday to Saturday", "t": "6 – 9 am, 5 – 8 pm" },
+      { "d": "Sunday", "t": "Morning only" },
+      { "d": "Online classes", "t": "Ask on WhatsApp" }
+    ]
+  },
+  "seo": {
+    "title": "Wellness Yoga Studio | Yoga Classes in Gariahat, Kolkata",
+    "description": "Yoga, meditation and mindful movement classes in Gariahat, Kolkata, in the studio and online. Small classes of 12 students at most."
+  }
+}

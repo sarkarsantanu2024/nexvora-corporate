@@ -1,0 +1,64 @@
+{
+  "slug": "optical",
+  "name": "Nayan Opticals",
+  "short": "Opticals · Gariahat",
+  "variant": "split",
+  "theme": {
+    "accent": "#0B3FC2",
+    "accentDark": "#072A85",
+    "soft": "#E4EBFB",
+    "bg": "#FFFFFF",
+    "ink": "#10203F",
+    "muted": "#56637F",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap",
+    "display": "\"Sora\",\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif",
+    "body": "\"Source Sans 3\",\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Gariahat · Free eye test · Since 2004",
+    "h1": "See clearly again. Glasses in 2 days.",
+    "p": "Computerised eye test by a qualified optometrist, 400 frames to try on, and lenses fitted in our own lab behind the shop. The test is free, and you do not have to buy.",
+    "photo": "/demo/optical/images/hero.jpg",
+    "alt": "An optometrist adjusting a trial frame on a young woman during an eye test"
+  },
+  "about": {
+    "h2": "One shop on Rashbehari Avenue, open since 2004",
+    "p": [
+      "Nayan Opticals opened in 2004 with two display cases and one trial lens box. Today the shop has a computerised testing room, a lens fitting lab at the back, and three people who have been here more than ten years each.",
+      "We sell what fits your face and your power, not what costs the most. Every pair leaves with a printed bill, the lens warranty card, and a cloth and case."
+    ],
+    "photo": "/demo/optical/images/woman-glasses-saree.jpg",
+    "alt": "A young woman in a blue saree wearing round tortoise-shell glasses",
+    "facts": [
+      { "b": "2004", "span": "Year we opened" },
+      { "b": "400", "span": "Frames on the wall" },
+      { "b": "Own lab", "span": "Lenses fitted here" }
+    ]
+  },
+  "services": {
+    "h2": "What we do",
+    "lead": "Prices are for one pair, fitted. Every frame has a one-year warranty on hinges and coating.",
+    "items": [
+      { "t": "Free eye test", "d": "About 15 to 20 minutes, every day except Thursday. You get the power on paper, and you do not have to buy.", "price": "Free" },
+      { "t": "Frames", "d": "Metal, acetate, rimless and sunglasses. Try on as many as you like.", "price": "From ₹650" },
+      { "t": "Lenses", "d": "Single vision, bifocal and progressive, fitted in our own lab, with a one-year scratch warranty.", "price": "From ₹600 a pair" },
+      { "t": "Contact lenses", "d": "A free first fitting. We sit with you and teach you to put them in and take them out.", "price": "From ₹650 a box" },
+      { "t": "Kids' glasses", "d": "Flexible, unbreakable frames for ages 3 to 14, with free re-fitting as the child grows.", "price": "From ₹700" },
+      { "t": "Repairs and adjustment", "d": "Nose pads, screws and small adjustments are free, even for glasses not bought here." }
+    ]
+  },
+  "contact": {
+    "h2": "On Rashbehari Avenue, opposite Gariahat market",
+    "address": "12A Rashbehari Avenue, Gariahat, Kolkata 700019",
+    "mapQuery": "Rashbehari Avenue, Gariahat, Kolkata 700019",
+    "hours": [
+      { "d": "Monday to Saturday", "t": "10:30 am – 9 pm" },
+      { "d": "Sunday", "t": "11 am – 3 pm" },
+      { "d": "Eye test", "t": "All days except Thursday" }
+    ]
+  },
+  "seo": {
+    "title": "Nayan Opticals | Free Eye Test and Glasses in 2 Days, Gariahat",
+    "description": "Free computerised eye test, frames from ₹650, lenses, contact lenses and kids' glasses. Glasses ready in 2 days. Gariahat, Kolkata."
+  }
+}

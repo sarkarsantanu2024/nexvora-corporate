@@ -139,9 +139,10 @@ export function SiteHeader() {
             />
           </Link>
 
-          {/* Eight links now. gap-5 is what lets all of them, the wordmark
-              and the two buttons share a 1024px screen without wrapping. */}
-          <div className="hidden items-center gap-5 lg:flex xl:gap-8">
+          {/* Nine links since Projects was added (2026-11-29). They no longer
+              fit beside the wordmark and buttons on a 1024px screen, so the
+              full menu starts at 1280px and the menu button covers below. */}
+          <div className="hidden items-center gap-6 xl:flex 2xl:gap-8">
             {NAV_LINKS.map((l) => (
               <Link
                 key={l.href}
@@ -197,7 +198,7 @@ export function SiteHeader() {
               aria-expanded={open}
               aria-controls="mobile-nav"
               aria-label={open ? "Close menu" : "Open menu"}
-              className="grid h-11 w-11 shrink-0 place-items-center rounded-xl border border-slate-300 text-slate-700 transition hover:border-brand-400 hover:text-brand-700 lg:hidden"
+              className="grid h-11 w-11 shrink-0 place-items-center rounded-xl border border-slate-300 text-slate-700 transition hover:border-brand-400 hover:text-brand-700 xl:hidden"
             >
               {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
             </button>
@@ -207,7 +208,7 @@ export function SiteHeader() {
         {open && (
           <div
             id="mobile-nav"
-            className="border-t border-slate-200 bg-white lg:hidden"
+            className="border-t border-slate-200 bg-white xl:hidden"
           >
             <div className="shell-wide flex flex-col py-2">
               {NAV_LINKS.map((l) => (

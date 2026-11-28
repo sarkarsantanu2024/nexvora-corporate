@@ -8,20 +8,18 @@ import { FAQS } from "@/lib/faq";
 import { HELP_GROUPS } from "@/lib/help";
 import {
   CARE_INCLUDED,
-  CARE_INTRO,
   CARE_NOT_INCLUDED,
-  CARE_PLANS,
-  FIRST_MONTH_FREE,
-  MONTHLY_REPORT,
+  CUSTOM_PLAN,
   careLineParts,
-  SOFTWARE_ADDON,
   NOT_INCLUDED,
   PACKAGES,
   PLAN_COMPARISON,
+  PLAN_RULES,
   PRICE_GROUPS,
   rupees,
+  yearly,
 } from "@/lib/pricing";
-import { VISIBLE_DEMOS, DEMO_GROUPS, NEW_DEMO_GROUPS } from "@/lib/demos";
+import { VISIBLE_DEMOS, DEMO_GROUPS, NEW_DEMO_GROUPS, CARE_DEMO_SLUGS } from "@/lib/demos";
 import { PRODUCTS } from "@/lib/products";
 import { SERVICES } from "@/lib/services";
 import { HeroChat } from "@/components/hero-chat";
@@ -311,7 +309,7 @@ export function Hero() {
         <ul className="mt-8 flex flex-wrap gap-x-5 gap-y-2.5 text-sm font-medium text-slate-700">
           {[
             "One agreed price for the agreed work",
-            "Small jobs from ₹499, websites from ₹5,999",
+            "Small jobs from ₹299, websites from ₹6,999",
             "Payment agreed before work starts",
             "Your accounts stay under your control",
             "Registered MSME",
@@ -934,7 +932,7 @@ export function Pricing() {
                 Small jobs
               </p>
               <h2 className="mt-4 text-2xl font-bold tracking-tight sm:text-3xl 2xl:text-4xl">
-                Small job? ₹499 to ₹12,999, and usually back the same day.
+                Small job? ₹299 to ₹5,999, and usually back the same day.
               </h2>
               <p className="mt-4 leading-relaxed text-slate-700">
                 Not everything is a website. Sometimes you need one poster
@@ -958,9 +956,9 @@ export function Pricing() {
                 {[
                   "You are told the price before I touch it.",
                   "Nothing in this range needs an advance conversation. Pay when you are happy with it.",
-                  "Design files can be printed and couriered to you, with printing and courier paid by you, at cost.",
-                  "₹12,999 is where this band ends, not where the work does. A web application, a database, an online shop or a mobile app gets a proper look and its own number.",
-                  "Domain, hosting and any advertising budget are separate, and never inside these figures.",
+                  "Design prices are for the design only. Want it printed and delivered? WhatsApp me the quantity and your pincode and I will tell you the total cost.",
+                  "₹5,999 is where this band ends, not where the work does. An online shop, custom software or a Play Store app gets a proper look and its own number.",
+                  "Domain, hosting and any advertising money are separate, and never inside these figures.",
                 ].map((line) => (
                   <li key={line} className="flex gap-2.5">
                     <span
@@ -1049,11 +1047,12 @@ export function Pricing() {
       <Reveal delay={100}>
         <div id="plans" className="mt-12 scroll-mt-32">
           <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">
-            Or take the lot together: three website plans
+            Website plans: one price for the website, a small amount every month
           </h2>
           <p className="mt-3 max-w-2xl text-slate-600">
-            Every website I build is one of these three. Pick the one that
-            fits, and if you are not sure, ask me and I will tell you which
+            Every website I build is one of these plans. You pay for the
+            website once, and the monthly part keeps it live, safe and up to
+            date. Not sure which one fits? Ask me and I will tell you which
             one you actually need.
           </p>
 
@@ -1089,31 +1088,72 @@ export function Pricing() {
                   ) : null}
                 </div>
 
-                <div className="mt-5 flex items-baseline gap-3">
-                  <span className="text-4xl font-bold tracking-tight">
-                    {rupees(p.price)}
-                  </span>
+                {/* Two figures, never added together: one is paid once,
+                    the other every month. */}
+                <div className="mt-5">
+                  <p className="flex items-baseline gap-2">
+                    <span className="text-4xl font-bold tracking-tight">
+                      {rupees(p.price)}
+                    </span>
+                    <span className="text-sm text-slate-500">website, one time</span>
+                  </p>
+                  <p className="mt-2 flex items-baseline gap-2">
+                    <span className="text-2xl font-bold tracking-tight text-brand-700">
+                      + {rupees(p.monthly)}
+                    </span>
+                    <span className="text-sm text-slate-500">a month</span>
+                  </p>
+                  <p className="mt-0.5 text-xs text-slate-500">
+                    or {rupees(yearly(p.monthly))} a year (2 months free)
+                  </p>
                 </div>
 
-                <ul className="mt-6 flex-1 space-y-2.5 border-t border-slate-100 pt-6 text-sm text-slate-700">
-                  {p.includes.map((line) => (
-                    <li key={line} className="flex gap-2.5">
-                      <span
-                        aria-hidden="true"
-                        className="material-symbols-rounded mt-px shrink-0 text-[18px] text-brand-500"
-                      >
-                        check
-                      </span>
-                      <span className="leading-snug">{line}</span>
-                    </li>
-                  ))}
-                </ul>
-                {p.highlight ? (
+                <div className="mt-6 flex-1 border-t border-slate-100 pt-5">
+                  <p className="text-xs font-semibold uppercase tracking-[0.15em] text-slate-500">
+                    Your website
+                  </p>
+                  <ul className="mt-3 space-y-2.5 text-sm text-slate-700">
+                    {p.includes.map((line) => (
+                      <li key={line} className="flex gap-2.5">
+                        <span
+                          aria-hidden="true"
+                          className="material-symbols-rounded mt-px shrink-0 text-[18px] text-brand-500"
+                        >
+                          check
+                        </span>
+                        <span className="leading-snug">{line}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  <p className="mt-5 text-xs font-semibold uppercase tracking-[0.15em] text-slate-500">
+                    Every month
+                  </p>
+                  <ul className="mt-3 space-y-2.5 text-sm text-slate-700">
+                    {p.monthlyIncludes.map((line) => {
+                      const { bold, rest } = careLineParts(line);
+                      return (
+                        <li key={line} className="flex gap-2.5">
+                          <span
+                            aria-hidden="true"
+                            className="material-symbols-rounded mt-px shrink-0 text-[18px] text-brand-500"
+                          >
+                            check
+                          </span>
+                          <span className="leading-snug">
+                            {bold && <strong className="font-semibold text-slate-900">{bold}</strong>}
+                            {rest}
+                          </span>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </div>
+                {p.bonus ? (
                   <p className="mt-5 flex gap-2.5 rounded-xl border border-violet-200 bg-violet-50 px-3.5 py-3 text-sm font-medium leading-snug text-violet-950">
                     <span aria-hidden="true" className="material-symbols-rounded mt-px shrink-0 text-[20px] text-violet-600">
-                      space_dashboard
+                      redeem
                     </span>
-                    <span>{p.highlight}</span>
+                    <span>{p.bonus}</span>
                   </p>
                 ) : null}
 
@@ -1133,21 +1173,57 @@ export function Pricing() {
             ))}
           </div>
 
-          {/* The free first month, said once under all three plans rather
-              than explained three times inside the cards. */}
+          {/* Business & Custom: quoted, never priced, so it is a band
+              rather than a fourth card with an empty price. */}
+          <div className="mt-6 grid gap-5 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-7 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-center">
+            <div>
+              <h3 className="text-xl font-bold tracking-tight">{CUSTOM_PLAN.name}</h3>
+              <p className="mt-1 text-sm text-slate-600">{CUSTOM_PLAN.tagline}</p>
+              <ul className="mt-4 flex flex-wrap gap-2">
+                {CUSTOM_PLAN.includes.map((line) => (
+                  <li
+                    key={line}
+                    className="rounded-full bg-slate-100 px-3 py-1.5 text-sm text-slate-700"
+                  >
+                    {line}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div className="flex flex-col gap-2 sm:flex-row lg:flex-col">
+              <a
+                href={CONTACT.whatsappHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2.5 rounded-xl bg-[#25D366] px-5 py-3.5 text-sm font-semibold text-white shadow-lift transition hover:brightness-105"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true" className="h-5 w-5" fill="currentColor">
+                  <path d={WHATSAPP_PATH} />
+                </svg>
+                {CUSTOM_PLAN.cta}
+              </a>
+              <a
+                href={CONTACT.phoneHref}
+                className="inline-flex items-center justify-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-3.5 text-sm font-semibold text-slate-800 transition hover:border-brand-400 hover:text-brand-700"
+              >
+                Call {CONTACT.phoneDisplay}
+              </a>
+            </div>
+          </div>
+
+          {/* The rules every plan runs on, said once under the cards. */}
           <div className="mt-6 rounded-2xl border border-emerald-200 bg-emerald-50 p-6 sm:p-7">
             <h3 className="flex items-center gap-2 text-lg font-bold tracking-tight text-emerald-900">
               <span
                 aria-hidden="true"
                 className="material-symbols-rounded text-[24px]"
               >
-                redeem
+                handshake
               </span>
-              {FIRST_MONTH_FREE.title}
+              {PLAN_RULES.title}
             </h3>
-            <p className="mt-2 text-emerald-900/90">{FIRST_MONTH_FREE.intro}</p>
-            <ul className="mt-3 grid gap-2 sm:grid-cols-3">
-              {FIRST_MONTH_FREE.lines.map((line) => (
+            <ul className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+              {PLAN_RULES.lines.map((line) => (
                 <li
                   key={line}
                   className="flex gap-2 rounded-xl bg-white/70 px-3.5 py-2.5 text-sm text-emerald-950"
@@ -1162,9 +1238,6 @@ export function Pricing() {
                 </li>
               ))}
             </ul>
-            <p className="mt-4 text-sm leading-relaxed text-emerald-900/90">
-              {FIRST_MONTH_FREE.after}
-            </p>
           </div>
 
           {/* The same three plans as a table, for the reader who wants to
@@ -1275,163 +1348,25 @@ export function Pricing() {
 }
 
 /**
- * Nexvora Care — the monthly plan, sold as peace of mind rather than as
- * hosting.
- *
- * The heading asks a question the customer already has, instead of announcing
- * a product they have not asked for. The paragraph under it lists the ordinary
- * things that go wrong — a number changes, a price changes, something stops
- * working — because that is the argument. Nobody buys "maintenance"; they buy
- * not having to deal with any of that themselves.
- *
- * Each card states its allowance in numbers (changes a month, posts a
- * month). That is the honest part: a plan that says "minor updates
- * included" and means thirty minutes is a disagreement waiting to happen.
- *
- * Three cards: Basic, Growth (recommended) and Business. Each includes the
- * one before it. Under them sit the software add-on and the monthly report.
+ * What the monthly part of every plan covers, and what is a separate job.
+ * Since 2026-11-28 the monthly price sits on each plan card, so this block
+ * only draws the line between looking after what exists and building
+ * something new.
  */
 function CarePlans() {
   return (
     <Reveal delay={120}>
       <div id="care" className="mt-12 scroll-mt-32">
         <p className="text-sm font-semibold uppercase tracking-[0.2em] text-brand-600">
-          Nexvora Care
+          Every month
         </p>
         <h2 className="mt-3 text-2xl font-bold tracking-tight sm:text-3xl">
-          {CARE_INTRO.heading}
+          What the monthly payment covers
         </h2>
         <p className="mt-4 max-w-3xl leading-relaxed text-slate-600">
-          {CARE_INTRO.before}{" "}
-          <strong className="font-semibold text-slate-900">
-            {CARE_INTRO.bold}
-          </strong>{" "}
-          {CARE_INTRO.after}
+          The monthly part of your plan keeps your website live, safe and up
+          to date, and does the work your plan lists every month.
         </p>
-
-        <div className="mt-8 grid gap-5 md:grid-cols-3">
-          {CARE_PLANS.map((plan) => (
-            <div
-              key={plan.id}
-              className={`relative flex h-full flex-col rounded-2xl border bg-white p-5 shadow-sm sm:p-6 ${
-                plan.badge
-                  ? "border-brand-500 ring-1 ring-brand-500"
-                  : "border-slate-200"
-              }`}
-            >
-              <div className="flex flex-wrap items-start justify-between gap-2">
-                <h3 className="text-xl font-bold tracking-tight">{plan.name}</h3>
-                {plan.badge && (
-                  <span className="rounded-full bg-brand-600 px-3 py-1 text-[11px] font-bold uppercase tracking-wide text-white">
-                    {plan.badge}
-                  </span>
-                )}
-              </div>
-              <p className="mt-1 text-sm font-medium text-slate-600">{plan.subtitle}</p>
-
-              <p className="mt-3 flex items-baseline gap-1">
-                <span className="text-3xl font-bold tracking-tight">
-                  {rupees(plan.monthly)}
-                </span>
-                <span className="text-sm text-slate-500">/month</span>
-              </p>
-              <p className="mt-1 text-sm text-slate-500">
-                or {rupees(plan.yearly)}/year (2 months free)
-              </p>
-
-              <ul className="mt-5 flex-1 space-y-2 border-t border-slate-100 pt-5 text-sm text-slate-700">
-                {plan.includes.map((line) => {
-                  const { bold, rest } = careLineParts(line);
-                  return (
-                    <li key={line} className="flex gap-2">
-                      <span
-                        aria-hidden="true"
-                        className="material-symbols-rounded mt-px shrink-0 text-[17px] text-brand-500"
-                      >
-                        check
-                      </span>
-                      <span className="leading-snug">
-                        {bold && <strong className="font-semibold text-slate-900">{bold}</strong>}
-                        {rest}
-                      </span>
-                    </li>
-                  );
-                })}
-              </ul>
-
-              <a
-                href={CONTACT.whatsappHref}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={`mt-6 inline-flex w-full items-center justify-center rounded-xl px-4 py-3 text-sm font-semibold transition ${
-                  plan.badge
-                    ? "bg-gradient-to-br from-brand-600 to-violet-600 text-white shadow-lift hover:brightness-110"
-                    : "border border-slate-300 bg-white text-slate-800 hover:border-brand-400 hover:text-brand-700"
-                }`}
-              >
-                Ask about {plan.name}
-              </a>
-            </div>
-          ))}
-        </div>
-
-        {/* The software add-on: its own block, directly under the cards,
-            because it is never inside any plan's price. */}
-        <div className="mt-6 rounded-2xl border border-violet-200 bg-violet-50 p-6 sm:p-7">
-          <h3 className="flex items-center gap-2 text-lg font-bold tracking-tight text-violet-950">
-            <span aria-hidden="true" className="material-symbols-rounded text-[24px]">
-              space_dashboard
-            </span>
-            {SOFTWARE_ADDON.name}: {rupees(SOFTWARE_ADDON.monthly)}/month
-          </h3>
-          <p className="mt-2 font-semibold text-violet-950">{SOFTWARE_ADDON.rule}</p>
-          <ul className="mt-4 grid gap-2 sm:grid-cols-2">
-            {SOFTWARE_ADDON.includes.map((line) => (
-              <li key={line} className="flex gap-2 rounded-xl bg-white/70 px-3.5 py-2.5 text-sm text-violet-950">
-                <span aria-hidden="true" className="material-symbols-rounded shrink-0 text-[18px] text-violet-600">
-                  check
-                </span>
-                <span className="leading-snug">{line}</span>
-              </li>
-            ))}
-          </ul>
-        </div>
-
-        {/* The monthly report: the reason people stay on a plan, so it is
-            shown, not just listed. The numbers are samples and say so. */}
-        <div className="mt-6 grid items-center gap-6 rounded-2xl border border-emerald-200 bg-emerald-50 p-6 sm:p-7 lg:grid-cols-2">
-          <div>
-            <h3 className="flex items-center gap-2 text-lg font-bold tracking-tight text-emerald-950">
-              <span aria-hidden="true" className="material-symbols-rounded text-[24px] text-emerald-700">
-                monitoring
-              </span>
-              {MONTHLY_REPORT.heading}
-            </h3>
-            <p className="mt-2 leading-relaxed text-emerald-950/90">
-              {MONTHLY_REPORT.text}
-            </p>
-          </div>
-          <div className="mx-auto w-full max-w-sm">
-            <div className="rounded-2xl bg-[#efeae2] p-3 shadow-sm">
-              <div className="relative rounded-xl rounded-tl-none bg-white px-4 py-3 shadow-sm">
-                <p className="text-xs font-semibold text-emerald-700">Nexvora</p>
-                <p className="mt-1 text-sm text-slate-800">Your report for this month:</p>
-                <ul className="mt-3 grid grid-cols-2 gap-2">
-                  {MONTHLY_REPORT.sample.map((s) => (
-                    <li key={s.label} className="rounded-lg bg-slate-50 px-3 py-2">
-                      <span className="block text-2xl font-bold tabular-nums text-slate-900">{s.n}</span>
-                      <span className="block text-xs leading-snug text-slate-600">{s.label}</span>
-                    </li>
-                  ))}
-                </ul>
-                <p className="mt-2 text-right text-[11px] text-slate-400">9:30 pm ✓✓</p>
-              </div>
-            </div>
-            <p className="mt-2 text-center text-xs text-emerald-900/80">
-              {MONTHLY_REPORT.note}
-            </p>
-          </div>
-        </div>
 
         {/* The line between looking after and building. Printed, because it is
             the only thing that keeps a monthly plan from turning into a booking
@@ -1578,7 +1513,7 @@ export function Examples() {
           >
             Open the sample websites
           </Link>
-          {": "}a saree shop, a clinic, a coaching centre and thirty-three more.
+          {": "}a saree shop, a clinic, a coaching centre and thirty-two more.
         </p>
       </Reveal>
     </div>
@@ -1614,9 +1549,15 @@ export function Demos() {
           website price on the Price page.
         </p>
         <p className="mt-3 text-slate-600">
-          Every sample has a <b className="font-semibold text-slate-800">Login</b> button at the top. Log in with
+          Most samples come in two versions. <b className="font-semibold text-slate-800">Care plan</b> is one simple
+          page with Home, About, Services and Contact. <b className="font-semibold text-slate-800">Grow plan</b> is the
+          full five-page website with a contact form and your own edit panel.
+          Open both and see which one fits your business.
+        </p>
+        <p className="mt-3 text-slate-600">
+          Every Grow plan sample has a <b className="font-semibold text-slate-800">Login</b> button at the top. Log in with
           username <b className="font-semibold text-slate-800">demo</b> and password <b className="font-semibold text-slate-800">123</b> to
-          see the owner&apos;s side: the edit panel from the Run it yourself plan and the business management software, filled with sample records. Nothing you do there is saved anywhere but your own phone or computer.
+          see the owner&apos;s side: the edit panel from the Grow plan and the business management system from Grow Plus, filled with sample records. Nothing you do there is saved anywhere but your own phone or computer.
         </p>
       </Reveal>
 
@@ -1664,10 +1605,32 @@ export function Demos() {
               <p className="mt-2.5 text-sm leading-relaxed text-slate-600">
                 {d.blurb}
               </p>
-              <p className="mt-4 text-sm font-semibold text-brand-700">
-                Open the sample
-              </p>
+              {!CARE_DEMO_SLUGS.has(d.slug) && (
+                <p className="mt-4 text-sm font-semibold text-brand-700">
+                  Open the sample
+                </p>
+              )}
             </a>
+            {/* Two versions of the same business: what the Care plan
+                (one simple page) and the Grow plan (the full site) look like. */}
+            {CARE_DEMO_SLUGS.has(d.slug) && (
+              <div className="mt-4 grid grid-cols-2 gap-2">
+                <a
+                  href={`/demo/${d.slug}/care`}
+                  className="rounded-xl border border-slate-300 px-3 py-2.5 text-center text-sm font-semibold text-slate-800 transition hover:border-brand-400 hover:text-brand-700"
+                >
+                  Care plan
+                  <span className="block text-xs font-medium text-slate-500">One simple page</span>
+                </a>
+                <a
+                  href={`/demo/${d.slug}`}
+                  className="rounded-xl bg-brand-600 px-3 py-2.5 text-center text-sm font-semibold text-white transition hover:bg-brand-700"
+                >
+                  Grow plan
+                  <span className="block text-xs font-medium text-brand-100">Full website</span>
+                </a>
+              </div>
+            )}
             </div>
           </Reveal>
         ))}

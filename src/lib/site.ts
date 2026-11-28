@@ -76,6 +76,7 @@ export const NAV_LINKS = [
   { href: "/price", label: "Price" },
   { href: "/examples", label: "Examples" },
   { href: "/demos", label: "Demos" },
+  { href: "/projects", label: "Projects" },
   { href: "/about", label: "About me" },
   { href: "/faq", label: "FAQ" },
   { href: "/contact", label: "Contact" },

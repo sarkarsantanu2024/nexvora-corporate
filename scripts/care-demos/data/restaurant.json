@@ -1,0 +1,64 @@
+{
+  "slug": "restaurant",
+  "name": "Kutum Bari Bhojonaloy",
+  "short": "Bengali restaurant · Gariahat",
+  "variant": "overlay",
+  "theme": {
+    "accent": "#C8371E",
+    "accentDark": "#9E2612",
+    "soft": "#F7D9CF",
+    "bg": "#FBF4E6",
+    "ink": "#2B1A14",
+    "muted": "#6F5748",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Yeseva+One&family=Mukta:wght@400;500;600;700&display=swap",
+    "display": "\"Yeseva One\",Georgia,serif",
+    "body": "\"Mukta\",\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Gariahat · Since 1998 · Lunch and dinner every day",
+    "h1": "A proper Bengali lunch, two minutes from Gariahat crossing.",
+    "p": "Thali from ₹160, mutton kosha the way a Sunday deserves, and biryani with a real aloo in it. Eat in with the family, or get it home within 3 km on WhatsApp.",
+    "photo": "/demo/restaurant/images/hero.jpg",
+    "alt": "A smiling woman at a table full of Bengali dishes in clay bowls"
+  },
+  "about": {
+    "h2": "A family kitchen that grew into a restaurant",
+    "p": [
+      "Kutum Bari means the house of relatives. Shibani Chakraborty started cooking lunch for twelve office workers from her Gariahat flat in 1998. By 2004 it was forty tiffins a day and the ground floor became a six-table eatery.",
+      "Her son Arnab runs it now with the same two cooks who came in 2004. The fish is still bought from Gariahat market by 7 every morning."
+    ],
+    "photo": "/demo/restaurant/images/interior.jpg",
+    "alt": "A wooden table for two under a Radha Krishna wall panel in the dining room",
+    "facts": [
+      { "b": "1998", "span": "Cooking since" },
+      { "b": "₹160", "span": "Veg thali, rice or luchi" },
+      { "b": "3 km", "span": "Home delivery, about 40 minutes" }
+    ]
+  },
+  "services": {
+    "h2": "What comes to the table",
+    "lead": "Family tables in the front hall and a back room that seats 30 for a party. Prices include tax.",
+    "items": [
+      { "t": "Thali", "d": "Niramish, egg, fish, chicken, mutton and prawn thalis, each with a bowl of mishti doi and free extra rice.", "price": "From ₹160" },
+      { "t": "Fish and mutton", "d": "Rui kalia, katla jhol, bhetki paturi, chingri malai curry and kosha mangsho, with the fish bought fresh every morning.", "price": "From ₹140" },
+      { "t": "Biryani", "d": "Light Kolkata biryani with aloo and egg, dum cooked in our own handi.", "price": "₹240 chicken, ₹320 mutton" },
+      { "t": "Cafe snacks", "d": "Tea, coffee, fish fry, mughlai paratha and chop from 4 pm to 7 pm.", "price": "From ₹20" },
+      { "t": "Sunday thali", "d": "One price and no choosing, every Sunday from 12:30 until it runs out, with children under 8 at half price.", "price": "₹450 a person" },
+      { "t": "Home delivery", "d": "Send your order and address on WhatsApp and it reaches you within 3 km in about 40 minutes, free above ₹600.", "price": "₹30 delivery" }
+    ]
+  },
+  "contact": {
+    "h2": "On Rashbehari Avenue, opposite the Gariahat market gate",
+    "address": "14B Rashbehari Avenue, Gariahat, Kolkata 700029",
+    "mapQuery": "14B Rashbehari Avenue, Gariahat, Kolkata 700029",
+    "hours": [
+      { "d": "Lunch, every day", "t": "12:00 pm – 4:00 pm" },
+      { "d": "Dinner, every day", "t": "7:00 pm – 11:00 pm" },
+      { "d": "Closed", "t": "Second Tuesday of the month" }
+    ]
+  },
+  "seo": {
+    "title": "Kutum Bari Bhojonaloy | Bengali Restaurant in Gariahat",
+    "description": "Bengali thali, fish, mutton and biryani in Gariahat, Kolkata. Lunch 12 to 4, dinner 7 to 11. Home delivery within 3 km on WhatsApp."
+  }
+}

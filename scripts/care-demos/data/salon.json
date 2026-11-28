@@ -1,0 +1,64 @@
+{
+  "slug": "salon",
+  "name": "Aalta Beauty Parlour",
+  "short": "Ladies' salon · Jadavpur",
+  "variant": "split",
+  "theme": {
+    "accent": "#876629",
+    "accentDark": "#5E4519",
+    "soft": "#F9E3E1",
+    "bg": "#FBF7F4",
+    "ink": "#2B2B2B",
+    "muted": "#6F6663",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@500;600&family=Figtree:wght@400;500;600;700&display=swap",
+    "display": "\"Bodoni Moda\",Didot,\"Bodoni MT\",Georgia,serif",
+    "body": "\"Figtree\",-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Ladies only · Jadavpur · Since 2011",
+    "h1": "Look your best, for every occasion.",
+    "p": "Haircuts, facials, threading, hair spa, mehendi and bridal make-up, at prices written on the wall. Send a WhatsApp message and we will hold a chair for you.",
+    "photo": "/demo/salon/images/hero.jpg",
+    "alt": "A young woman with a fresh layered haircut, smiling in the salon chair"
+  },
+  "about": {
+    "h2": "A ladies-only parlour in Jadavpur",
+    "p": [
+      "Aalta Beauty Parlour has been in Jadavpur since 2011. Our staff and our customers are all ladies, and the door is curtained from the street.",
+      "We take two brides a day, no more, so nobody is rushed. The same artist does your trial and your wedding."
+    ],
+    "photo": "/demo/salon/images/bridal-makeup-artist.jpg",
+    "alt": "Our artist brushing blush on a bride in a blue and red silk saree",
+    "facts": [
+      { "b": "2011", "span": "Open in Jadavpur" },
+      { "b": "7 days", "span": "Open every day" },
+      { "b": "2 brides", "span": "A day, no more" }
+    ]
+  },
+  "services": {
+    "h2": "Six things, done properly",
+    "lead": "The price is the same as on our wall, with GST included. Hair prices are for shoulder length.",
+    "items": [
+      { "t": "Haircut and styling", "d": "Trims, layers, step cuts, kids' cuts, blow-dry and ironing.", "price": "From ₹250" },
+      { "t": "Facial and clean-up", "d": "Fruit, gold, de-tan and oxygen facials, or a clean-up when you only have half an hour.", "price": "From ₹450" },
+      { "t": "Bridal make-up", "d": "HD or airbrush make-up with saree draping and hair, and one full trial before the wedding.", "price": "From ₹8,500" },
+      { "t": "Mehendi", "d": "Natural cone mehendi for both hands, hands and feet, and full bridal designs.", "price": "From ₹300" },
+      { "t": "Threading and waxing", "d": "Eyebrows, upper lip and full face threading, and honey or rica wax for arms and legs.", "price": "From ₹99" },
+      { "t": "Hair spa and colour", "d": "Deep-conditioning spa, keratin, global colour and highlights, with a patch test the day before any colour.", "price": "From ₹900" }
+    ]
+  },
+  "contact": {
+    "h2": "Two minutes from Jadavpur 8B bus stand",
+    "address": "41A Raja Subodh Mullick Road, Jadavpur, Kolkata 700032. First floor, above the pharmacy. Lift available.",
+    "mapQuery": "41A Raja Subodh Mullick Road, Jadavpur, Kolkata 700032",
+    "hours": [
+      { "d": "Monday to Saturday", "t": "10:00 am – 8:00 pm" },
+      { "d": "Sunday", "t": "10:00 am – 5:00 pm" },
+      { "d": "Bridal appointments", "t": "From 5:00 am, by booking" }
+    ]
+  },
+  "seo": {
+    "title": "Aalta Beauty Parlour | Ladies' Salon in Jadavpur, Kolkata",
+    "description": "Ladies-only salon in Jadavpur, Kolkata. Haircut, facial, threading, hair spa, mehendi and bridal make-up at fixed prices. Book on WhatsApp."
+  }
+}

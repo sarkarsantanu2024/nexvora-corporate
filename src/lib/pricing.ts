@@ -4,28 +4,22 @@
 // the slide-over both read from here, so a number can never be right in one
 // place and stale in the other.
 //
-// Everything in PRICE_GROUPS is a fixed-price job between ₹499 and ₹12,999 —
+// Everything in PRICE_GROUPS is a fixed-price job between ₹299 and ₹5,999 —
 // work small enough that quoting it individually wastes more time than doing
-// it. Websites are not on that list: they are sold as one of the three plans
-// in PACKAGES, and no other website price may appear anywhere on the site.
-// Anything larger is discussed and priced on its own. NOT_INCLUDED holds the
-// running costs that are never part of any figure on this page.
+// it. Websites are not on that list: they are sold as one of the plans in
+// PACKAGES, and no other website price may appear anywhere on the site.
+// Anything larger is discussed and priced on its own (CUSTOM_PLAN).
+// NOT_INCLUDED holds the costs that are never part of any figure on this page.
 //
-// Repriced on 2026-08-21 against how long each job actually takes now, rather
-// than against what the market charges. The anchor is the visiting card at
-// ₹499: about 45 minutes when the customer supplies their own logo. Everything
-// else is set from its own hours at roughly that rate — a little higher for
-// web and software, where the skill is deeper and the work is still mine to
-// answer for after it is live.
+// Repriced by Santanu on 2026-11-28. The small jobs came down because AI tools
+// made the making faster and customers know it; jobs a customer now does
+// for free with an AI chat app (bio-data, CV) were taken off. The one-page
+// landing site, the portfolio website and the Excel-to-app job were taken off
+// too: the first two clashed with the Care plan's one-page website, and the
+// third is custom work, quoted on its own. The PWA job was added.
 //
-// ₹499 is the floor and should stay there. Below it the WhatsApp conversation,
-// the revision and the sending cost more than the job earns, and a number that
-// low reads as unserious to the customer rather than as generous.
-//
-// One caution worth keeping in view: the making got faster, the talking did
-// not. Understanding what someone wants, the two rounds of changes and the
-// chasing take the same time they always did, and those hours are inside these
-// figures too.
+// Printing is never inside a design price. Someone who wants it printed and
+// delivered sends the quantity and pincode on WhatsApp and gets one total.
 
 // ₹1,499 rather than ₹1499: the Indian grouping is what people read prices in.
 export function rupees(n: number): string {
@@ -46,22 +40,26 @@ export type PriceGroup = {
   items: PriceItem[];
 };
 
+/** Said under the design group and in the running-costs list. */
+export const PRINT_NOTE =
+  "Prices here are for the design only. Want it printed and delivered too? WhatsApp me the quantity and your pincode and I will tell you the total cost.";
+
 export const PRICE_GROUPS: PriceGroup[] = [
   {
     id: "design",
     icon: "palette",
     title: "Design, for screen or for print",
-    lead: "Send the details and your photos. You approve the proof before anything is printed. Printing and courier are paid by you, on top of the design price.",
+    lead: `Send the details and your photos. You approve the design before anything is printed. ${PRINT_NOTE}`,
     items: [
-      { id: "visiting-card", label: "Visiting card design", price: 499 },
-      { id: "poster", label: "Poster or leaflet", price: 699 },
-      { id: "flex", label: "Flex, banner or hoarding", price: 799 },
-      { id: "sunpack", label: "Sunpack or sign board", price: 799 },
-      { id: "menu", label: "Menu card, price list or rate chart", price: 999 },
-      { id: "brochure", label: "Brochure or catalogue", price: 1999 },
-      { id: "event-card", label: "Wedding, puja or event card", price: 1199 },
-      { id: "stationery", label: "Letterhead, bill and envelope set", price: 1499 },
-      { id: "logo", label: "Logo, with source files", price: 1999 },
+      { id: "visiting-card", label: "Visiting card design", price: 299 },
+      { id: "poster", label: "Poster or leaflet", price: 399 },
+      { id: "flex", label: "Flex, banner or hoarding", price: 499 },
+      { id: "sunpack", label: "Sunpack or sign board", price: 499 },
+      { id: "menu", label: "Menu card, price list or rate chart", price: 599 },
+      { id: "event-card", label: "Wedding, puja or event card", price: 699 },
+      { id: "stationery", label: "Letterhead, bill book and envelope set", price: 799 },
+      { id: "logo", label: "Logo, with source files", price: 999 },
+      { id: "brochure", label: "Brochure or catalogue", price: 1499 },
     ],
   },
   {
@@ -70,334 +68,223 @@ export const PRICE_GROUPS: PriceGroup[] = [
     title: "Social media and your accounts",
     lead: "Set up properly the first time, in your own account, never mine.",
     items: [
-      { id: "insta-profile", label: "Instagram business profile set up", price: 499 },
-      { id: "fb-page", label: "Facebook business page set up", price: 699 },
-      { id: "yt-channel", label: "YouTube channel with banner and about", price: 1199 },
-      { id: "gbp", label: "Google Business Profile set up", price: 1199 },
-      { id: "wa-business", label: "WhatsApp Business with catalogue", price: 1199 },
-      { id: "posts-5", label: "Five social media post designs", price: 999 },
-      { id: "posts-month", label: "A month of posts, twelve designs", price: 2499 },
+      { id: "insta-profile", label: "Instagram business profile set up", price: 299 },
+      { id: "fb-page", label: "Facebook business page set up", price: 399 },
+      { id: "yt-channel", label: "YouTube channel with banner and about", price: 699 },
+      { id: "wa-business", label: "WhatsApp Business with catalogue", price: 699 },
+      { id: "gbp", label: "Google Business Profile set up", price: 799 },
+      { id: "posts-5", label: "Five social media post designs", price: 599 },
     ],
   },
   {
     id: "documents",
     icon: "description",
-    title: "Documents, sheets and slides",
+    title: "Business documents and sheets",
     lead: "The paperwork that decides whether a customer takes you seriously.",
     items: [
-      { id: "biodata", label: "Bio-data, CV or covering letter", price: 499 },
-      { id: "formats", label: "Certificate, offer letter or receipt format", price: 499 },
-      { id: "billing", label: "Quotation, invoice and letterhead formats", price: 899 },
-      { id: "deck", label: "Presentation, up to 15 slides", price: 1499 },
-      { id: "excel", label: "Excel sheet with formulas that work", price: 1499 },
-      { id: "profile-pdf", label: "Company profile PDF", price: 1999 },
+      { id: "formats", label: "Certificate, offer letter or receipt format", price: 299 },
+      { id: "billing", label: "Quotation, invoice and letterhead formats", price: 499 },
+      { id: "deck", label: "Presentation, up to 15 slides", price: 999 },
+      { id: "excel", label: "Excel sheet with formulas that work", price: 999 },
+      { id: "profile-pdf", label: "Company profile PDF", price: 1499 },
     ],
   },
   {
     id: "web",
     icon: "bolt",
-    title: "Small websites and small software",
-    lead: "Not every job needs a big build. Some need one working thing, this week.",
+    title: "For a website you already have",
+    lead: "Already have a website? These make it work harder, without building a new one.",
     items: [
-      { id: "qr-menu", label: "QR-code menu or price page", price: 1499 },
-      { id: "site-repair", label: "Repair to a website you already have", price: 1999 },
-      { id: "tool", label: "Small calculator or enquiry form tool", price: 2499 },
-      { id: "landing", label: "One-page landing site", price: 3499 },
-      // The 3-page and 5-page websites were taken off this list on
-      // 2026-11-10 so that no website price here clashes with the three
-      // plans below. A website is bought as a plan now.
-      { id: "portfolio", label: "Portfolio website with gallery", price: 7999 },
-      { id: "excel-app", label: "One Excel process turned into a small app", price: 12999 },
+      { id: "qr-menu", label: "QR-code menu or price page", price: 999 },
+      { id: "site-repair", label: "Repair to a website you already have", price: 1499 },
+      { id: "tool", label: "Small calculator or enquiry form tool", price: 1999 },
+      // A PWA: the existing website installed from a link and opened like an
+      // Android app. It is not a Play Store app, and the label says so.
+      { id: "pwa", label: "Your website made into a phone app: your customers install it from a link, no Play Store needed", price: 5999 },
     ],
   },
 ];
 
 /**
- * The three website plans. Every website on this site is sold as one of
- * these, at these prices, and nowhere else on the site may name another
- * website price. Set on 2026-11-10 and revised by Santanu on 2026-11-11:
- * every plan is a five-page website, ₹5,999 is the permanent price (no
- * "launch offer" tag), Get my business online is ₹11,999, the Platinum
- * plan is gone (the business management software is a monthly add-on
- * instead, SOFTWARE_ADDON), and the only recurring figure on a card is the
- * plan price. The monthly care plans have their own cards: CARE_PLANS.
+ * The website plans. Set by Santanu on 2026-11-28, replacing the three
+ * website plans and the separate care plans of 2026-11-10 to 2026-11-23.
  *
- * The old "worth" arithmetic (adding up the small jobs inside a bundle) is
- * gone: the website itself is no longer on the small-jobs list, so there is
- * nothing honest to add up. A plan is a price, and the list under it is what
- * that price buys.
+ * Every plan is a one-time website price plus a monthly price, and the
+ * monthly part is not optional: it is what keeps the website live. Each
+ * plan's monthly service includes everything in the plan before it, and the
+ * first line of Grow and Grow Plus says so out loud.
+ *
+ * Grow Plus uses the same website as Grow; the difference is the monthly
+ * work. The yearly price is ten months for twelve: 2 months free.
+ *
+ * Nothing in here may name another website price; the Business & Custom
+ * card (CUSTOM_PLAN) is quoted, never priced.
  */
 export type Package = {
   id: string;
   name: string;
   tagline: string;
-  /** The small label on the card: Full plan, Most control. None on the first plan. */
+  /** The small label on the card. */
   label?: string;
+  /** The one-time website price. */
   price: number;
-  includes: string[];
+  monthly: number;
   featured?: boolean;
-  /** One line set apart on the card, in a tinted box under the list. */
-  highlight?: string;
+  /** What the website itself is. */
+  includes: string[];
+  /** What is done every month. */
+  monthlyIncludes: string[];
+  /** A one-time extra, shown in a tinted box under the lists. */
+  bonus?: string;
 };
 
-/**
- * The business management software (called the business dashboard until
- * 2026-11-23) runs on Nexvora's servers and database. It is ₹500 a month,
- * sold only with the Growth or Business care plan and paid on top of it.
- * It is never included free and cannot be added to Basic. Nexvora switches
- * it on once the month is paid, and off if it lapses.
- */
-export const SOFTWARE_MONTHLY = 500;
-/** The care plans the software can be added to: CarePlan ids. */
-export const SOFTWARE_WITH = ["growth", "business"];
-const SOFTWARE_LINE = `Optional add-on: your own business management software (customers, fees, stock, expenses, reports, staff logins) for ${rupees(SOFTWARE_MONTHLY)} a month, with the Growth or Business care plan`;
+/** Pay for a year at once: ten months for twelve. */
+export function yearly(monthly: number): number {
+  return monthly * 10;
+}
 
-const ACCOUNTS_LINE = "Domain, hosting and every account in your own name. If you would rather not deal with any of it, I can set them up and manage them for you.";
-const FB_LINE = "Facebook business page, created with your own email id";
-const YT_LINE = "YouTube channel with banner and About section, created with your own email id";
-const GBP_LINE = "Google Business Profile, created with your own email id";
+const ACCOUNTS_LINE = "Domain and every account in your own name";
+const AD_LINE = "1 local Facebook ad each month (3 to 5 days, around your shop), ad money included up to ₹200";
 
 export const PACKAGES: Package[] = [
   {
-    id: "starter",
-    name: "Just get me started",
-    tagline: "For a business that is nowhere online yet",
-    price: 5999,
+    id: "care",
+    name: "Care",
+    tagline: "A good-looking website, looked after every month",
+    price: 6999,
+    monthly: 299,
     includes: [
-      "Five-page website: Home, About, Services, Gallery and Contact",
-      "WhatsApp button, call button and Google Map",
-      FB_LINE,
-      YT_LINE,
-      GBP_LINE,
+      "One-page website with four sections: Home, About, Services and Contact",
+      "Good, clean design that opens quickly on any phone",
+      "WhatsApp button, call button and Google Map (no contact form)",
       ACCOUNTS_LINE,
+    ],
+    monthlyIncludes: [
+      "Hosting and domain renewal",
+      "Backups and safety",
+      "Unlimited changes: text, photos, prices, phone number, timings. A new section or a new design is charged separately.",
+      "WhatsApp support",
     ],
   },
   {
-    id: "online",
-    name: "Get my business online",
-    tagline: "The whole thing, in one go",
-    label: "Full plan",
-    price: 11999,
+    id: "grow",
+    name: "Grow",
+    tagline: "Five pages, your own edit panel, and posts every month",
+    label: "Recommended",
+    price: 13999,
+    monthly: 899,
     featured: true,
     includes: [
-      "Five-page website: Home, About, Services, Gallery and Contact",
-      "WhatsApp and call button on every page",
-      "Opens quickly on a cheap Android phone",
-      "Set up so Google can read and list every page",
-      FB_LINE,
-      YT_LINE,
-      GBP_LINE,
-      "Logo, if you do not already have one",
-      "Visiting card design",
-      "Five social media post designs to start you off",
+      "Five separate pages: Home, About, Services, Gallery and Contact",
+      "Premium, up-to-date design",
+      "Contact form",
+      "Your own edit panel: change text, photos and prices yourself, from your phone",
       ACCOUNTS_LINE,
     ],
-    highlight: SOFTWARE_LINE,
+    monthlyIncludes: [
+      "Everything in Care's monthly service, plus:",
+      "8 social media posts a month",
+      "Google Business Profile updates",
+      "Festival offer banners",
+      AD_LINE,
+    ],
   },
   {
-    id: "self",
-    name: "Run it yourself",
-    tagline: "The full plan, plus a panel to change it yourself",
-    label: "Most control",
-    price: 15999,
+    id: "grow-plus",
+    name: "Grow Plus",
+    tagline: "Grow, plus software to run your whole business",
+    label: "Most complete",
+    price: 13999,
+    monthly: 1399,
     includes: [
-      "Everything in Get my business online",
-      "Your own private edit panel with a login, made for your website only",
-      "The panel follows the same sections as your website, so each section of your site has its own matching form (for example: Home banner, About, Services, Gallery, Contact)",
-      "Change text, photos, prices, phone number, WhatsApp number, address, timings, Google Map location and social media links yourself, any time",
-      "Replace or add gallery photos and put up an offer banner",
-      "Works on your phone, no technical knowledge needed",
-      "Your design and layout stay protected: you change what is inside each section, and if you have no content for a section yet you can hide it and bring it back later. Nothing else can be moved, so the site never breaks or looks messy",
-      "A short training call to show you how to use it",
+      "The same website as Grow: five pages, premium design, contact form and edit panel",
+      ACCOUNTS_LINE,
     ],
-    highlight: SOFTWARE_LINE,
+    monthlyIncludes: [
+      "Everything in Grow's monthly service, plus:",
+      "12 social media posts a month in total",
+      "2 print designs a month: a poster, offer banner or admission flyer",
+      "Facebook lead generation campaign (ad money paid by you, directly to Facebook)",
+      "Full business management system: customers, payments, bills, earnings, profit and loss, and reports",
+      "Ready-made WhatsApp reminders, one tap to send",
+    ],
+    bonus: "Joining bonus: a review kit, with a QR card for your counter and a ready-made WhatsApp message asking customers for a Google review",
   },
 ];
 
-/**
- * The business management software: an add-on to the Growth or Business
- * care plan, not a plan of its own and never part of one. Shown as its own
- * block directly under the care plan cards.
- */
-export const SOFTWARE_ADDON = {
-  name: "Business management software",
-  monthly: SOFTWARE_MONTHLY,
-  rule: "Available only with Growth or Business. Paid separately, on top of the plan price.",
+/** The fourth card: quoted, never priced. */
+export const CUSTOM_PLAN = {
+  name: "Business & Custom",
+  tagline: "For work that does not fit a plan",
   includes: [
-    "Students or customers, fees or bills, stock, staff and expenses",
-    "Totals for collections, pending payments and expenses: today, this month and this year",
-    "WhatsApp reminders for pending fees or orders",
-    "Staff logins with limited access",
-    "Customer logins on your website",
-    "Monthly and yearly reports, saveable as PDF",
-    "Setup with your existing customer or student list, and a training call",
-    "It switches on when the month is paid and off if payment lapses. Your website keeps working either way.",
+    "Multi-function websites",
+    "Online stores and e-commerce websites",
+    "Custom business management systems",
+    "Android apps",
+    "Custom software",
   ],
+  cta: "Call or WhatsApp me for a quote",
 };
 
-/** The block under the plans. */
-export const FIRST_MONTH_FREE = {
-  title: "Your first month is free",
-  intro: "It starts on the day the website goes live. For that month:",
+/** The rules every plan runs on. Shown once under the plan cards. */
+export const PLAN_RULES = {
+  title: "How the plans work",
   lines: [
-    "Your photos and text uploaded",
-    "2 Facebook posts every week",
-    "Videos you send uploaded to YouTube",
+    "Website price: 50% in advance, the rest when your website is ready.",
+    "The monthly payment starts on the day your website goes live.",
+    "Monthly plans run for at least 6 months.",
+    "Pay for a year at once and get 2 months free.",
+    "If a monthly payment is 15 days late, the website goes offline until it is paid.",
+    "If you leave, your domain and all your files are handed over to you.",
   ],
-  after:
-    "After the free month, a monthly care plan is your choice. The plans are shown below.",
 };
 
-/** The comparison table under the plans. Columns follow PACKAGES order. */
-export const PLAN_COMPARISON: { row: string; values: string[] }[] = [
-  { row: "Website pages", values: ["5", "5", "5"] },
-  { row: "Facebook, YouTube and Google Business Profile, on your own email", values: ["Yes", "Yes", "Yes"] },
-  { row: "Logo, visiting card and five post designs", values: ["No", "Yes", "Yes"] },
-  { row: "Edit it yourself panel", values: ["With Business care", "With Business care", "Yes"] },
-  { row: "Business management software: customers, fees, stock, expenses, reports, staff logins", values: Array(3).fill(`Optional, ${rupees(SOFTWARE_MONTHLY)}/month extra, with Growth or Business care`) },
-  { row: "First month of care free", values: ["Yes", "Yes", "Yes"] },
-];
-
-/** The heading and text above the care plan cards. */
-export const CARE_INTRO = {
-  heading: "Monthly care, after your website is live",
-  before: "Your first month is free. After that, a care plan is your choice.",
-  bold: "If you don't take a care plan, your website stays live for 1 year from launch.",
-  after: "To keep it running after that, renew the domain and hosting in your name, or start any care plan. Pay for a year at once and get 2 months free.",
-};
-
-/**
- * The monthly report on WhatsApp: the main reason a customer stays on a
- * care plan, so it gets its own block under the cards. The sample numbers
- * are made up and must always carry the "Example numbers only." label.
- */
-export const MONTHLY_REPORT = {
-  heading: "See every month whether it's working",
-  text: "On every care plan, you get a short report on WhatsApp at the end of each month: how many people called you from Google, how many asked for directions to your place, how many visited your website, and how many new reviews you got.",
-  sample: [
-    { n: 14, label: "calls from Google" },
-    { n: 9, label: "direction requests" },
-    { n: 210, label: "website visits" },
-    { n: 3, label: "new reviews" },
-  ],
-  note: "Example numbers only.",
-};
-
-/**
- * Nexvora Care: the monthly care plans.
- *
- * Redesigned by Santanu on 2026-11-23. The old Basic, Gold and Platinum
- * plans (₹399, ₹599, ₹799, one per website plan) are gone. Any care plan now
- * goes with any website plan, and each plan includes everything in the one
- * before it, which the first bullet of Growth and Business says out loud.
- *
- * Deliberately not sold as hosting. The moment a plan is described as
- * hosting, it is compared with a ₹100 hosting bill and loses.
- *
- * Allowances are stated in things a shopkeeper can count (changes a month,
- * posts a month). "Minor updates included" with no number is how a plan
- * turns into unpaid development.
- *
- * The yearly price is ten months for twelve: 2 months free.
- */
-/** Printed in bold wherever it appears in a plan's list. */
-export const REPORT_LINE = "A monthly report on WhatsApp";
-/** The Business plan's edit panel line: this lead is printed in bold. */
-const EDIT_PANEL_LEAD = "Your own edit panel:";
-
-/**
- * Splits a care plan line into its bold part and the plain rest, so the
- * cards on the price page and in the calculator bold the same words.
- */
+/** Prints the "Everything in …" lead line of a plan's monthly list in bold. */
 export function careLineParts(line: string): { bold: string; rest: string } {
-  if (line.startsWith("Everything in") || line === REPORT_LINE) return { bold: line, rest: "" };
-  if (line.startsWith(EDIT_PANEL_LEAD)) return { bold: EDIT_PANEL_LEAD, rest: line.slice(EDIT_PANEL_LEAD.length) };
+  if (line.startsWith("Everything in")) return { bold: line, rest: "" };
   return { bold: "", rest: line };
 }
 
-export type CarePlan = {
-  id: string;
-  name: string;
-  monthly: number;
-  yearly: number;
-  subtitle: string;
-  /** Small badge on the recommended plan. */
-  badge?: string;
-  includes: string[];
-};
-
-export const CARE_PLANS: CarePlan[] = [
-  {
-    id: "basic",
-    name: "Basic",
-    monthly: 499,
-    yearly: 4999,
-    subtitle: "Keep your website safe and up to date",
-    includes: [
-      "Domain and hosting renewed on time, in your name",
-      "Backups, and fixes for anything that breaks, with no new bill for the fix",
-      "4 changes a month (price, timing, photo or notice), done within 24 hours",
-      "Google Business Profile kept correct: hours, photos and holidays",
-      REPORT_LINE,
-      "The edit panel kept online for \"Run it yourself\" (₹15,999) customers",
-    ],
-  },
-  {
-    id: "growth",
-    name: "Growth",
-    monthly: 999,
-    yearly: 9999,
-    subtitle: "More calls and more customers",
-    badge: "Best for more customers",
-    includes: [
-      "Everything in Basic, plus:",
-      "10 changes a month instead of 4",
-      "8 posts a month on Facebook, Instagram and your Google Business Profile, including festival posts (Durga Puja, Poila Baisakh, Diwali and others)",
-      "Review kit: a QR card for your counter and a ready-made WhatsApp message asking customers for a Google review",
-      "A reply to every Google review you get",
-      "1 print design a month: a poster, offer banner or admission flyer",
-    ],
-  },
-  {
-    id: "business",
-    name: "Business",
-    monthly: 1499,
-    yearly: 14999,
-    subtitle: "For businesses that run batches, fees or bills",
-    includes: [
-      "Everything in Growth, plus:",
-      `${EDIT_PANEL_LEAD} change text, photos, prices, timings and offers yourself, from your phone, for any website plan`,
-      "12 posts a month instead of 8",
-      "An admission or offer campaign every 3 months",
-    ],
-  },
+/** The comparison table under the plans. Columns follow PACKAGES order. */
+export const PLAN_COMPARISON: { row: string; values: string[] }[] = [
+  { row: "Website (one time)", values: PACKAGES.map((p) => rupees(p.price)) },
+  { row: "Every month", values: PACKAGES.map((p) => rupees(p.monthly)) },
+  { row: "Website pages", values: ["1 page, 4 sections", "5", "5"] },
+  { row: "Contact form", values: ["No", "Yes", "Yes"] },
+  { row: "Edit it yourself panel", values: ["No", "Yes", "Yes"] },
+  { row: "Hosting, domain renewal, backups and unlimited changes", values: ["Yes", "Yes", "Yes"] },
+  { row: "Social media posts a month", values: ["None", "8", "12"] },
+  { row: "Google Business Profile updates and festival banners", values: ["No", "Yes", "Yes"] },
+  { row: "Local Facebook ad each month (ad money up to ₹200 included)", values: ["No", "Yes", "Yes"] },
+  { row: "Print designs a month", values: ["None", "None", "2"] },
+  { row: "Facebook lead generation campaign", values: ["No", "No", "Yes, ad money paid by you"] },
+  { row: "Business management system", values: ["No", "No", "Yes"] },
+  { row: "Review kit", values: ["No", "No", "Joining bonus"] },
 ];
 
 // The line between looking after what exists and building something new.
 // Written down because this is the single thing that decides whether a
 // monthly plan is worth having or slowly turns into unpaid development.
 export const CARE_INCLUDED = [
-  "Changing text, prices, timings and phone numbers, up to the number of changes your plan says",
+  "Unlimited changes to text, photos, prices, phone number and timings",
   "Swapping photographs and replacing a banner",
-  "Small layout tidying on a page that already exists",
-  "Posts, up to the number your plan says",
-  "Keeping hosting, backups and security in order",
-  "Telling you what went wrong when something breaks",
+  "Posts, banners and designs, up to the number your plan says",
+  "Keeping hosting, domain, backups and safety in order",
+  "Telling you what went wrong when something breaks, and fixing it",
 ];
 
 export const CARE_NOT_INCLUDED = [
-  "New pages beyond the five the plan covers",
-  "Changes and posts beyond the number your plan says, and YouTube uploads, after the free first month",
-  "A new feature, module or payment gateway",
-  "An enquiry or contact form",
-  "A booking system or anything new with a database behind it (the edit panel comes with Run it yourself or the Business care plan, and the business management software is its own add-on)",
-  "A full redesign of the site",
-  "A mobile app or custom software built from scratch",
+  "A new section or a new design",
+  "New pages beyond the ones your plan has",
+  "A contact form on the Care plan",
+  "Posts and designs beyond the number your plan says",
+  "Facebook ad money above the ₹200 included, and all lead generation ad money",
+  "A new feature, booking system, payment gateway or online shop",
+  "A Play Store app or custom software",
 ];
 
-// The running costs. These are never inside any figure on this page, they are
-// paid to the provider in the customer's own name, and saying so plainly here
-// is cheaper than an argument later.
+// The costs outside every figure. Paid to the provider in the customer's own
+// name, and saying so plainly here is cheaper than an argument later.
 export const NOT_INCLUDED: {
   icon: string;
   label: string;
@@ -406,26 +293,21 @@ export const NOT_INCLUDED: {
   extra?: string;
 }[] = [
   {
-    icon: "dns",
-    label: "Domain name",
-    note: "Bought in your name and renewed every year. I will tell you the exact cost before you buy.",
-  },
-  {
-    icon: "cloud",
-    label: "Hosting and business email",
-    note: "A yearly or monthly bill paid to the hosting company, sized to what you actually use.",
+    icon: "mail",
+    label: "Business email",
+    note: "An address like you@yourshop.com is a separate bill paid to the email company. Your monthly plan covers the hosting and the domain renewal, not email.",
     extra:
-      "The edit panel (Run it yourself) and the business management software run on Nexvora's own servers and database. The edit panel is included in Run it yourself and in the Business care plan. The software is ₹500 a month, only with the Growth or Business care plan and paid on top of it. It is switched on when the month is paid and off if it lapses, and the website keeps working either way. If you ever leave, you get all your text, photos and business records to take with you.",
+      "The edit panel (Grow and Grow Plus) and the business management system (Grow Plus) run on Nexvora's own servers. They stay on while the monthly plan is paid. If you ever leave, you get all your text, photos and business records to take with you.",
   },
   {
     icon: "local_shipping",
-    label: "Printing and courier",
-    note: "The design is what is priced here. The press bill and the courier are paid by you, at what they actually cost. I do not add anything to either.",
+    label: "Printing and delivery",
+    note: PRINT_NOTE,
   },
   {
     icon: "campaign",
-    label: "Advertising budget",
-    note: "What you pay Google or Meta to show your ads is yours, and it goes on your own card.",
+    label: "Advertising money",
+    note: "Grow and Grow Plus include up to ₹200 a month for one local Facebook ad. Anything above that, and all lead generation ad money, is paid by you directly to Facebook.",
   },
   {
     icon: "credit_card",
@@ -435,7 +317,7 @@ export const NOT_INCLUDED: {
   {
     icon: "sms",
     label: "SMS and WhatsApp API charges",
-    note: "Only if your job needs them. Charged by the provider, per message.",
+    note: "Only if your job needs automatic messages. Charged by the provider, per message. The one-tap WhatsApp reminders in Grow Plus cost nothing extra.",
   },
 ];
 
@@ -446,4 +328,3 @@ const ALL_ITEMS = new Map(
 export function itemById(id: string): PriceItem | undefined {
   return ALL_ITEMS.get(id);
 }
-

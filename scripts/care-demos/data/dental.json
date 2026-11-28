@@ -1,0 +1,63 @@
+{
+  "slug": "dental",
+  "name": "Sen Dental Care",
+  "short": "Dentist · Gariahat",
+  "variant": "split",
+  "theme": {
+    "accent": "#0B6E99",
+    "accentDark": "#084F6E",
+    "soft": "#DDF1FA",
+    "bg": "#F4F9FB",
+    "ink": "#132330",
+    "muted": "#53657A",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap",
+    "display": "\"Manrope\",\"Segoe UI\",Roboto,sans-serif",
+    "body": "\"Open Sans\",\"Segoe UI\",Roboto,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Gariahat · Family dental clinic · Since 2011",
+    "h1": "Teeth looked after without the fear.",
+    "p": "Two dentists, one chair each, and a fee list on the wall. Scaling, fillings, root canals, braces, implants and children's teeth. Come for a check-up, or message us when a tooth hurts.",
+    "photo": "/demo/dental/images/hero.jpg",
+    "alt": "A dentist in a white coat checks a boy's teeth under the chair light"
+  },
+  "about": {
+    "h2": "Two dentists, and the fee list is on the wall",
+    "p": [
+      "Dr. Rajat Sen and Dr. Anindita Sen opened this clinic on Gariahat Road in 2011. You see the same dentist every visit.",
+      "Before any work starts, you know what it is, how many sittings it takes and what it costs. If a case needs a specialist we do not have, we say so."
+    ],
+    "photo": "/demo/dental/images/dentist-portrait.jpg",
+    "alt": "A dentist in blue scrubs seated and holding a patient file",
+    "facts": [
+      { "b": "2011", "span": "Open in Gariahat" },
+      { "b": "2", "span": "Dentists, one chair each" },
+      { "b": "₹300", "span": "Check-up and advice" }
+    ]
+  },
+  "services": {
+    "h2": "Treatments and fees",
+    "lead": "The same fee list that hangs at the reception. X-rays, when needed, are ₹200 each.",
+    "items": [
+      { "t": "Check-up and advice", "d": "A full check-up, with a written treatment plan if you need one.", "price": "₹300" },
+      { "t": "Scaling and fillings", "d": "Scaling in one sitting, and tooth-coloured fillings for small cavities in one sitting too.", "price": "Scaling ₹1,200, filling from ₹800" },
+      { "t": "Root canal and crowns", "d": "Keep the tooth instead of pulling it, done under local anaesthesia in two or three sittings.", "price": "Root canal from ₹3,500" },
+      { "t": "Braces", "d": "Metal or ceramic braces for children and adults, over 12 to 24 months, with the cost written down on day one.", "price": "Metal from ₹28,000" },
+      { "t": "Extraction and implants", "d": "Same-day extraction under local anaesthesia, and implants done in two stages.", "price": "Extraction ₹800, implant from ₹25,000" },
+      { "t": "Children's dentistry", "d": "The first visit is only a look and a ride in the chair, with no drill.", "price": "Check-up with fluoride ₹600" }
+    ]
+  },
+  "contact": {
+    "h2": "On Gariahat Road, above the stationery shop",
+    "address": "42 Gariahat Road, 1st floor, Gariahat, Kolkata 700029",
+    "mapQuery": "42 Gariahat Road, Kolkata 700029",
+    "hours": [
+      { "d": "Monday to Saturday", "t": "10 am – 2 pm, 5 pm – 9 pm" },
+      { "d": "Sunday", "t": "10 am – 1 pm" }
+    ]
+  },
+  "seo": {
+    "title": "Sen Dental Care | Dentist in Gariahat, Kolkata",
+    "description": "Family dental clinic in Gariahat, Kolkata. Check-ups, scaling, root canal, braces, implants and children's dentistry, with a fixed fee list."
+  }
+}

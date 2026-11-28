@@ -1,0 +1,64 @@
+{
+  "slug": "real-estate",
+  "name": "Bhattacharya Property Consultants",
+  "short": "Property · New Town",
+  "variant": "split",
+  "theme": {
+    "accent": "#0F2A4A",
+    "accentDark": "#091B33",
+    "soft": "#E1E8F1",
+    "bg": "#FFFFFF",
+    "ink": "#1C2430",
+    "muted": "#5B6473",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;700&family=DM+Sans:wght@400;500;600&display=swap",
+    "display": "\"Red Hat Display\",\"Segoe UI\",Helvetica,Arial,sans-serif",
+    "body": "\"DM Sans\",\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "New Town · Salt Lake · Baguiati",
+    "h1": "Flats to buy or rent in New Town, Salt Lake and Baguiati.",
+    "p": "We show you only flats we have seen ourselves. Brokerage is one month's rent, or 1% on a sale. Nothing else.",
+    "photo": "/demo/real-estate/images/hero.jpg",
+    "alt": "Tall residential towers with balconies seen from inside a housing complex"
+  },
+  "about": {
+    "h2": "One office, three neighbourhoods we know well",
+    "p": [
+      "Pradip Bhattacharya started this office in 2011 after ten years with a builder in Salt Lake. The rule from day one: tell the customer the fee before the first visit, and never add to it later.",
+      "Seeing flats costs nothing. If you do not take a flat through us, you owe us nothing."
+    ],
+    "photo": "/demo/real-estate/images/newtown-street.jpg",
+    "alt": "A wide clean lane leading to modern residential towers in New Town",
+    "facts": [
+      { "b": "2011", "span": "Open in New Town" },
+      { "b": "112", "span": "Flats closed last year" },
+      { "b": "3", "span": "Neighbourhoods, one office" }
+    ]
+  },
+  "services": {
+    "h2": "How we can help",
+    "lead": "Our fee is told to you before the first visit, and it does not change.",
+    "items": [
+      { "t": "Flats to rent", "d": "1 BHK to 3 BHK flats we have visited ourselves. The fee is paid once, after you sign the agreement and get the keys.", "price": "Fee: one month's rent" },
+      { "t": "Flats to buy", "d": "Visits, price talks with the owner, and a person beside you at the registry office. The fee is paid at registration.", "price": "Fee: 1% of the sale price" },
+      { "t": "Site visits", "d": "We fix a time with the owner and come with you. Two or three flats in one trip, so you can compare.", "price": "₹0" },
+      { "t": "Rent agreement", "d": "We arrange the 11-month agreement on stamp paper, with notary.", "price": "About ₹1,200, split with the owner" },
+      { "t": "Document check", "d": "We tell you which papers to keep ready, and check the seller's deed, tax receipts and society NOC before you pay a token." },
+      { "t": "For flat owners", "d": "Send us the address and a few photos. We take proper photos, suggest a fair price and show the flat only to people we have spoken to." }
+    ]
+  },
+  "contact": {
+    "h2": "Our office in Action Area 1C, New Town",
+    "address": "CB 48, Street No 128, Action Area 1C, New Town, Kolkata 700156",
+    "mapQuery": "Action Area 1C, New Town, Kolkata 700156",
+    "hours": [
+      { "d": "Monday to Saturday", "t": "10:30 am – 7:30 pm" },
+      { "d": "Sunday", "t": "Site visits by appointment" },
+      { "d": "WhatsApp replies", "t": "9 am – 9 pm, every day" }
+    ]
+  },
+  "seo": {
+    "title": "Bhattacharya Property Consultants | Flats in New Town, Salt Lake",
+    "description": "Flats for sale and rent in New Town, Salt Lake and Baguiati. Brokerage is one month's rent or 1% of the sale price. Book a visit on WhatsApp."
+  }
+}

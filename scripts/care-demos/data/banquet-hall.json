@@ -1,0 +1,64 @@
+{
+  "slug": "banquet-hall",
+  "name": "Rajbari Banquets",
+  "short": "Banquet hall · Baguiati",
+  "variant": "split",
+  "theme": {
+    "accent": "#4B2A6B",
+    "accentDark": "#33194C",
+    "soft": "#E6DDF0",
+    "bg": "#FAF7F2",
+    "ink": "#241A2E",
+    "muted": "#6A5F75",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Philosopher:wght@400;700&family=Noto+Sans:wght@400;500;600;700&display=swap",
+    "display": "\"Philosopher\",Georgia,serif",
+    "body": "\"Noto Sans\",\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Weddings · Receptions · Birthdays · Corporate",
+    "h1": "Two halls on VIP Road, for 150 or 400 guests.",
+    "p": "Both air-conditioned, both with parking at the gate and rooms upstairs for the family. Bring your own caterer or use ours. The rate for the day is on this page, so you know before you call.",
+    "photo": "/demo/banquet-hall/images/hero.jpg",
+    "alt": "A banquet hall with chandeliers, a painted ceiling and rows of covered chairs"
+  },
+  "about": {
+    "h2": "Padma for a close gathering, Ganga for the whole para",
+    "p": [
+      "Both halls are on the ground floor with their own entrance, washrooms and dining area. On a big wedding you can take both.",
+      "One rate covers the hall from 8 in the morning to 11 at night, with no extra charge for the family rooms, the parking or the stage."
+    ],
+    "photo": "/demo/banquet-hall/images/hall-2.jpg",
+    "alt": "A smaller banquet hall with round tables and soft lighting",
+    "facts": [
+      { "b": "150 + 400", "span": "Seats in two AC halls" },
+      { "b": "40", "span": "Cars in the parking" },
+      { "b": "4", "span": "AC rooms for the family" }
+    ]
+  },
+  "services": {
+    "h2": "Halls, rooms and the rest",
+    "lead": "Rates are per day. GST at 18% is added to the hall rate, and a refundable deposit of ₹10,000 is returned within 3 days.",
+    "items": [
+      { "t": "Padma hall", "d": "For a birthday, annaprashan, engagement or a wedding of up to 150, with seating for 100 at a time.", "price": "Birthday rate ₹35,000" },
+      { "t": "Ganga hall", "d": "For a wedding or reception of 250 to 400, with a separate dining hall that seats 150 at a time.", "price": "Wedding rate ₹85,000" },
+      { "t": "Both halls together", "d": "For a big wedding or reception of up to 550 guests, when one hall is not enough.", "price": "Wedding rate ₹1,25,000" },
+      { "t": "Family rooms and parking", "d": "AC rooms upstairs for the bride, the groom and the elders, and parking for 40 cars with a guard." },
+      { "t": "Your caterer or ours", "d": "Bring your own caterer with no charge and no commission, or use our in-house Bengali and North Indian menus.", "price": "From ₹550 a plate" },
+      { "t": "Decoration", "d": "Three fixed packages from our decorator, or bring your own and set up the night before a wedding.", "price": "From ₹25,000" }
+    ]
+  },
+  "contact": {
+    "h2": "On VIP Road, next to the Baguiati flyover",
+    "address": "88 VIP Road, Baguiati, Kolkata 700059",
+    "mapQuery": "88 VIP Road, Baguiati, Kolkata 700059",
+    "hours": [
+      { "d": "Viewing, every day", "t": "10:00 am – 7:00 pm" },
+      { "d": "Event days, hall open", "t": "8:00 am – 11:00 pm" },
+      { "d": "Phone", "t": "9:00 am – 9:00 pm" }
+    ]
+  },
+  "seo": {
+    "title": "Rajbari Banquets | Marriage and Banquet Hall in Baguiati",
+    "description": "Two AC banquet halls in Baguiati, Kolkata for 150 and 400 guests. Parking, family rooms, and your own caterer is welcome. Check dates on WhatsApp."
+  }
+}

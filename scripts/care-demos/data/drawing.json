@@ -1,0 +1,64 @@
+{
+  "slug": "drawing",
+  "name": "Rong Tuli Art School",
+  "short": "Art school · Bhowanipore",
+  "variant": "overlay",
+  "theme": {
+    "accent": "#D62839",
+    "accentDark": "#9F1D2A",
+    "soft": "#FCE9EB",
+    "bg": "#FAFAF7",
+    "ink": "#1F1F1F",
+    "muted": "#5A5A5A",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&display=swap",
+    "display": "\"Work Sans\",\"Segoe UI\",Helvetica,Arial,sans-serif",
+    "body": "\"Work Sans\",\"Segoe UI\",Helvetica,Arial,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Bhowanipore · Since 2009",
+    "h1": "Everyone can draw. We teach you how.",
+    "p": "Pencil, watercolour and sketching classes for children from age 6 and adults of any age. Small batches, patient teachers, and a proper portfolio if you are aiming for an art college.",
+    "photo": "/demo/drawing/images/hero.jpg",
+    "alt": "Two girls drawing at a long table in an art class while the teacher sharpens a pencil"
+  },
+  "about": {
+    "h2": "A two-room art school on Sarat Bose Road",
+    "p": [
+      "Rong Tuli was started in 2009 by Debjani Ghosh, a Government College of Art and Craft graduate. The school has two rooms with north light and a shelf of 400 reference books.",
+      "We teach the old way. Look first, then draw. At the end of each term the work goes up on the wall and parents come to see it."
+    ],
+    "photo": "/demo/drawing/images/kids-art-class.jpg",
+    "alt": "A young girl in a blue shirt drawing with crayons beside her teacher",
+    "facts": [
+      { "b": "2009", "span": "Teaching since" },
+      { "b": "8", "span": "Students per batch, at most" },
+      { "b": "110", "span": "Students this term" }
+    ]
+  },
+  "services": {
+    "h2": "Courses and monthly fees",
+    "lead": "Admission is ₹300, once, and includes a folder and a sketchbook. The trial class is free.",
+    "items": [
+      { "t": "Kids' drawing, age 6 to 12", "d": "Shapes, shading, colour pencils and oil pastels, with one finished picture to take home each week.", "price": "₹900 a month" },
+      { "t": "Pencil and sketching", "d": "Still life, perspective, light and shadow in graphite and charcoal, for age 13 and up.", "price": "₹1,200 a month" },
+      { "t": "Watercolour", "d": "Washes and wet-on-wet painting for age 14 and up, with one outdoor Sunday a month in winter.", "price": "₹1,300 a month" },
+      { "t": "Art college exam prep", "d": "Timed object drawing, memory drawing, composition and a 20-sheet portfolio, with a mock test every month.", "price": "₹2,500 a month" },
+      { "t": "Weekend hobby batch", "d": "Saturday afternoons for adults, with no exams and no homework.", "price": "₹1,000 a month" },
+      { "t": "Short workshops", "d": "Two-day workshops in the school holidays on alpona, charcoal portraits and urban sketching.", "price": "₹600 to ₹900" }
+    ]
+  },
+  "contact": {
+    "h2": "Near Jadubabur Bazar, Bhowanipore",
+    "address": "45/1 Sarat Bose Road, 2nd floor, Bhowanipore, Kolkata 700025",
+    "mapQuery": "Sarat Bose Road, Bhowanipore, Kolkata 700025",
+    "hours": [
+      { "d": "Monday to Friday", "t": "4 pm – 9 pm" },
+      { "d": "Saturday", "t": "10 am – 6 pm" },
+      { "d": "Sunday", "t": "7 am – 12 noon" }
+    ]
+  },
+  "seo": {
+    "title": "Rong Tuli Art School | Drawing Classes in Bhowanipore, Kolkata",
+    "description": "Drawing, watercolour and sketching classes for children and adults at Sarat Bose Road, Bhowanipore, Kolkata. Art college exam prep. Free trial class."
+  }
+}

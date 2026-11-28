@@ -1,0 +1,64 @@
+{
+  "slug": "dance",
+  "name": "Nupur Nritya Academy",
+  "short": "Dance · Lake Market",
+  "variant": "stack",
+  "theme": {
+    "accent": "#7A2D52",
+    "accentDark": "#3B0F2E",
+    "soft": "#F4E4E0",
+    "bg": "#FBF6F3",
+    "ink": "#241620",
+    "muted": "#6B5560",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Raleway:wght@400;500;600;700&display=swap",
+    "display": "\"Playfair Display\",Georgia,\"Times New Roman\",serif",
+    "body": "\"Raleway\",\"Segoe UI\",Helvetica,Arial,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Lake Market · Since 1998",
+    "h1": "Learn to dance the way it was taught to us.",
+    "p": "Bharatanatyam, Kathak, Rabindra Nritya and Bollywood for children from age 5 and adults of any age. One guru, small batches and a stage every December.",
+    "photo": "/demo/dance/images/hero.jpg",
+    "alt": "Bharatanatyam dancer in a plum and gold costume holding a hand gesture on a dark stage"
+  },
+  "about": {
+    "h2": "Started in a drawing room in 1998",
+    "p": [
+      "Nupur Nritya Academy began with six students and a harmonium in Sharmila Sen's family home near Lake Market. Today there are two practice halls and more than 180 students.",
+      "Batches are small, usually ten to fourteen, so every child is seen. Beginners spend the first three months on posture and rhythm before any item is taught."
+    ],
+    "photo": "/demo/dance/images/ghungroo-footwork.jpg",
+    "alt": "Close view of a dancer's feet with ghungroo bells during footwork practice",
+    "facts": [
+      { "b": "1998", "span": "Teaching since" },
+      { "b": "180+", "span": "Students now" },
+      { "b": "10 to 14", "span": "Students per batch" }
+    ]
+  },
+  "services": {
+    "h2": "Classes and monthly fees",
+    "lead": "Admission is open all year and the first class is free. Admission is ₹500, once, and includes the practice saree or kurta.",
+    "items": [
+      { "t": "Kids' foundation", "d": "Rhythm games, basic postures and simple folk items for ages 5 to 7, on Saturday and Sunday mornings.", "price": "₹800 a month" },
+      { "t": "Bharatanatyam", "d": "Adavus, jatis and the margam in the Kalakshetra style, with the beginners' batch on Monday and Wednesday evenings.", "price": "From ₹1,200 a month" },
+      { "t": "Kathak", "d": "Lucknow gharana with tatkaar, chakkars and abhinaya, and the beginners' batch on Tuesday and Thursday evenings.", "price": "From ₹1,200 a month" },
+      { "t": "Rabindra Nritya", "d": "Tagore's dance-dramas and songs, on Sunday mornings for age 8 and up, and adults are welcome.", "price": "₹900 a month" },
+      { "t": "Bollywood and fitness", "d": "A new film-song routine every two weeks, on Monday and Friday evenings for age 12 and up.", "price": "₹1,000 a month" },
+      { "t": "Group and wedding choreography", "d": "Sangeet performances, school functions and Pujo programmes, in four to eight sessions to your song list." }
+    ]
+  },
+  "contact": {
+    "h2": "Two minutes from Lake Market",
+    "address": "12A Lake View Road, 1st floor, Lake Market, Kolkata 700029",
+    "mapQuery": "Lake View Road, Lake Market, Kolkata 700029",
+    "hours": [
+      { "d": "Monday to Friday", "t": "4 pm – 8:30 pm" },
+      { "d": "Saturday", "t": "9 am – 8:30 pm" },
+      { "d": "Sunday", "t": "8:30 am – 1 pm" }
+    ]
+  },
+  "seo": {
+    "title": "Nupur Nritya Academy | Dance Classes at Lake Market, Kolkata",
+    "description": "Bharatanatyam, Kathak, Rabindra Nritya and Bollywood classes for children and adults at Lake Market, Kolkata, since 1998. First class free."
+  }
+}

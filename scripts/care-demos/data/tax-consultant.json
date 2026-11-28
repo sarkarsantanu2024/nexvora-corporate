@@ -1,0 +1,64 @@
+{
+  "slug": "tax-consultant",
+  "name": "Mukherjee Tax & Accounts",
+  "short": "Tax consultant · Salt Lake",
+  "variant": "stack",
+  "theme": {
+    "accent": "#3B4F7A",
+    "accentDark": "#263654",
+    "soft": "#E4EAF4",
+    "bg": "#FFFFFF",
+    "ink": "#1C2333",
+    "muted": "#5B6578",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Lexend:wght@600;700&family=Public+Sans:wght@400;500;600&display=swap",
+    "display": "\"Lexend\",\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif",
+    "body": "\"Public Sans\",\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Chartered accountant office · Since 2011",
+    "h1": "Your taxes filed on time, your books kept clean.",
+    "p": "Income tax returns, GST, company and shop registrations, TDS and audit for families and small businesses in Salt Lake and the rest of Kolkata. Send your papers on WhatsApp and we do the rest.",
+    "photo": "/demo/tax-consultant/images/hero.jpg",
+    "alt": "A consultant in a blue suit holding a client file, seated at the office desk"
+  },
+  "about": {
+    "h2": "A chartered accountant's office for families and shops",
+    "p": [
+      "We have worked from Salt Lake Sector I since 2011. Every piece of work is checked by a qualified chartered accountant before it is filed.",
+      "Photograph your papers and send them on WhatsApp. We reply with the fee and anything else we need, and you approve the draft before it goes."
+    ],
+    "photo": "/demo/tax-consultant/images/meeting.jpg",
+    "alt": "Two colleagues going over figures on a laptop at the office",
+    "facts": [
+      { "b": "2011", "span": "Open in Salt Lake" },
+      { "b": "1,400+", "span": "Returns filed last year" },
+      { "b": "320", "span": "GST clients on monthly filing" }
+    ]
+  },
+  "services": {
+    "h2": "What we do",
+    "lead": "These are starting prices. Government fees and late fees are shown separately, and our fee is quoted before we start.",
+    "items": [
+      { "t": "Income tax return", "d": "Salaried, pension, rent, shares, freelancers and business income. We pick the right form and file it.", "price": "From ₹999" },
+      { "t": "GST registration and returns", "d": "A new GSTIN in a week, then GSTR-1 and GSTR-3B every month.", "price": "From ₹1,999" },
+      { "t": "Company, LLP and partnership", "d": "We tell you which one suits your size, then register it from start to finish.", "price": "From ₹7,999" },
+      { "t": "Udyam and trade licence", "d": "The free government certificate for small businesses, and new or renewed trade licences.", "price": "Udyam ₹499, trade licence ₹1,499" },
+      { "t": "Bookkeeping and TDS", "d": "Monthly books for shops, clinics and small factories, and quarterly TDS returns.", "price": "From ₹2,500 a month" },
+      { "t": "Audit and notices", "d": "Tax audit, company audit, and replies to income tax or GST notices. Most notices are routine mismatches.", "price": "Notice replies from ₹2,000" }
+    ]
+  },
+  "contact": {
+    "h2": "BD Block, Sector I, five minutes from Karunamoyee",
+    "address": "BD-27, Sector I, Salt Lake, Kolkata 700064 (ground floor)",
+    "mapQuery": "BD Block, Sector I, Salt Lake, Kolkata 700064",
+    "hours": [
+      { "d": "Monday to Friday", "t": "10:30 am – 7 pm" },
+      { "d": "Saturday", "t": "10:30 am – 3 pm" },
+      { "d": "Sunday", "t": "Closed" }
+    ]
+  },
+  "seo": {
+    "title": "Mukherjee Tax & Accounts | Tax Consultant in Salt Lake, Kolkata",
+    "description": "Income tax returns, GST, company registration, TDS, audit and bookkeeping in Salt Lake, Kolkata. Every filing checked by a chartered accountant."
+  }
+}

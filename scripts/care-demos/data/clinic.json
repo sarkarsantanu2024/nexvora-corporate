@@ -1,0 +1,64 @@
+{
+  "slug": "clinic",
+  "name": "Mukherjee Clinic",
+  "short": "Doctor · Kalighat",
+  "variant": "stack",
+  "theme": {
+    "accent": "#0F766E",
+    "accentDark": "#0B5C56",
+    "soft": "#E6F4F1",
+    "bg": "#FFFFFF",
+    "ink": "#172033",
+    "muted": "#55637A",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Lora:wght@400;600;700&display=swap",
+    "display": "\"Plus Jakarta Sans\",-apple-system,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif",
+    "body": "\"Lora\",Georgia,\"Times New Roman\",serif"
+  },
+  "hero": {
+    "eyebrow": "Kalighat · Chamber since 2009",
+    "h1": "A family doctor you can walk in to see.",
+    "p": "Dr. Sayan Mukherjee, MBBS, MD (General Medicine). Fever, cough, sugar, pressure, stomach trouble, a child who is not eating. No appointment needed. Come in during chamber hours and take a token.",
+    "photo": "/demo/clinic/images/hero.jpg",
+    "alt": "A doctor in a white coat with a stethoscope, arms folded"
+  },
+  "about": {
+    "h2": "Dr. Sayan Mukherjee, general physician",
+    "p": [
+      "Dr. Mukherjee finished his MBBS at Medical College Kolkata in 2006 and his MD in General Medicine at NRS Medical College in 2010. He worked in the medicine department of a government hospital from 2010 to 2016.",
+      "He speaks Bengali, Hindi and English, and explains your reports in whichever one you prefer. If something needs a specialist, he will say so and write a referral."
+    ],
+    "photo": "/demo/clinic/images/doctor-glasses.jpg",
+    "alt": "A doctor in glasses with a stethoscope around his neck",
+    "facts": [
+      { "b": "2009", "span": "Chamber opened" },
+      { "b": "₹400", "span": "First consultation" },
+      { "b": "2 shifts", "span": "Morning and evening" }
+    ]
+  },
+  "services": {
+    "h2": "Everyday illness, long-term conditions and check-ups",
+    "lead": "First consultation is ₹400. A follow-up within 10 days is ₹200. Fees are printed at the desk. Pay by cash or UPI.",
+    "items": [
+      { "t": "Fever, cold and infections", "d": "Viral fever, dengue and malaria season, throat and chest infections, stomach upsets." },
+      { "t": "Blood pressure and heart", "d": "Pressure checks, medicine adjustment, cholesterol reports, and an ECG in the chamber when needed.", "price": "ECG ₹250" },
+      { "t": "Diabetes care", "d": "Sugar testing, HbA1c review, diet advice in plain words, and insulin guidance for those who need it.", "price": "Sugar test ₹60" },
+      { "t": "Children and teenagers", "d": "Fever, worms, poor appetite, growth worries, school health certificates and vaccination advice." },
+      { "t": "Elderly care", "d": "Joint pain, weakness, memory worries, and all the medicines checked together so nothing clashes." },
+      { "t": "Reports and check-ups", "d": "Blood sugar and pressure done in the chamber. Full blood tests are collected here, with reports in two days." }
+    ]
+  },
+  "contact": {
+    "h2": "On Rashbehari Avenue, two minutes from Kalighat metro",
+    "address": "18B Rashbehari Avenue, Kalighat, Kolkata 700026",
+    "mapQuery": "Rashbehari Avenue, Kalighat, Kolkata 700026",
+    "hours": [
+      { "d": "Mon, Tue, Wed, Fri, Sat", "t": "9 am – 1 pm, 6 pm – 9 pm" },
+      { "d": "Thursday", "t": "9 am – 1 pm" },
+      { "d": "Sunday", "t": "9 am – 12 noon" }
+    ]
+  },
+  "seo": {
+    "title": "Mukherjee Clinic | General Physician in Kalighat, Kolkata",
+    "description": "General physician chamber in Kalighat, Kolkata. Fever, diabetes, blood pressure, child and elderly care. No appointment needed."
+  }
+}

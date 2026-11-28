@@ -1,0 +1,64 @@
+{
+  "slug": "jewellery",
+  "name": "Swarnalata Jewellers",
+  "short": "Jewellers · Gariahat",
+  "variant": "overlay",
+  "theme": {
+    "accent": "#0F3D2E",
+    "accentDark": "#082A1F",
+    "soft": "#E3EFE8",
+    "bg": "#FBF7EC",
+    "ink": "#1E2A24",
+    "muted": "#5B6B62",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Lato:wght@400;700&display=swap",
+    "display": "\"Cinzel\",Georgia,\"Times New Roman\",serif",
+    "body": "\"Lato\",\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Gariahat · BIS hallmarked · Since 1984",
+    "h1": "Gold you can weigh, check and trust.",
+    "p": "Every piece is 22K or 18K BIS hallmarked, weighed in front of you, and billed with the rate, the making charge and the GST on separate lines. Bridal sets, everyday gold and silver for puja.",
+    "photo": "/demo/jewellery/images/hero.jpg",
+    "alt": "A gold bridal jewellery set laid out on a red saree"
+  },
+  "about": {
+    "h2": "Same family, same counter, since 1984",
+    "p": [
+      "Swarnalata Jewellers was opened in 1984 by Nirmal Chandra Dutta, a goldsmith from Sinthee. His son and daughter-in-law run the shop today, and four of our karigars have been with us for more than fifteen years.",
+      "You sit, you are shown pieces one at a time, and nobody hurries you. Every price is worked out on paper in front of you: weight, rate, making charge and GST."
+    ],
+    "photo": "/demo/jewellery/images/crafting.jpg",
+    "alt": "A karigar's hands working on a gold piece under a lamp",
+    "facts": [
+      { "b": "1984", "span": "Open in Gariahat" },
+      { "b": "6", "span": "Karigars in our own workshop" },
+      { "b": "11 + 1", "span": "Months in the savings scheme" }
+    ]
+  },
+  "services": {
+    "h2": "Gold and silver for every occasion",
+    "lead": "Starting prices use an example 22K rate of ₹9,800 per gram, with making charge and GST. The real price follows the day's rate.",
+    "items": [
+      { "t": "Bridal sets", "d": "Haar, choker, kaan, tikli and chur made as one matched set. Order 6 to 8 weeks before the wedding.", "price": "From ₹4,50,000" },
+      { "t": "Bangles and chur", "d": "Plain, carved and stone-set, sold in pairs. We also make shankha-pola with gold caps for brides.", "price": "From ₹88,000" },
+      { "t": "Everyday gold", "d": "Studs from 1.5 g, chains from 3 g and rings from 2 g, all with a weight slip.", "price": "From ₹16,500" },
+      { "t": "Silver for puja and gifts", "d": "Payel, toe rings, pradeep and baby bowls in 92.5 silver, sold by weight.", "price": "From ₹2,800" },
+      { "t": "Old gold exchange", "d": "We weigh and test it on the XRF machine in front of you, and the value goes on your bill at the day's rate." },
+      { "t": "Savings scheme", "d": "Pay 11 months of ₹2,000 to ₹25,000. We add the 12th instalment, and you spend the total on jewellery." }
+    ]
+  },
+  "contact": {
+    "h2": "On Rash Behari Avenue, a short walk from Gariahat crossing",
+    "address": "212 Rash Behari Avenue, Gariahat, Kolkata 700019",
+    "mapQuery": "Rash Behari Avenue, Gariahat, Kolkata 700019",
+    "hours": [
+      { "d": "Monday to Saturday", "t": "11 am – 8:30 pm" },
+      { "d": "Sunday", "t": "11 am – 3 pm" },
+      { "d": "Dhanteras and Pujo week", "t": "Open till 10 pm" }
+    ]
+  },
+  "seo": {
+    "title": "Swarnalata Jewellers | BIS Hallmarked Gold, Gariahat",
+    "description": "BIS hallmarked gold and silver jewellery in Gariahat, Kolkata. Bridal sets, old gold exchange and an 11-month savings scheme."
+  }
+}

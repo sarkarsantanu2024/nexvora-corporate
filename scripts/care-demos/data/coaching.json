@@ -1,0 +1,63 @@
+{
+  "slug": "coaching",
+  "name": "Dishari Coaching Centre",
+  "short": "Coaching · Shyambazar",
+  "variant": "overlay",
+  "theme": {
+    "accent": "#85690F",
+    "accentDark": "#5C4709",
+    "soft": "#F6EFD6",
+    "bg": "#F7F5EF",
+    "ink": "#14213D",
+    "muted": "#596273",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Open+Sans:wght@400;500;600;700&display=swap",
+    "display": "\"Merriweather\",Georgia,\"Times New Roman\",serif",
+    "body": "\"Open Sans\",\"Segoe UI\",Roboto,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Shyambazar · Class 5 to 12 · Since 2009",
+    "h1": "Small batches. Weekly tests. No child left at the back.",
+    "p": "Maths, Science and English for Class 5 to 12. Fifteen students to a batch, a test every Saturday and a report to parents every month.",
+    "photo": "/demo/coaching/images/hero.jpg",
+    "alt": "A teacher bending over a desk to check two students' work in a classroom"
+  },
+  "about": {
+    "h2": "Fifteen to a batch, and a test every Saturday",
+    "p": [
+      "Dishari started in Shyambazar in 2009. We teach WBBSE, WBCHSE, CBSE and ICSE students from Class 5 to 12, with separate batches for Bengali-medium and English-medium.",
+      "Each subject has its own teacher. Parents get a WhatsApp report on the 1st of every month, with attendance, test marks and two lines from the teacher."
+    ],
+    "photo": "/demo/coaching/images/teacher-board.jpg",
+    "alt": "A teacher standing with folded arms in front of a chalkboard",
+    "facts": [
+      { "b": "2009", "span": "Teaching since" },
+      { "b": "15", "span": "Students per batch" },
+      { "b": "Saturday", "span": "Weekly test" }
+    ]
+  },
+  "services": {
+    "h2": "Classes and fees",
+    "lead": "Fees are per month. Notes, test papers and the doubt hour are free. Admission is ₹500, once.",
+    "items": [
+      { "t": "Class 5 and 6", "d": "Maths, Science and English, Monday, Wednesday and Friday, 4 to 5:30 pm.", "price": "₹900 a month" },
+      { "t": "Class 7 and 8", "d": "Maths, Science and English, Tuesday, Thursday and Saturday, 4 to 5:30 pm.", "price": "₹1,100 a month" },
+      { "t": "Class 9", "d": "Maths, Physical Science, Life Science and English, Monday to Saturday, 5:30 to 7 pm.", "price": "₹1,500 a month" },
+      { "t": "Class 10 boards", "d": "Madhyamik, CBSE and ICSE, with the past ten years' papers solved and a test series from December.", "price": "₹1,800 a month" },
+      { "t": "Class 11 and 12", "d": "Physics, Chemistry and Maths in batches of 12, Monday to Saturday, 6 to 8 pm.", "price": "₹2,400 to ₹2,700 a month" },
+      { "t": "Doubt hour", "d": "Every day from 8 to 9 pm a teacher sits in Room 2, and any student can walk in with a copy." }
+    ]
+  },
+  "contact": {
+    "h2": "Five minutes from Shyambazar Metro",
+    "address": "61B Bidhan Sarani, Shyambazar, Kolkata 700006",
+    "mapQuery": "Bidhan Sarani, Shyambazar, Kolkata 700006",
+    "hours": [
+      { "d": "Monday to Saturday", "t": "4 pm – 9 pm" },
+      { "d": "Sunday", "t": "10 am – 1 pm" }
+    ]
+  },
+  "seo": {
+    "title": "Dishari Coaching Centre | Class 5 to 12 Coaching, Shyambazar",
+    "description": "Maths, Science and English coaching for Class 5 to 12 in Shyambazar, Kolkata. Batches of 15, a test every Saturday, a monthly report to parents."
+  }
+}

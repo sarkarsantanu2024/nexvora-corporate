@@ -1,0 +1,64 @@
+{
+  "slug": "activity-center",
+  "name": "Anondo Kids Activity Hub",
+  "short": "Kids classes · Behala",
+  "variant": "split",
+  "theme": {
+    "accent": "#0B7A80",
+    "accentDark": "#085A5F",
+    "soft": "#D6F1F2",
+    "bg": "#FFF8EE",
+    "ink": "#1F2A33",
+    "muted": "#5B6873",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap",
+    "display": "\"Baloo 2\",\"Trebuchet MS\",\"Segoe UI\",Arial,sans-serif",
+    "body": "\"Nunito Sans\",-apple-system,\"Segoe UI\",Roboto,Arial,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Behala · Ages 4 to 14 · Since 2016",
+    "h1": "Six classes under one roof.",
+    "p": "Dance, drawing, karate, music, abacus and spoken English at one address on Diamond Harbour Road. One fee card, one pickup point, and the first class is free.",
+    "photo": "/demo/activity-center/images/hero.jpg",
+    "alt": "A young girl in a red and gold Bharatanatyam costume holding a dance pose"
+  },
+  "about": {
+    "h2": "Started in a two-room flat in 2016",
+    "p": [
+      "Mitali Sen taught dance from her front room in Behala for nine years before taking the ground floor at 14/1 Diamond Harbour Road. Parents kept asking for drawing, then karate, then English, so we added one class at a time.",
+      "Today there are three air-conditioned rooms and nine teachers. Batches are small, and we know every child by name."
+    ],
+    "photo": "/demo/activity-center/images/teacher-kids.jpg",
+    "alt": "A teacher at a smart board in front of a class of children in maroon uniforms",
+    "facts": [
+      { "b": "9", "span": "Trained teachers" },
+      { "b": "12", "span": "Children in a batch, at most" },
+      { "b": "240+", "span": "Children this year" }
+    ]
+  },
+  "services": {
+    "h2": "Six classes, one fee card",
+    "lead": "Fees are monthly with no yearly lock-in. The second class for the same child is ₹100 off, and admission is ₹300 once.",
+    "items": [
+      { "t": "Dance", "d": "Rabindra Nritya, folk and Bollywood for ages 4 to 14, on Mondays, Wednesdays and Fridays.", "price": "₹700 a month" },
+      { "t": "Drawing", "d": "Pencil, crayon, poster colour and watercolour for ages 4 to 14, on Tuesdays, Thursdays and Saturdays.", "price": "₹600 a month" },
+      { "t": "Karate", "d": "Shotokan karate for ages 6 to 14, with belt gradings every six months.", "price": "₹800 a month" },
+      { "t": "Music", "d": "Rabindrasangeet and light vocal, with harmonium and keyboard basics, for ages 5 to 14.", "price": "₹750 a month" },
+      { "t": "Abacus", "d": "Eight levels of abacus and mental arithmetic for ages 5 to 12, on Saturdays and Sundays.", "price": "₹650 a month" },
+      { "t": "Spoken English", "d": "Speaking practice, not grammar drills, for ages 6 to 14, on Saturdays and Sundays.", "price": "₹700 a month" }
+    ]
+  },
+  "contact": {
+    "h2": "Ground floor, next to the Behala tram depot stop",
+    "address": "14/1 Diamond Harbour Road, Behala, Kolkata 700034",
+    "mapQuery": "14/1 Diamond Harbour Road, Behala, Kolkata 700034",
+    "hours": [
+      { "d": "Monday to Friday", "t": "3:30 pm – 8:30 pm" },
+      { "d": "Saturday", "t": "8:30 am – 1 pm, 4 – 7 pm" },
+      { "d": "Sunday", "t": "8:30 am – 1 pm" }
+    ]
+  },
+  "seo": {
+    "title": "Anondo Kids Activity Hub | Kids Classes in Behala, Kolkata",
+    "description": "Dance, drawing, karate, music, abacus and spoken English for children aged 4 to 14 in Behala, Kolkata. The first class is free."
+  }
+}

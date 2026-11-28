@@ -1,0 +1,64 @@
+{
+  "slug": "gym",
+  "name": "Iron Para Gym",
+  "short": "Gym · Jodhpur Park",
+  "variant": "overlay",
+  "theme": {
+    "accent": "#8F6300",
+    "accentDark": "#5E4100",
+    "soft": "#FBEFC9",
+    "bg": "#F4F4F2",
+    "ink": "#0B0B0D",
+    "muted": "#5A5E66",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&display=swap",
+    "display": "\"Bebas Neue\",Impact,\"Arial Narrow\",sans-serif",
+    "body": "\"Barlow\",-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Jodhpur Park · Since 2016 · Open 5:30 am",
+    "h1": "A proper neighbourhood gym.",
+    "p": "Free weights, machines, cardio, Zumba and yoga in the evening, and trainers who learn your name. Open from 5:30 in the morning. Your first visit is free.",
+    "photo": "/demo/gym/images/hero.jpg",
+    "alt": "A young man doing a dumbbell curl in front of the dumbbell rack"
+  },
+  "about": {
+    "h2": "A para gym, not a mall gym",
+    "p": [
+      "Iron Para Gym opened in 2016 on the ground floor of a house in Jodhpur Park. The owner, Subrata Ghosh, still runs the morning shift himself.",
+      "It is one big room. Free weights on one side, machines and cardio on the other, and a mat area at the back for classes and stretching."
+    ],
+    "photo": "/demo/gym/images/tyre-flip.jpg",
+    "alt": "A man flipping a large tractor tyre on the gym floor",
+    "facts": [
+      { "b": "2016", "span": "Open in Jodhpur Park" },
+      { "b": "3", "span": "Trainers on the floor, every shift" },
+      { "b": "2,400", "span": "Square feet, one floor" }
+    ]
+  },
+  "services": {
+    "h2": "What is inside",
+    "lead": "All of this is included in every plan. There is no steam room, pool or juice bar, so the fees stay low.",
+    "items": [
+      { "t": "Free weights", "d": "Two squat racks, flat and incline benches, a deadlift platform and dumbbells from 2.5 to 40 kg." },
+      { "t": "Machines", "d": "Cable crossover, lat pulldown, leg press, chest press and a Smith machine." },
+      { "t": "Cardio and functional", "d": "Four treadmills, two cross-trainers, two bikes, a rower, battle ropes and kettlebells." },
+      { "t": "Group classes", "d": "HIIT, yoga, Zumba, women's strength and a Sunday stretch class, all included." },
+      { "t": "Personal training", "d": "One trainer, one plan written for you, and twelve one-hour sessions a month.", "price": "₹3,500 a month" },
+      { "t": "Membership plans", "d": "Monthly, quarterly (₹3,000) and yearly (₹9,600) plans cover the whole gym and every class.", "price": "From ₹1,200 a month" }
+    ]
+  },
+  "contact": {
+    "h2": "Find us in Jodhpur Park",
+    "address": "41 Jodhpur Park, ground floor, near the Jodhpur Park post office, Kolkata 700068",
+    "mapQuery": "41 Jodhpur Park, Kolkata 700068",
+    "hours": [
+      { "d": "Monday to Saturday", "t": "5:30 am – 10:00 pm" },
+      { "d": "Sunday", "t": "6:00 am – 1:00 pm" },
+      { "d": "Women's hour, Monday to Saturday", "t": "11:00 am – 1:00 pm" }
+    ]
+  },
+  "seo": {
+    "title": "Iron Para Gym | Neighbourhood Gym in Jodhpur Park, Kolkata",
+    "description": "Weights, cardio, Zumba and yoga classes and personal training in Jodhpur Park, Kolkata. Monthly from ₹1,200. Open 5:30 am to 10 pm."
+  }
+}

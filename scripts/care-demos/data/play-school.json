@@ -1,0 +1,64 @@
+{
+  "slug": "play-school",
+  "name": "Chotto Pakhi Play School",
+  "short": "Ages 2 to 5 · Jodhpur Park",
+  "variant": "stack",
+  "theme": {
+    "accent": "#1A77B1",
+    "accentDark": "#135A87",
+    "soft": "#E6F4FD",
+    "bg": "#FFFBF2",
+    "ink": "#23374D",
+    "muted": "#5C6F85",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700&display=swap",
+    "display": "\"Fredoka\",\"Trebuchet MS\",\"Segoe UI\",sans-serif",
+    "body": "\"Nunito\",\"Segoe UI\",Helvetica,Arial,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Jodhpur Park · Since 2014 · Admissions open",
+    "h1": "A small school where little ones learn by playing.",
+    "p": "Playgroup, Nursery and KG for children aged 2 to 5. Eight children to one teacher, a garden to run in, and a day that ends with a story.",
+    "photo": "/demo/play-school/images/hero.jpg",
+    "alt": "Three small girls in checked school uniforms sitting in a row in class"
+  },
+  "about": {
+    "h2": "A ground-floor house with a garden, run by two sisters",
+    "p": [
+      "Chotto Pakhi means little bird. We opened in 2014 in our family house on Jodhpur Park with eleven children. Today there are sixty, in three small classes, taught by six teachers and two helpers who have been with us for more than four years.",
+      "Every week has a theme, and every lesson is a game, a song or something to make with your hands. We speak English and Bengali in class, and a little Hindi where a child needs it."
+    ],
+    "photo": "/demo/play-school/images/wooden-blocks.jpg",
+    "alt": "A smiling boy building a tall tower of pink blocks on a mat",
+    "facts": [
+      { "b": "2014", "span": "Open since" },
+      { "b": "60", "span": "Children, three classes" },
+      { "b": "1 : 8", "span": "Teacher to child" }
+    ]
+  },
+  "services": {
+    "h2": "Classes and fees",
+    "lead": "Children move up by age each April. Fees are paid quarterly, with no donation and no hidden charges.",
+    "items": [
+      { "t": "Playgroup", "d": "Ages 2 to 3. Sand, water and clay play, rhymes in English and Bengali, and parents may sit in the garden for the first two weeks.", "price": "₹2,200 a month" },
+      { "t": "Nursery", "d": "Ages 3 to 4. Letters and numbers through songs, stories and the weekly theme, with lots of cutting, sticking and painting.", "price": "₹2,500 a month" },
+      { "t": "KG", "d": "Ages 4 to 5. Reading three-letter words, writing their name and simple sums, with practice for Class 1 interviews.", "price": "₹2,800 a month" },
+      { "t": "Day-care", "d": "Children stay on till 4 pm with lunch from home, a nap on their own mat and quiet play.", "price": "₹1,800 a month" },
+      { "t": "Admission", "d": "No test and no interview, only a visit, plus ₹4,500 a year for books, craft material and two uniforms.", "price": "₹5,000 once" },
+      { "t": "A safe building", "d": "Ground floor only, CCTV in every room, and children go home only with the person on their pick-up card." }
+    ]
+  },
+  "contact": {
+    "h2": "Behind Jodhpur Park market",
+    "address": "8B Jodhpur Park, ground floor, Lake Gardens, Kolkata 700068. Yellow gate, two houses from the post office.",
+    "mapQuery": "8B Jodhpur Park, Lake Gardens, Kolkata 700068",
+    "hours": [
+      { "d": "Monday to Friday", "t": "9:00 am – 12:30 pm" },
+      { "d": "Day-care", "t": "Till 4:00 pm" },
+      { "d": "Visits, Monday to Saturday", "t": "10:00 – 11:30 am" }
+    ]
+  },
+  "seo": {
+    "title": "Chotto Pakhi Play School | Playgroup, Nursery, KG, Jodhpur Park",
+    "description": "Play school for ages 2 to 5 in Jodhpur Park, Kolkata. Playgroup, Nursery and KG with small classes and a safe ground-floor building."
+  }
+}
