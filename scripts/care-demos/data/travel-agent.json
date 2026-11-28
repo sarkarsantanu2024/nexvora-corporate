@@ -1,0 +1,64 @@
+{
+  "slug": "travel-agent",
+  "name": "Bhraman Bilash Tours & Travels",
+  "short": "Tours and travels · Gariahat",
+  "variant": "overlay",
+  "theme": {
+    "accent": "#0E6E74",
+    "accentDark": "#084D52",
+    "soft": "#DDF1F0",
+    "bg": "#FBF8F2",
+    "ink": "#1B2A2C",
+    "muted": "#56696B",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Kanit:wght@600;700&family=Hind:wght@400;500;600&display=swap",
+    "display": "\"Kanit\",\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif",
+    "body": "\"Hind\",\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Gariahat · Family tours since 2009",
+    "h1": "Digha to Darjeeling, Puri to Port Blair. One office, one price.",
+    "p": "We plan the whole trip: train or flight, hotel, car and sightseeing. You get one written quote per person before you pay anything.",
+    "photo": "/demo/travel-agent/images/hero.jpg",
+    "alt": "Tea gardens on rolling hills near Darjeeling at sunset, with a family walking along the ridge"
+  },
+  "about": {
+    "h2": "Family tours from one office in Gariahat",
+    "p": [
+      "We have planned family trips from Kolkata since 2009, to the sea and to the hills. Prices are shown per person on twin sharing in a standard hotel.",
+      "A 50% advance confirms the booking and the rest is paid before you travel. A phone number answers any hour while you are on the trip."
+    ],
+    "photo": "/demo/travel-agent/images/family-beach.jpg",
+    "alt": "A father and two children by a fishing boat on the beach",
+    "facts": [
+      { "b": "2009", "span": "Open in Gariahat" },
+      { "b": "5", "span": "Fixed packages with prices" },
+      { "b": "50%", "span": "Advance, rest before travel" }
+    ]
+  },
+  "services": {
+    "h2": "Our trips and tickets",
+    "lead": "Prices are per person on twin sharing in a standard hotel. Children under 5 travel free.",
+    "items": [
+      { "t": "Digha, 2 nights 3 days", "d": "AC bus or train, a sea-facing hotel with breakfast, and a half-day trip to Mandarmani and Talsari.", "price": "₹4,500 per person" },
+      { "t": "Puri, 3 nights 4 days", "d": "Train both ways, a hotel near the beach, and Konark, Chandrabhaga and the Jagannath temple.", "price": "₹7,500 per person" },
+      { "t": "Darjeeling, 3 nights 4 days", "d": "Train to NJP, shared car to the hills, Tiger Hill sunrise and a toy train ride.", "price": "₹11,500 per person" },
+      { "t": "Gangtok, 4 nights 5 days", "d": "Tsomgo Lake, Rumtek monastery and MG Marg. We arrange the permits.", "price": "₹16,500 per person" },
+      { "t": "Andaman, 5 nights 6 days", "d": "Port Blair, Havelock and Neil Island, with ferry tickets and all transfers.", "price": "₹28,000 per person, flights extra" },
+      { "t": "Tickets, hotels and cars", "d": "Train and flight tickets, hotel booking, and car hire with driver. Walk in with your ID and dates.", "price": "₹40 per train ticket, ₹200 per flight ticket" }
+    ]
+  },
+  "contact": {
+    "h2": "On Rashbehari Avenue, opposite Gariahat market",
+    "address": "14B Rashbehari Avenue, 1st floor, Gariahat, Kolkata 700019",
+    "mapQuery": "Rashbehari Avenue, Gariahat, Kolkata 700019",
+    "hours": [
+      { "d": "Monday to Saturday", "t": "10 am – 8 pm" },
+      { "d": "Sunday", "t": "11 am – 3 pm" },
+      { "d": "Tatkal booking", "t": "From 9:45 am, every day" }
+    ]
+  },
+  "seo": {
+    "title": "Bhraman Bilash Tours & Travels | Family Tour Packages, Gariahat",
+    "description": "Family tour packages to Digha, Puri, Darjeeling, Gangtok and Andaman with per-person prices. Tickets, hotels and car hire from Gariahat, Kolkata."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "toy-shop",
+  "name": "Khelna Bari",
+  "short": "Toy shop · Kasba",
+  "variant": "stack",
+  "theme": {
+    "accent": "#5B3FE4",
+    "accentDark": "#4129BD",
+    "soft": "#ECE8FF",
+    "bg": "#FAF8FF",
+    "ink": "#221A4D",
+    "muted": "#5D5880",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700;800&family=Albert+Sans:wght@400;600;700&display=swap",
+    "display": "\"M PLUS Rounded 1c\",\"Trebuchet MS\",\"Segoe UI\",sans-serif",
+    "body": "\"Albert Sans\",\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Kasba · Since 2009",
+    "h1": "Tell us the age and the budget. We find the toy.",
+    "p": "Khelna Bari is a toy shop on Rajdanga Main Road. Toys for babies to 12 year olds, return gifts, cycles, school and art things. Every gift wrapped free.",
+    "photo": "/demo/toy-shop/images/hero.jpg",
+    "alt": "Inside a toy shop, with shelves of soft toys, elephants and teddy bears under warm lights"
+  },
+  "about": {
+    "h2": "Seven shelves, and a toy for every age",
+    "p": [
+      "Khelna Bari has been on Rajdanga Main Road in Kasba since 2009. We stock toys for babies up to 12 year olds, plus return gifts, cycles, and school and art things.",
+      "We only stock toys with the BIS (ISI) mark. We put the batteries in and test the toy before it is billed, and every gift is wrapped free."
+    ],
+    "photo": "/demo/toy-shop/images/girl-soft-toy.jpg",
+    "alt": "A smiling girl holding a white soft toy dog",
+    "facts": [
+      { "b": "2009", "span": "Open in Kasba" },
+      { "b": "7", "span": "Shelves, floor to ceiling" },
+      { "b": "7 days", "span": "Exchange with the bill" }
+    ]
+  },
+  "services": {
+    "h2": "What is on the shelves",
+    "lead": "Send the child's age and your budget on WhatsApp. We send three photos with prices.",
+    "items": [
+      { "t": "Soft toys and dolls", "d": "Teddy bears, elephants, cloth dolls, fashion dolls and doll houses, from 6 inch to 4 feet.", "price": "From ₹149" },
+      { "t": "Cars, blocks and games", "d": "Pull-back and remote-control cars, building blocks, ludo, carrom, chess and jigsaws.", "price": "From ₹49" },
+      { "t": "Cycles and ride-ons", "d": "Tricycles, ride-on cars and cycles of 12 to 20 inch. Our mechanic fits them and tests the brakes.", "price": "From ₹1,499" },
+      { "t": "School and art things", "d": "Crayons, sketch pens, water colours, clay, pencil boxes, bottles and tiffin boxes.", "price": "From ₹20" },
+      { "t": "Birthday return gifts", "d": "Buy 10 or more of the same thing and the price per piece drops. Order 3 days before the party.", "price": "From ₹35 a piece" },
+      { "t": "Free gift wrapping and delivery", "d": "One gift or eighty, wrapped free. Same day delivery within 3 km for ₹30, free above ₹799." }
+    ]
+  },
+  "contact": {
+    "h2": "On Rajdanga Main Road, two minutes from Kasba bus stand",
+    "address": "41 Rajdanga Main Road, Kasba, Kolkata 700107",
+    "mapQuery": "Rajdanga Main Road, Kasba, Kolkata 700107",
+    "hours": [
+      { "d": "Monday to Saturday", "t": "10:30 am – 9:30 pm" },
+      { "d": "Sunday", "t": "10:30 am – 10 pm" },
+      { "d": "Home delivery", "t": "11 am – 8:30 pm" }
+    ]
+  },
+  "seo": {
+    "title": "Khelna Bari | Toy Shop in Kasba, Kolkata",
+    "description": "Toys by age and budget, birthday return gifts in bulk, cycles, free gift wrapping and home delivery near Kasba. Order on WhatsApp."
+  }
+}

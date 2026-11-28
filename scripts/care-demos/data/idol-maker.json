@@ -1,0 +1,63 @@
+{
+  "slug": "idol-maker",
+  "name": "Pal Pratima Shilpalaya",
+  "short": "Idol makers · Kumartuli",
+  "variant": "overlay",
+  "theme": {
+    "accent": "#A94A30",
+    "accentDark": "#7F3623",
+    "soft": "#F5E6DB",
+    "bg": "#F6EFE6",
+    "ink": "#2A1F1A",
+    "muted": "#6B5A50",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Marcellus&family=Hind:wght@400;500;600;700&display=swap",
+    "display": "\"Marcellus\",Georgia,\"Times New Roman\",serif",
+    "body": "\"Hind\",-apple-system,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Kumartuli · Since 1952",
+    "h1": "Clay from the Ganga. Three generations of hands.",
+    "p": "We make Durga, Saraswati, Kali and Lakshmi pratimas for family pujos, club pandals and Bengali associations abroad. Every idol starts as bamboo and straw in this lane.",
+    "photo": "/demo/idol-maker/images/hero.jpg",
+    "alt": "An artisan in a checked shirt looks up at unpainted clay idols in a Kumartuli workshop"
+  },
+  "about": {
+    "h2": "A workshop in the lane where idols are made",
+    "p": [
+      "Nabakumar Pal came to Kumartuli in 1952 with one helper and a rented shed. Today his grandsons Sujit and Ranjit run the studio with twelve artisans.",
+      "We still use Ganga clay, rice straw and bamboo, and we still paint the eyes on Mahalaya morning. Orders now come by WhatsApp."
+    ],
+    "photo": "/demo/idol-maker/images/sculpting-a.jpg",
+    "alt": "An artisan's muddy hands shape the eyelid of a clay face with a bamboo tool",
+    "facts": [
+      { "b": "1952", "span": "Studio founded" },
+      { "b": "12", "span": "Artisans in the studio" },
+      { "b": "60+", "span": "Idols made every Durga Puja" }
+    ]
+  },
+  "services": {
+    "h2": "Idols we make",
+    "lead": "Prices are for standard clay idols with basic sholar saaj. Half is paid at booking and the rest on delivery.",
+    "items": [
+      { "t": "Durga, family pujo", "d": "Ek-chala, 5 to 7 ft, with Lakshmi, Saraswati, Kartik and Ganesh. Delivered to your thakur dalan by Panchami.", "price": "From ₹38,000" },
+      { "t": "Durga, club and barowari", "d": "Panch-chala or theme, 9 to 14 ft, with a fibreglass option for open pandals.", "price": "From ₹1,40,000" },
+      { "t": "Saraswati", "d": "1.5 to 6 ft, for homes, schools and clubs. Book by 15 December.", "price": "From ₹1,500" },
+      { "t": "Kali", "d": "2 to 10 ft, Shyama and Dakshina Kali forms. Small idols are kept in stock from October.", "price": "From ₹2,500" },
+      { "t": "Lakshmi, Ganesh and more", "d": "Lakshmi, Ganesh, Viswakarma and Jagaddhatri, 1 to 6 ft. Book three weeks ahead.", "price": "From ₹1,200" },
+      { "t": "Fibreglass idols for abroad", "d": "3 to 8 ft, light and weather-proof, crated for sea or air freight. Shipped to 14 countries since 2008.", "price": "From ₹2,20,000 plus freight" }
+    ]
+  },
+  "contact": {
+    "h2": "Come and see her before she is painted",
+    "address": "41 Banamali Sarkar Street, Kumartuli, Kolkata 700005",
+    "mapQuery": "Banamali Sarkar Street, Kumartuli, Kolkata 700005",
+    "hours": [
+      { "d": "Every day", "t": "8 am – 7 pm" },
+      { "d": "Bijoya Dashami and the day after", "t": "Closed" }
+    ]
+  },
+  "seo": {
+    "title": "Pal Pratima Shilpalaya | Durga and Saraswati Idols, Kumartuli",
+    "description": "Third-generation clay idol makers in Kumartuli, Kolkata. Durga, Saraswati, Kali and Lakshmi idols for homes, clubs and pujos abroad."
+  }
+}

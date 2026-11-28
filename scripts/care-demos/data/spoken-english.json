@@ -1,0 +1,63 @@
+{
+  "slug": "spoken-english",
+  "name": "Uttaran Spoken English Centre",
+  "short": "Spoken English · Baguiati",
+  "variant": "overlay",
+  "theme": {
+    "accent": "#2447B5",
+    "accentDark": "#1F3A93",
+    "soft": "#E4EAFB",
+    "bg": "#FFFFFF",
+    "ink": "#17203A",
+    "muted": "#5B6480",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Nunito+Sans:wght@400;500;600;700&display=swap",
+    "display": "\"Poppins\",\"Segoe UI\",Arial,sans-serif",
+    "body": "\"Nunito Sans\",\"Segoe UI\",Roboto,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Baguiati · Since 2014",
+    "h1": "Speak English without stopping to think, in three months.",
+    "p": "A small centre on VIP Road for students, housewives and job seekers. Ten to a batch, so everyone speaks in every class. Teachers explain in Bengali when you are stuck.",
+    "photo": "/demo/spoken-english/images/hero.jpg",
+    "alt": "Five young women in light blue uniforms gathered around a laptop"
+  },
+  "about": {
+    "h2": "Ten to a batch, so everyone speaks",
+    "p": [
+      "Uttaran began in 2014 on VIP Road. Most people who come have studied English for ten years in school and still cannot speak it. What is missing is practice in front of people, with someone correcting you kindly.",
+      "In every class you talk for forty minutes and the teacher talks for twenty. The first demo class is free, and there is no form to fill."
+    ],
+    "photo": "/demo/spoken-english/images/group-practice.jpg",
+    "alt": "Three young adults laughing while holding papers in a discussion",
+    "facts": [
+      { "b": "2014", "span": "Open in Baguiati" },
+      { "b": "10", "span": "Students per batch" },
+      { "b": "3 months", "span": "To finish a course" }
+    ]
+  },
+  "services": {
+    "h2": "Courses and fees",
+    "lead": "Every course is three months. Pay at the start or in three monthly parts. Admission is ₹300, once.",
+    "items": [
+      { "t": "Basic Spoken English", "d": "Start from zero and finish speaking in short sentences.", "price": "₹3,600 for 3 months" },
+      { "t": "Intermediate", "d": "Fix the common mistakes and speak for longer.", "price": "₹3,900 for 3 months" },
+      { "t": "Fluency and conversation", "d": "Group discussion, debate and the sounds we usually get wrong.", "price": "₹4,500 for 3 months" },
+      { "t": "Interview skills", "d": "Mock interviews on camera, email writing and presentations, plus a mock interview every Saturday.", "price": "₹5,400 for 3 months" },
+      { "t": "Weekend course", "d": "Any level, Saturday and Sunday, two hours each day.", "price": "₹4,200 for 3 months" },
+      { "t": "School students", "d": "Class 8 to 12, with viva and presentation practice in the evening.", "price": "₹3,000 for 3 months" }
+    ]
+  },
+  "contact": {
+    "h2": "Second floor, above the pharmacy at Baguiati crossing",
+    "address": "112 VIP Road, 2nd floor, Baguiati, Kolkata 700059",
+    "mapQuery": "VIP Road, Baguiati, Kolkata 700059",
+    "hours": [
+      { "d": "Monday to Saturday", "t": "7 am – 9 pm" },
+      { "d": "Sunday", "t": "8 am – 1 pm" }
+    ]
+  },
+  "seo": {
+    "title": "Uttaran Spoken English Centre | Spoken English in Baguiati",
+    "description": "Spoken English and personality development classes in Baguiati, Kolkata. Batches of 10, three-month courses, and the first demo class is free."
+  }
+}

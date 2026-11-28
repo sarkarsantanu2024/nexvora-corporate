@@ -1,0 +1,64 @@
+{
+  "slug": "pharmacy",
+  "name": "Bhattacharya Medical Hall",
+  "short": "Medicines · Behala",
+  "variant": "overlay",
+  "theme": {
+    "accent": "#1F5E3A",
+    "accentDark": "#154228",
+    "soft": "#E6F2EA",
+    "bg": "#FFFFFF",
+    "ink": "#17251C",
+    "muted": "#56665C",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Karla:wght@400;700&display=swap",
+    "display": "\"Outfit\",\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif",
+    "body": "\"Karla\",\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Behala · Open 7:30 am to midnight",
+    "h1": "Your prescription, at your door in under two hours.",
+    "p": "A medicine shop on Diamond Harbour Road since 1989. Send a photo of the prescription on WhatsApp and we deliver across Behala. Generic options, baby products, and BP and sugar check at the counter.",
+    "photo": "/demo/pharmacy/images/hero.jpg",
+    "alt": "A pharmacist standing behind the counter with shelves of medicine boxes behind him"
+  },
+  "about": {
+    "h2": "One counter on Diamond Harbour Road since 1989",
+    "p": [
+      "Bhattacharya Medical Hall is run by the same family, on the same corner. A registered pharmacist is at the counter during all hours, so you can ask about doses, timings and what goes with food.",
+      "We are open late every night, including Sundays and pujo. After 11 the shutter is half down, but someone is inside till midnight."
+    ],
+    "photo": "/demo/pharmacy/images/pharmacist-shelf.jpg",
+    "alt": "The pharmacist reading a label in front of the medicine shelves",
+    "facts": [
+      { "b": "1989", "span": "Same family, same corner" },
+      { "b": "2 hrs", "span": "Delivery inside Behala" },
+      { "b": "Midnight", "span": "Open every night" }
+    ]
+  },
+  "services": {
+    "h2": "More than handing over a strip",
+    "lead": "Send a photo of the prescription on WhatsApp. We confirm the bill before we send anything.",
+    "items": [
+      { "t": "Prescription medicines", "d": "Allopathic medicines of all the usual companies. If something is not in stock, we get it by the evening or the next morning." },
+      { "t": "Home delivery", "d": "Inside Behala in two hours, in a sealed bag with the printed bill. Pay by cash or UPI at the door.", "price": "Free above ₹500" },
+      { "t": "Generic medicines", "d": "Same salt, lower price. We show you both options side by side, and the choice is yours and your doctor's." },
+      { "t": "BP and sugar check", "d": "Digital blood pressure and finger-prick sugar at the counter, with the reading written on a card for your doctor.", "price": "BP free, sugar ₹30" },
+      { "t": "Baby and mother care", "d": "Formula, diapers, wipes, feeding bottles, gripe water and the vitamin drops paediatricians prescribe." },
+      { "t": "Monthly medicine box", "d": "For parents who take the same medicines every month. We pack, label by time of day and deliver before the old strip runs out.", "price": "From ₹99 a month" }
+    ]
+  },
+  "contact": {
+    "h2": "On Diamond Harbour Road, at the Behala Chowrasta bus stop",
+    "address": "118 Diamond Harbour Road, Behala, Kolkata 700034",
+    "mapQuery": "Diamond Harbour Road, Behala, Kolkata 700034",
+    "hours": [
+      { "d": "Shop, every day", "t": "7:30 am – 12 midnight" },
+      { "d": "Home delivery", "t": "7:30 am – 11 pm" },
+      { "d": "Injections, Mon to Sat", "t": "10 am – 1 pm, 6 – 8 pm" }
+    ]
+  },
+  "seo": {
+    "title": "Bhattacharya Medical Hall | Medicine Shop in Behala, Kolkata",
+    "description": "Medicine shop on Diamond Harbour Road, Behala, open till midnight. Send a prescription on WhatsApp for home delivery."
+  }
+}

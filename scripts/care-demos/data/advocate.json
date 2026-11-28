@@ -1,0 +1,64 @@
+{
+  "slug": "advocate",
+  "name": "Bhattacharya Law Chamber",
+  "short": "Advocate · Gariahat",
+  "variant": "split",
+  "theme": {
+    "accent": "#4A0E14",
+    "accentDark": "#2E070B",
+    "soft": "#EBD9D5",
+    "bg": "#F4ECDD",
+    "ink": "#241F1C",
+    "muted": "#5E5651",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Spectral:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap",
+    "display": "\"Spectral\",Georgia,\"Times New Roman\",serif",
+    "body": "\"Source Sans 3\",\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Alipore Court · Calcutta High Court",
+    "h1": "Legal help explained in plain words, at a fee you know in advance.",
+    "p": "One advocate, one chamber in Gariahat, eighteen years at the bar. Sit down, tell us the problem, and leave knowing your options and the cost.",
+    "photo": "/demo/advocate/images/hero.jpg",
+    "alt": "The advocate at his chamber desk, writing notes beside a framed enrolment certificate"
+  },
+  "about": {
+    "h2": "One advocate, who argues your matter himself",
+    "p": [
+      "Sudipta Bhattacharya has been enrolled with the Bar Council of West Bengal since 2008. He runs this chamber alone, with one clerk, so the person you meet on the first day is the person who argues your matter.",
+      "He does not promise outcomes. You will understand what is happening in your case, you will know the cost before any work begins, and you will get a call back the same day."
+    ],
+    "photo": "/demo/advocate/images/advocate-papers.jpg",
+    "alt": "The advocate standing in the chamber corridor, holding case papers and smiling",
+    "facts": [
+      { "b": "18 years", "span": "At the bar" },
+      { "b": "₹500", "span": "First consultation, 30 minutes" },
+      { "b": "5 to 9 pm", "span": "Chamber hours, Monday to Saturday" }
+    ]
+  },
+  "services": {
+    "h2": "Matters this chamber handles",
+    "lead": "Court fees and stamp duty are paid to the government and are extra. Our fee is told to you in writing before any work starts.",
+    "items": [
+      { "t": "Property and registration", "d": "Title search, sale deed, gift deed, partition, and sitting with you at the registry office on the day.", "price": "Title search from ₹4,000" },
+      { "t": "Family and divorce", "d": "Mutual consent divorce, maintenance and child custody, handled quietly and with patience.", "price": "Mutual consent divorce from ₹25,000" },
+      { "t": "Cheque bounce and consumer cases", "d": "A legal notice within the time limit, then the complaint. Consumer complaints for faulty goods, builder delays and refused claims.", "price": "Cheque bounce case from ₹8,000" },
+      { "t": "Civil suits", "d": "Money recovery, eviction of tenants, injunction, and execution of decrees already passed.", "price": "From ₹20,000" },
+      { "t": "Criminal bail", "d": "Bail and anticipatory bail applications at Alipore Court and the High Court. Family is kept informed at every step.", "price": "Bail from ₹5,000" },
+      { "t": "Agreements, wills and affidavits", "d": "Rent agreements, deeds, wills, affidavits and notary. Affidavits and notary work are usually done the same day.", "price": "Rent agreement ₹1,500" }
+    ]
+  },
+  "contact": {
+    "h2": "Hindustan Park, three minutes from Gariahat crossing",
+    "address": "38/2 Hindustan Park, Gariahat, Kolkata 700029 (first floor, above the pharmacy)",
+    "mapQuery": "Hindustan Park, Gariahat, Kolkata 700029",
+    "hours": [
+      { "d": "Monday to Saturday", "t": "5 pm – 9 pm" },
+      { "d": "Sunday", "t": "10 am – 1 pm, by appointment" },
+      { "d": "Court days", "t": "At court 10:30 am – 4:30 pm" }
+    ]
+  },
+  "seo": {
+    "title": "Bhattacharya Law Chamber | Advocate in Gariahat, Kolkata",
+    "description": "Advocate at Alipore Court and the Calcutta High Court. Property, family, cheque bounce, bail, agreements and notary. Chamber in Gariahat, Kolkata."
+  }
+}

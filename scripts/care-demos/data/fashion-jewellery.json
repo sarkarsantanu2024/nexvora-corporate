@@ -1,0 +1,64 @@
+{
+  "slug": "fashion-jewellery",
+  "name": "Chumki Fashion Jewellery",
+  "short": "Fashion jewellery · New Market",
+  "variant": "stack",
+  "theme": {
+    "accent": "#C4175A",
+    "accentDark": "#9B0F45",
+    "soft": "#FFE3EC",
+    "bg": "#FFF7EC",
+    "ink": "#2E1A2A",
+    "muted": "#6A5463",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Rozha+One&family=Albert+Sans:wght@400;600;700&display=swap",
+    "display": "\"Rozha One\",Georgia,\"Times New Roman\",serif",
+    "body": "\"Albert Sans\",\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "New Market · Open till 9 pm",
+    "h1": "Jhumka, churi and sets, from ₹50.",
+    "p": "Oxidised, kundan, AD stone and terracotta jewellery for college, office, Pujo and weddings. Nothing here costs more than ₹2,500. Come and try it with your saree, or ask for photos on WhatsApp.",
+    "photo": "/demo/fashion-jewellery/images/hero.jpg",
+    "alt": "Long oxidised earrings with small ghungroo drops on white cloth"
+  },
+  "about": {
+    "h2": "A small counter in New Market, since 2009",
+    "p": [
+      "Chumki Fashion Jewellery has been at the same counter on Bertram Street since 2009. Everything here is imitation jewellery, with no gold or silver in it, and every price is printed on the card.",
+      "Bring your saree and we lay three or four options on it. Or send a photo on WhatsApp and we send pictures back with prices. It is free."
+    ],
+    "photo": "/demo/fashion-jewellery/images/saree-earrings.jpg",
+    "alt": "A woman in an off-white saree with a black border wearing large oxidised earrings",
+    "facts": [
+      { "b": "2009", "span": "Same lane, same counter" },
+      { "b": "₹50", "span": "Where our prices start" },
+      { "b": "7 days", "span": "Exchange with the bill" }
+    ]
+  },
+  "services": {
+    "h2": "What you will find here",
+    "lead": "Everything is imitation jewellery. Prices are fixed and printed on every card, so there is no bargaining.",
+    "items": [
+      { "t": "Earrings and jhumka", "d": "About 400 designs on the wall at any time, all on cards with the price written.", "price": "From ₹50" },
+      { "t": "Kundan and AD sets", "d": "Imitation kundan and American diamond stone on a gold-plated base. They look heavy and weigh very little.", "price": "From ₹480" },
+      { "t": "Bangles and churi", "d": "Glass churi, thread bangles and gold-plated sets. Bring one bangle that fits and we measure the size.", "price": "From ₹60" },
+      { "t": "Oxidised jewellery", "d": "Dark silver-look pieces in brass or alloy. They go well with cotton, handloom and kurtis.", "price": "From ₹40" },
+      { "t": "Terracotta and dokra", "d": "Handmade pieces from Bankura, Bishnupur and Bolpur. Each one is a little different.", "price": "From ₹70" },
+      { "t": "Bridal sets on rent", "d": "Rent a gold-plated imitation set for 3 days at about a third of the price. Trial at the shop is free.", "price": "From ₹200" }
+    ]
+  },
+  "contact": {
+    "h2": "On Bertram Street, two minutes from the New Market clock tower",
+    "address": "41 Bertram Street, New Market, Kolkata 700087",
+    "mapQuery": "Bertram Street, New Market, Kolkata 700087",
+    "hours": [
+      { "d": "Monday to Saturday", "t": "11 am – 9 pm" },
+      { "d": "Sunday", "t": "12 noon – 8 pm" },
+      { "d": "Pujo and Poila Boishakh week", "t": "Till 10:30 pm" }
+    ]
+  },
+  "seo": {
+    "title": "Chumki Fashion Jewellery | Jhumka, Churi and Sets, New Market",
+    "description": "Imitation and fashion jewellery in New Market, Kolkata, from ₹50 to ₹2,500. Oxidised, kundan, AD, terracotta, bangles and bridal sets on rent."
+  }
+}

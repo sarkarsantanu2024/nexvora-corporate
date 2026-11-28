@@ -1,0 +1,63 @@
+{
+  "slug": "saree",
+  "name": "Sreemoyee Sarees",
+  "short": "Sarees · Gariahat",
+  "variant": "split",
+  "theme": {
+    "accent": "#B5176B",
+    "accentDark": "#7E0F4A",
+    "soft": "#F6E3EC",
+    "bg": "#FBF8F1",
+    "ink": "#1F1A1C",
+    "muted": "#6B6166",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500;600&display=swap",
+    "display": "\"Cormorant Garamond\",Georgia,serif",
+    "body": "\"Jost\",\"Segoe UI\",Roboto,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Gariahat · Handloom · Since 1984",
+    "h1": "Sarees woven by hand, chosen slowly.",
+    "p": "Tant from Phulia, Jamdani from Shantipur, Baluchari from Bishnupur and Benarasi for the wedding day. Blouse stitching upstairs.",
+    "photo": "/demo/saree/images/hero.jpg",
+    "alt": "A red handloom saree with a zari border on display"
+  },
+  "about": {
+    "h2": "One floor of handloom, and no rush",
+    "p": [
+      "We have sold sarees on Gariahat Road since 1984. We buy straight from weaver families in Phulia, Shantipur and Bishnupur, not from the wholesaler.",
+      "Take your time, have a cup of tea while you look, and get your blouse stitched upstairs in three days."
+    ],
+    "photo": "/demo/saree/images/shop-browsing.jpg",
+    "alt": "Customers looking at sarees in the shop",
+    "facts": [
+      { "b": "1984", "span": "Open in Gariahat" },
+      { "b": "40+", "span": "Weaver families" },
+      { "b": "3 days", "span": "Blouse stitching" }
+    ]
+  },
+  "services": {
+    "h2": "What you will find here",
+    "lead": "Everyday cotton to the wedding Benarasi, and the small things around it.",
+    "items": [
+      { "t": "Everyday handloom", "d": "Soft cotton Tant and Dhonekhali for the office and the market.", "price": "From ₹850" },
+      { "t": "Occasion wear", "d": "Jamdani, Baluchari, Garad and Korial for pujo, weddings and dinners." },
+      { "t": "Bridal sarees", "d": "Benarasi, red Korial for the shubho drishti, and the full trousseau." },
+      { "t": "Blouse stitching", "d": "Measured downstairs, stitched upstairs, ready in three days." },
+      { "t": "Home trial", "d": "Within 5 km we bring up to 8 sarees to your home. ₹300, adjusted on purchase." },
+      { "t": "Courier anywhere", "d": "Across India and abroad, with photos and a video on WhatsApp before we pack." }
+    ]
+  },
+  "contact": {
+    "h2": "On Gariahat Road, opposite the tram line",
+    "address": "9/1A Gariahat Road, 1st floor, Kolkata 700019",
+    "mapQuery": "Gariahat Road, Kolkata 700019",
+    "hours": [
+      { "d": "Monday to Saturday", "t": "11 am – 9 pm" },
+      { "d": "Sunday", "t": "11 am – 6 pm" }
+    ]
+  },
+  "seo": {
+    "title": "Sreemoyee Sarees | Handloom and Bridal Sarees, Gariahat",
+    "description": "Handloom Tant, Jamdani, Baluchari and bridal Benarasi sarees in Gariahat, Kolkata, with blouse stitching in-house."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "mobile-shop",
+  "name": "Ghosh Mobile World",
+  "short": "Mobiles · Behala",
+  "variant": "overlay",
+  "theme": {
+    "accent": "#C8480B",
+    "accentDark": "#9C3507",
+    "soft": "#FFE4D3",
+    "bg": "#F6F5F2",
+    "ink": "#1F2225",
+    "muted": "#5E6266",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Rubik:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap",
+    "display": "\"Rubik\",\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif",
+    "body": "\"Nunito Sans\",\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Behala Chowrasta · Open all seven days",
+    "h1": "New phone, old phone exchange, repair in 2 hours.",
+    "p": "Every brand sold in India, with GST bill and brand warranty. Screen and battery changed while you wait. Covers, chargers, earphones and a shelf of small home appliances.",
+    "photo": "/demo/mobile-shop/images/hero.jpg",
+    "alt": "A man leaning on the counter of a phone shop with phones on display behind him"
+  },
+  "about": {
+    "h2": "One counter at Behala Chowrasta since 2012",
+    "p": [
+      "Pradip Ghosh opened this shop with four phones and a recharge counter. Today it is two floors: phones and accessories on the ground floor, a repair bench and small appliances upstairs.",
+      "We sell what we can stand behind. Every phone comes with a GST bill in your name, the sealed box and the brand warranty. If something is wrong in the first seven days, bring it back."
+    ],
+    "photo": "/demo/mobile-shop/images/phone-display.jpg",
+    "alt": "Phones standing on display tables with a wall of covers behind",
+    "facts": [
+      { "b": "2012", "span": "Same shop, same owner" },
+      { "b": "2 hrs", "span": "Screen or battery change" },
+      { "b": "7 days", "span": "Bring-back on any fault" }
+    ]
+  },
+  "services": {
+    "h2": "Phones, repairs and the small things around them",
+    "lead": "Message us your budget or a photo of the fault. We reply with a price and the time it will take.",
+    "items": [
+      { "t": "New phones", "d": "Basic 4G to flagship, with GST bill, sealed box and brand warranty. We show you three phones for your budget, not thirty.", "price": "From ₹7,499" },
+      { "t": "Screen repair", "d": "Changed in 1 to 2 hours while you wait. We tell you the price before we open the phone.", "price": "From ₹1,500" },
+      { "t": "Battery repair", "d": "New battery in about an hour, with the battery health shown on screen before you leave.", "price": "From ₹900" },
+      { "t": "EMI and finance", "d": "Card EMI on most bank cards, or finance with Aadhaar and PAN if you have no credit card." },
+      { "t": "Old phone exchange", "d": "We check your old phone in ten minutes and give a fixed price off the new one." },
+      { "t": "Accessories and appliances", "d": "Covers, chargers, earphones and tempered glass fitted free, plus a shelf of small home appliances.", "price": "From ₹99" }
+    ]
+  },
+  "contact": {
+    "h2": "On Diamond Harbour Road, next to Behala Chowrasta bus stop",
+    "address": "24B Diamond Harbour Road, Behala Chowrasta, Kolkata 700034",
+    "mapQuery": "Diamond Harbour Road, Behala Chowrasta, Kolkata 700034",
+    "hours": [
+      { "d": "Monday to Saturday", "t": "10 am – 9:30 pm" },
+      { "d": "Sunday", "t": "10 am – 8 pm" },
+      { "d": "Repair bench", "t": "11 am – 8 pm" }
+    ]
+  },
+  "seo": {
+    "title": "Ghosh Mobile World | Phones and Repairs in Behala",
+    "description": "New phones on EMI, old phone exchange, screen and battery repair in 2 hours, and accessories. Behala Chowrasta, Kolkata."
+  }
+}

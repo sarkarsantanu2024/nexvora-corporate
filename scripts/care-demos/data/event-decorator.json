@@ -1,0 +1,64 @@
+{
+  "slug": "event-decorator",
+  "name": "Sanyal Decorators & Tent House",
+  "short": "Decoration · Tollygunge",
+  "variant": "overlay",
+  "theme": {
+    "accent": "#7A1F3D",
+    "accentDark": "#55132A",
+    "soft": "#F3E2E6",
+    "bg": "#FBF6EE",
+    "ink": "#2B1A1F",
+    "muted": "#6F5A60",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;500;600&display=swap",
+    "display": "\"Italiana\",Georgia,\"Times New Roman\",serif",
+    "body": "\"Jost\",\"Segoe UI\",Roboto,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Tollygunge · Since 1998",
+    "h1": "The stage, the flowers, the tent. One phone call.",
+    "p": "We decorate weddings, haldi and mehendi, receptions, birthdays and annaprashans across South Kolkata. Our own pandal, chairs, lights and sound, so you deal with one team.",
+    "photo": "/demo/event-decorator/images/hero.jpg",
+    "alt": "A haldi stage in yellow and orange drapes with marigold strings and a brass lamp"
+  },
+  "about": {
+    "h2": "One team from the first flower to the last chair",
+    "p": [
+      "We have decorated weddings and family events in South Kolkata since 1998. The flowers come fresh from Mullick Ghat, and the cloth, lights and pandal frames are our own.",
+      "Our men set everything up the day before and take it all away after the event. You get the price in writing before you pay anything."
+    ],
+    "photo": "/demo/event-decorator/images/mandap-chandelier.jpg",
+    "alt": "A flower-covered mandap with chandeliers hanging above",
+    "facts": [
+      { "b": "1998", "span": "Open in Tollygunge" },
+      { "b": "400+", "span": "Weddings decorated" },
+      { "b": "2,000", "span": "Chairs in our godown" }
+    ]
+  },
+  "services": {
+    "h2": "What we do",
+    "lead": "Starting prices are for a normal Kolkata hall or rooftop. The final price is written down before you pay.",
+    "items": [
+      { "t": "Wedding stage and mandap", "d": "A fresh flower stage with backdrop, sofa and side pillars, or a mandap built to your purohit's measurements.", "price": "From ₹45,000" },
+      { "t": "Flower decoration", "d": "Gate, staircase, car, bed and table flowers, bought the same morning.", "price": "From ₹8,000" },
+      { "t": "Haldi and mehendi", "d": "Yellow and orange drapes, marigold strings, brass lamps and a photo corner.", "price": "From ₹12,000" },
+      { "t": "Birthday and annaprashan", "d": "Balloon arch, number balloons, name board and a cake table, set up in two hours.", "price": "From ₹3,500" },
+      { "t": "Lights", "d": "Fairy lights, chandeliers and pillar lights for the hall or the whole building front.", "price": "From ₹6,000" },
+      { "t": "Pandal, chairs and sound", "d": "Waterproof pandal, carpet, chairs, tables, generator and a sound system on hire, rates per day.", "price": "Chairs from ₹18 each" }
+    ]
+  },
+  "contact": {
+    "h2": "On Deshapran Sasmal Road, near Tollygunge metro",
+    "address": "14B Deshapran Sasmal Road, Tollygunge, Kolkata 700033",
+    "mapQuery": "Deshapran Sasmal Road, Tollygunge, Kolkata 700033",
+    "hours": [
+      { "d": "Monday to Saturday", "t": "9 am – 9 pm" },
+      { "d": "Sunday", "t": "10 am – 6 pm" },
+      { "d": "Event days", "t": "Team on site from 5 am" }
+    ]
+  },
+  "seo": {
+    "title": "Sanyal Decorators & Tent House | Wedding Decoration, Tollygunge",
+    "description": "Wedding stage, haldi, flower and balloon decoration, plus pandal, chairs and sound on hire in Tollygunge, Kolkata. Prices shown."
+  }
+}

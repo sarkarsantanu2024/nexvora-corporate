@@ -34,6 +34,9 @@ const nextConfig = {
   async rewrites() {
     return [
       { source: "/demo/:slug", destination: "/demo/:slug/index.html" },
+      // The Care plan sample of each demo: a one-page site built by
+      // scripts/care-demos/build.mjs into public/demo/<slug>/care/.
+      { source: "/demo/:slug/care", destination: "/demo/:slug/care/index.html" },
       // The Pro Store sample is a multi-page shop (/demo/craft-store/shop,
       // /products/<slug>, /checkout, /admin ...) run by one page with a
       // client-side router. Real files in its folder (photos, scripts) are

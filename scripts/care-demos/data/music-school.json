@@ -1,0 +1,64 @@
+{
+  "slug": "music-school",
+  "name": "Sur Sadhana Sangeet Vidyalaya",
+  "short": "Music school · Tollygunge",
+  "variant": "split",
+  "theme": {
+    "accent": "#312E81",
+    "accentDark": "#1E1B4B",
+    "soft": "#E9E8F6",
+    "bg": "#FBFAF6",
+    "ink": "#1C1A33",
+    "muted": "#5E5B7A",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@600;700&family=PT+Sans:wght@400;700&display=swap",
+    "display": "\"Josefin Sans\",\"Segoe UI\",Arial,sans-serif",
+    "body": "\"PT Sans\",\"Segoe UI\",Roboto,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Tollygunge · Since 1991",
+    "h1": "Learn music the slow way, which is the only way.",
+    "p": "Rabindra Sangeet and classical vocal, guitar, keyboard, tabla, harmonium and violin. Children from age six and adults of any age. The first class is free.",
+    "photo": "/demo/music-school/images/hero.jpg",
+    "alt": "A teacher in a blue saree playing harmonium with four children sitting around her"
+  },
+  "about": {
+    "h2": "A two-storey house off N.S.C. Bose Road",
+    "p": [
+      "Sur Sadhana has taught vocal and instrumental music in Tollygunge since 1991. Singing is taught upstairs. Guitar, keyboard, tabla, harmonium and violin are taught downstairs.",
+      "Batches are small, at most eight students for vocal and four to six for instruments. Every student who has attended for six months sings or plays at our annual function in January."
+    ],
+    "photo": "/demo/music-school/images/harmonium-tabla-group.jpg",
+    "alt": "Three students performing with tabla and two harmoniums on a low stage",
+    "facts": [
+      { "b": "1991", "span": "Teaching since" },
+      { "b": "7", "span": "Subjects, vocal and instruments" },
+      { "b": "8", "span": "Students per batch, at most" }
+    ]
+  },
+  "services": {
+    "h2": "Classes and monthly fees",
+    "lead": "Fees are monthly, paid by the 10th. Admission is ₹500, once, and the first class is free.",
+    "items": [
+      { "t": "Rabindra Sangeet", "d": "Taught song by song from the Swarabitan notation, with the words explained before the tune.", "price": "From ₹900 a month" },
+      { "t": "Classical vocal", "d": "Sargam and alankars in the first six months, then raag by raag, with tabla at the Saturday class.", "price": "From ₹1,000 a month" },
+      { "t": "Guitar and keyboard", "d": "Guitar chords and songs, and keyboard with both hands from the first month.", "price": "₹1,000 a month each" },
+      { "t": "Tabla and harmonium", "d": "Tabla bols are spoken before they are played, and harmonium is a good first instrument for singers.", "price": "Tabla ₹900, harmonium ₹800 a month" },
+      { "t": "Violin", "d": "Indian style, held low and taught on the raag system, and a student violin can be rented.", "price": "₹1,200 a month" },
+      { "t": "Music board exams", "d": "An optional extra Sunday class from October to February, with mock practicals in January.", "price": "₹500 to ₹700 a month" }
+    ]
+  },
+  "contact": {
+    "h2": "Five minutes from Tollygunge metro",
+    "address": "23/1 Netaji Subhas Chandra Bose Road, Tollygunge, Kolkata 700040",
+    "mapQuery": "Netaji Subhas Chandra Bose Road, Tollygunge, Kolkata 700040",
+    "hours": [
+      { "d": "Tuesday to Sunday, morning", "t": "8 am – 12 noon" },
+      { "d": "Tuesday to Sunday, evening", "t": "4 pm – 8:30 pm" },
+      { "d": "Monday", "t": "Closed" }
+    ]
+  },
+  "seo": {
+    "title": "Sur Sadhana Sangeet Vidyalaya | Music School in Tollygunge",
+    "description": "Rabindra Sangeet, classical vocal, guitar, keyboard, tabla, harmonium and violin classes in Tollygunge, Kolkata. Small batches. First class free."
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "computer-center",
+  "name": "Digital Disha Computer Centre",
+  "short": "Computer classes · Behala",
+  "variant": "split",
+  "theme": {
+    "accent": "#1F4BFF",
+    "accentDark": "#1434C4",
+    "soft": "#E8EDFF",
+    "bg": "#FFFFFF",
+    "ink": "#141A2B",
+    "muted": "#5A6478",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap",
+    "display": "\"Space Grotesk\",\"Segoe UI\",Roboto,sans-serif",
+    "body": "\"IBM Plex Sans\",\"Segoe UI\",Roboto,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Behala Chowrasta · Since 2011",
+    "h1": "Learn the computer skills offices actually ask for.",
+    "p": "Basic computing, MS Office, Tally with GST, DTP, typing and web basics. One student per computer, batches of eight, and most courses finish in two to three months.",
+    "photo": "/demo/computer-center/images/hero.jpg",
+    "alt": "Students in formal dress gathered around desktop computers at the institute"
+  },
+  "about": {
+    "h2": "One student, one computer",
+    "p": [
+      "We have taught computers at Behala Chowrasta since 2011. The same two teachers have been here all along. We are not a franchise.",
+      "Every course ends with a practical exam on the computer. You get a printed certificate with an ID that an employer can check with us. It is our own certificate, not a government one."
+    ],
+    "photo": "/demo/computer-center/images/class-row.jpg",
+    "alt": "A student in school uniform works at a desktop in a computer classroom, with a classmate beside him",
+    "facts": [
+      { "b": "2011", "span": "Open in Behala" },
+      { "b": "18", "span": "Computers, one per student" },
+      { "b": "8", "span": "Students per batch, at most" }
+    ]
+  },
+  "services": {
+    "h2": "Courses and fees",
+    "lead": "Six courses with fixed fees. Study material, practice hours and the exam are included.",
+    "items": [
+      { "t": "Basic Computing", "d": "From switching on to sending an email, for beginners of any age.", "price": "₹1,500 for 1 month" },
+      { "t": "MS Office", "d": "Word, Excel and PowerPoint for office work, with half the course on Excel.", "price": "₹3,200 for 2 months" },
+      { "t": "Tally Prime with GST", "d": "Ledgers, vouchers, GST entries and returns, practised on real-style bills.", "price": "₹4,500 for 3 months" },
+      { "t": "DTP", "d": "Photoshop and CorelDRAW for visiting cards, banners and invitations, with Bengali typesetting.", "price": "₹4,000 for 3 months" },
+      { "t": "Typing", "d": "English and Bengali touch typing with a speed test every week, and you can join any Monday.", "price": "₹1,200 a month" },
+      { "t": "Web Basics", "d": "HTML, CSS and a little JavaScript, ending with a five-page website for a shop, in a Sunday batch.", "price": "₹3,800 for 10 Sundays" }
+    ]
+  },
+  "contact": {
+    "h2": "First floor, above the medicine shop at Behala Chowrasta",
+    "address": "212 Diamond Harbour Road, Behala Chowrasta, Kolkata 700034",
+    "mapQuery": "Diamond Harbour Road, Behala Chowrasta, Kolkata 700034",
+    "hours": [
+      { "d": "Monday to Saturday", "t": "7 am – 8 pm" },
+      { "d": "Sunday", "t": "10 am – 1 pm (Web Basics only)" }
+    ]
+  },
+  "seo": {
+    "title": "Digital Disha Computer Centre | Computer Classes in Behala",
+    "description": "Computer classes in Behala, Kolkata. Basic computing, MS Office, Tally with GST, DTP, typing and web basics, with one student per computer."
+  }
+}

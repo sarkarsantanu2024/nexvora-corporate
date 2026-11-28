@@ -1,0 +1,64 @@
+{
+  "slug": "abacus",
+  "name": "Sankhya Abacus Academy",
+  "short": "Abacus · Lake Town",
+  "variant": "stack",
+  "theme": {
+    "accent": "#C2410C",
+    "accentDark": "#9A3412",
+    "soft": "#FFEDD5",
+    "bg": "#FFF8F1",
+    "ink": "#1B2559",
+    "muted": "#5B6478",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Quicksand:wght@600;700&family=Mulish:wght@400;500;600;700&display=swap",
+    "display": "\"Quicksand\",\"Trebuchet MS\",\"Segoe UI\",sans-serif",
+    "body": "\"Mulish\",\"Segoe UI\",Roboto,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Lake Town · Ages 5 to 14 · Since 2014",
+    "h1": "Your child does 3-digit sums in their head by Level 4.",
+    "p": "Abacus and mental arithmetic for children aged 5 to 14. Two classes a week, eight children to a batch. Come to a free demo class on a Saturday and watch.",
+    "photo": "/demo/abacus/images/hero.jpg",
+    "alt": "Two young girls working at a classroom desk with crayons and worksheets"
+  },
+  "about": {
+    "h2": "Eight children to a batch, and one teacher who knows every name",
+    "p": [
+      "Sankhya has taught abacus and mental arithmetic in Lake Town since 2014. After the first year, the child pictures the abacus in the head and moves the beads with the mind. That is the real skill.",
+      "There are eight levels. Each takes three to four months and ends with a test and a certificate. The full course takes about two and a half years."
+    ],
+    "photo": "/demo/abacus/images/writing-numbers.jpg",
+    "alt": "A girl writing sums in a lined notebook with a pencil",
+    "facts": [
+      { "b": "2014", "span": "Open in Lake Town" },
+      { "b": "8", "span": "Children per batch" },
+      { "b": "Free", "span": "Demo class every Saturday" }
+    ]
+  },
+  "services": {
+    "h2": "One plain fee card",
+    "lead": "Same classes and same teacher, whichever way you pay. No admission fee, and you can leave with two weeks' notice.",
+    "items": [
+      { "t": "Monthly", "d": "Eight classes a month, one hour each, in a batch of eight.", "price": "₹900 a month" },
+      { "t": "Quarterly", "d": "Twenty-four classes paid once a quarter, which saves ₹150.", "price": "₹2,550 for 3 months" },
+      { "t": "Yearly", "d": "Ninety-six classes with two level exams included, which saves ₹1,200.", "price": "₹9,600 a year" },
+      { "t": "Eight levels", "d": "Each level takes three to four months and ends with a test and a certificate." },
+      { "t": "Starter kit", "d": "A 17-rod abacus, the Level 1 book and a bag, paid once.", "price": "₹1,200" },
+      { "t": "Free demo class", "d": "Every Saturday at 10 am with parents sitting in, and we tell you if your child is too young." }
+    ]
+  },
+  "contact": {
+    "h2": "Second floor, Jessore Road, Lake Town",
+    "address": "8/3 Jessore Road, Lake Town, Kolkata 700089",
+    "mapQuery": "Jessore Road, Lake Town, Kolkata 700089",
+    "hours": [
+      { "d": "Monday to Thursday", "t": "4 pm – 7:30 pm" },
+      { "d": "Saturday and Sunday", "t": "9 am – 1 pm" },
+      { "d": "Friday", "t": "Closed" }
+    ]
+  },
+  "seo": {
+    "title": "Sankhya Abacus Academy | Abacus Classes in Lake Town, Kolkata",
+    "description": "Abacus and mental arithmetic classes for children aged 5 to 14 in Lake Town, Kolkata. Eight levels, batches of eight, free demo class every Saturday."
+  }
+}

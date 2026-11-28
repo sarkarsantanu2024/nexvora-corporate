@@ -1,0 +1,64 @@
+{
+  "slug": "photo-studio",
+  "name": "Chhobighar Studio",
+  "short": "Photo studio · Behala",
+  "variant": "stack",
+  "theme": {
+    "accent": "#82600A",
+    "accentDark": "#5A4207",
+    "soft": "#F5EACB",
+    "bg": "#F7F1E6",
+    "ink": "#1C1B19",
+    "muted": "#625B4E",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter+Tight:wght@400;500;600&display=swap",
+    "display": "\"Bricolage Grotesque\",\"Segoe UI\",Arial,sans-serif",
+    "body": "\"Inter Tight\",\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Behala · Since 1998",
+    "h1": "Passport photo in ten minutes. Wedding album in ten days.",
+    "p": "A photo studio on Diamond Harbour Road. Walk in for passport photos, book us for a wedding, bring the baby for a shoot, or send your shop's products for clean white-background photos.",
+    "photo": "/demo/photo-studio/images/hero.jpg",
+    "alt": "A photographer in a checked shirt raising his camera with a long lens at a pandal"
+  },
+  "about": {
+    "h2": "A neighbourhood studio you can walk into",
+    "p": [
+      "We have run this studio on Diamond Harbour Road since 1998. Passport photos are done while you wait. Weddings, baby shoots and product photos are booked by message.",
+      "We print on a proper photo lab machine, and the frames are made in our own workshop behind the shop."
+    ],
+    "photo": "/demo/photo-studio/images/studio-backdrop.jpg",
+    "alt": "The studio floor with two softboxes and a plain paper backdrop",
+    "facts": [
+      { "b": "10 min", "span": "Passport photos" },
+      { "b": "420+", "span": "Weddings covered" },
+      { "b": "10 days", "span": "Edited photos after a wedding" }
+    ]
+  },
+  "services": {
+    "h2": "Shoots, prints and frames",
+    "lead": "GST is included in every price. Pay by cash, UPI or card at the counter.",
+    "items": [
+      { "t": "Passport and visa photos", "d": "White or light-blue background, right size for passport and visa forms. Printed while you wait, soft copy on WhatsApp.", "price": "8 copies ₹80" },
+      { "t": "Wedding photography and video", "d": "Two photographers on the main day, candid and traditional, with a highlight video. Three packages to pick from.", "price": "From ₹35,000" },
+      { "t": "Pre-wedding shoot", "d": "Half a day at Prinsep Ghat, Santiniketan or a place you choose. Two outfits, 60 edited photos and one reel.", "price": "₹12,000 half day" },
+      { "t": "Baby and family shoots", "d": "Newborn, annaprashan or first birthday, in the studio or at home. We bring the props and the patience.", "price": "₹4,500 per hour" },
+      { "t": "Product photos for shops", "d": "White background and true colour, ready for Meesho, Amazon or Instagram. Bring the goods and collect the files by evening.", "price": "₹60 per photo, minimum 20" },
+      { "t": "Printing and framing", "d": "Lab prints from 4x6 to 24x36, and frames made in our own workshop.", "price": "4x6 print ₹10" }
+    ]
+  },
+  "contact": {
+    "h2": "On Diamond Harbour Road, opposite Behala tram depot",
+    "address": "14B Diamond Harbour Road, Behala, Kolkata 700034",
+    "mapQuery": "Diamond Harbour Road, Behala, Kolkata 700034",
+    "hours": [
+      { "d": "Monday to Saturday", "t": "10 am – 9 pm" },
+      { "d": "Sunday", "t": "10 am – 2 pm" },
+      { "d": "Passport photos", "t": "Walk in, no booking" }
+    ]
+  },
+  "seo": {
+    "title": "Chhobighar Studio | Photo Studio in Behala, Kolkata",
+    "description": "Passport photos in 10 minutes, wedding photography, baby and product shoots, printing and framing in Behala, Kolkata."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "furniture",
+  "name": "Bosu Kaath Ghar",
+  "short": "Furniture · Behala",
+  "variant": "split",
+  "theme": {
+    "accent": "#5A3A22",
+    "accentDark": "#3E2816",
+    "soft": "#EADFCB",
+    "bg": "#F5EEE2",
+    "ink": "#2B2825",
+    "muted": "#6A5E54",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;600;700&display=swap",
+    "display": "\"DM Serif Display\",Georgia,\"Times New Roman\",serif",
+    "body": "\"DM Sans\",\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Behala · Own workshop · Since 1979",
+    "h1": "Furniture made to last forty years, not four.",
+    "p": "Beds, almirahs, dining sets and anything you can draw on paper. Seasoned Sheesham and teak, joined by hand in our workshop behind the showroom.",
+    "photo": "/demo/furniture/images/hero.jpg",
+    "alt": "A wooden sofa set with cushions in a living room with a brick wall"
+  },
+  "about": {
+    "h2": "Eleven carpenters and a wood yard behind the showroom",
+    "p": [
+      "Nirmal Bosu started with two carpenters in a tin shed in 1979. The shed is now a 4,000 sq ft workshop, but the way of working has not changed. Wood is air-dried in our own yard for at least eight months before anyone cuts it.",
+      "Joints are mortise and tenon, glued and pegged, with no nails in the frame. Every piece has a ten-year polish warranty."
+    ],
+    "photo": "/demo/furniture/images/workshop-carpenter.jpg",
+    "alt": "A carpenter planing a plank at his bench in the workshop",
+    "facts": [
+      { "b": "1979", "span": "Open in Behala" },
+      { "b": "11", "span": "Carpenters and polishers" },
+      { "b": "10 years", "span": "Polish warranty" }
+    ]
+  },
+  "services": {
+    "h2": "What we make",
+    "lead": "Prices are for Sheesham in a standard size. Teak costs about 60% more. We also make cabinets, sideboards and study tables.",
+    "items": [
+      { "t": "Beds", "d": "Box beds with storage, plain slatted beds, and carved headboards for the main bedroom.", "price": "From ₹24,000" },
+      { "t": "Almirahs", "d": "Two, three and four door, with a locker inside, a mirror if you want one, and shelves set to your height.", "price": "From ₹32,000" },
+      { "t": "Dining sets", "d": "Four, six and eight seater, with cushioned or plain seats. Round tables made on request.", "price": "From ₹28,000" },
+      { "t": "Sofa sets", "d": "Wooden frame sofas with loose cushions. You pick the cushion fabric from our book or bring your own.", "price": "From ₹36,000" },
+      { "t": "Made to order", "d": "Send a photo or a sketch. We measure, draw, fix the price in writing, and take 50% advance to begin." },
+      { "t": "Repair and re-polish", "d": "Grandmother's almirah, a wobbly chair, a bed with a cracked plank. Most repairs are done in a week.", "price": "From ₹6,000" }
+    ]
+  },
+  "contact": {
+    "h2": "Showroom and workshop at Behala Chowrasta",
+    "address": "118 Diamond Harbour Road, Behala Chowrasta, Kolkata 700034",
+    "mapQuery": "Diamond Harbour Road, Behala Chowrasta, Kolkata 700034",
+    "hours": [
+      { "d": "Wednesday to Monday", "t": "10:30 am – 8:30 pm" },
+      { "d": "Tuesday", "t": "Closed" },
+      { "d": "Home measurement visits", "t": "Any day, by appointment" }
+    ]
+  },
+  "seo": {
+    "title": "Bosu Kaath Ghar | Sheesham and Teak Furniture, Behala",
+    "description": "Beds, almirahs, dining sets and custom wooden furniture made in our own workshop in Behala, Kolkata. Ten-year polish warranty."
+  }
+}

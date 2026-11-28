@@ -265,7 +265,7 @@ export const LEGAL_DOCS: LegalDoc[] = [
         heading: "Prices",
         blocks: [
           {
-            p: "The fixed prices published on the price page are real prices for those exact jobs, and they are what you pay for them. They are between ₹499 and ₹12,999 because those are the jobs small enough that quoting each one separately wastes more of your time than doing it.",
+            p: "The fixed prices published on the price page are real prices for those exact jobs, and they are what you pay for them. They are between ₹299 and ₹5,999 because those are the jobs small enough that quoting each one separately wastes more of your time than doing it.",
           },
           {
             p: "Anything larger is quoted on its own after we have talked, and the price calculator on this site gives an estimate to argue with, not a bill.",
@@ -367,13 +367,13 @@ export const LEGAL_DOCS: LegalDoc[] = [
         heading: "The monthly care plans",
         blocks: [
           {
-            p: "Nexvora Care is optional. The first month after launch is free. Your website is yours once it is paid for. If you don't take a care plan, it stays live for 1 year from launch. To keep it running after that, renew the domain and hosting in your name, or start any care plan.",
+            p: "Every website plan has a monthly payment, and it starts on the day the website goes live. Monthly plans run for at least 6 months. If a monthly payment is 15 days late, the website goes offline until it is paid. If you leave, your domain and all your files are handed over to you.",
           },
           {
-            p: "Each plan states out loud what it includes each month: how many changes and how many posts. That allowance does not roll over into the next month. Looking after what already exists is inside the plan; building something new is not, and the price page lists exactly which is which.",
+            p: "Each plan states out loud what it includes each month: how many posts and designs, and that small changes are unlimited. That allowance does not roll over into the next month. Looking after what already exists is inside the plan; building something new is not, and the price page lists exactly which is which.",
           },
           {
-            p: "You can stop a plan whenever you like. See the refunds page for what happens to money already paid. If I ever have to stop offering a plan, you get a month's notice.",
+            p: "You can stop a plan after the first 6 months. See the refunds page for what happens to money already paid. If I ever have to stop offering a plan, you get a month's notice.",
           },
         ],
       },
@@ -540,17 +540,17 @@ export const LEGAL_DOCS: LegalDoc[] = [
         heading: "The monthly care plans",
         blocks: [
           {
-            p: "Stop whenever you like. There is no notice period and no cancellation charge. Send one WhatsApp message.",
+            p: "After the first 6 months, stop whenever you like. There is no notice period and no cancellation charge. Send one WhatsApp message.",
           },
           {
             list: [
               "On a monthly plan, it runs to the end of the month you have paid for and then stops. That month is not refunded, because the hosting, the backups and the watching all ran.",
               "On a yearly plan, I refund the whole months you have not used. Part-months are not split.",
-              "The changes and posts in a plan do not carry over and is not refunded if you did not use it. That is what a plan is: it is there whether you needed it that month or not.",
+              "The posts and designs in a plan do not carry over and are not refunded if you did not use it. That is what a plan is: it is there whether you needed it that month or not.",
             ],
           },
           {
-            p: "Your website does not switch off the day a plan ends. It is yours. It stays live as long as its domain and hosting are paid, and I hand over whatever you need to renew them in your name or take it elsewhere.",
+            p: "When you leave, your domain and all your files are handed over to you, with whatever you need to renew the domain and host the website elsewhere.",
           },
         ],
       },

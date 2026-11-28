@@ -5,15 +5,14 @@ import { X } from "lucide-react";
 import { CONTACT } from "@/lib/site";
 import {
   CARE_NOT_INCLUDED,
-  CARE_PLANS,
   NOT_INCLUDED,
   PACKAGES,
+  PLAN_RULES,
   PRICE_GROUPS,
   careLineParts,
-  SOFTWARE_ADDON,
-  SOFTWARE_WITH,
   itemById,
   rupees,
+  yearly,
 } from "@/lib/pricing";
 
 const WHATSAPP_PATH =
@@ -37,17 +36,9 @@ export function PriceCalculator() {
   const [open, setOpen] = useState(false);
   const [picked, setPicked] = useState<string[]>([]);
   const [pkg, setPkg] = useState<string | null>(null);
-  // Care is a monthly figure, so it is held separately and never folded into
-  // the one-off estimate. Adding ₹1,499 to a ₹12,999 build would make the total
-  // wrong in both directions at once.
-  const [care, setCare] = useState<string | null>(null);
-  // The ₹500 software only goes with Growth or Business, so it is held as
-  // its own tick and counted only while one of those is the chosen plan.
-  const [software, setSoftware] = useState(false);
-  // Three tabs rather than one long column. Thirty jobs, three plans and two
-  // care plans stacked end to end is about six phone-screens of scrolling, and
-  // the reader who came to price one poster had to travel through all of it.
-  const [tab, setTab] = useState<"jobs" | "packages" | "care">("jobs");
+  // Two tabs rather than one long column: the reader who came to price one
+  // poster should not have to travel through every plan to reach it.
+  const [tab, setTab] = useState<"jobs" | "packages">("jobs");
 
   // Escape closes, and the page behind must not scroll while the panel is over
   // it — on a phone that is the difference between a panel and a mess.
@@ -74,10 +65,8 @@ export function PriceCalculator() {
   }, []);
 
   const chosenPackage = PACKAGES.find((p) => p.id === pkg) ?? null;
-  const chosenCare = CARE_PLANS.find((c) => c.id === care) ?? null;
-  const softwareAllowed = !!chosenCare && SOFTWARE_WITH.includes(chosenCare.id);
-  const withSoftware = software && softwareAllowed;
-  const monthly = (chosenCare?.monthly ?? 0) + (withSoftware ? SOFTWARE_ADDON.monthly : 0);
+  // The plan monthly is held apart from the one-off total and never added to it.
+  const monthly = chosenPackage?.monthly ?? 0;
 
   const total = useMemo(() => {
     const items = picked.reduce(
@@ -87,8 +76,7 @@ export function PriceCalculator() {
     return items + (chosenPackage?.price ?? 0);
   }, [picked, chosenPackage]);
 
-  const count =
-    picked.length + (chosenPackage ? 1 : 0) + (chosenCare ? 1 : 0) + (withSoftware ? 1 : 0);
+  const count = picked.length + (chosenPackage ? 1 : 0);
 
   const toggle = (id: string) =>
     setPicked((v) => (v.includes(id) ? v.filter((x) => x !== id) : [...v, id]));
@@ -96,8 +84,6 @@ export function PriceCalculator() {
   const reset = () => {
     setPicked([]);
     setPkg(null);
-    setCare(null);
-    setSoftware(false);
   };
 
   // The enquiry, written out the way a person would write it.
@@ -106,7 +92,7 @@ export function PriceCalculator() {
     if (chosenPackage) {
       lines.push(
         "",
-        `Plan: ${chosenPackage.name}: ${rupees(chosenPackage.price)}`,
+        `Plan: ${chosenPackage.name}: website ${rupees(chosenPackage.price)} + ${rupees(chosenPackage.monthly)}/month (or ${rupees(yearly(chosenPackage.monthly))} a year)`,
       );
     }
     if (picked.length) {
@@ -117,19 +103,9 @@ export function PriceCalculator() {
       }
     }
     if (total) lines.push("", `Estimated one-time total: ${rupees(total)}`);
-    if (chosenCare) {
-      lines.push(
-        "",
-        `Care plan: ${chosenCare.name}: ${rupees(chosenCare.monthly)}/month (or ${rupees(chosenCare.yearly)} a year)`,
-      );
-      if (withSoftware) {
-        lines.push(`${SOFTWARE_ADDON.name}: ${rupees(SOFTWARE_ADDON.monthly)}/month`);
-        lines.push(`Estimated monthly total: ${rupees(monthly)}`);
-      }
-    }
     lines.push("", "Please tell me if this is right for what I need.");
     return `${CONTACT.whatsappHref}?text=${encodeURIComponent(lines.join("\n"))}`;
-  }, [chosenPackage, chosenCare, picked, total, withSoftware, monthly]);
+  }, [chosenPackage, picked, total]);
 
   return (
     <>
@@ -203,8 +179,7 @@ export function PriceCalculator() {
               {(
                 [
                   ["jobs", "Jobs", picked.length],
-                  ["packages", "Packages", chosenPackage ? 1 : 0],
-                  ["care", "Monthly care", (chosenCare ? 1 : 0) + (withSoftware ? 1 : 0)],
+                  ["packages", "Website plans", chosenPackage ? 1 : 0],
                 ] as const
               ).map(([id, label, n]) => (
                 <button
@@ -301,8 +276,8 @@ export function PriceCalculator() {
               {tab === "packages" && (
                 <>
               <p className="text-sm leading-relaxed text-slate-600">
-                Every website is one of these three plans. The first month
-                of care is free on all of them.
+                Every website is one of these plans: one price for the
+                website, and a monthly payment that keeps it live.
               </p>
               <div className="mt-4 space-y-3">
                 {PACKAGES.map((p) => {
@@ -343,80 +318,13 @@ export function PriceCalculator() {
                           <p className="text-lg font-bold tracking-tight">
                             {rupees(p.price)}
                           </p>
+                          <p className="text-sm font-semibold text-brand-700">
+                            + {rupees(p.monthly)}/month
+                          </p>
                         </div>
                       </div>
                       <ul className="mt-3 space-y-1.5 border-t border-slate-200 pt-3 text-sm text-slate-700">
-                        {p.includes.map((line) => (
-                          <li key={line} className="flex gap-2">
-                            <span
-                              aria-hidden="true"
-                              className="material-symbols-rounded mt-px shrink-0 text-[17px] text-brand-500"
-                            >
-                              check
-                            </span>
-                            <span className="leading-snug">{line}</span>
-                          </li>
-                        ))}
-                      </ul>
-                      {p.highlight ? (
-                        <p className="mt-3 rounded-lg bg-violet-50 px-3 py-2 text-xs font-medium leading-snug text-violet-950">{p.highlight}</p>
-                      ) : null}
-                    </button>
-                  );
-                })}
-              </div>
-                </>
-              )}
-
-              {tab === "care" && (
-                <>
-              <p className="text-sm leading-relaxed text-slate-600">
-                Optional, and separate from everything above. The first
-                month is free. Without a plan, your website stays live for
-                1 year from launch. Pay for a year at once and get 2 months
-                free.
-              </p>
-              <div className="mt-4 space-y-3">
-                {CARE_PLANS.map((c) => {
-                  const active = care === c.id;
-                  return (
-                    <button
-                      type="button"
-                      key={c.id}
-                      onClick={() => setCare(active ? null : c.id)}
-                      aria-pressed={active}
-                      className={`w-full rounded-2xl border p-4 text-left transition sm:p-5 ${
-                        active
-                          ? "border-brand-500 bg-brand-50 ring-1 ring-brand-500"
-                          : "border-slate-200 bg-white hover:border-brand-300"
-                      }`}
-                    >
-                      <div className="flex items-start justify-between gap-3">
-                        <div className="min-w-0">
-                          <p className="font-semibold tracking-tight">
-                            {c.name}
-                            {c.badge ? (
-                              <span className="ml-2 whitespace-nowrap rounded-full bg-brand-600 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-white">
-                                {c.badge}
-                              </span>
-                            ) : null}
-                          </p>
-                          <p className="mt-0.5 text-sm text-slate-600">
-                            {c.subtitle}
-                          </p>
-                        </div>
-                        <div className="shrink-0 text-right">
-                          <p className="text-lg font-bold tracking-tight">
-                            {rupees(c.monthly)}
-                          </p>
-                          <p className="text-xs text-slate-500">per month</p>
-                        </div>
-                      </div>
-                      <p className="mt-3 rounded-lg bg-white/70 px-2.5 py-1.5 text-xs font-semibold text-brand-800">
-                        or {rupees(c.yearly)}/year (2 months free)
-                      </p>
-                      <ul className="mt-3 space-y-1.5 border-t border-slate-200 pt-3 text-sm text-slate-700">
-                        {c.includes.map((line) => (
+                        {[...p.includes, ...p.monthlyIncludes].map((line) => (
                           <li key={line} className="flex gap-2">
                             <span
                               aria-hidden="true"
@@ -435,46 +343,24 @@ export function PriceCalculator() {
                           </li>
                         ))}
                       </ul>
+                      {p.bonus ? (
+                        <p className="mt-3 rounded-lg bg-violet-50 px-3 py-2 text-xs font-medium leading-snug text-violet-950">{p.bonus}</p>
+                      ) : null}
                     </button>
                   );
                 })}
               </div>
 
-              {/* Only offered once Growth or Business is chosen. With Basic
-                  or no plan it shows, greyed out, saying why. */}
-              <label
-                className={`mt-4 flex items-start gap-3 rounded-2xl border p-4 transition sm:p-5 ${
-                  !softwareAllowed
-                    ? "cursor-not-allowed border-slate-200 bg-slate-50 opacity-60"
-                    : withSoftware
-                      ? "cursor-pointer border-violet-500 bg-violet-50 ring-1 ring-violet-500"
-                      : "cursor-pointer border-violet-200 bg-white hover:border-violet-400"
-                }`}
-              >
-                <input
-                  type="checkbox"
-                  checked={withSoftware}
-                  disabled={!softwareAllowed}
-                  onChange={(e) => setSoftware(e.target.checked)}
-                  className="mt-1 h-4 w-4 shrink-0 accent-violet-600"
-                />
-                <span className="min-w-0 flex-1">
-                  <span className="flex items-start justify-between gap-3">
-                    <span className="font-semibold tracking-tight text-violet-950">
-                      {SOFTWARE_ADDON.name}
-                    </span>
-                    <span className="shrink-0 font-bold text-violet-950">
-                      +{rupees(SOFTWARE_ADDON.monthly)}
-                      <span className="text-xs font-medium text-slate-500">/month</span>
-                    </span>
-                  </span>
-                  <span className="mt-1 block text-sm leading-snug text-slate-600">
-                    {softwareAllowed
-                      ? SOFTWARE_ADDON.rule
-                      : "Choose Growth or Business above to add this."}
-                  </span>
-                </span>
-              </label>
+              <div className="mt-5 rounded-2xl border border-emerald-200 bg-emerald-50 p-4 text-sm">
+                <p className="font-semibold text-emerald-900">{PLAN_RULES.title}</p>
+                <ul className="mt-2 space-y-1 text-emerald-950/90">
+                  {PLAN_RULES.lines.map((line) => (
+                    <li key={line} className="leading-snug">
+                      {line}
+                    </li>
+                  ))}
+                </ul>
+              </div>
 
               <div className="mt-5 rounded-2xl border border-slate-200 bg-slate-50 p-4 text-sm">
                 <p className="font-semibold text-slate-800">
@@ -553,7 +439,7 @@ export function PriceCalculator() {
               <div className="flex items-end justify-between gap-4">
                 {/* Two figures, never added together. One is what you pay
                     once; the other is what you would pay every month if you
-                    take a care plan. A single combined number would be wrong
+                    take a plan. A single combined number would be wrong
                     on the first month and wrong on every month after it. */}
                 <div>
                   <p className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">
@@ -566,7 +452,7 @@ export function PriceCalculator() {
                         once
                       </span>
                     </p>
-                    {chosenCare && (
+                    {chosenPackage && (
                       <p className="text-xl font-bold tracking-tight text-brand-700">
                         + {rupees(monthly)}
                         <span className="ml-1 text-sm font-medium text-slate-500">
@@ -578,7 +464,7 @@ export function PriceCalculator() {
                   <p className="mt-0.5 text-xs text-slate-500">
                     {count === 0
                       ? "Nothing selected yet"
-                      : `${count} item${count > 1 ? "s" : ""} selected · domain and hosting extra`}
+                      : `${count} item${count > 1 ? "s" : ""} selected · printing and ad money extra`}
                   </p>
                 </div>
                 {count > 0 && (
