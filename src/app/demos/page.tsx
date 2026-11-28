@@ -3,6 +3,7 @@ import { OG_IMAGE } from "@/lib/site";
 import { PageBanner } from "@/components/page-banner";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { Demos } from "@/components/sections";
+import { JobSamples } from "@/components/job-samples";
 
 export const metadata: Metadata = {
   title: "Demos: Sample Websites for Shops, Clinics, Coaching Centres and More",
@@ -42,6 +43,7 @@ export default function Page() {
       />
       <Breadcrumbs current="/demos" />
       <Demos />
+      <JobSamples />
     </>
   );
 }

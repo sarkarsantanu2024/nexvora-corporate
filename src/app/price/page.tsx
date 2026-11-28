@@ -6,12 +6,12 @@ import { Pricing } from "@/components/sections";
 
 export const metadata: Metadata = {
   title: "Price: Small Jobs From ₹299, Websites From ₹6,999",
-  description: "Real numbers, written down. Small digital jobs from ₹299, business websites from ₹6,999 plus ₹299 a month, and bigger custom projects quoted on what they need. Plus a plain list of the running costs (domain, hosting, printing, ad budget) that are never inside any of those figures.",
+  description: "Real numbers, written down. Small digital jobs from ₹299, business websites from ₹6,999 plus ₹299 a month, and bigger custom projects quoted on what they need. Plus a plain list of what is not in any plan: business email, printing, extra ad money and payment gateway fees.",
   alternates: { canonical: "https://www.nexvoratechnologies.co.in/price" },
   openGraph: {
     url: "https://www.nexvoratechnologies.co.in/price",
     title: "Price: Small Jobs From ₹299, Websites From ₹6,999",
-    description: "Real numbers, written down. Small digital jobs from ₹299, business websites from ₹6,999 plus ₹299 a month, and bigger custom projects quoted on what they need. Plus a plain list of the running costs (domain, hosting, printing, ad budget) that are never inside any of those figures.",
+    description: "Real numbers, written down. Small digital jobs from ₹299, business websites from ₹6,999 plus ₹299 a month, and bigger custom projects quoted on what they need. Plus a plain list of what is not in any plan: business email, printing, extra ad money and payment gateway fees.",
     images: [OG_IMAGE],
   },
   twitter: { images: [OG_IMAGE.url] },

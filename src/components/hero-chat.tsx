@@ -45,7 +45,7 @@ type Conversation = { label: string; lines: Line[] };
  * agrees is an advertisement with speech bubbles.
  *
  * The price question is answered the way it would really be answered — ask for
- * the photographs first, then one number for everything. Quoting instantly, or
+ * the photographs first, then which plan fits and its price. Quoting instantly, or
  * reciting the terms back at him, both read as a machine.
  *
  * Numbers are digits. "4 or 5" is read at a glance; "four or five" is read as
@@ -76,7 +76,7 @@ const CONVERSATIONS: Conversation[] = [
       { from: "them", text: "How much?" },
       {
         from: "me",
-        text: "Send me the shop photos first. Then I will give you one number for everything.",
+        text: "Send me the shop photos first. Then I will tell you which plan fits and what it costs.",
       },
       { from: "them", text: "Okay, sending now." },
     ],
@@ -105,7 +105,7 @@ const CONVERSATIONS: Conversation[] = [
       { from: "them", text: "কত পড়বে?" },
       {
         from: "me",
-        text: "আগে দোকানের ছবিগুলো পাঠান। তারপর সবকিছু মিলিয়ে একটাই দাম বলে দেব।",
+        text: "আগে দোকানের ছবিগুলো পাঠান। তারপর বলে দেব কোন প্ল্যানটা মানাবে আর কত খরচ।",
       },
       { from: "them", text: "ঠিক আছে, পাঠাচ্ছি।" },
     ],
@@ -134,7 +134,7 @@ const CONVERSATIONS: Conversation[] = [
       { from: "them", text: "कितना लगेगा?" },
       {
         from: "me",
-        text: "पहले दुकान की तस्वीरें भेजिए। फिर सब मिलाकर एक ही दाम बता दूँगा।",
+        text: "पहले दुकान की तस्वीरें भेजिए। फिर बता दूँगा कौन सा प्लान ठीक रहेगा और कितना खर्च होगा।",
       },
       { from: "them", text: "ठीक है, भेज रहा हूँ।" },
     ],
@@ -163,7 +163,7 @@ const CONVERSATIONS: Conversation[] = [
       { from: "them", text: "Kitna lagega?" },
       {
         from: "me",
-        text: "Pehle dukaan ki photos bhejiye. Phir sab milakar ek hi daam bata dunga.",
+        text: "Pehle dukaan ki photos bhejiye. Phir bata dunga kaun sa plan theek rahega aur kitna kharch hoga.",
       },
       { from: "them", text: "Theek hai, bhej raha hoon." },
     ],
@@ -192,7 +192,7 @@ const CONVERSATIONS: Conversation[] = [
       { from: "them", text: "Koto porbe?" },
       {
         from: "me",
-        text: "Age dokaner chhobi gulo pathan. Tarpor shob miliye ektai daam bole debo.",
+        text: "Age dokaner chhobi gulo pathan. Tarpor bole debo kon plan ta manabe ar koto khoroch.",
       },
       { from: "them", text: "Thik ache, pathacchi." },
     ],

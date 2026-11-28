@@ -1,0 +1,217 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="sample-size" content="1800x1100">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Hind+Siliguri:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing:border-box; }
+  :root { --g:#1d4535; --g2:#2c5e49; --s:#e3a23b; --cr:#fbf6ec; --ink:#1e2a24; }
+  body { margin:0; width:1800px; height:1100px; overflow:hidden; font-family:Inter, sans-serif; background:#e9ebee; position:relative; color:var(--ink); }
+  .win { position:absolute; inset:28px; background:#f4f5f7; border-radius:14px; box-shadow:0 20px 50px rgba(20,30,40,.18); overflow:hidden; }
+  .bar { height:48px; background:#fff; border-bottom:1px solid #e1e4e8; display:flex; align-items:center; padding:0 18px; gap:14px; font-size:13px; color:#4b5563; }
+  .dots span { display:inline-block; width:12px; height:12px; border-radius:50%; margin-right:7px; }
+  .file { font-weight:600; color:#1f2937; }
+  .seg { margin-left:auto; display:flex; background:#f1f3f5; border-radius:8px; padding:3px; }
+  .seg div { padding:5px 12px; border-radius:6px; font-size:12px; }
+  .seg .on { background:#fff; box-shadow:0 1px 3px rgba(0,0,0,.12); color:#111; font-weight:600; }
+  .grid { zoom:.95; position:absolute; top:172px; left:62px; display:grid; grid-template-columns:repeat(3, 548px); column-gap:34px; row-gap:74px; }
+  .cell .slide { width:548px; height:308px; border-radius:6px; overflow:hidden; position:relative; box-shadow:0 6px 18px rgba(20,30,40,.14), 0 0 0 1px rgba(0,0,0,.05); background:var(--cr); }
+  .cell.sel .slide { box-shadow:0 0 0 3px #d97a2b, 0 6px 18px rgba(20,30,40,.14); }
+  .cap { display:flex; gap:10px; align-items:center; margin-top:12px; font-size:13px; color:#4b5563; }
+  .cap b { display:inline-grid; place-items:center; width:24px; height:24px; border-radius:6px; background:#fff; color:#111; font-size:12px; box-shadow:0 0 0 1px #dfe2e6; }
+  .status { position:absolute; bottom:0; left:0; right:0; height:40px; background:#fff; border-top:1px solid #e1e4e8; display:flex; align-items:center; padding:0 20px; font-size:12.5px; color:#6b7280; gap:26px; }
+  .label { position:absolute; right:44px; bottom:35px; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:#6b7280; background:rgba(255,255,255,.85); padding:6px 13px; border-radius:20px; box-shadow:0 0 0 1px #e1e4e8; }
+
+  /* slide shared */
+  .h { font-family:"Playfair Display", serif; font-weight:700; color:var(--g); }
+  .kick { font-size:9px; letter-spacing:.2em; text-transform:uppercase; color:var(--s); font-weight:700; }
+  .pg { position:absolute; bottom:10px; right:14px; font-size:8px; color:#8a8f86; letter-spacing:.08em; }
+  .foot { position:absolute; bottom:10px; left:22px; font-size:8px; color:#8a8f86; letter-spacing:.08em; }
+  .ph { background-size:cover; background-position:center; }
+
+  /* 1 title */
+  .cell .slide.s1 { background:#000; }
+  .s1 .ph { position:absolute; inset:0; opacity:.9; }
+  .s1 .ov { position:absolute; inset:0; background:linear-gradient(90deg, rgba(18,40,30,.95) 0%, rgba(18,40,30,.82) 45%, rgba(18,40,30,.1) 100%); }
+  .s1 .t { position:absolute; left:34px; top:58px; color:#fff; }
+  .s1 .t .h { color:#fff; font-size:38px; line-height:1.02; }
+  .s1 .bn { font-family:"Hind Siliguri"; color:var(--s); font-size:17px; margin-top:6px; }
+  .s1 .tag { font-size:12px; opacity:.85; margin-top:12px; max-width:240px; line-height:1.45; }
+  .s1 .line { width:40px; height:3px; background:var(--s); margin-bottom:14px; }
+  .s1 .yr { position:absolute; left:34px; bottom:22px; color:#fff; opacity:.7; font-size:9px; letter-spacing:.18em; text-transform:uppercase; }
+
+  /* 2 about */
+  .s2 { display:flex; }
+  .s2 .ph { width:46%; height:100%; }
+  .s2 .c { flex:1; padding:30px 28px; }
+  .s2 .h { font-size:23px; margin:6px 0 10px; line-height:1.15; }
+  .s2 p { font-size:10.5px; line-height:1.6; color:#3f4a44; margin:0 0 14px; }
+  .stats { display:flex; gap:10px; }
+  .stats div { flex:1; background:#fff; border-radius:6px; padding:9px 8px; border-top:3px solid var(--s); }
+  .stats b { display:block; font-family:"Playfair Display"; font-size:19px; color:var(--g); }
+  .stats span { font-size:8.5px; color:#6b7369; line-height:1.3; display:block; }
+
+  /* 3 services */
+  .s3 { padding:26px 28px; }
+  .s3 .h { font-size:23px; margin:4px 0 16px; }
+  .svc { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; }
+  .svc div { background:#fff; border-radius:8px; padding:12px 10px 12px; box-shadow:0 1px 0 rgba(0,0,0,.04); }
+  .svc .ic { width:30px; height:30px; border-radius:8px; background:var(--g); display:grid; place-items:center; margin-bottom:9px; }
+  .svc b { font-size:11px; display:block; color:var(--ink); }
+  .svc span { font-size:9px; color:#6b7369; line-height:1.45; display:block; margin-top:4px; }
+  .s3 .strip { margin-top:14px; display:flex; gap:8px; }
+  .s3 .strip div { flex:1; height:52px; border-radius:6px; }
+
+  /* 4 menu */
+  .cell .slide.s4 { background:var(--g); color:#fff; padding:24px 26px; }
+  .s4 .h { color:#fff; font-size:23px; margin:4px 0 14px; }
+  .menu { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; }
+  .menu .ph { height:128px; border-radius:6px; }
+  .menu b { display:block; font-size:10.5px; margin-top:7px; }
+  .menu span { font-size:8.5px; opacity:.75; line-height:1.4; display:block; margin-top:2px; }
+  .s4 .pg, .s4 .foot { color:rgba(255,255,255,.55); }
+
+  /* 5 prices */
+  .s5 { padding:24px 26px; }
+  .s5 .h { font-size:23px; margin:4px 0 14px; }
+  .plans { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+  .plan { background:#fff; border-radius:8px; padding:13px 13px 12px; position:relative; }
+  .plan.pop { background:var(--g); color:#fff; }
+  .plan .n { font-size:10px; letter-spacing:.14em; text-transform:uppercase; font-weight:700; color:var(--s); }
+  .plan .p { font-family:"Playfair Display"; font-size:24px; font-weight:700; margin:3px 0 1px; }
+  .plan .p small { font-family:Inter; font-size:9px; font-weight:500; opacity:.7; }
+  .plan ul { margin:8px 0 0; padding:0; list-style:none; font-size:9px; line-height:1.75; }
+  .plan li:before { content:"✓  "; color:var(--s); font-weight:700; }
+  .badge { position:absolute; top:-7px; right:10px; background:var(--s); color:#1e2a24; font-size:7.5px; font-weight:700; letter-spacing:.1em; padding:3px 7px; border-radius:8px; }
+  .s5 .note { font-size:8.5px; color:#6b7369; margin-top:9px; }
+
+  /* 6 contact */
+  .s6 { display:flex; }
+  .s6 .c { flex:1; padding:24px 30px; }
+  .s6 .ph { width:42%; }
+  .s6 .h { font-size:25px; line-height:1.12; margin:6px 0 12px; }
+  .ct { font-size:11px; line-height:1.4; }
+  .ct div { display:flex; gap:9px; align-items:center; margin-bottom:8px; }
+  .ct i { width:22px; height:22px; border-radius:50%; background:var(--g); display:grid; place-items:center; flex:none; }
+  .cta { display:inline-block; margin-top:8px; background:var(--s); color:#1e2a24; font-weight:700; font-size:10.5px; padding:8px 14px; border-radius:20px; }
+</style>
+</head>
+<body>
+<div class="win">
+  <div class="bar">
+    <div class="dots"><span style="background:#ff5f57"></span><span style="background:#febc2e"></span><span style="background:#28c840"></span></div>
+    <div class="file">Ruposhi Caterers – Company Presentation.pptx</div>
+    <div style="color:#9ca3af">12 slides · 16:9</div>
+    <div class="seg"><div>Normal</div><div class="on">Slide sorter</div><div>Reading view</div></div>
+  </div>
+
+  <div class="grid">
+    <!-- 1 -->
+    <div class="cell sel">
+      <div class="slide s1">
+        <div class="ph" style="background-image:url(../../../public/demo/caterer/images/hero.jpg)"></div>
+        <div class="ov"></div>
+        <div class="t">
+          <div class="line"></div>
+          <div class="h">Ruposhi<br>Caterers</div>
+          <div class="bn">রূপসী ক্যাটারার্স</div>
+          <div class="tag">Wedding, annaprashan and office catering across Kolkata, cooked fresh by our own kitchen.</div>
+        </div>
+        <div class="yr">Company presentation · 2026</div>
+      </div>
+      <div class="cap"><b>1</b> Title</div>
+    </div>
+    <!-- 2 -->
+    <div class="cell">
+      <div class="slide s2">
+        <div class="ph" style="background-image:url(../../../public/demo/caterer/images/buffet-display.jpg)"></div>
+        <div class="c">
+          <div class="kick">About us</div>
+          <div class="h">A family kitchen in Salt Lake since 2011</div>
+          <p>Started by the Dutta family with one cook and a love for Bengali food. Today our team handles small pujas at home and wedding receptions in big halls, with the same home-style taste.</p>
+          <div class="stats">
+            <div><b>15</b><span>years of cooking for Kolkata families</span></div>
+            <div><b>1,500</b><span>guests we can serve in one evening</span></div>
+            <div><b>120+</b><span>dishes on our full menu</span></div>
+          </div>
+        </div>
+        <div class="pg">02</div>
+      </div>
+      <div class="cap"><b>2</b> About us</div>
+    </div>
+    <!-- 3 -->
+    <div class="cell">
+      <div class="slide s3">
+        <div class="kick">What we do</div>
+        <div class="h">Our services</div>
+        <div class="svc">
+          <div><div class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#e3a23b" stroke-width="2"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg></div><b>Weddings &amp; receptions</b><span>Full buffet with counters, staff and serving in your hall.</span></div>
+          <div><div class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#e3a23b" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M5 21a7 7 0 0 1 14 0"/></svg></div><b>Annaprashan &amp; birthdays</b><span>Sit-down meals on banana leaf for 50 to 300 guests.</span></div>
+          <div><div class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#e3a23b" stroke-width="2"><path d="M12 3v4M5 10h14l-1.5 10h-11z"/></svg></div><b>Puja &amp; griha prabesh</b><span>Pure veg bhog, khichuri and labra, niramish menu.</span></div>
+          <div><div class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#e3a23b" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V4h8v3"/></svg></div><b>Office lunch &amp; events</b><span>Packed lunch boxes and seminar tea, daily or one-off.</span></div>
+        </div>
+        <div class="strip">
+          <div class="ph" style="background-image:url(../../../public/demo/caterer/images/warmers.jpg)"></div>
+          <div class="ph" style="background-image:url(../../../public/demo/caterer/images/serving.jpg)"></div>
+          <div class="ph" style="background-image:url(../../../public/demo/caterer/images/puja-thali.jpg)"></div>
+        </div>
+        <div class="pg">03</div>
+      </div>
+      <div class="cap"><b>3</b> Services</div>
+    </div>
+    <!-- 4 -->
+    <div class="cell">
+      <div class="slide s4">
+        <div class="kick">From our kitchen</div>
+        <div class="h">Menu favourites</div>
+        <div class="menu">
+          <div><div class="ph" style="background-image:url(../../../public/demo/caterer/images/thali.jpg)"></div><b>Bengali thali</b><span>Shukto, dal, bhaja, macher kalia</span></div>
+          <div><div class="ph" style="background-image:url(../../../public/demo/caterer/images/chicken-curry.jpg)"></div><b>Kosha mangsho</b><span>Slow-cooked mutton, served with luchi</span></div>
+          <div><div class="ph" style="background-image:url(../../../public/demo/caterer/images/samosa.jpg)"></div><b>Snacks counter</b><span>Fish fry, singara, paneer pakora</span></div>
+          <div><div class="ph" style="background-image:url(../../../public/demo/caterer/images/sweets-platter.jpg)"></div><b>Mishti &amp; dessert</b><span>Rosogolla, mishti doi, gajar halwa</span></div>
+        </div>
+        <div class="pg">05</div>
+      </div>
+      <div class="cap"><b>5</b> Menu favourites</div>
+    </div>
+    <!-- 5 -->
+    <div class="cell">
+      <div class="slide s5">
+        <div class="kick">Packages</div>
+        <div class="h">Per-plate prices</div>
+        <div class="plans">
+          <div class="plan"><div class="n">Silver</div><div class="p">₹450 <small>/ plate</small></div><ul><li>Welcome drink</li><li>2 starters, veg &amp; fish</li><li>Rice, dal, 2 curries</li><li>Chutney, papad, 1 sweet</li></ul></div>
+          <div class="plan pop"><div class="badge">MOST BOOKED</div><div class="n">Gold</div><div class="p">₹650 <small>/ plate</small></div><ul><li>Welcome drink &amp; soup</li><li>3 starters with fish fry</li><li>Pulao, dal, kosha mangsho</li><li>2 sweets &amp; ice cream</li></ul></div>
+          <div class="plan"><div class="n">Royal</div><div class="p">₹950 <small>/ plate</small></div><ul><li>Live chaat &amp; tea counter</li><li>4 starters, prawn included</li><li>Biryani, mutton, bhetki</li><li>3 sweets, paan counter</li></ul></div>
+        </div>
+        <div class="note">Minimum 100 plates. Prices include serving staff and crockery. GST extra as applicable.</div>
+        <div class="pg">09</div>
+      </div>
+      <div class="cap"><b>9</b> Packages &amp; prices</div>
+    </div>
+    <!-- 6 -->
+    <div class="cell">
+      <div class="slide s6">
+        <div class="c">
+          <div class="kick">Let's plan your menu</div>
+          <div class="h">Book a free tasting for your family</div>
+          <div class="ct">
+            <div><i><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></i>+91 90000 00000 (call or WhatsApp)</div>
+            <div><i><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></i>hello@example.com</div>
+            <div><i><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg></i>www.example.com</div>
+            <div><i><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></i>BD 48, Sector I, Salt Lake, Kolkata 700064</div>
+          </div>
+          <div class="cta">WhatsApp us for a quote</div><div style="font-family:'Hind Siliguri'; font-size:13px; color:var(--g); margin-top:10px">ধন্যবাদ, আবার দেখা হবে!</div>
+        </div>
+        <div class="ph" style="background-image:url(../../../public/demo/caterer/images/sweets-platter.jpg)"></div>
+      </div>
+      <div class="cap"><b>12</b> Contact</div>
+    </div>
+  </div>
+
+  <div class="status"><span>Slide 1 of 12</span><span>English (India)</span><span>Also delivered as PDF for WhatsApp</span></div>
+</div>
+<div class="label">Sample · Nexvora Technologies</div>
+</body>
+</html>

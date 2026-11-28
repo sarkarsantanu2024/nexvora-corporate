@@ -14,7 +14,7 @@ const NEEDS = [
   "Logo, visiting card or printing",
   "Social media posts",
   "Software for my business",
-  "A small job (poster, bio-data, Excel, presentation)",
+  "A small job (poster, visiting card, Excel, presentation)",
   "I am not sure yet",
 ];
 

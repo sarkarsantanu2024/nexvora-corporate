@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="sample-size" content="1600x1000">
+<title>Cake price calculator sample</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Hind+Siliguri:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    margin: 0; width: 1600px; height: 1000px; overflow: hidden; position: relative;
+    font-family: Inter, sans-serif; color: #2a1d18;
+    background: radial-gradient(900px 600px at 80% 10%, #fde7dc 0%, transparent 70%), linear-gradient(160deg, #fbf3ec 0%, #f3e3d6 100%);
+  }
+  :root { --brand: #8a3b2c; --brand-d: #5e2419; --cream: #fff8f1; --line: #ecdccd; --muted: #85736a; --wa: #25a35a; }
+  .title { position: absolute; left: 70px; top: 44px; }
+  .title .ey { font-size: 13px; letter-spacing: .22em; text-transform: uppercase; color: var(--brand); font-weight: 700; }
+  .title h1 { font-family: Fraunces, serif; font-size: 34px; margin-top: 6px; color: #2a1d18; }
+
+  .win { position: absolute; left: 70px; top: 140px; width: 1060px; height: 790px; border-radius: 14px; overflow: hidden; background: #fff; box-shadow: 0 30px 70px rgba(90,40,20,.18), 0 2px 6px rgba(0,0,0,.06); display: flex; flex-direction: column; }
+  .chrome { height: 50px; flex: none; background: #f3efeb; border-bottom: 1px solid #e3dcd4; display: flex; align-items: center; gap: 14px; padding: 0 16px; }
+  .dots { display: flex; gap: 7px; } .dots i { width: 12px; height: 12px; border-radius: 50%; display: block; }
+  .url { flex: 1; max-width: 560px; margin: 0 auto; height: 30px; border-radius: 15px; background: #fff; display: flex; align-items: center; gap: 8px; padding: 0 14px; font-size: 13.5px; color: #3a3330; }
+
+  .site { flex: 1; display: flex; flex-direction: column; background: var(--cream); }
+  .nav { height: 64px; flex: none; display: flex; align-items: center; justify-content: space-between; padding: 0 34px; background: #fff; border-bottom: 1px solid var(--line); }
+  .logo { display: flex; align-items: center; gap: 10px; }
+  .logo .mark { width: 38px; height: 38px; border-radius: 50%; background: var(--brand); color: #fff; display: grid; place-items: center; font-family: Fraunces, serif; font-weight: 800; font-size: 19px; }
+  .logo b { font-family: Fraunces, serif; font-size: 21px; color: var(--brand-d); display: block; line-height: 1; }
+  .logo span { font-family: "Hind Siliguri", sans-serif; font-size: 12.5px; color: var(--muted); }
+  .nav .links { display: flex; gap: 24px; font-size: 14px; color: #4b3c35; font-weight: 500; }
+  .nav .links .on { color: var(--brand); font-weight: 700; border-bottom: 2px solid var(--brand); padding-bottom: 4px; }
+
+  .body { flex: 1; display: flex; gap: 0; }
+  .left { width: 330px; flex: none; position: relative; background: url(../../../public/demo/bakery/images/drip-cake.jpg) center/cover; }
+  .left::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(40,15,10,0) 40%, rgba(40,15,10,.85) 100%); }
+  .left .cap { position: absolute; left: 26px; right: 26px; bottom: 28px; color: #fff; z-index: 2; }
+  .left .cap h2 { font-family: Fraunces, serif; font-size: 28px; line-height: 1.15; }
+  .left .cap p { font-size: 14px; color: #f5e4da; margin-top: 8px; line-height: 1.5; }
+
+  .calc { flex: 1; padding: 26px 34px; display: flex; gap: 26px; }
+  .form { flex: 1; display: flex; flex-direction: column; gap: 18px; }
+  .form h3 { font-family: Fraunces, serif; font-size: 24px; color: var(--brand-d); }
+  .form .sub { font-size: 14px; color: var(--muted); margin-top: -12px; }
+  .fld label { display: block; font-size: 13px; font-weight: 700; color: #4b3c35; margin-bottom: 7px; }
+  .sel { height: 44px; border: 1.5px solid var(--line); border-radius: 10px; background: #fff; display: flex; align-items: center; justify-content: space-between; padding: 0 14px; font-size: 15px; font-weight: 500; }
+  .sel small { color: var(--muted); font-weight: 500; font-size: 13px; }
+  .seg { display: flex; gap: 8px; }
+  .seg div { flex: 1; height: 44px; border: 1.5px solid var(--line); border-radius: 10px; background: #fff; display: grid; place-items: center; font-size: 15px; font-weight: 600; color: #4b3c35; }
+  .seg div.on { border-color: var(--brand); background: #fbeae4; color: var(--brand-d); box-shadow: inset 0 0 0 1px var(--brand); }
+  .row { display: flex; gap: 14px; }
+  .row > .fld { flex: 1; }
+  .tog { height: 44px; border: 1.5px solid var(--line); border-radius: 10px; background: #fff; display: flex; align-items: center; justify-content: space-between; padding: 0 12px 0 14px; font-size: 15px; font-weight: 500; }
+  .sw { width: 42px; height: 24px; border-radius: 12px; background: var(--brand); position: relative; }
+  .sw::after { content: ""; position: absolute; right: 3px; top: 3px; width: 18px; height: 18px; border-radius: 50%; background: #fff; }
+  .sw.off { background: #d9cdc3; } .sw.off::after { right: auto; left: 3px; }
+  .inp { height: 44px; border: 1.5px solid var(--line); border-radius: 10px; background: #fff; display: flex; align-items: center; padding: 0 14px; font-size: 15px; color: #2a1d18; }
+  .inp .caret { width: 1.5px; height: 20px; background: var(--brand); margin-left: 1px; }
+
+  .total { width: 280px; flex: none; align-self: flex-start; background: #fff; border-radius: 16px; border: 1.5px solid var(--line); overflow: hidden; box-shadow: 0 10px 30px rgba(90,40,20,.08); }
+  .total .hd { background: var(--brand-d); color: #fff; padding: 16px 20px; }
+  .total .hd small { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: #f0c9b8; font-weight: 700; display: flex; align-items: center; gap: 7px; }
+  .live { width: 8px; height: 8px; border-radius: 50%; background: #6fe39a; box-shadow: 0 0 0 4px rgba(111,227,154,.25); }
+  .total .hd .amt { font-family: Fraunces, serif; font-size: 44px; font-weight: 800; margin-top: 6px; }
+  .total .lines { padding: 14px 20px 6px; }
+  .ln { display: flex; justify-content: space-between; font-size: 14px; padding: 7px 0; color: #4b3c35; }
+  .ln b { color: #2a1d18; font-weight: 600; }
+  .ln.sum { border-top: 1px dashed var(--line); margin-top: 6px; padding-top: 12px; font-weight: 800; font-size: 16px; }
+  .ln.sum b { font-weight: 800; }
+  .total .act { padding: 10px 20px 20px; }
+  .wa { height: 50px; border-radius: 12px; background: var(--wa); color: #fff; font-weight: 700; font-size: 15.5px; display: flex; align-items: center; justify-content: center; gap: 9px; box-shadow: 0 6px 16px rgba(37,163,90,.3); }
+  .total .note { font-size: 12.5px; color: var(--muted); text-align: center; margin-top: 10px; line-height: 1.45; }
+
+  /* phone */
+  .phone { position: absolute; left: 1150px; top: 110px; width: 390px; height: 820px; border-radius: 54px; background: #1a1614; padding: 13px; box-shadow: 0 40px 80px rgba(70,30,15,.32), inset 0 0 0 2px #3c3430; z-index: 3; }
+  .scr { width: 100%; height: 100%; border-radius: 42px; overflow: hidden; background: var(--cream); display: flex; flex-direction: column; position: relative; }
+  .island { position: absolute; top: 11px; left: 50%; transform: translateX(-50%); width: 110px; height: 30px; background: #1a1614; border-radius: 18px; z-index: 5; }
+  .pstatus { height: 48px; flex: none; display: flex; justify-content: space-between; align-items: center; padding: 6px 28px 0; font-size: 14px; font-weight: 600; background: #fff; }
+  .purl { flex: none; background: #fff; padding: 0 14px 10px; }
+  .purl div { height: 34px; border-radius: 10px; background: #f1ece7; display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 13px; color: #3a3330; }
+  .pnav { flex: none; height: 54px; display: flex; align-items: center; justify-content: space-between; padding: 0 18px; background: #fff; border-bottom: 1px solid var(--line); }
+  .pnav .logo .mark { width: 32px; height: 32px; font-size: 16px; }
+  .pnav .logo b { font-size: 18px; }
+  .pnav .burger { width: 22px; display: flex; flex-direction: column; gap: 4px; } .pnav .burger i { height: 2px; background: #4b3c35; border-radius: 2px; display: block; }
+  .pbody { flex: 1; padding: 16px 18px 0; display: flex; flex-direction: column; gap: 13px; overflow: hidden; }
+  .pbody h3 { font-family: Fraunces, serif; font-size: 22px; color: var(--brand-d); }
+  .pbody .fld label { font-size: 12.5px; margin-bottom: 6px; }
+  .pbody .sel, .pbody .seg div, .pbody .tog, .pbody .inp { height: 42px; font-size: 14px; }
+  .chips { display: flex; gap: 8px; }
+  .chips .c { flex: 1; border: 1.5px solid var(--line); border-radius: 12px; background: #fff; overflow: hidden; font-size: 12px; font-weight: 600; text-align: center; color: #4b3c35; }
+  .chips .c .im { height: 58px; background-size: cover; background-position: center; }
+  .chips .c div:last-child { padding: 5px 2px; }
+  .chips .c.on { border-color: var(--brand); box-shadow: inset 0 0 0 1px var(--brand); color: var(--brand-d); }
+  .pfoot { flex: none; background: #fff; border-top: 1px solid var(--line); padding: 12px 18px 24px; box-shadow: 0 -8px 20px rgba(90,40,20,.06); }
+  .pfoot .tt { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 10px; }
+  .pfoot .tt small { font-size: 12.5px; color: var(--muted); }
+  .pfoot .tt b { font-family: Fraunces, serif; font-size: 28px; color: var(--brand-d); }
+  .label { position: absolute; left: 70px; bottom: 22px; font-size: 13px; color: #6d5a50; font-weight: 600; letter-spacing: .08em; }
+  .label { left: auto; right: 60px; bottom: 26px; background: rgba(255,255,255,.85); padding: 7px 14px; border-radius: 8px; }
+</style>
+</head>
+<body>
+  <div class="title">
+    <div class="ey">Price calculator on your website</div>
+    <h1>Customers work out the price themselves, then send the order on WhatsApp</h1>
+  </div>
+  <div class="label">SAMPLE · Nexvora Technologies</div>
+
+  <div class="win">
+    <div class="chrome">
+      <div class="dots"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i></div>
+      <div class="url"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#1f8a4c" stroke-width="2.4"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>www.example.com/cake-price</div>
+    </div>
+    <div class="site">
+      <div class="nav">
+        <div class="logo"><div class="mark">N</div><div><b>Nolen Bakehouse</b><span>নলেন বেকহাউস · Salt Lake</span></div></div>
+        <div class="links"><span>Cakes</span><span>Pastries</span><span class="on">Cake price</span><span>Visit us</span></div>
+      </div>
+      <div class="body">
+        <div class="left"><div class="cap">
+          <h2>Order a birthday cake in two minutes</h2>
+          <p>Fresh-baked to order. Pick up in Sector 1 or get it delivered across Salt Lake and New Town.</p>
+        </div></div>
+        <div class="calc">
+          <div class="form">
+            <h3>Cake price calculator</h3>
+            <div class="sub">Choose below. The price changes as you choose.</div>
+            <div class="fld"><label>Flavour</label><div class="sel">Chocolate Truffle <small>₹850 / kg &nbsp;▾</small></div></div>
+            <div class="fld"><label>Weight</label><div class="seg"><div>½ kg</div><div class="on">1 kg</div><div>1½ kg</div><div>2 kg</div></div></div>
+            <div class="row">
+              <div class="fld"><label>Eggless (+₹100)</label><div class="tog">Yes, eggless <i class="sw"></i></div></div>
+              <div class="fld"><label>Photo on cake (+₹250)</label><div class="tog">No photo <i class="sw off"></i></div></div>
+            </div>
+            <div class="fld"><label>Message on the cake</label><div class="inp">Happy Birthday Tuktuki<span class="caret"></span></div></div>
+            <div class="row">
+              <div class="fld"><label>Delivery area</label><div class="sel">Sector 3 <small>+₹60 ▾</small></div></div>
+              <div class="fld"><label>Date needed</label><div class="sel">Sat, 6 Dec <small>▾</small></div></div>
+            </div>
+          </div>
+          <div class="total">
+            <div class="hd"><small><i class="live"></i>Your total</small><div class="amt">₹1,010</div></div>
+            <div class="lines">
+              <div class="ln"><span>Chocolate Truffle, 1 kg</span><b>₹850</b></div>
+              <div class="ln"><span>Eggless</span><b>₹100</b></div>
+              <div class="ln"><span>Delivery, Sector 3</span><b>₹60</b></div>
+              <div class="ln sum"><span>Total</span><b>₹1,010</b></div>
+            </div>
+            <div class="act">
+              <div class="wa"><svg width="19" height="19" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.9-2.8-1.2-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg>Send on WhatsApp</div>
+              <div class="note">Your choices go to us as a ready message. We confirm within the hour.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="phone"><div class="scr">
+    <div class="island"></div>
+    <div class="pstatus"><span>4:20</span><span>
+      <svg width="40" height="12" viewBox="0 0 40 12"><rect x="0" y="8" width="3" height="4" rx="1" fill="#222"/><rect x="5" y="5" width="3" height="7" rx="1" fill="#222"/><rect x="10" y="2" width="3" height="10" rx="1" fill="#222"/><rect x="14.5" y=".5" width="22" height="11" rx="3" fill="none" stroke="#222"/><rect x="16" y="2" width="15" height="8" rx="2" fill="#222"/></svg>
+    </span></div>
+    <div class="purl"><div><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#1f8a4c" stroke-width="2.6"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>example.com/cake-price</div></div>
+    <div class="pnav"><div class="logo"><div class="mark">N</div><b>Nolen Bakehouse</b></div><div class="burger"><i></i><i></i><i></i></div></div>
+    <div class="pbody">
+      <h3>Cake price calculator</h3>
+      <div class="fld"><label>Flavour</label>
+        <div class="chips">
+          <div class="c"><div class="im" style="background-image:url(../../../public/demo/bakery/images/birthday-choc.jpg)"></div><div>Truffle</div></div>
+          <div class="c on"><div class="im" style="background-image:url(../../../public/demo/bakery/images/fruit-cake.jpg)"></div><div>Fresh Fruit</div></div>
+          <div class="c"><div class="im" style="background-image:url(../../../public/demo/bakery/images/birthday-gold.jpg)"></div><div>Butterscotch</div></div>
+        </div>
+      </div>
+      <div class="fld"><label>Weight</label><div class="seg"><div class="on">½ kg</div><div>1 kg</div><div>2 kg</div></div></div>
+      <div class="fld"><label>Eggless cake (+₹60)</label><div class="tog">No <i class="sw off"></i></div></div>
+      <div class="fld"><label>Message on the cake</label><div class="inp">Shubho Jonmodin Baba</div></div>
+      <div class="row"><div class="fld"><label>Delivery</label><div class="sel">Pick up <small>Free ▾</small></div></div><div class="fld"><label>Date</label><div class="sel">Sun, 7 Dec</div></div></div>
+    </div>
+    <div class="pfoot">
+      <div class="tt"><small>Fresh Fruit · ½ kg · Pick up</small><b>₹475</b></div>
+      <div class="wa"><svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.9-2.8-1.2-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg>Send on WhatsApp</div>
+    </div>
+  </div></div>
+</body>
+</html>

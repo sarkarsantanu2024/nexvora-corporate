@@ -36,10 +36,10 @@ const NEXT_STEPS = [
     body: "Real numbers. Small jobs from ₹299, business websites from ₹6,999, bigger custom projects quoted on what they actually need, and the running costs that are never inside any of it.",
   },
   {
-    href: "/examples",
-    icon: "photo_library",
+    href: "/projects",
+    icon: "work",
     title: "Things I have built",
-    body: "Screenshots of software running right now, with real people using it. Open them and look.",
+    body: "Live and ongoing projects, each written up: what the business needed, what was built and where it stands.",
   },
   {
     href: "/about",

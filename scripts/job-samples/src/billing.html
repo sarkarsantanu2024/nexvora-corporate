@@ -1,0 +1,200 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="sample-size" content="1600x1100">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Hind+Siliguri:wght@500;600&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing:border-box; }
+  body { margin:0; width:1600px; height:1100px; overflow:hidden; font-family:Inter, sans-serif; color:#1d2430;
+    background: linear-gradient(160deg, #eef2f6 0%, #dfe6ee 100%); position:relative; }
+  .label { position:absolute; right:26px; bottom:18px; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:#6b7888; background:rgba(255,255,255,.7); padding:6px 13px; border-radius:20px; }
+  .page { position:absolute; top:62px; width:690px; height:976px; background:#fff; box-shadow:0 24px 50px rgba(30,50,80,.18), 0 4px 10px rgba(30,50,80,.08); padding:34px 36px 30px; font-size:11px; }
+  .p1 { left:92px; } .p2 { left:818px; }
+  .tag { position:absolute; top:-30px; left:0; font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:#5d6b7c; font-weight:600; }
+  .hd { display:flex; justify-content:space-between; align-items:flex-start; padding-bottom:14px; border-bottom:3px solid var(--c); }
+  .brand { display:flex; gap:12px; align-items:center; }
+  .mark { width:46px; height:46px; border-radius:10px; background:var(--c); display:grid; place-items:center; }
+  .bn { font-size:19px; font-weight:800; letter-spacing:-.01em; color:#141a24; }
+  .bnb { font-family:"Hind Siliguri"; font-size:12.5px; color:#5d6b7c; margin-top:-1px; }
+  .addr { font-size:10px; color:#5d6b7c; line-height:1.55; margin-top:8px; }
+  .dt { text-align:right; }
+  .dt h1 { margin:0; font-size:24px; letter-spacing:.06em; color:var(--c); font-weight:800; }
+  .dt .sub { font-size:9.5px; color:#5d6b7c; letter-spacing:.08em; text-transform:uppercase; margin-top:2px; }
+  .kv { margin-top:10px; font-size:10.5px; line-height:1.7; }
+  .kv b { display:inline-block; min-width:72px; color:#5d6b7c; font-weight:500; text-align:left; }
+  .parties { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:16px; }
+  .box { background:#f5f7fa; border-radius:6px; padding:10px 12px; line-height:1.55; font-size:10.5px; }
+  .box .k { font-size:9px; letter-spacing:.12em; text-transform:uppercase; color:#7a8797; font-weight:700; margin-bottom:3px; }
+  .box .n { font-weight:700; font-size:12px; }
+  .subj { margin-top:14px; font-size:11px; }
+  table { width:100%; border-collapse:collapse; margin-top:14px; }
+  th { background:var(--c); color:#fff; font-weight:600; font-size:9.5px; letter-spacing:.06em; text-transform:uppercase; padding:8px 7px; text-align:right; }
+  th:nth-child(1), th:nth-child(2) { text-align:left; }
+  td { padding:8px 7px; border-bottom:1px solid #e6eaf0; text-align:right; vertical-align:top; font-variant-numeric:tabular-nums; }
+  td:nth-child(1) { text-align:left; color:#7a8797; width:22px; }
+  td:nth-child(2) { text-align:left; }
+  td small { display:block; color:#7a8797; font-size:9.5px; margin-top:1px; }
+  tr:nth-child(even) td { background:#fafbfc; }
+  .sum { display:flex; justify-content:space-between; gap:18px; margin-top:14px; }
+  .sum .left { flex:1; font-size:10.5px; line-height:1.6; }
+  .totals { width:260px; font-size:11px; }
+  .totals div { display:flex; justify-content:space-between; padding:4px 0; font-variant-numeric:tabular-nums; }
+  .totals .g { margin-top:4px; padding:9px 10px; background:var(--c); color:#fff; font-weight:800; font-size:14px; border-radius:4px; }
+  .totals .m { color:#5d6b7c; }
+  .words { margin-top:10px; background:#f5f7fa; border-left:3px solid var(--c); padding:7px 10px; font-size:10.5px; }
+  .terms { margin-top:14px; font-size:10px; color:#3c4656; line-height:1.6; }
+  .terms h4, .bank h4 { margin:0 0 4px; font-size:9.5px; letter-spacing:.12em; text-transform:uppercase; color:#7a8797; }
+  .terms ol { margin:0; padding-left:16px; }
+  .foot { position:absolute; left:36px; right:36px; bottom:30px; display:flex; justify-content:space-between; align-items:flex-end; }
+  .bank { display:flex; gap:14px; align-items:center; border:1px solid #e1e6ed; border-radius:8px; padding:10px 12px; font-size:10.5px; line-height:1.6; }
+  .qr { width:78px; height:78px; }
+  .sign { text-align:center; font-size:10px; color:#3c4656; }
+  .sign .for { font-weight:700; margin-bottom:30px; }
+  .sign .hand { font-family:"Dancing Script", cursive; font-size:26px; color:#24407a; height:28px; margin-top:-30px; }
+  .sign .ln { border-top:1px solid #3c4656; padding-top:4px; width:170px; }
+  .gsttab th { background:#eef1f5; color:#3c4656; }
+  .gsttab td { padding:5px 7px; font-size:10px; }
+  .pill { display:inline-block; background:#e8f5ee; color:#1c7a4a; font-weight:700; font-size:9.5px; padding:3px 8px; border-radius:10px; letter-spacing:.06em; }
+  .ttl { font-size:8.5px; color:#9aa5b2; text-align:center; position:absolute; bottom:10px; left:0; right:0; }
+</style>
+</head>
+<body>
+
+<!-- QUOTATION -->
+<div class="page p1" style="--c:#0f5c8a">
+  <div class="tag">Quotation format</div>
+  <div class="hd">
+    <div>
+      <div class="brand">
+        <div class="mark"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div>
+        <div><div class="bn">Sengupta Electricals</div><div class="bnb">সেনগুপ্ত ইলেকট্রিক্যালস</div></div>
+      </div>
+      <div class="addr">Wiring, lighting &amp; hardware · Since 1998<br>27A Bidhan Sarani, Shyambazar, Kolkata 700004<br>+91 90000 00000 · hello@example.com · GSTIN 19AAAAA0000A1Z5</div>
+    </div>
+    <div class="dt">
+      <h1>QUOTATION</h1>
+      <div class="sub">Estimate · not a tax invoice</div>
+      <div class="kv"><b>Quote no.</b> QT/26-27/112<br><b>Date</b> 18 Nov 2026<br><b>Valid till</b> 03 Dec 2026</div>
+    </div>
+  </div>
+  <div class="parties">
+    <div class="box"><div class="k">Quotation for</div><div class="n">Mitra Medical Hall</div>Attn: Mr. Subrata Mitra<br>112 APC Road, Ultadanga, Kolkata 700067<br>+91 90000 00000</div>
+    <div class="box"><div class="k">Site / work</div><div class="n">New shop floor, ground floor</div>Complete light, fan and switch-board fitting with new DB. Approx. 600 sq ft.</div>
+  </div>
+  <div class="subj"><b>Subject:</b> Quotation for electrical fitting of your new shop, as discussed on 16 Nov.</div>
+  <table>
+    <tr><th>#</th><th>Item &amp; description</th><th>HSN</th><th>Qty</th><th>Rate (₹)</th><th>Amount (₹)</th></tr>
+    <tr><td>1</td><td>LED panel light, 18 W<small>Square, cool white, 2 yr warranty</small></td><td>9405</td><td>24</td><td>450.00</td><td>10,800.00</td></tr>
+    <tr><td>2</td><td>Ceiling fan, 1200 mm<small>BEE 5-star, brown</small></td><td>8414</td><td>6</td><td>2,150.00</td><td>12,900.00</td></tr>
+    <tr><td>3</td><td>FR copper wire, 1.5 sq mm<small>90 m coil, red / black</small></td><td>8544</td><td>4</td><td>1,380.00</td><td>5,520.00</td></tr>
+    <tr><td>4</td><td>Modular switch board set<small>6-module, with plate and box</small></td><td>8536</td><td>10</td><td>640.00</td><td>6,400.00</td></tr>
+    <tr><td>5</td><td>MCB distribution board, 8-way<small>With 8 MCBs and RCCB</small></td><td>8537</td><td>1</td><td>3,850.00</td><td>3,850.00</td></tr>
+    <tr><td>6</td><td>Installation &amp; labour<small>2 electricians, approx. 3 days</small></td><td>9954</td><td>1 lot</td><td>4,500.00</td><td>4,500.00</td></tr>
+  </table>
+  <div class="sum">
+    <div class="left">
+      <div class="terms" style="margin-top:0">
+        <h4>Terms</h4>
+        <ol>
+          <li>50% advance with order, balance on completion.</li>
+          <li>Material delivery within 3 working days of order.</li>
+          <li>Any extra point or wiring charged at actuals.</li>
+          <li>Prices include delivery inside Kolkata.</li>
+        </ol>
+      </div>
+    </div>
+    <div class="totals">
+      <div><span class="m">Sub total</span><span>43,970.00</span></div>
+      <div><span class="m">CGST @ 9%</span><span>3,957.30</span></div>
+      <div><span class="m">SGST @ 9%</span><span>3,957.30</span></div>
+      <div><span class="m">Round off</span><span>– 0.60</span></div>
+      <div class="g"><span>Total</span><span>₹ 51,884.00</span></div>
+    </div>
+  </div>
+  <div class="words"><b>Amount in words:</b> Rupees Fifty-One Thousand Eight Hundred Eighty-Four only</div>
+  <div class="terms">We hope the rates suit you. Call or WhatsApp us on +91 90000 00000 to confirm, and we can start the work the same week.</div>
+  <div class="foot">
+    <div class="bank">
+      <div><h4>Advance can be paid to</h4><b>Sengupta Electricals</b><br>A/c 0000 0000 0000 · IFSC ABCD0000000<br>UPI: example@upi</div>
+    </div>
+    <div class="sign"><div class="for">For Sengupta Electricals</div><div class="hand">P. Sengupta</div><div class="ln">Authorised signatory</div></div>
+  </div>
+</div>
+
+<!-- TAX INVOICE -->
+<div class="page p2" style="--c:#14365e">
+  <div class="tag">GST tax invoice format</div>
+  <div class="hd">
+    <div>
+      <div class="brand">
+        <div class="mark"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div>
+        <div><div class="bn">Sengupta Electricals</div><div class="bnb">সেনগুপ্ত ইলেকট্রিক্যালস</div></div>
+      </div>
+      <div class="addr">27A Bidhan Sarani, Shyambazar, Kolkata 700004<br>+91 90000 00000 · hello@example.com<br><b style="color:#1d2430">GSTIN 19AAAAA0000A1Z5</b> · State: West Bengal (19)</div>
+    </div>
+    <div class="dt">
+      <h1>TAX INVOICE</h1>
+      <div class="sub">Original for recipient</div>
+      <div class="kv"><b>Invoice no.</b> SE/26-27/0451<br><b>Date</b> 26 Nov 2026<br><b>Ref.</b> QT/26-27/112</div>
+    </div>
+  </div>
+  <div class="parties">
+    <div class="box"><div class="k">Bill to</div><div class="n">Mitra Medical Hall</div>112 APC Road, Ultadanga, Kolkata 700067<br>GSTIN 19BBBBB1111B1Z2<br>Place of supply: West Bengal (19)</div>
+    <div class="box"><div class="k">Ship to</div><div class="n">Mitra Medical Hall</div>Same as billing address<br>Delivered: 21 Nov 2026<br>Payment terms: 50% paid, balance on completion</div>
+  </div>
+  <table>
+    <tr><th>#</th><th>Item</th><th>HSN/SAC</th><th>Qty</th><th>Rate (₹)</th><th>Taxable (₹)</th></tr>
+    <tr><td>1</td><td>LED panel light, 18 W</td><td>9405</td><td>24</td><td>450.00</td><td>10,800.00</td></tr>
+    <tr><td>2</td><td>Ceiling fan, 1200 mm</td><td>8414</td><td>6</td><td>2,150.00</td><td>12,900.00</td></tr>
+    <tr><td>3</td><td>FR copper wire, 1.5 sq mm (90 m)</td><td>8544</td><td>4</td><td>1,380.00</td><td>5,520.00</td></tr>
+    <tr><td>4</td><td>Modular switch board set</td><td>8536</td><td>10</td><td>640.00</td><td>6,400.00</td></tr>
+    <tr><td>5</td><td>MCB distribution board, 8-way</td><td>8537</td><td>1</td><td>3,850.00</td><td>3,850.00</td></tr>
+    <tr><td>6</td><td>Installation &amp; labour</td><td>9954</td><td>1</td><td>4,500.00</td><td>4,500.00</td></tr>
+  </table>
+  <div class="sum">
+    <div class="left">
+      <table class="gsttab" style="margin-top:0">
+        <tr><th style="text-align:left">GST rate</th><th>Taxable</th><th>CGST</th><th>SGST</th></tr>
+        <tr><td style="text-align:left;color:#1d2430;width:auto">18%</td><td>43,000.00</td><td>3,870.00</td><td>3,870.00</td></tr>
+      </table>
+      <div style="margin-top:10px; font-size:10px; color:#5d6b7c">Discount of ₹970 applied as agreed.<br>Reverse charge: No.</div>
+    </div>
+    <div class="totals">
+      <div><span class="m">Total of items</span><span>43,970.00</span></div>
+      <div><span class="m">Less: discount</span><span>– 970.00</span></div>
+      <div><span class="m">Taxable value</span><span>43,000.00</span></div>
+      <div><span class="m">CGST @ 9%</span><span>3,870.00</span></div>
+      <div><span class="m">SGST @ 9%</span><span>3,870.00</span></div>
+      <div class="g"><span>Invoice total</span><span>₹ 50,740.00</span></div>
+      <div><span class="m">Advance received</span><span>– 25,000.00</span></div>
+      <div style="font-weight:700"><span>Balance due</span><span>₹ 25,740.00</span></div>
+    </div>
+  </div>
+  <div class="words"><b>Amount in words:</b> Rupees Fifty Thousand Seven Hundred Forty only</div>
+  <div class="terms"><h4>Terms &amp; declaration</h4><ol><li>Balance of ₹25,740 due within 7 days of this invoice.</li><li>Fans and lights carry the maker's warranty; keep this bill for claims.</li><li>Certified that the particulars given above are true and correct.</li></ol></div>
+  <div class="foot">
+    <div class="bank">
+      <svg class="qr" viewBox="0 0 29 29" shape-rendering="crispEdges" id="qr"></svg>
+      <div><h4>Pay by bank or UPI</h4><b>Sengupta Electricals</b><br>A/c 0000 0000 0000<br>IFSC ABCD0000000 · Shyambazar<br>UPI: example@upi <span class="pill">SCAN TO PAY</span></div>
+    </div>
+    <div class="sign"><div class="for">For Sengupta Electricals</div><div class="hand">P. Sengupta</div><div class="ln">Authorised signatory</div></div>
+  </div>
+  <div class="ttl">This is a computer generated invoice. Goods once sold will be exchanged only with the bill, within 7 days.</div>
+</div>
+
+<div class="label">Sample · Nexvora Technologies</div>
+
+<script>
+  // Decorative QR-style pattern (not a real payment code)
+  const s = document.getElementById('qr'); let r = 7; let out = '<rect width="29" height="29" fill="#fff"/>';
+  const rnd = () => { r = (r * 9301 + 49297) % 233280; return r / 233280; };
+  const finder = (x, y) => `<rect x="${x}" y="${y}" width="7" height="7" fill="#111"/><rect x="${x+1}" y="${y+1}" width="5" height="5" fill="#fff"/><rect x="${x+2}" y="${y+2}" width="3" height="3" fill="#111"/>`;
+  for (let y = 0; y < 29; y++) for (let x = 0; x < 29; x++) {
+    const inF = (x < 8 && y < 8) || (x > 20 && y < 8) || (x < 8 && y > 20);
+    if (!inF && rnd() > 0.52) out += `<rect x="${x}" y="${y}" width="1" height="1" fill="#111"/>`;
+  }
+  s.innerHTML = out + finder(0,0) + finder(22,0) + finder(0,22);
+</script>
+</body>
+</html>

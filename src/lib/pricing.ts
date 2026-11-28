@@ -114,8 +114,8 @@ export const PRICE_GROUPS: PriceGroup[] = [
  * plan's monthly service includes everything in the plan before it, and the
  * first line of Grow and Grow Plus says so out loud.
  *
- * Grow Plus uses the same website as Grow; the difference is the monthly
- * work. The yearly price is ten months for twelve: 2 months free.
+ * Grow Plus is the Grow website plus a phone app (PWA), and more monthly
+ * work. Each plan has one `highlight`: the line that sells it, shown big. The yearly price is ten months for twelve: 2 months free.
  *
  * Nothing in here may name another website price; the Business & Custom
  * card (CUSTOM_PLAN) is quoted, never priced.
@@ -136,6 +136,8 @@ export type Package = {
   monthlyIncludes: string[];
   /** A one-time extra, shown in a tinted box under the lists. */
   bonus?: string;
+  /** The one thing that sells this plan, shown big under the price. */
+  highlight: string;
 };
 
 /** Pay for a year at once: ten months for twelve. */
@@ -144,6 +146,9 @@ export function yearly(monthly: number): number {
 }
 
 const ACCOUNTS_LINE = "Domain and every account in your own name";
+// Hosting is paid by the month or the year and a domain is renewed once a
+// year; neither is "renewed monthly". The monthly plan is what pays for both.
+const HOSTING_LINE = "Website kept online (hosting) and your domain renewed every year, both paid from this plan";
 const AD_LINE = "1 local Facebook ad each month (3 to 5 days, around your shop), ad money included up to ₹200";
 
 export const PACKAGES: Package[] = [
@@ -159,8 +164,10 @@ export const PACKAGES: Package[] = [
       "WhatsApp button, call button and Google Map (no contact form)",
       ACCOUNTS_LINE,
     ],
+    highlight: "4 social media posts every month, and unlimited changes to your website",
     monthlyIncludes: [
-      "Hosting and domain renewal",
+      HOSTING_LINE,
+      "4 social media posts a month",
       "Backups and safety",
       "Unlimited changes: text, photos, prices, phone number, timings. A new section or a new design is charged separately.",
       "WhatsApp support",
@@ -181,9 +188,10 @@ export const PACKAGES: Package[] = [
       "Your own edit panel: change text, photos and prices yourself, from your phone",
       ACCOUNTS_LINE,
     ],
+    highlight: "Change your website yourself, plus 8 posts and a local Facebook ad every month",
     monthlyIncludes: [
       "Everything in Care's monthly service, plus:",
-      "8 social media posts a month",
+      "8 social media posts a month instead of 4",
       "Google Business Profile updates",
       "Festival offer banners",
       AD_LINE,
@@ -192,17 +200,19 @@ export const PACKAGES: Package[] = [
   {
     id: "grow-plus",
     name: "Grow Plus",
-    tagline: "Grow, plus software to run your whole business",
+    tagline: "Grow, plus your own phone app and software to run your whole business",
     label: "Most complete",
-    price: 13999,
+    price: 16999,
     monthly: 1399,
+    highlight: "Your own phone app, and software to run your customers, bills and money",
     includes: [
-      "The same website as Grow: five pages, premium design, contact form and edit panel",
+      "Everything in the Grow website: five pages, premium design, contact form and edit panel",
+      "Your website as a phone app (PWA): customers install it from a link and it opens like an app, no Play Store needed",
       ACCOUNTS_LINE,
     ],
     monthlyIncludes: [
       "Everything in Grow's monthly service, plus:",
-      "12 social media posts a month in total",
+      "12 social media posts a month instead of 8",
       "2 print designs a month: a poster, offer banner or admission flyer",
       "Facebook lead generation campaign (ad money paid by you, directly to Facebook)",
       "Full business management system: customers, payments, bills, earnings, profit and loss, and reports",
@@ -252,8 +262,9 @@ export const PLAN_COMPARISON: { row: string; values: string[] }[] = [
   { row: "Website pages", values: ["1 page, 4 sections", "5", "5"] },
   { row: "Contact form", values: ["No", "Yes", "Yes"] },
   { row: "Edit it yourself panel", values: ["No", "Yes", "Yes"] },
-  { row: "Hosting, domain renewal, backups and unlimited changes", values: ["Yes", "Yes", "Yes"] },
-  { row: "Social media posts a month", values: ["None", "8", "12"] },
+  { row: "Phone app (PWA), installs from a link", values: ["No", "No", "Yes"] },
+  { row: "Hosting, yearly domain renewal, backups and unlimited changes", values: ["Yes", "Yes", "Yes"] },
+  { row: "Social media posts a month", values: ["4", "8", "12"] },
   { row: "Google Business Profile updates and festival banners", values: ["No", "Yes", "Yes"] },
   { row: "Local Facebook ad each month (ad money up to ₹200 included)", values: ["No", "Yes", "Yes"] },
   { row: "Print designs a month", values: ["None", "None", "2"] },
@@ -295,9 +306,12 @@ export const NOT_INCLUDED: {
   {
     icon: "mail",
     label: "Business email",
-    note: "An address like you@yourshop.com is a separate bill paid to the email company. Your monthly plan covers the hosting and the domain renewal, not email.",
-    extra:
-      "The edit panel (Grow and Grow Plus) and the business management system (Grow Plus) run on Nexvora's own servers. They stay on while the monthly plan is paid. If you ever leave, you get all your text, photos and business records to take with you.",
+    note: "An address like you@yourshop.com is a separate bill paid to the email company. Your monthly plan pays for the hosting and the yearly domain renewal, not email.",
+  },
+  {
+    icon: "dns",
+    label: "Edit panel and business software",
+    note: "The edit panel (Grow and Grow Plus) and the business management system (Grow Plus) run on Nexvora's own servers. They stay on while the monthly plan is paid. If you ever leave, you get all your text, photos and business records to take with you.",
   },
   {
     icon: "local_shipping",

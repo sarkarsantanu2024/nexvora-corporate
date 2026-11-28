@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="sample-size" content="1800x1100">
+<title>Website to phone app sample</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Oswald:wght@500;600;700&family=Hind+Siliguri:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --brand: #e8572a; --brand-d: #b53d17; --ink: #16181d; --muted: #6b7280; }
+  body {
+    margin: 0; width: 1800px; height: 1100px; overflow: hidden; position: relative;
+    font-family: Inter, sans-serif; color: var(--ink);
+    background: radial-gradient(900px 600px at 50% 0%, #fff1ea 0%, transparent 70%), linear-gradient(180deg, #f6f3f0 0%, #ebe6e1 100%);
+  }
+  .title { position: absolute; left: 0; right: 0; top: 40px; text-align: center; }
+  .title .ey { font-size: 14px; letter-spacing: .22em; text-transform: uppercase; color: var(--brand-d); font-weight: 700; }
+  .title h1 { font-size: 36px; font-weight: 800; margin-top: 8px; letter-spacing: -.01em; }
+  .title p { font-size: 17px; color: var(--muted); margin-top: 8px; }
+
+  .stage { position: absolute; left: 0; right: 0; top: 190px; display: flex; justify-content: center; gap: 150px; }
+  .col { width: 380px; display: flex; flex-direction: column; align-items: center; position: relative; }
+  .phone { width: 380px; height: 770px; border-radius: 54px; background: #141518; padding: 12px; box-shadow: 0 36px 70px rgba(40,25,15,.28), inset 0 0 0 2px #3a3c42; position: relative; }
+  .scr { width: 100%; height: 100%; border-radius: 43px; overflow: hidden; position: relative; display: flex; flex-direction: column; background: #fff; }
+  .island { position: absolute; top: 11px; left: 50%; transform: translateX(-50%); width: 104px; height: 30px; background: #141518; border-radius: 18px; z-index: 20; }
+  .sb { height: 48px; flex: none; display: flex; justify-content: space-between; align-items: center; padding: 6px 26px 0; font-size: 14px; font-weight: 600; position: relative; z-index: 10; }
+  .sb.light { color: #fff; } .sb.dark { color: #111; }
+  .cap { margin-top: 30px; display: flex; align-items: center; gap: 12px; }
+  .cap .n { width: 38px; height: 38px; border-radius: 50%; background: var(--brand); color: #fff; font-weight: 800; font-size: 18px; display: grid; place-items: center; }
+  .cap .t { font-size: 24px; font-weight: 800; }
+  .arrow { position: absolute; top: 360px; right: -118px; width: 86px; height: 40px; }
+
+  /* phone 1: browser */
+  .urlbar { flex: none; background: #f3f3f5; padding: 4px 14px 10px; }
+  .urlbar div { height: 36px; border-radius: 12px; background: #fff; display: flex; align-items: center; gap: 7px; padding: 0 12px; font-size: 13.5px; color: #333; box-shadow: 0 1px 2px rgba(0,0,0,.06); }
+  .urlbar div span:last-child { margin-left: auto; color: #888; font-size: 16px; letter-spacing: 1px; }
+  .web { flex: 1; position: relative; background: #111; overflow: hidden; }
+  .web .hero { height: 330px; background: url(../../../public/demo/gym/images/hero.jpg) center/cover; position: relative; }
+  .web .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.35) 0%, rgba(0,0,0,.2) 40%, rgba(17,17,17,1) 100%); }
+  .web .topnav { position: absolute; top: 0; left: 0; right: 0; z-index: 3; display: flex; justify-content: space-between; align-items: center; padding: 14px 18px; }
+  .brandmark { display: flex; align-items: center; gap: 8px; color: #fff; font-family: Oswald, sans-serif; font-weight: 700; font-size: 19px; letter-spacing: .04em; }
+  .brandmark i { width: 28px; height: 28px; border-radius: 8px; background: var(--brand); display: grid; place-items: center; font-style: normal; }
+  .web .txt { position: absolute; left: 20px; right: 20px; top: 210px; z-index: 3; color: #fff; }
+  .web .txt h2 { font-family: Oswald, sans-serif; font-size: 34px; line-height: 1.05; text-transform: uppercase; }
+  .web .txt h2 span { color: var(--brand); }
+  .web .txt p { font-size: 13.5px; color: #cfd2d8; margin-top: 8px; }
+  .web .btn { position: absolute; left: 20px; top: 330px; z-index: 3; background: var(--brand); color: #fff; font-weight: 700; font-size: 14px; padding: 12px 18px; border-radius: 10px; }
+  .dim { position: absolute; inset: 0; background: rgba(0,0,0,.45); z-index: 6; }
+  .sheet { position: absolute; left: 0; right: 0; bottom: 0; z-index: 7; background: #fff; border-radius: 26px 26px 0 0; padding: 12px 22px 30px; }
+  .sheet .grab { width: 40px; height: 5px; border-radius: 3px; background: #d4d4d8; margin: 0 auto 18px; }
+  .sheet .h { display: flex; gap: 14px; align-items: center; }
+  .appicon { width: 60px; height: 60px; border-radius: 16px; background: linear-gradient(145deg, #ff7a45, #d8431a); display: grid; place-items: center; box-shadow: 0 4px 10px rgba(216,67,26,.35); flex: none; }
+  .sheet .h b { font-size: 18px; display: block; }
+  .sheet .h small { font-size: 13px; color: var(--muted); }
+  .sheet p { font-size: 13.5px; color: #4b5563; margin-top: 14px; line-height: 1.5; }
+  .sheet .btns { display: flex; gap: 10px; margin-top: 18px; }
+  .sheet .btns div { flex: 1; height: 48px; border-radius: 12px; display: grid; place-items: center; font-weight: 700; font-size: 15px; }
+  .sheet .cancel { background: #f3f4f6; color: #374151; }
+  .sheet .install { background: var(--brand); color: #fff; position: relative; }
+  .tap { position: absolute; width: 54px; height: 54px; border-radius: 50%; background: rgba(255,255,255,.35); border: 3px solid rgba(255,255,255,.9); box-shadow: 0 0 0 10px rgba(232,87,42,.25), 0 0 0 22px rgba(232,87,42,.12); z-index: 9; }
+
+  /* phone 2: home screen */
+  .home { background: linear-gradient(165deg, #2d3a6b 0%, #5a4a8a 45%, #c0688a 100%); }
+  .home .widget { margin: 18px 22px 0; height: 120px; border-radius: 22px; background: rgba(255,255,255,.16); backdrop-filter: blur(6px); color: #fff; padding: 18px 20px; display: flex; justify-content: space-between; }
+  .home .widget .tm { font-size: 44px; font-weight: 300; letter-spacing: -.02em; line-height: 1; }
+  .home .widget .dt { font-size: 13px; opacity: .85; margin-top: 8px; }
+  .home .widget .wt { text-align: right; font-size: 13px; opacity: .9; }
+  .home .widget .wt b { font-size: 28px; font-weight: 400; display: block; }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px 0; padding: 26px 12px 0; }
+  .ic { display: flex; flex-direction: column; align-items: center; gap: 6px; color: #fff; font-size: 11.5px; font-weight: 500; text-shadow: 0 1px 2px rgba(0,0,0,.3); position: relative; }
+  .ic .sq { width: 60px; height: 60px; border-radius: 16px; display: grid; place-items: center; box-shadow: 0 3px 8px rgba(0,0,0,.18); }
+  .ic.new .sq { outline: 3px solid #fff; outline-offset: 3px; }
+  .ic.new .badge { position: absolute; top: -10px; right: 2px; background: #fff; color: var(--brand-d); font-size: 10px; font-weight: 800; padding: 2px 6px; border-radius: 8px; text-shadow: none; box-shadow: 0 2px 6px rgba(0,0,0,.2); }
+  .dock { position: absolute; left: 14px; right: 14px; bottom: 22px; height: 92px; border-radius: 30px; background: rgba(255,255,255,.2); display: flex; justify-content: space-around; align-items: center; }
+  .dock .sq { width: 60px; height: 60px; border-radius: 16px; display: grid; place-items: center; }
+  .pager { position: absolute; bottom: 128px; left: 0; right: 0; display: flex; justify-content: center; gap: 7px; }
+  .pager i { width: 7px; height: 7px; border-radius: 50%; background: rgba(255,255,255,.45); }
+  .pager i.on { background: #fff; }
+
+  /* phone 3: app */
+  .app { background: #f4f5f7; }
+  .app .top { background: #16181d; color: #fff; padding: 0 20px 22px; flex: none; }
+  .app .top .row { display: flex; justify-content: space-between; align-items: center; padding-top: 6px; }
+  .app .top .hi { font-size: 13px; color: #a1a6b0; margin-top: 16px; }
+  .app .top h3 { font-size: 23px; font-weight: 800; margin-top: 2px; }
+  .avatar { width: 38px; height: 38px; border-radius: 50%; background: #2a2d35; display: grid; place-items: center; font-weight: 700; font-size: 14px; color: #fff; border: 2px solid var(--brand); }
+  .mem { margin: -2px 16px 0; position: relative; top: -14px; background: linear-gradient(135deg, #ff7a45, #c8401a); color: #fff; border-radius: 18px; padding: 16px 18px; box-shadow: 0 10px 24px rgba(200,64,26,.3); }
+  .mem .l { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; opacity: .85; font-weight: 700; }
+  .mem .v { font-size: 20px; font-weight: 800; margin-top: 4px; }
+  .mem .bar { height: 6px; border-radius: 3px; background: rgba(255,255,255,.3); margin-top: 12px; overflow: hidden; }
+  .mem .bar i { display: block; width: 62%; height: 100%; background: #fff; border-radius: 3px; }
+  .mem .s { display: flex; justify-content: space-between; font-size: 12px; margin-top: 7px; opacity: .92; }
+  .sec { padding: 0 16px; }
+  .sec h4 { font-size: 15px; font-weight: 800; margin: 0 2px 10px; display: flex; justify-content: space-between; }
+  .sec h4 span { font-size: 13px; color: var(--brand-d); font-weight: 600; }
+  .cls { display: flex; gap: 12px; align-items: center; background: #fff; border-radius: 14px; padding: 10px; margin-bottom: 9px; box-shadow: 0 1px 3px rgba(0,0,0,.05); }
+  .cls .ph { width: 54px; height: 54px; border-radius: 10px; background-size: cover; background-position: center; flex: none; }
+  .cls .b { flex: 1; }
+  .cls .b b { font-size: 14.5px; display: block; }
+  .cls .b small { font-size: 12px; color: var(--muted); }
+  .cls .bk { font-size: 12.5px; font-weight: 700; color: var(--brand-d); background: #fdebe4; padding: 7px 12px; border-radius: 9px; }
+  .cls .bk.done { background: #e6f6ec; color: #1f8a4c; }
+  .tabs { position: absolute; left: 0; right: 0; bottom: 0; height: 82px; background: #fff; border-top: 1px solid #e5e7eb; display: flex; justify-content: space-around; padding-top: 10px; }
+  .tabs div { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 11px; color: #9ca3af; font-weight: 600; }
+  .tabs div.on { color: var(--brand-d); }
+  .homebar { position: absolute; bottom: 8px; left: 50%; transform: translateX(-50%); width: 120px; height: 5px; border-radius: 3px; background: #111; z-index: 30; }
+  .homebar.w { background: #fff; }
+  .noBar { position: absolute; left: -6px; top: 96px; transform: translateX(-100%); }
+
+  .label { position: absolute; right: 30px; bottom: 26px; background: rgba(255,255,255,.9); color: #4b5563; font-size: 13px; font-weight: 600; letter-spacing: .08em; padding: 7px 14px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+</style>
+</head>
+<body>
+  <div class="title">
+    <div class="ey">Website to phone app</div>
+    <h1>Your website, on your customer’s home screen</h1>
+    <p>No Play Store needed. Members install it from your link in one tap.</p>
+  </div>
+
+  <div class="stage">
+    <!-- 1 -->
+    <div class="col">
+      <div class="phone"><div class="scr">
+        <div class="island"></div>
+        <div class="sb dark" style="background:#f3f3f5"><span>7:05</span><span><svg width="40" height="12" viewBox="0 0 40 12"><rect x="0" y="8" width="3" height="4" rx="1" fill="#111"/><rect x="5" y="5" width="3" height="7" rx="1" fill="#111"/><rect x="10" y="2" width="3" height="10" rx="1" fill="#111"/><rect x="14.5" y=".5" width="22" height="11" rx="3" fill="none" stroke="#111"/><rect x="16" y="2" width="15" height="8" rx="2" fill="#111"/></svg></span></div>
+        <div class="urlbar"><div><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1f8a4c" stroke-width="2.6"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span>www.example.com</span><span>⋮</span></div></div>
+        <div class="web">
+          <div class="hero"></div>
+          <div class="topnav"><div class="brandmark"><i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h4l3-7 4 14 3-7h6"/></svg></i>PULSE FITNESS</div><svg width="22" height="22" viewBox="0 0 24 24" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></div>
+          <div class="txt"><h2>Train hard.<br><span>Behala’s</span> own gym.</h2><p>Open 5:30 am – 10 pm · Diamond Harbour Road</p></div>
+          <div class="btn">See monthly plans</div>
+          <div class="dim"></div>
+          <div class="sheet">
+            <div class="grab"></div>
+            <div class="h">
+              <div class="appicon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h4l3-7 4 14 3-7h6"/></svg></div>
+              <div><b>Install Pulse Fitness</b><small>www.example.com</small></div>
+            </div>
+            <p>Add to Home screen to book classes, see your fees and get reminders, like any other app.</p>
+            <div class="btns"><div class="cancel">Not now</div><div class="install">Install</div></div>
+          </div>
+          <div class="tap" style="right:22px;bottom:36px;width:40px;height:40px"></div>
+        </div>
+        <div class="homebar"></div>
+      </div></div>
+      <div class="cap"><div class="n">1</div><div class="t">Open the link</div></div>
+      <svg class="arrow" viewBox="0 0 86 40"><path d="M4 20h70" stroke="#c9b8ac" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 10"/><path d="M64 8l14 12-14 12" fill="none" stroke="#e8572a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+
+    <!-- 2 -->
+    <div class="col">
+      <div class="phone"><div class="scr home">
+        <div class="island"></div>
+        <div class="sb light"><span>7:06</span><span><svg width="40" height="12" viewBox="0 0 40 12"><rect x="0" y="8" width="3" height="4" rx="1" fill="#fff"/><rect x="5" y="5" width="3" height="7" rx="1" fill="#fff"/><rect x="10" y="2" width="3" height="10" rx="1" fill="#fff"/><rect x="14.5" y=".5" width="22" height="11" rx="3" fill="none" stroke="#fff"/><rect x="16" y="2" width="15" height="8" rx="2" fill="#fff"/></svg></span></div>
+        <div class="widget"><div><div class="tm">7:06</div><div class="dt">Saturday, 29 November</div></div><div class="wt"><b>22°</b>Kolkata<br>Clear sky</div></div>
+        <div class="grid">
+          <div class="ic"><div class="sq" style="background:linear-gradient(#5ac8fa,#2f80ed)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>Calendar</div>
+          <div class="ic"><div class="sq" style="background:linear-gradient(#ffd36b,#f7a531)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg></div>Gallery</div>
+          <div class="ic"><div class="sq" style="background:linear-gradient(#8e8e93,#5a5a60)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></div>Camera</div>
+          <div class="ic"><div class="sq" style="background:linear-gradient(#34c759,#1f9e47)"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></div>Phone</div>
+          <div class="ic"><div class="sq" style="background:linear-gradient(#ff9f6e,#f2603c)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>Maps</div>
+          <div class="ic"><div class="sq" style="background:linear-gradient(#ffe066,#f5c518)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><path d="M6 3h12v18H6zM9 8h6M9 12h6M9 16h4"/></svg></div>Notes</div>
+          <div class="ic new"><div class="sq" style="background:linear-gradient(145deg,#ff7a45,#d8431a)"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h4l3-7 4 14 3-7h6"/></svg></div>Pulse Fitness<span class="badge">NEW</span></div>
+          <div class="ic"><div class="sq" style="background:linear-gradient(#636366,#2c2c2e)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg></div>Settings</div>
+          <div class="ic"><div class="sq" style="background:linear-gradient(#ff5e7e,#e0335a)"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div>Music</div>
+          <div class="ic"><div class="sq" style="background:linear-gradient(#1c1c1e,#000)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>Clock</div>
+          <div class="ic"><div class="sq" style="background:linear-gradient(#5e5ce6,#3634a3)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M14 12h2M8 16h2M14 16h2"/></svg></div>Calculator</div>
+          <div class="ic"><div class="sq" style="background:linear-gradient(#64d2ff,#0a84ff)"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M7 18a5 5 0 0 1-.6-10A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9z"/></svg></div>Weather</div>
+        </div>
+        
+        <div class="pager"><i class="on"></i><i></i></div>
+        <div class="dock">
+          <div class="sq" style="background:linear-gradient(#34c759,#1f9e47)"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></div>
+          <div class="sq" style="background:linear-gradient(#5ac8fa,#2f80ed)"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M4 4h16v12H8l-4 4z"/></svg></div>
+          <div class="sq" style="background:linear-gradient(#fff,#e5e5ea)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#2f80ed" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></div>
+          <div class="sq" style="background:linear-gradient(#ff9f0a,#f26b1d)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div>
+        </div>
+        <div class="homebar w"></div>
+      </div></div>
+      <div class="cap"><div class="n">2</div><div class="t">Tap Install</div></div>
+      <svg class="arrow" viewBox="0 0 86 40"><path d="M4 20h70" stroke="#c9b8ac" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 10"/><path d="M64 8l14 12-14 12" fill="none" stroke="#e8572a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+
+    <!-- 3 -->
+    <div class="col">
+      <div class="phone"><div class="scr app">
+        <div class="island"></div>
+        <div class="sb light" style="background:#16181d"><span>7:06</span><span><svg width="40" height="12" viewBox="0 0 40 12"><rect x="0" y="8" width="3" height="4" rx="1" fill="#fff"/><rect x="5" y="5" width="3" height="7" rx="1" fill="#fff"/><rect x="10" y="2" width="3" height="10" rx="1" fill="#fff"/><rect x="14.5" y=".5" width="22" height="11" rx="3" fill="none" stroke="#fff"/><rect x="16" y="2" width="15" height="8" rx="2" fill="#fff"/></svg></span></div>
+        <div class="top">
+          <div class="row"><div class="brandmark"><i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h4l3-7 4 14 3-7h6"/></svg></i>PULSE FITNESS</div><div class="avatar">RD</div></div>
+          <div class="hi">Good morning, member</div>
+          <h3>Today at the gym</h3>
+        </div>
+        <div class="mem">
+          <div class="l">Monthly plan</div>
+          <div class="v">Valid till 20 December</div>
+          <div class="bar"><i></i></div>
+          <div class="s"><span>19 of 30 days used</span><span>Renew ₹1,200</span></div>
+        </div>
+        <div class="sec">
+          <h4>Classes today <span>Full week</span></h4>
+          <div class="cls"><div class="ph" style="background-image:url(../../../public/demo/gym/images/women-dumbbells.jpg)"></div><div class="b"><b>Morning HIIT</b><small>7:30 am · 45 min</small></div><div class="bk done">Booked</div></div>
+          <div class="cls"><div class="ph" style="background-image:url(../../../public/demo/gym/images/yoga-class.jpg)"></div><div class="b"><b>Yoga &amp; stretch</b><small>6:00 pm · 60 min</small></div><div class="bk">Book</div></div>
+          <div class="cls"><div class="ph" style="background-image:url(../../../public/demo/gym/images/battle-ropes.jpg)"></div><div class="b"><b>Strength circuit</b><small>7:30 pm · 50 min</small></div><div class="bk">Book</div></div>
+          <div class="cls" style="background:#fff7ed;border:1px solid #fde0c8"><div class="ph" style="background:#fde0c8;display:grid;place-items:center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#b53d17" stroke-width="2.2" stroke-linecap="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10 21a2 2 0 0 0 4 0"/></svg></div><div class="b"><b>Fees due on 20 Dec</b><small>Pay at the desk or by UPI</small></div></div>
+        </div>
+        <div class="tabs">
+          <div class="on"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 11l9-8 9 8v10H3z"/></svg>Home</div>
+          <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Classes</div>
+          <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>Fees</div>
+          <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg>Profile</div>
+        </div>
+        <div class="homebar"></div>
+      </div></div>
+      <div class="cap"><div class="n">3</div><div class="t">Opens like an app</div></div>
+    </div>
+  </div>
+
+  <div class="label">SAMPLE · Nexvora Technologies</div>
+</body>
+</html>

@@ -164,7 +164,7 @@ const JSON_LD = {
           "Short promotional videos",
           "Content writing and translation",
           "Printing and delivery",
-          "Excel, PowerPoint, bio-data and document work",
+          "Excel, PowerPoint and business document work",
         ].map((name) => ({
           "@type": "Offer",
           itemOffered: { "@type": "Service", name },

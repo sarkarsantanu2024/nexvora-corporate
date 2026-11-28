@@ -25,10 +25,10 @@ import { CONTACT, OG_IMAGE, SITE_URL } from "@/lib/site";
  */
 
 /** Shown at the top of every legal page and in the footer. */
-export const LEGAL_UPDATED = "21 August 2026";
+export const LEGAL_UPDATED = "29 November 2026";
 
 /** The same date, for the sitemap. */
-export const LEGAL_UPDATED_AT = new Date("2026-08-21");
+export const LEGAL_UPDATED_AT = new Date("2026-11-29");
 
 export type LegalBlock =
   | { p: string }
@@ -68,7 +68,7 @@ export const LEGAL_DOCS: LegalDoc[] = [
     eyebrow: "Privacy",
     title: "What I know about you, and what I do with it.",
     intro:
-      "This website has no login, no account and no database. It does not ask you for anything. The only things I ever hold about you are the messages you choose to send me and the bills for work you have paid for. This page says that properly, and says what the few outside services involved can see.",
+      "The public pages of this website have no login and collect nothing. Only clients log in, to their own edit panel and business software. The only things I ever hold about you are the messages you choose to send me and the bills for work you have paid for. This page says that properly, and says what the few outside services involved can see.",
     icon: "lock",
     motif: ["shield", "visibility_off", "chat", "receipt_long", "delete"],
     metaTitle: "Privacy Policy",
@@ -88,7 +88,7 @@ export const LEGAL_DOCS: LegalDoc[] = [
         heading: "The website itself collects nothing",
         blocks: [
           {
-            p: "There is no server behind this site. The pages are files, served as they are, and there is no place for anything you type to be stored. That is not a policy decision I could quietly reverse next month. It is how the site is built.",
+            p: "The public pages are files, served as they are, and there is no place on them for anything you type to be stored. The only part that stores anything is the client login: a client's edit panel and business software keep what that client saves there. The sample panel on the demo websites saves only in your own browser.",
           },
           {
             p: "The enquiry form on the contact page does not send anything anywhere. As you fill it in, it writes a WhatsApp or email message for you in your own browser. When you press the button, your phone or computer opens WhatsApp or your email app with that message ready. You can read it, change it, or close it and send nothing. Nothing leaves your device until you send it yourself.",
@@ -268,7 +268,7 @@ export const LEGAL_DOCS: LegalDoc[] = [
             p: "The fixed prices published on the price page are real prices for those exact jobs, and they are what you pay for them. They are between ₹299 and ₹5,999 because those are the jobs small enough that quoting each one separately wastes more of your time than doing it.",
           },
           {
-            p: "Anything larger is quoted on its own after we have talked, and the price calculator on this site gives an estimate to argue with, not a bill.",
+            p: "Websites are one of three plans with fixed prices. Anything bigger than that, like an online shop or an app, is quoted on its own after we have talked. The price calculator on this site gives an estimate, not a bill.",
           },
           {
             p: "Once a price is agreed for your job, that is the price. Nothing gets added later because the work turned out harder than I expected. If you ask for something that was not in what we agreed, that is a separate thing. I tell you what it costs before I build it, and you decide.",
@@ -286,10 +286,9 @@ export const LEGAL_DOCS: LegalDoc[] = [
           },
           {
             list: [
-              "The domain name, bought in your name and renewed every year",
-              "Hosting and business email, billed by the hosting company",
+              "Business email, billed by the email company. Your monthly plan pays for hosting and the yearly domain renewal",
               "Printing and courier, which are paid at what they actually cost",
-              "Advertising budget paid to Google or Meta, on your own card",
+              "Ad money above what your plan includes (Grow and Grow Plus include up to ₹200 a month), and all lead generation ad money, paid to Google or Meta",
               "Payment gateway charges, which are a percentage taken by Razorpay or Stripe",
               "SMS and WhatsApp API charges, billed per message by the provider",
             ],
@@ -306,7 +305,7 @@ export const LEGAL_DOCS: LegalDoc[] = [
             p: "How you pay is agreed at the same time as the price, before work starts, and it is written down with everything else.",
           },
           {
-            p: "Small jobs are usually paid once you have the finished thing in your hand. Larger ones are split into stages, so you are never paying far ahead of what has actually been done, and a stage payment falls due when that stage is delivered.",
+            p: "Websites: 50% in advance, and the rest when the website is ready. The monthly payment starts the day the website goes live. Small jobs are paid once you have the finished thing in your hand. Bigger custom work is split into stages, and a stage payment falls due when that stage is delivered.",
           },
           {
             p: "You get a proper invoice for every job, with the terms we agreed written on it. If an invoice sits unpaid, I will chase it by WhatsApp before I do anything else, but work stops until it is settled, and files, source material and accounts are handed over once the job is paid for in full.",
@@ -364,7 +363,7 @@ export const LEGAL_DOCS: LegalDoc[] = [
         ],
       },
       {
-        heading: "The monthly care plans",
+        heading: "The monthly plans",
         blocks: [
           {
             p: "Every website plan has a monthly payment, and it starts on the day the website goes live. Monthly plans run for at least 6 months. If a monthly payment is 15 days late, the website goes offline until it is paid. If you leave, your domain and all your files are handed over to you.",
@@ -455,7 +454,7 @@ export const LEGAL_DOCS: LegalDoc[] = [
     motif: ["undo", "payments", "handshake", "schedule", "receipt_long"],
     metaTitle: "Refund and Cancellation Policy",
     metaDescription:
-      "When Nexvora Technologies refunds money and when it does not: cancelling before work starts, cancelling part-way, delivered work, third-party costs like domains and printing, and the monthly care plans.",
+      "When Nexvora Technologies refunds money and when it does not: cancelling before work starts, cancelling part-way, delivered work, third-party costs like domains and printing, and the monthly payment of each plan.",
     sections: [
       {
         heading: "The rule everything else follows",
@@ -525,7 +524,7 @@ export const LEGAL_DOCS: LegalDoc[] = [
           {
             list: [
               "A domain name, once registered. It is yours for the year, in your name, and registrars do not take them back.",
-              "Hosting, once bought for a period.",
+              "Hosting, once bought for a period. On a plan, the domain renewal and hosting are paid from your monthly payment, so the plan refund rules below apply.",
               "Printing and courier, once the job has gone to the press.",
               "Advertising budget, once Google or Meta has spent it.",
               "Payment gateway charges taken on a transaction.",
@@ -537,7 +536,7 @@ export const LEGAL_DOCS: LegalDoc[] = [
         ],
       },
       {
-        heading: "The monthly care plans",
+        heading: "The monthly plans",
         blocks: [
           {
             p: "After the first 6 months, stop whenever you like. There is no notice period and no cancellation charge. Send one WhatsApp message.",
@@ -545,7 +544,7 @@ export const LEGAL_DOCS: LegalDoc[] = [
           {
             list: [
               "On a monthly plan, it runs to the end of the month you have paid for and then stops. That month is not refunded, because the hosting, the backups and the watching all ran.",
-              "On a yearly plan, I refund the whole months you have not used. Part-months are not split.",
+              "On a yearly plan, I refund the whole months you have not used, at the monthly rate you paid. Part-months are not split.",
               "The posts and designs in a plan do not carry over and are not refunded if you did not use it. That is what a plan is: it is there whether you needed it that month or not.",
             ],
           },
@@ -597,7 +596,7 @@ export const LEGAL_DOCS: LegalDoc[] = [
     eyebrow: "Cookies",
     title: "One cookie, and it is Google counting visits.",
     intro:
-      "Most cookie pages are long because most sites carry a dozen trackers. This one is short. This site sets no cookies of its own, has no advertising pixels and no chat widget. Google Analytics is the only thing here that stores anything in your browser, and this page tells you how to stop it.",
+      "Most cookie pages are long because most sites carry a dozen trackers. This one is short. On the public pages, Google Analytics is the only cookie. There are no advertising pixels and no chat widget. If a client logs in to their edit panel, one sign-in cookie is set. This page tells you how to stop Analytics.",
     icon: "cookie",
     motif: ["analytics", "toggle_off", "visibility", "font_download", "block"],
     metaTitle: "Cookie Policy",
@@ -623,7 +622,7 @@ export const LEGAL_DOCS: LegalDoc[] = [
           },
           {
             callout:
-              "No advertising pixels. No Facebook pixel. No chat widget. No cookie from Nexvora itself, because there is no server here to set one.",
+              "No advertising pixels. No Facebook pixel. No chat widget. The only cookie from Nexvora itself is the sign-in cookie, set only when a client logs in to their edit panel.",
           },
         ],
       },
@@ -676,13 +675,13 @@ export const LEGAL_DOCS: LegalDoc[] = [
     motif: ["help", "link", "trending_up", "verified", "photo_library"],
     metaTitle: "Disclaimer",
     metaDescription:
-      "Prices on this site are indicative until confirmed, examples are labelled as client work or demonstrations, and no result in Google or in sales is guaranteed.",
+      "The small job prices and the three plan prices are real; bigger custom work is priced after we talk. Examples are labelled as client work or demonstrations, and no result in Google or in sales is guaranteed.",
     sections: [
       {
         heading: "The prices",
         blocks: [
           {
-            p: "The fixed prices are real and I stand behind them for the jobs they name. Everything else on the price page, and everything the calculator produces, is an estimate meant to give you a sense of the number before you talk to me.",
+            p: "The small job prices and the three plan prices are real, and I stand behind them for what they name. The calculator total is an estimate. Bigger custom work is priced after we talk.",
           },
           {
             p: "Your actual price is the one I give you for your actual job, in writing, before any work starts. That is the only figure that binds either of us.",

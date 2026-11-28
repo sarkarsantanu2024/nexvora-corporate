@@ -37,7 +37,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     name: "Health Locker",
-    tagline: "Personal medical records",
+    tagline: "Personal medical records (pilot, sample data only)",
     blurb:
       // "Secure" is a claim with a standard behind it, and this one is not
       // live or tested yet. It says organised until it can say secure.

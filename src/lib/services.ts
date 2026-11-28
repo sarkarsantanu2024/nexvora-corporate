@@ -13,12 +13,12 @@ export const SERVICES: Service[] = [
   {
     icon: "language",
     title: "Custom website development",
-    body: "A site built for your business, not a bought template you end up fighting six months later. It still opens quickly on a three-year-old Android phone. The code and the hosting are handed to you, so any developer can pick it up later without asking me first.",
+    body: "A site built for your business, not a bought template you end up fighting six months later. It still opens quickly on a three-year-old Android phone. The domain is in your name, and if you ever leave, all the files are handed to you so any developer can pick it up without asking me first.",
   },
   {
     icon: "badge",
     title: "Portfolio and personal sites",
-    body: "For freelancers, photographers, tutors and consultants who currently turn up nowhere when a client searches their name. Your work, your rates if you want them shown, and a contact form that reaches your phone.",
+    body: "For freelancers, photographers, tutors and consultants who currently turn up nowhere when a client searches their name. Your work, your rates if you want them shown, and a WhatsApp button and call button that reach your phone. A contact form comes with the Grow plan.",
   },
   {
     icon: "thumb_up",
@@ -33,7 +33,7 @@ export const SERVICES: Service[] = [
   {
     icon: "trending_up",
     title: "SEO and performance",
-    body: "First the repairs that stop Google reading your site properly (slow pages, pages it cannot see, the same page showing up twice), then the writing that actually earns a ranking. You get told which searches you appear for, where you sit on them, and what moved since last month.",
+    body: "First the repairs that stop Google reading your site properly (slow pages, pages it cannot see, the same page showing up twice), then the writing that actually earns a ranking. You get told which searches you appear for and where you sit on them.",
   },
   {
     icon: "code",
@@ -48,7 +48,7 @@ export const SERVICES: Service[] = [
   {
     icon: "campaign",
     title: "Digital marketing and lead generation",
-    body: "Google and Meta campaigns run to a budget agreed before anything goes live. The monthly report says how many enquiries came in and what each one cost. Impressions and reach are not achievements.",
+    body: "Google and Meta campaigns run to a budget agreed before anything goes live. I tell you how many enquiries came in and what each one cost. Impressions and reach are not achievements.",
   },
   {
     icon: "palette",
@@ -73,7 +73,7 @@ export const SERVICES: Service[] = [
   {
     icon: "dns",
     title: "Domain and hosting",
-    body: "I buy or move your web address, connect it to your site, and fit the certificate that puts the padlock in the address bar. Renewal dates go in a calendar I actually watch, so no site I look after goes dark because one was missed.",
+    body: "I buy or move your web address, connect it to your site, and fit the certificate that puts the padlock in the address bar. Renewal dates go in a calendar I check, so a missed renewal is unlikely.",
   },
   {
     icon: "storage",
@@ -103,7 +103,7 @@ export const SERVICES: Service[] = [
   {
     icon: "description",
     title: "Documents, sheets and presentations",
-    body: "Excel sheets that calculate correctly and do not break when somebody sorts a column, PowerPoint decks for a pitch or a class, bio-data and CVs, letterheads, quotation and bill formats. Small jobs, usually back within the week.",
+    body: "Excel sheets that calculate correctly and do not break when somebody sorts a column, PowerPoint decks for a pitch or a class, letterheads, certificates, quotation and bill formats. Small jobs, usually back in one to three days.",
   },
   {
     icon: "local_shipping",
@@ -113,6 +113,6 @@ export const SERVICES: Service[] = [
   {
     icon: "support_agent",
     title: "Support and maintenance",
-    body: "Someone picks up. Security updates, keeping the site current as browsers and phones change, and the small stuff (a new column in a report, one more field on a form) without a fresh quotation each time.",
+    body: "Someone picks up. Security updates, keeping the site current as browsers and phones change, and the small changes your plan covers. New features are quoted first.",
   },
 ];

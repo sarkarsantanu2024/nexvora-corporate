@@ -62,7 +62,7 @@ export const DEMOS: Demo[] = [
   {
     slug: "mishti-store",
     name: "Nolen Mishti Ghar",
-    kind: "Sample online sweet shop · Starter Store",
+    kind: "Sample online sweet shop · Custom, quoted",
     group: "Online stores",
     blurb:
       "Order sweets and snacks for home delivery: pick a pack size, choose a delivery slot, pay by UPI or cash on delivery.",
@@ -72,7 +72,7 @@ export const DEMOS: Demo[] = [
   {
     slug: "craft-store",
     name: "Mati Kotha Crafts",
-    kind: "Sample online handicraft store · Pro Store",
+    kind: "Sample online handicraft store · Custom, quoted",
     group: "Online stores",
     blurb:
       "A full online store shipping across India: filters, sizes and colours, PIN code delivery check, coupons, order tracking and an owner dashboard.",
@@ -82,7 +82,7 @@ export const DEMOS: Demo[] = [
   {
     slug: "stationery-store",
     name: "Kolom Khata Stationers",
-    kind: "Sample online stationery and gift store · Pro Store",
+    kind: "Sample online stationery and gift store · Custom, quoted",
     group: "Online stores",
     blurb:
       "Retail and Kolkata wholesale-market prices on stationery, school uniforms, toys, play school materials, prizes, medals, shields, bags and calendars, with your own logo printed and a live preview before you order.",

@@ -1,0 +1,81 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<meta name="sample-size" content="1000x1414">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Poppins:wght@400;500;600;700;800&family=Hind+Siliguri:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{margin:0;width:1000px;height:1414px;overflow:hidden;font-family:Poppins,sans-serif;background:#fff8ec;position:relative;color:#3a1407}
+.top{height:118px;background:#8e1b10;display:flex;align-items:center;justify-content:space-between;padding:0 56px;color:#fde9c4}
+.brand .en{font-family:'Playfair Display',serif;font-size:36px;font-weight:800;letter-spacing:.5px;line-height:1}
+.brand .bn{font-family:'Hind Siliguri';font-size:20px;font-weight:600;color:#f6c86b;margin-top:6px}
+.since{font-size:14px;letter-spacing:3px;text-transform:uppercase;text-align:right;color:#f6c86b;line-height:1.6}
+.since b{display:block;font-size:22px;letter-spacing:1px;color:#fde9c4}
+.trim{height:14px;background:repeating-linear-gradient(90deg,#f2b632 0 14px,#8e1b10 14px 28px)}
+.hero{position:relative;height:600px;overflow:hidden}
+.hero img{width:100%;height:100%;object-fit:cover;display:block}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(40,8,2,0) 25%,rgba(40,8,2,.55) 60%,rgba(40,8,2,.88) 100%)}
+.headline{position:absolute;left:56px;bottom:46px;z-index:2;color:#fff}
+.headline .g{font-family:'Hind Siliguri';font-size:44px;font-weight:700;color:#f6c86b;line-height:1}
+.headline h1{font-family:'Playfair Display',serif;font-size:84px;font-weight:900;line-height:1;margin-top:10px;text-shadow:0 4px 20px rgba(0,0,0,.35)}
+.headline p{font-size:22px;margin-top:12px;font-weight:500;opacity:.95}
+.badge{position:absolute;right:52px;top:40px;z-index:2;width:200px;height:200px;border-radius:50%;background:#f2b632;color:#5a0f07;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 12px 30px rgba(0,0,0,.3);border:6px solid #fff3d6;transform:rotate(-8deg)}
+.badge small{font-size:15px;font-weight:600;letter-spacing:2px;text-transform:uppercase}
+.badge b{font-size:68px;font-weight:800;line-height:.95}
+.badge span{font-size:15px;font-weight:600}
+.sec{padding:40px 56px 0}
+.sec h2{font-size:15px;letter-spacing:4px;text-transform:uppercase;color:#8e1b10;font-weight:700;display:flex;align-items:center;gap:16px}
+.sec h2:after{content:"";flex:1;height:1px;background:#e5c99a}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px 28px;margin-top:24px}
+.item{display:flex;align-items:center;gap:18px;background:#fff;border-radius:16px;padding:14px 20px 14px 14px;box-shadow:0 4px 14px rgba(120,60,10,.08);border:1px solid #f1dfbf}
+.item img{width:92px;height:92px;border-radius:12px;object-fit:cover;flex:none}
+.item .t{flex:1}
+.item .t b{display:block;font-size:20px;font-weight:600;color:#3a1407}
+.item .t span{font-size:14px;color:#8a6a4a}
+.item .p{font-size:26px;font-weight:700;color:#8e1b10;white-space:nowrap}
+.item .p s{display:block;text-decoration:none;font-size:14px;color:#a99377;font-weight:500;text-align:right}
+.order{margin:40px 56px 0;background:#2f6b3a;border-radius:18px;color:#fff;display:flex;align-items:center;padding:24px 30px;gap:22px}
+.order .ic{width:62px;height:62px;border-radius:50%;background:rgba(255,255,255,.15);display:flex;align-items:center;justify-content:center;flex:none}
+.order .ic svg{width:32px;height:32px}
+.order .txt{flex:1}
+.order .txt b{display:block;font-size:24px;font-weight:700}
+.order .txt span{font-size:16px;opacity:.9}
+.order .num{font-size:30px;font-weight:700;letter-spacing:.5px}
+.foot{position:absolute;left:0;right:0;bottom:0;height:96px;background:#3a1407;color:#f3dcb4;display:flex;align-items:center;justify-content:space-between;padding:0 56px;font-size:16px}
+.foot b{color:#f6c86b;font-weight:600}
+.valid{text-align:center;font-size:14px;color:#8a6a4a;margin-top:18px}
+.label{position:absolute;right:16px;bottom:104px;font-size:11px;letter-spacing:1.2px;color:#8a6a4a;background:rgba(255,248,236,.9);padding:4px 10px;border-radius:20px;border:1px solid #ecd9b8}
+</style></head>
+<body>
+<div class="top">
+  <div class="brand"><div class="en">Annapurna Mishti Bhandar</div><div class="bn">অন্নপূর্ণা মিষ্টি ভাণ্ডার</div></div>
+  <div class="since">Since<b>1978</b>Shyambazar</div>
+</div>
+<div class="trim"></div>
+<div class="hero">
+  <img src="../../../public/demo/sweets/images/festival-table.jpg" alt="">
+  <div class="badge"><small>Flat</small><b>10%</b><span>off on gift boxes</span></div>
+  <div class="headline">
+    <div class="g">শুভ বিজয়া</div>
+    <h1>Bijoya Gift Boxes</h1>
+    <p>Fresh every morning · packed in our own boxes · ready in 30 minutes</p>
+  </div>
+</div>
+<div class="sec">
+  <h2>This week's prices</h2>
+  <div class="grid">
+    <div class="item"><img src="../../../public/demo/sweets/images/rasgulla.jpg" alt=""><div class="t"><b>Rosogolla</b><span>Spongy, light syrup</span></div><div class="p">₹15<s>per piece</s></div></div>
+    <div class="item"><img src="../../../public/demo/sweets/images/kalakand.jpg" alt=""><div class="t"><b>Kalakand</b><span>Made with fresh chhena</span></div><div class="p">₹30<s>per piece</s></div></div>
+    <div class="item"><img src="../../../public/demo/sweets/images/mishti-doi-clay-pot.jpg" alt=""><div class="t"><b>Mishti Doi</b><span>Clay pot, 500 g</span></div><div class="p">₹90<s>per pot</s></div></div>
+    <div class="item"><img src="../../../public/demo/sweets/images/gift-box.jpg" alt=""><div class="t"><b>Assorted Gift Box</b><span>1 kg, 6 kinds</span></div><div class="p">₹650<s style="text-decoration:line-through">₹720</s></div></div>
+  </div>
+  <div class="valid">Offer on gift boxes of ₹500 and above · valid 12 to 31 October · bulk orders for puja and weddings taken</div>
+</div>
+<div class="order">
+  <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.5 7.4L3 20.5l1.6-5.3A8.4 8.4 0 1 1 21 11.5z"/><path d="M9 9.5c.3 1.6 1.9 3.6 3.6 4.3l1.1-1 1.8.8c-.2 1-1 1.7-2 1.7-2.8-.2-5.3-2.8-5.5-5.5 0-1 .7-1.8 1.7-2l.8 1.8z" fill="#fff" stroke="none"/></svg></div>
+  <div class="txt"><b>Order on WhatsApp</b><span>Send your list · pick up or get it home</span></div>
+  <div class="num">+91 90000 00000</div>
+</div>
+<div class="label">SAMPLE · Nexvora Technologies</div>
+<div class="foot"><span><b>Shop:</b> 52 Bidhan Sarani, Shyambazar, Kolkata 700004</span><span>Open 7 am – 10 pm · every day</span></div>
+</body></html>

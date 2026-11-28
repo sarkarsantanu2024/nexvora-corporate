@@ -1,0 +1,60 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<meta name="sample-size" content="2000x600">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Poppins:wght@500;600;700&family=Hind+Siliguri:wght@700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{margin:0;width:2000px;height:600px;overflow:hidden;font-family:Poppins,sans-serif;position:relative;background:#cfd3d6}
+.frame{position:absolute;inset:0;padding:14px;background:linear-gradient(180deg,#eef0f2,#a9aeb3 50%,#e3e6e8)}
+.board{position:relative;width:100%;height:100%;background:#0f5132;overflow:hidden;display:flex}
+.board:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 35% 30%,rgba(255,255,255,.12),transparent 60%)}
+.left{position:relative;width:370px;flex:none;background:#f7c600;display:flex;align-items:center;justify-content:center;clip-path:polygon(0 0,100% 0,86% 100%,0 100%)}
+.left svg{width:240px;height:240px;margin-right:40px}
+.mid{position:relative;flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;padding-left:20px;color:#fff}
+.bn{font-family:'Hind Siliguri';font-size:68px;font-weight:700;color:#f7c600;line-height:1.15}
+.en{font-family:Oswald,sans-serif;font-size:84px;font-weight:700;line-height:1;letter-spacing:1px;margin-top:10px;white-space:nowrap;text-shadow:0 4px 0 rgba(0,0,0,.18)}
+.en span{color:#f7c600}
+.list{display:flex;gap:0;margin-top:24px;font-size:27px;white-space:nowrap;font-weight:600;letter-spacing:.5px}
+.list div{padding:0 22px;border-left:3px solid rgba(247,198,0,.8)}
+.list div:first-child{padding-left:0;border-left:0}
+.right{position:relative;width:420px;flex:none;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:18px;color:#fff;border-left:2px dashed rgba(255,255,255,.25);margin:40px 0}
+.ph{background:#fff;color:#0f5132;border-radius:16px;padding:16px 26px;text-align:center}
+.ph small{display:block;font-size:20px;font-weight:600;color:#3b7a57;letter-spacing:2px;text-transform:uppercase}
+.ph b{font-family:Oswald;font-size:42px;white-space:nowrap;font-weight:600;letter-spacing:1px}
+.addr{font-size:22px;text-align:center;line-height:1.4;opacity:.92}
+.tagline{display:inline-flex;align-self:flex-start;margin-top:26px;background:#f7c600;color:#0f5132;font-size:24px;font-weight:700;padding:10px 24px;border-radius:40px}
+.since{position:absolute;top:22px;right:34px;font-family:Oswald;font-size:22px;letter-spacing:3px;color:#f7c600}
+.screw{position:absolute;width:18px;height:18px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#fff,#9aa0a5 60%,#6b7177);z-index:3}
+.screw:after{content:"";position:absolute;left:3px;right:3px;top:8px;height:2px;background:#5a5f64;transform:rotate(35deg)}
+.label{position:absolute;right:24px;bottom:20px;font-size:15px;letter-spacing:1.5px;color:#cfe5d8;background:rgba(0,0,0,.25);padding:5px 14px;border-radius:20px;z-index:4}
+</style></head>
+<body>
+<div class="frame"><div class="board">
+  <div class="left">
+    <svg viewBox="0 0 120 120" fill="none" stroke="#0f5132" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M22 44h52v52a8 8 0 0 1-8 8H30a8 8 0 0 1-8-8z" fill="#fff"/>
+      <path d="M22 44c0-6 11-10 26-10s26 4 26 10-11 10-26 10-26-4-26-10z" fill="#e94e1b"/>
+      <path d="M44 53v13a4 4 0 0 0 8 0V53z" fill="#e94e1b" stroke="none"/>
+      <path d="M22 44c-6 0-10 4-10 10v6"/>
+      <rect x="70" y="10" width="40" height="18" rx="5" fill="#fff"/>
+      <path d="M110 19h5v16H90v10"/>
+      <rect x="85" y="45" width="10" height="34" rx="4" fill="#0f5132"/>
+      <path d="M30 70h36M30 84h36" stroke-width="3" opacity=".5"/>
+    </svg>
+  </div>
+  <div class="mid">
+    <div class="bn">মা তারা হার্ডওয়্যার</div>
+    <div class="en">MAA TARA <span>HARDWARE</span> &amp; PAINTS</div>
+    <div class="list"><div>Paints</div><div>Sanitary</div><div>Electricals</div><div>Plumbing</div><div>Tools &amp; Hardware</div></div>
+    <div class="tagline">Colour mixing machine · Home delivery in Garia, Baghajatin &amp; Narendrapur</div>
+  </div>
+  <div class="right">
+    <div class="ph"><small>Call / WhatsApp</small><b>+91 90000 00000</b></div>
+    <div class="addr">27 Garia Main Road<br>Kolkata 700084</div>
+  </div>
+  <div class="label">SAMPLE · Nexvora Technologies</div>
+</div></div>
+<div class="screw" style="left:3px;top:3px"></div><div class="screw" style="right:3px;top:3px"></div>
+<div class="screw" style="left:3px;bottom:3px"></div><div class="screw" style="right:3px;bottom:3px"></div>
+<div class="screw" style="left:991px;top:3px"></div><div class="screw" style="left:991px;bottom:3px"></div>
+</body></html>

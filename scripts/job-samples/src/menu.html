@@ -1,0 +1,97 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<meta name="sample-size" content="1000x1414">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Lato:wght@400;700;900&family=Hind+Siliguri:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{margin:0;width:1000px;height:1414px;overflow:hidden;font-family:Lato,sans-serif;position:relative;background:#f6efe2;color:#2b1d14}
+body:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 0%,rgba(255,255,255,.6),transparent 60%)}
+.frame{position:absolute;inset:24px;border:2px solid #9c3d22}
+.frame:after{content:"";position:absolute;inset:6px;border:1px solid rgba(156,61,34,.45)}
+.head{position:relative;text-align:center;padding-top:66px}
+.head .bn{font-family:'Hind Siliguri';font-size:26px;font-weight:600;color:#9c3d22}
+.head h1{font-family:'Cormorant Garamond',serif;font-size:78px;font-weight:700;letter-spacing:3px;line-height:1;color:#2b1d14;margin-top:2px}
+.head p{font-size:14px;letter-spacing:5px;text-transform:uppercase;color:#6b5848;margin-top:10px}
+.orn{display:flex;align-items:center;justify-content:center;gap:12px;margin:18px 0 0;color:#9c3d22}
+.orn i{display:block;width:90px;height:1px;background:#9c3d22}
+.photos{display:flex;gap:14px;margin:26px 70px 0}
+.photos div{flex:1;height:175px;border-radius:8px;overflow:hidden}
+.photos img{width:100%;height:100%;object-fit:cover}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:0 56px;margin:30px 70px 0}
+.cat{margin-bottom:30px}
+.cat h2{font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:700;color:#9c3d22;display:flex;align-items:baseline;gap:10px;border-bottom:1px solid #d8c4a6;padding-bottom:4px;margin-bottom:12px}
+.cat h2 span{font-family:'Hind Siliguri';font-size:18px;color:#6b5848;font-weight:600}
+.it{display:flex;align-items:baseline;gap:8px;margin-bottom:9px}
+.it .n{font-size:18px;font-weight:700;color:#2b1d14}
+.it .d{display:block;font-size:13.5px;color:#7a6656;font-weight:400;margin-top:1px}
+.it .dots{flex:1;border-bottom:1.5px dotted #b9a183;transform:translateY(-5px);min-width:20px}
+.it .p{font-size:18px;font-weight:900;color:#2b1d14}
+.veg{display:inline-block;width:12px;height:12px;border:1.5px solid #2e7d32;position:relative;margin-right:6px;vertical-align:1px}
+.veg:after{content:"";position:absolute;left:2px;top:2px;width:5px;height:5px;border-radius:50%;background:#2e7d32}
+.nv{border-color:#b3261e}.nv:after{background:#b3261e}
+.thali{margin:2px 70px 0;background:#2b1d14;color:#f6efe2;border-radius:10px;padding:20px 28px;display:flex;align-items:center;gap:24px}
+.thali .t b{font-family:'Cormorant Garamond',serif;font-size:30px;color:#f0b35a;display:block;line-height:1}
+.thali .t span{font-size:15px;opacity:.9;line-height:1.5;display:block;margin-top:6px}
+.thali .pr{margin-left:auto;text-align:center;border-left:1px solid rgba(255,255,255,.25);padding-left:24px}
+.thali .pr div{font-size:13px;letter-spacing:2px;text-transform:uppercase;opacity:.8}
+.thali .pr b{font-size:34px;font-weight:900;color:#f0b35a}
+.foot{position:absolute;left:0;right:0;bottom:56px;text-align:center;font-size:14px;color:#6b5848;line-height:1.7}
+.foot b{color:#9c3d22}
+.label{position:absolute;right:40px;top:40px;font-size:11px;letter-spacing:1.2px;color:#8a7461;border:1px solid #d8c4a6;padding:4px 10px;border-radius:20px}
+</style></head>
+<body>
+<div class="frame"></div>
+<div class="label">SAMPLE · Nexvora Technologies</div>
+<div class="head">
+  <div class="bn">কষা কিচেন</div>
+  <h1>KOSHA KITCHEN</h1>
+  <p>Home-style Bengali food · Salt Lake</p>
+  <div class="orn"><i></i><svg width="22" height="22" viewBox="0 0 24 24" fill="#9c3d22"><path d="M12 2c2 4 6 6 10 10-4 4-8 6-10 10-2-4-6-6-10-10 4-4 8-6 10-10z"/></svg><i></i></div>
+</div>
+<div class="photos">
+  <div><img src="../../../public/demo/restaurant/images/fish-thali.jpg" alt=""></div>
+  <div><img src="../../../public/demo/restaurant/images/mutton.jpg" alt=""></div>
+  <div><img src="../../../public/demo/restaurant/images/biryani.jpg" alt=""></div>
+</div>
+<div class="cols">
+  <div>
+    <div class="cat"><h2>Starters <span>শুরু</span></h2>
+      <div class="it"><div><span class="veg"></span><span class="n">Mochar Chop</span><span class="d">Banana flower croquette, 2 pcs</span></div><span class="dots"></span><span class="p">₹90</span></div>
+      <div class="it"><div><span class="veg nv"></span><span class="n">Fish Fry</span><span class="d">Bhetki in crumb, kasundi</span></div><span class="dots"></span><span class="p">₹180</span></div>
+      <div class="it"><div><span class="veg nv"></span><span class="n">Chicken Cutlet</span><span class="d">Kolkata cabin style</span></div><span class="dots"></span><span class="p">₹150</span></div>
+    </div>
+    <div class="cat"><h2>Fish <span>মাছ</span></h2>
+      <div class="it"><div><span class="veg nv"></span><span class="n">Shorshe Ilish</span><span class="d">Hilsa in mustard, seasonal</span></div><span class="dots"></span><span class="p">₹420</span></div>
+      <div class="it"><div><span class="veg nv"></span><span class="n">Chingri Malaikari</span><span class="d">Prawns in coconut gravy</span></div><span class="dots"></span><span class="p">₹380</span></div>
+      <div class="it"><div><span class="veg nv"></span><span class="n">Rui Kalia</span><span class="d">Rohu in rich onion gravy</span></div><span class="dots"></span><span class="p">₹220</span></div>
+    </div>
+    <div class="cat"><h2>Rice &amp; Breads <span>ভাত ও রুটি</span></h2>
+      <div class="it"><div><span class="veg"></span><span class="n">Basanti Pulao</span><span class="d">Sweet yellow pulao</span></div><span class="dots"></span><span class="p">₹140</span></div>
+      <div class="it"><div><span class="veg"></span><span class="n">Steamed Rice</span></div><span class="dots"></span><span class="p">₹60</span></div>
+      <div class="it"><div><span class="veg"></span><span class="n">Luchi</span><span class="d">4 pcs</span></div><span class="dots"></span><span class="p">₹60</span></div>
+    </div>
+  </div>
+  <div>
+    <div class="cat"><h2>Meat <span>মাংস</span></h2>
+      <div class="it"><div><span class="veg nv"></span><span class="n">Kosha Mangsho</span><span class="d">Slow-cooked mutton, our pride</span></div><span class="dots"></span><span class="p">₹360</span></div>
+      <div class="it"><div><span class="veg nv"></span><span class="n">Chicken Dak Bungalow</span><span class="d">With egg and potato</span></div><span class="dots"></span><span class="p">₹260</span></div>
+      <div class="it"><div><span class="veg nv"></span><span class="n">Mutton Biryani</span><span class="d">Kolkata style, aloo &amp; egg</span></div><span class="dots"></span><span class="p">₹320</span></div>
+    </div>
+    <div class="cat"><h2>Veg <span>নিরামিষ</span></h2>
+      <div class="it"><div><span class="veg"></span><span class="n">Shukto</span><span class="d">Mixed veg, light and bitter-sweet</span></div><span class="dots"></span><span class="p">₹120</span></div>
+      <div class="it"><div><span class="veg"></span><span class="n">Dhokar Dalna</span><span class="d">Lentil cakes in gravy</span></div><span class="dots"></span><span class="p">₹160</span></div>
+      <div class="it"><div><span class="veg"></span><span class="n">Cholar Dal</span><span class="d">With coconut and raisins</span></div><span class="dots"></span><span class="p">₹110</span></div>
+    </div>
+    <div class="cat"><h2>Sweets <span>মিষ্টি</span></h2>
+      <div class="it"><div><span class="veg"></span><span class="n">Mishti Doi</span><span class="d">Clay cup</span></div><span class="dots"></span><span class="p">₹50</span></div>
+      <div class="it"><div><span class="veg"></span><span class="n">Rosogolla</span><span class="d">2 pcs</span></div><span class="dots"></span><span class="p">₹40</span></div>
+      <div class="it"><div><span class="veg"></span><span class="n">Payesh</span><span class="d">Rice kheer, nolen gur in winter</span></div><span class="dots"></span><span class="p">₹80</span></div>
+    </div>
+  </div>
+</div>
+<div class="thali">
+  <div class="t"><b>Sunday Special Thali</b><span>Rice, luchi, shukto, dal, begun bhaja, kosha mangsho, chutney, papad, mishti doi</span></div>
+  <div class="pr"><div>Per plate</div><b>₹499</b></div>
+</div>
+<div class="foot"><b>Home delivery:</b> +91 90000 00000 &nbsp;·&nbsp; CF-118, Sector I, Salt Lake, Kolkata 700064<br>Open 12 noon – 3:30 pm and 7 pm – 10:30 pm &nbsp;·&nbsp; Prices include GST</div>
+</body></html>

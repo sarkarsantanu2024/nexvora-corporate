@@ -1,0 +1,143 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<meta name="sample-size" content="1600x1100">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Lato:wght@400;700&family=Hind+Siliguri:wght@600&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{margin:0;width:1600px;height:1100px;overflow:hidden;font-family:Lato,sans-serif;position:relative;
+  background:radial-gradient(ellipse at 60% 30%,#e9edf1 0%,#d5dbe1 60%,#c3cad2 100%);color:#1d2b3a}
+.sheet{position:absolute;background:#fff;overflow:hidden}
+.sh{box-shadow:0 2px 3px rgba(0,0,0,.12),0 30px 50px -15px rgba(20,35,60,.4)}
+:root{--n:#13294b;--o:#f26b1d}
+.logo{display:flex;align-items:center;gap:10px}
+.mark{width:44px;height:44px;border-radius:10px;background:var(--n);position:relative;display:flex;align-items:center;justify-content:center}
+.mark svg{width:26px;height:26px}
+.ln .t{font-family:Montserrat;font-weight:800;font-size:20px;color:var(--n);letter-spacing:.5px;line-height:1}
+.ln .s{font-size:9.5px;letter-spacing:2.2px;text-transform:uppercase;color:#6a7889;margin-top:4px;font-weight:700}
+/* letterhead */
+.lh{left:70px;top:150px;width:560px;height:792px;transform:rotate(-3deg)}
+.lh .top{display:flex;justify-content:space-between;align-items:flex-start;padding:40px 44px 0}
+.lh .ct{text-align:right;font-size:10.5px;color:#4b5a6b;line-height:1.7}
+.lh .bar{height:4px;margin:20px 44px 0;background:linear-gradient(90deg,var(--n) 70%,var(--o) 70%)}
+.lh .body{padding:28px 44px 0;font-size:11.5px;line-height:1.75;color:#2a3644}
+.lh .body p{margin-bottom:10px}
+.lh .ref{display:flex;justify-content:space-between;font-size:11px;color:#4b5a6b;margin-bottom:16px}
+.lh .sig{font-family:Caveat;font-size:28px;color:#1f3e8a;margin-top:8px;line-height:1}
+.lh .foot{position:absolute;left:0;right:0;bottom:0;height:46px;background:var(--n);color:#cfd8e3;font-size:10px;display:flex;align-items:center;justify-content:space-between;padding:0 44px;letter-spacing:.5px}
+.lh .foot b{color:var(--o)}
+.lh .wm{position:absolute;right:-60px;bottom:40px;width:300px;height:300px;opacity:.04}
+/* bill */
+.bill{left:640px;top:300px;width:470px;height:660px;transform:rotate(2deg);background:#fffdf5}
+.bill .hd{background:var(--n);color:#fff;padding:20px 24px 16px;display:flex;justify-content:space-between;align-items:center}
+.bill .hd .ln .t{color:#fff;font-size:18px}
+.bill .hd .ln .s{color:#b7c4d6}
+.bill .hd .mark{background:var(--o)}
+.bill .inv{text-align:right}
+.bill .inv b{font-family:Montserrat;font-size:16px;letter-spacing:3px;color:var(--o);display:block}
+.bill .inv span{font-size:10px;color:#b7c4d6}
+.bill .gst{font-size:10px;color:#4b5a6b;padding:8px 24px;background:#f1efe6;display:flex;justify-content:space-between}
+.bill .meta{display:grid;grid-template-columns:1fr 120px;gap:8px 16px;padding:14px 24px 6px;font-size:11px;color:#4b5a6b}
+.bill .meta .f{border-bottom:1px solid #cfd5dc;padding-bottom:3px}
+.bill .meta .f i{font-family:Caveat;font-style:normal;font-size:19px;color:#1f3e8a;margin-left:6px}
+.no{font-family:Montserrat;font-weight:700;color:#c0392b;font-size:14px}
+table{width:calc(100% - 48px);margin:10px 24px 0;border-collapse:collapse;font-size:11px}
+th{background:var(--n);color:#fff;font-weight:700;padding:6px 6px;text-align:left;font-size:10px;letter-spacing:.5px}
+td{border:1px solid #d5dae0;padding:0 6px;height:27px;color:#4b5a6b}
+td.h{font-family:Caveat;font-size:18px;color:#1f3e8a}
+td.r,th.r{text-align:right}
+.tot{margin:0 24px;display:flex;justify-content:flex-end}
+.tot div{width:200px;font-size:11px;color:#4b5a6b}
+.tot p{display:flex;justify-content:space-between;border:1px solid #d5dae0;border-top:0;padding:5px 6px}
+.tot p:last-child{background:#fdf0e7;font-weight:700;color:var(--n)}
+.tot .h{font-family:Caveat;font-size:18px;color:#1f3e8a;line-height:1}
+.bill .ft{position:absolute;left:24px;right:24px;bottom:20px;display:flex;justify-content:space-between;align-items:flex-end;font-size:10px;color:#6a7889}
+.bill .ft .s{border-top:1px solid #9aa6b3;padding-top:4px;width:150px;text-align:center}
+.perf{position:absolute;left:0;right:0;top:0;height:6px;background:radial-gradient(circle at 5px 0,transparent 3px,#fffdf5 3.5px) 0 0/10px 6px}
+/* envelope */
+.env{left:1122px;top:600px;width:660px;height:330px;transform:rotate(3deg) scale(.68);transform-origin:top left;background:#fff}
+.env .flap{position:absolute;left:0;right:0;top:0;height:100%;background:linear-gradient(160deg,transparent 49.6%,#eef1f5 50%) right/50% 100% no-repeat,linear-gradient(200deg,transparent 49.6%,#eef1f5 50%) left/50% 100% no-repeat;opacity:.0}
+.env .from{position:absolute;left:34px;top:30px}
+.env .from .a{font-size:10.5px;color:#4b5a6b;line-height:1.6;margin-top:10px}
+.env .to{position:absolute;left:300px;top:150px;font-size:13px;line-height:1.7;color:#2a3644}
+.env .to small{display:block;font-size:9.5px;letter-spacing:2px;color:#8a96a4;text-transform:uppercase;font-weight:700}
+.env .stripe{position:absolute;left:0;right:0;bottom:0;height:14px;background:linear-gradient(90deg,var(--n) 70%,var(--o) 70%)}
+.env .stamp{position:absolute;right:34px;top:28px;width:74px;height:88px;border:2px dashed #c6ced8;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:9px;color:#a5b0bc;letter-spacing:1px;text-align:center}
+.cap{position:absolute;right:80px;top:110px;text-align:right}
+.cap h1{font-family:Montserrat;font-size:34px;font-weight:800;color:var(--n)}
+.cap p{font-size:15px;color:#4b5a6b;margin-top:6px;line-height:1.6}
+.cap .sw{display:flex;gap:8px;justify-content:flex-end;margin-top:14px}
+.cap .sw i{width:28px;height:28px;border-radius:50%;display:block;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.label{position:absolute;left:28px;bottom:22px;font-size:13px;letter-spacing:1.5px;color:#4b5a6b;background:rgba(255,255,255,.6);padding:7px 14px;border-radius:30px}
+</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+  <g id="bolt"><path d="M14 2 5 14h6l-1 8 9-12h-6z" fill="#f26b1d"/></g>
+</defs></svg>
+
+<div class="cap"><h1>Business Stationery Set</h1><p>Letterhead · Bill book · Envelope<br>Same colours and logo on every piece</p>
+  <div class="sw"><i style="background:#13294b"></i><i style="background:#f26b1d"></i><i style="background:#f1efe6"></i></div></div>
+
+<div class="sheet lh sh">
+  <div class="top">
+    <div class="logo"><div class="mark"><svg viewBox="0 0 24 24"><use href="#bolt"/></svg></div><div class="ln"><div class="t">SHYAM TRADERS</div><div class="s">Electrical goods · Wholesale</div></div></div>
+    <div class="ct">22 Ezra Street, 2nd Floor<br>Kolkata 700001<br>+91 90000 00000<br>hello@example.com<br>GSTIN 19AAAAA0000A1Z5</div>
+  </div>
+  <div class="bar"></div>
+  <div class="body">
+    <div class="ref"><span>Ref: ST/2026/412</span><span>18 November 2026</span></div>
+    <p>To<br><b>The Manager</b><br>Sanyal Builders, Rajarhat</p>
+    <p><b>Sub: Rate list for wiring material, December 2026</b></p>
+    <p>Dear Sir,</p>
+    <p>Thank you for your enquiry. Please find attached our rate list for house wiring cable, MCB boxes, switches and LED fittings for your new project at New Town.</p>
+    <p>Rates are valid till 31 December 2026. For orders above ₹50,000 we deliver free within Kolkata, and material reaches site within two working days.</p>
+    <p>For any change in quantity, please call or WhatsApp us on the number above.</p>
+    <p>Thanking you,</p>
+    <div class="sig">R. Agarwal</div>
+    <p style="margin-top:2px"><b>For Shyam Traders</b></p>
+  </div>
+  <svg class="wm" viewBox="0 0 24 24"><path d="M14 2 5 14h6l-1 8 9-12h-6z" fill="#13294b"/></svg>
+  <div class="foot"><span>www.example.com</span><span><b>Since 1994</b> · Ezra Street, Kolkata</span></div>
+</div>
+
+<div class="sheet bill sh">
+  <div class="hd">
+    <div class="logo"><div class="mark"><svg viewBox="0 0 24 24"><path d="M14 2 5 14h6l-1 8 9-12h-6z" fill="#fff"/></svg></div><div class="ln"><div class="t">SHYAM TRADERS</div><div class="s">Electrical goods · Wholesale</div></div></div>
+    <div class="inv"><b>TAX INVOICE</b><span>Original for buyer</span></div>
+  </div>
+  <div class="gst"><span>GSTIN 19AAAAA0000A1Z5</span><span>22 Ezra Street, Kolkata 700001 · +91 90000 00000</span></div>
+  <div class="meta">
+    <div class="f">Name<i>Maa Kali Electric, Howrah</i></div>
+    <div class="f">No. <span class="no">0457</span></div>
+    <div class="f">Address<i>12 G.T. Road, Salkia</i></div>
+    <div class="f">Date<i>21/11/26</i></div>
+  </div>
+  <table>
+    <tr><th style="width:26px">#</th><th>Item</th><th class="r" style="width:44px">Qty</th><th class="r" style="width:60px">Rate</th><th class="r" style="width:74px">Amount</th></tr>
+    <tr><td>1</td><td class="h">1.5 sq mm wire, 90 m</td><td class="r h">10</td><td class="r h">1,450</td><td class="r h">14,500</td></tr>
+    <tr><td>2</td><td class="h">MCB 32 A, double pole</td><td class="r h">12</td><td class="r h">380</td><td class="r h">4,560</td></tr>
+    <tr><td>3</td><td class="h">LED batten 20 W</td><td class="r h">24</td><td class="r h">210</td><td class="r h">5,040</td></tr>
+    <tr><td>4</td><td class="h">Modular switch 6 A</td><td class="r h">100</td><td class="r h">32</td><td class="r h">3,200</td></tr>
+    <tr><td>5</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>6</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>7</td><td></td><td></td><td></td><td></td></tr>
+  </table>
+  <div class="tot"><div>
+    <p><span>Sub total</span><span class="h">27,300</span></p>
+    <p><span>GST 18%</span><span class="h">4,914</span></p>
+    <p><span>Total ₹</span><span class="h">32,214</span></p>
+  </div></div>
+  <div class="ft"><span>Goods once sold are taken back only with bill, within 7 days.</span><span class="s">For Shyam Traders</span></div>
+</div>
+
+<div class="sheet env sh">
+  <div class="from">
+    <div class="logo"><div class="mark"><svg viewBox="0 0 24 24"><use href="#bolt"/></svg></div><div class="ln"><div class="t">SHYAM TRADERS</div><div class="s">Electrical goods · Wholesale</div></div></div>
+    <div class="a">22 Ezra Street, 2nd Floor, Kolkata 700001<br>+91 90000 00000 · www.example.com</div>
+  </div>
+  <div class="stamp">STAMP</div>
+  <div class="to"><small>To</small><b>The Manager</b><br>Sanyal Builders<br>Action Area I, Rajarhat<br>Kolkata 700156</div>
+  <div class="stripe"></div>
+</div>
+
+<div class="label">SAMPLE · Nexvora Technologies</div>
+</body></html>

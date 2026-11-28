@@ -12,7 +12,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: "How much will it cost?",
-    a: "Every website is one of three plans, each a one-time website price plus a monthly payment. Care is ₹6,999 plus ₹299 a month: a one-page website with hosting, domain renewal, backups and unlimited small changes. Grow is ₹13,999 plus ₹899 a month: five pages, a contact form and your own edit panel, plus 8 social media posts, Google Business Profile updates, festival banners and a small local Facebook ad every month. Grow Plus is the same website plus ₹1,399 a month, adding 12 posts, 2 print designs a month, a lead generation campaign and full business management software. Small jobs run from ₹299. Anything bigger, like an online shop or an app, gets its own number. You will know that number before any work starts.",
+    a: "Every website is one of three plans, each a one-time website price plus a monthly payment. Care is ₹6,999 plus ₹299 a month: a one-page website, 4 social media posts a month, backups and unlimited small changes, with the hosting and the yearly domain renewal paid from the plan. Grow is ₹13,999 plus ₹899 a month: five pages, a contact form and your own edit panel, plus 8 social media posts, Google Business Profile updates, festival banners and a small local Facebook ad every month. Grow Plus is ₹16,999 plus ₹1,399 a month: the Grow website as a phone app your customers install from a link, with 12 posts, 2 print designs a month, a lead generation campaign and full business management software. Small jobs run from ₹299. Anything bigger, like an online shop or an app, gets its own number. You will know that number before any work starts.",
   },
   {
     q: "Can I change my website myself?",
@@ -24,19 +24,19 @@ export const FAQS: Faq[] = [
   },
   {
     q: "My job is very small. Will you even take it?",
-    a: "Yes, and there is a whole price band for it: ₹299 to ₹5,999. A poster, a visiting card, a brochure, a flex or sunpack board, social media post designs, a Facebook page or YouTube channel set up, a quotation or bill format, an Excel sheet that calculates, a QR-code menu page, or your existing website made into a phone app. Design prices are for the design only: if you want it printed and delivered, send me the quantity and your pincode and I will tell you the total. Most small jobs come back the same day. A lot of people start here before they ask me about a website, which is a sensible way to do it.",
+    a: "Yes, and there is a whole price band for it: ₹299 to ₹5,999. A poster, a visiting card, a brochure, a flex or sunpack board, social media post designs, a Facebook page or YouTube channel set up, a quotation or bill format, an Excel sheet that calculates, a QR-code menu page, or your existing website made into a phone app. Design prices are for the design only: if you want it printed and delivered, send me the quantity and your pincode and I will tell you the total. Most small jobs come back in one to three days, the simplest ones the same day. A lot of people start here before they ask me about a website, which is a sensible way to do it.",
   },
   {
     q: "How does the payment work?",
-    a: "We agree it at the same time as the price, before any work starts, and it is written down with everything else. Small jobs are usually paid once you have the finished thing in your hand. Larger ones are split into stages so you are never paying far ahead of what has actually been done. Whatever we agree is what you pay. Nothing is added to the bill later because the job turned out to be harder than I thought. If you ask for something that was not in what we agreed, that is a separate thing: I will tell you what it costs before I build it, and you decide.",
+    a: "Websites: 50% in advance, and the rest when your website is ready. The monthly payment starts the day your website goes live. Small jobs are paid when you are happy with the finished work. Bigger custom work is split into stages, agreed and written down before it starts. Whatever we agree is what you pay. If you ask for something that was not in what we agreed, I tell you what it costs before I build it, and you decide.",
   },
   {
     q: "Will the website be in my name or yours?",
-    a: "Yours. Domain, hosting, Google and social accounts are registered to you wherever that is practical, and they stay under your control. A few things genuinely cannot work that way: a payment gateway has its own account rules, some third-party services are billed through mine, and occasionally a customer would simply rather I hold the technical side. Where that happens I will say so at the time and tell you what it means. Everything that can be in your name is, and if you ever want to move away from me you take it with you without needing my permission.",
+    a: "Your domain, your Google account and your social pages are registered in your name and stay under your control. Your website stays online on my hosting while your plan is paid, and the edit panel and business software run on my servers. A payment gateway, if you ever need one, has its own account rules. If you leave, your domain and all your files and records are handed over to you, without needing my permission.",
   },
   {
     q: "What happens after the website is live? Do I have to pay every month?",
-    a: "Yes. The monthly payment is part of every plan and starts on the day your website goes live: ₹299 for Care, ₹899 for Grow, ₹1,399 for Grow Plus. It covers hosting, domain renewal, backups and your changes, and on Grow and Grow Plus the posts, banners and ads your plan lists. Monthly plans run for at least 6 months. Pay for a year at once and get 2 months free.",
+    a: "Yes. The monthly payment is part of every plan and starts on the day your website goes live: ₹299 for Care, ₹899 for Grow, ₹1,399 for Grow Plus. It pays for keeping the website online (hosting) and for renewing your domain each year, plus backups, your changes and the posts your plan lists, and on Grow and Grow Plus the banners and ads too. Monthly plans run for at least 6 months. Pay for a year at once and get 2 months free.",
   },
   {
     q: "What happens if I stop paying the monthly amount?",
