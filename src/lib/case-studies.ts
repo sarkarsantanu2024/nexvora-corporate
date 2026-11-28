@@ -236,6 +236,50 @@ export const CASE_STUDIES: CaseStudy[] = [
     alt: "The ParaFlow banner: your club, your community, one simple app",
   },
 
+  {
+    slug: "socialpilot",
+    name: "SocialPilot AI",
+    group: "My own products",
+    kind: "Facebook marketing on autopilot, for businesses with several branches",
+    status: "Pilot",
+    when: "2026",
+    summary:
+      "Posts written with AI, scheduled and published to Facebook Pages, with reach and enquiries tracked. Built for coaching centres, gyms and play schools where every branch needs to post the same way.",
+    built: [
+      "Posts written with AI, then scheduled and published to Facebook Pages",
+      "Reach and enquiries tracked for each post",
+      "An ad suggestion the owner approves before anything runs",
+      "Enquiries captured in one place",
+    ],
+    tech: ["Next.js", "React", "Prisma", "Tailwind"],
+    result: "Running with a sample business to show the whole flow.",
+    href: "https://socialpilot.nexvoratechnologies.co.in",
+    image: "/work/socialpilot.png",
+    alt: "The SocialPilot AI home page, showing Facebook page automation",
+  },
+  {
+    slug: "msgflow",
+    name: "MsgFlow",
+    group: "My own products",
+    kind: "Turns WhatsApp orders and enquiries into proper records",
+    status: "Ongoing",
+    when: "2026",
+    summary:
+      "Reads the business messages a team already sends on WhatsApp and turns the orders and enquiries in them into proper records, Excel files and reports, then runs the follow-up.",
+    problem:
+      "Traders keep orders inside WhatsApp groups and scroll back through chats to find one.",
+    built: [
+      "Messages read and turned into orders and enquiries",
+      "Excel files and Google Sheets kept up to date from those records",
+      "Follow-ups run automatically",
+    ],
+    tech: ["Prisma", "AI"],
+    result: "Being built. Not in use by a business yet.",
+    href: "https://msg-flow.vercel.app/dashboard",
+    image: "/work/msgflow.png",
+    alt: "The MsgFlow sign-in screen",
+  },
+
   // ---- Built to show what is possible ------------------------------------
   {
     slug: "tirupati-balaji",

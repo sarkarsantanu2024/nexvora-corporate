@@ -1,0 +1,76 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<meta name="sample-size" content="2000x700">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700;800&family=Hind+Siliguri:wght@600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{margin:0;width:2000px;height:700px;overflow:hidden;font-family:Poppins,sans-serif;position:relative;
+  background:linear-gradient(115deg,#0b2a6b 0%,#0e3a8f 46%,#1452c4 100%);color:#fff}
+.burst{position:absolute;left:-200px;top:-300px;width:1300px;height:1300px;border-radius:50%;
+  background:repeating-conic-gradient(rgba(255,255,255,.045) 0 6deg,transparent 6deg 12deg)}
+.photo{position:absolute;right:0;top:0;bottom:0;width:660px;overflow:hidden;clip-path:polygon(18% 0,100% 0,100% 100%,0 100%)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,42,107,.55),rgba(11,42,107,0) 45%)}
+.stripe{position:absolute;right:552px;top:0;bottom:0;width:60px;background:#ffcc00;transform:skewX(-11deg);transform-origin:top}
+.stripe2{position:absolute;right:627px;top:0;bottom:0;width:14px;background:#ff3b30;transform:skewX(-11deg)}
+.brand{position:absolute;left:70px;top:46px;display:flex;align-items:center;gap:20px}
+.logo{width:84px;height:84px;border-radius:20px;background:#ffcc00;display:flex;align-items:center;justify-content:center}
+.logo svg{width:46px;height:46px}
+.brand .en{font-family:Anton,sans-serif;font-size:50px;letter-spacing:1.5px;line-height:1}
+.brand .bn{font-family:'Hind Siliguri';font-size:24px;font-weight:700;color:#ffd84d;margin-top:4px}
+.main{position:absolute;left:70px;top:190px}
+.kicker{display:inline-block;background:#ff3b30;font-weight:700;font-size:26px;letter-spacing:3px;padding:6px 22px;border-radius:6px;text-transform:uppercase}
+.main h1{font-family:Anton,sans-serif;font-size:112px;line-height:1;margin-top:18px;letter-spacing:1px}
+.main h1 span{color:#ffcc00}
+.main p{font-size:30px;font-weight:500;margin-top:10px;opacity:.95}
+.chips{position:absolute;left:70px;bottom:118px;display:flex;gap:18px}
+.chip{background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.35);border-radius:14px;padding:12px 22px;font-size:24px;font-weight:600;display:flex;align-items:center;gap:12px}
+.chip b{color:#ffcc00;font-weight:800}
+.bar{position:absolute;left:0;right:0;bottom:0;height:86px;background:#ffcc00;color:#0b2a6b;display:flex;align-items:center;padding:0 70px;gap:48px;font-size:28px;font-weight:700}
+.bar .ph{font-size:38px;font-weight:800;display:flex;align-items:center;gap:14px}
+.bar .ph svg{width:36px;height:36px}
+.bar .addr{font-weight:600;font-size:25px;flex:1}
+.bar .wa{background:#0b2a6b;color:#fff;font-size:22px;padding:10px 22px;border-radius:40px;font-weight:600}
+.price{position:absolute;right:70px;top:60px;width:240px;height:240px;border-radius:50%;background:#ff3b30;border:8px solid #fff;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 18px 40px rgba(0,0,0,.35);transform:rotate(8deg)}
+.price small{font-size:18px;font-weight:600;letter-spacing:.5px}
+.price b{font-family:Anton;font-size:66px;line-height:1}
+.price span{font-size:22px;font-weight:600}
+.eye{position:absolute;width:26px;height:26px;border-radius:50%;background:radial-gradient(circle,#2b2b2b 0 5px,#c9c9c9 6px 9px,#8d8d8d 10px 13px);box-shadow:0 1px 2px rgba(0,0,0,.4)}
+.label{position:absolute;right:28px;bottom:102px;font-size:15px;letter-spacing:1.5px;color:#fff;background:rgba(11,42,107,.75);padding:6px 14px;border-radius:20px;z-index:5}
+</style></head>
+<body>
+<div class="burst"></div>
+<div class="photo"><img src="../../../public/demo/mobile-shop/images/cracked-screen.jpg" alt="" style="object-position:60% 50%"></div>
+<div class="stripe2"></div><div class="stripe"></div>
+
+<div class="brand">
+  <div class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#0b2a6b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></div>
+  <div><div class="en">SHREE DURGA MOBILE POINT</div><div class="bn">শ্রী দুর্গা মোবাইল পয়েন্ট</div></div>
+</div>
+
+<div class="main">
+  <div class="kicker">Diwali Exchange Mela</div>
+  <h1>OLD PHONE <span>&rarr;</span> NEW PHONE</h1>
+  <p>Bring your old phone, take home a new one the same day</p>
+</div>
+
+<div class="chips">
+  <div class="chip">EMI from <b>₹999/month</b></div>
+  <div class="chip">Screen change in <b>1 hour</b></div>
+  <div class="chip">Covers, chargers &amp; <b>earphones</b></div>
+</div>
+
+<div class="price"><small>Exchange bonus</small><b>₹2,000</b><span>extra*</span></div>
+
+<div class="bar">
+  <div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="#0b2a6b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>+91 90000 00000</div>
+  <div class="addr">8 Station Road, near Dum Dum Junction, Kolkata 700028</div>
+  <div class="wa">WhatsApp for price</div>
+</div>
+
+<div class="eye" style="left:16px;top:16px"></div><div class="eye" style="right:16px;top:16px"></div>
+<div class="eye" style="left:16px;bottom:16px"></div><div class="eye" style="right:16px;bottom:16px"></div>
+<div class="eye" style="left:987px;top:16px"></div>
+<div class="label">SAMPLE · Nexvora Technologies · *on selected models</div>
+</body></html>

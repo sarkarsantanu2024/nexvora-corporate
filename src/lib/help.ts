@@ -65,7 +65,7 @@ export const HELP_GROUPS: HelpGroup[] = [
       "Brochures",
       "Designs for Facebook, Instagram and WhatsApp",
       "Letterhead, quotation and bill formats",
-      "Excel sheets, presentations and bio-data",
+      "Excel sheets, presentations and business documents",
     ],
   },
 ];

@@ -1,0 +1,106 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<meta name="sample-size" content="1600x1100">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&family=Lato:wght@400;700&family=Noto+Serif+Bengali:wght@600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{margin:0;width:1600px;height:1100px;overflow:hidden;font-family:Lato,sans-serif;position:relative;
+  background:radial-gradient(ellipse at 40% 30%,#f3ece4 0%,#e4d9cc 60%,#d6c8b8 100%)}
+.petals{position:absolute;border-radius:50% 0;background:#c94c3c;opacity:.75}
+.front{position:absolute;left:90px;top:200px;width:500px;height:720px;background:#7a1020;transform:rotate(-3deg);border-radius:4px;overflow:hidden;
+  box-shadow:0 2px 4px rgba(0,0,0,.2),0 40px 70px -20px rgba(70,30,10,.5)}
+.front .b1{position:absolute;inset:20px;border:2px solid #d4a64a}
+.front .b2{position:absolute;inset:28px;border:1px solid rgba(212,166,74,.5)}
+.front .c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#f5e3b5}
+.front .bn{font-family:'Noto Serif Bengali';font-size:46px;font-weight:700;color:#e8c26a;margin-top:26px}
+.front .sub{font-size:13px;letter-spacing:6px;text-transform:uppercase;color:#e9d39d;margin-top:6px}
+.front .names{font-family:'Great Vibes',cursive;font-size:64px;color:#fbecc6;line-height:1.05;margin-top:30px}
+.front .amp{font-family:'Cormorant Garamond';font-style:italic;font-size:30px;color:#d4a64a;display:block;margin:2px 0}
+.front .date{margin-top:30px;font-family:'Cormorant Garamond';font-size:24px;font-weight:600;letter-spacing:3px;color:#f5e3b5;border-top:1px solid rgba(212,166,74,.6);border-bottom:1px solid rgba(212,166,74,.6);padding:8px 24px}
+.inside{position:absolute;left:640px;top:180px;width:880px;height:740px;display:flex;transform:rotate(1.5deg);
+  filter:drop-shadow(0 30px 40px rgba(70,30,10,.35)) drop-shadow(0 2px 3px rgba(0,0,0,.15))}
+.page{flex:1;background:#fdf8ee;position:relative;overflow:hidden}
+.page.l{background:linear-gradient(90deg,#fdf8ee 85%,#efe6d4 100%);border-radius:4px 0 0 4px}
+.page.r{background:linear-gradient(90deg,#ece2cf 0%,#fdf8ee 12%);border-radius:0 4px 4px 0}
+.page .bd{position:absolute;inset:18px;border:1px solid #d4a64a}
+.pl{position:absolute;inset:0;padding:66px 54px 50px;text-align:center;color:#4a1a1a}
+.pl h3{font-family:'Cormorant Garamond';font-size:30px;font-weight:700;color:#7a1020;letter-spacing:1px}
+.pl .orn{color:#c4943a;font-size:18px;letter-spacing:8px;margin:6px 0 18px}
+.ev{margin-bottom:22px}
+.ev b{display:block;font-family:'Cormorant Garamond';font-size:25px;font-weight:700;color:#7a1020}
+.ev .bnl{font-family:'Noto Serif Bengali';font-size:15px;color:#a0742c;font-weight:600}
+.ev span{display:block;font-size:15px;color:#5b3a2e;line-height:1.55;margin-top:2px}
+.pr{position:absolute;inset:0;padding:66px 58px 50px;text-align:center;color:#4a1a1a}
+.pr .bless{font-family:'Noto Serif Bengali';font-size:17px;color:#a0742c;font-weight:600}
+.pr .host{font-family:'Cormorant Garamond';font-size:22px;font-weight:600;color:#4a1a1a;margin-top:18px;line-height:1.35}
+.pr .req{font-family:'Cormorant Garamond';font-style:italic;font-size:20px;color:#6b4a3a;margin-top:12px;line-height:1.4}
+.pr .nm{font-family:'Great Vibes';font-size:54px;color:#7a1020;line-height:1.1;margin-top:12px}
+.pr .of{font-size:14px;color:#6b4a3a;line-height:1.5}
+.pr .with{font-family:'Cormorant Garamond';font-style:italic;font-size:20px;color:#a0742c;margin:4px 0}
+.pr .when{margin-top:20px;font-family:'Cormorant Garamond';font-size:22px;font-weight:700;color:#7a1020;letter-spacing:1px}
+.pr .venue{font-size:15px;color:#5b3a2e;margin-top:4px;line-height:1.5}
+.pr .rsvp{position:absolute;left:58px;right:58px;bottom:46px;font-size:13.5px;color:#6b4a3a;border-top:1px solid #e6d3ad;padding-top:12px;line-height:1.6}
+.cap{position:absolute;left:0;right:0;top:64px;text-align:center}
+.cap h1{font-family:'Cormorant Garamond';font-size:42px;font-weight:600;color:#3a2420}
+.cap p{font-size:15px;color:#7a6658;margin-top:4px;letter-spacing:1px}
+.tag{position:absolute;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#8a7262;font-weight:700}
+.label{position:absolute;right:28px;bottom:22px;font-size:13px;letter-spacing:1.5px;color:#6f5a4a;background:rgba(255,255,255,.55);padding:7px 14px;border-radius:30px}
+</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+  <g id="alp">
+    <circle cx="0" cy="0" r="16" fill="none" stroke="currentColor" stroke-width="2"/>
+    <circle cx="0" cy="0" r="6" fill="currentColor"/>
+    <g id="pt"><path d="M0-22C9-34 9-50 0-62-9-50-9-34 0-22z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="0" cy="-70" r="3" fill="currentColor"/></g>
+    <use href="#pt" transform="rotate(45)"/><use href="#pt" transform="rotate(90)"/><use href="#pt" transform="rotate(135)"/>
+    <use href="#pt" transform="rotate(180)"/><use href="#pt" transform="rotate(225)"/><use href="#pt" transform="rotate(270)"/><use href="#pt" transform="rotate(315)"/>
+    <circle cx="0" cy="0" r="82" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2 6"/>
+  </g>
+</defs></svg>
+
+<div class="cap"><h1>Wedding Card · Front &amp; Inside</h1><p>7 × 10 inch folded card · textured board · gold print</p></div>
+
+<div class="front">
+  <div class="b1"></div><div class="b2"></div>
+  <svg style="position:absolute;left:-90px;top:-90px;color:#d4a64a;opacity:.35" width="200" height="200" viewBox="-100 -100 200 200"><use href="#alp"/></svg>
+  <svg style="position:absolute;right:-90px;bottom:-90px;color:#d4a64a;opacity:.35" width="200" height="200" viewBox="-100 -100 200 200"><use href="#alp"/></svg>
+  <div class="c">
+    <svg style="color:#e8c26a" width="150" height="150" viewBox="-100 -100 200 200"><use href="#alp"/></svg>
+    <div class="bn">শুভ বিবাহ</div>
+    <div class="sub">Shubho Bibaho</div>
+    <div class="names">Rupsa<span class="amp">&amp;</span>Arnab</div>
+    <div class="date">Friday · 5 February 2027</div>
+  </div>
+</div>
+
+<div class="inside">
+  <div class="page l"><div class="bd"></div>
+    <div class="pl">
+      <h3>The Celebrations</h3>
+      <div class="orn">✦ ✦ ✦</div>
+      <div class="ev"><b>Ashirbad</b><div class="bnl">আশীর্বাদ</div><span>Tuesday, 2 February · 11 am<br>At our home, Bhowanipore</span></div>
+      <div class="ev"><b>Gaye Holud</b><div class="bnl">গায়ে হলুদ</div><span>Friday, 5 February · 8 am<br>At our home, Bhowanipore</span></div>
+      <div class="ev"><b>Biye &amp; Dinner</b><div class="bnl">বিবাহ ও প্রীতিভোজ</div><span>Friday, 5 February · from 7 pm<br>Lagna 9:42 pm</span></div>
+      <div class="ev"><b>Bou Bhat</b><div class="bnl">বৌভাত</div><span>Sunday, 7 February · from 7:30 pm<br>Hosted by the groom's family, Behala</span></div>
+    </div>
+  </div>
+  <div class="page r"><div class="bd"></div>
+    <div class="pr">
+      <div class="bless">শ্রী শ্রী প্রজাপতয়ে নমঃ</div>
+      <div class="host">Smt. Sharmila Mitra<br>&amp; Shri Debashis Mitra</div>
+      <div class="req">request the pleasure of your company<br>at the marriage of their daughter</div>
+      <div class="nm">Rupsa</div>
+      <div class="with">with</div>
+      <div class="nm" style="margin-top:0">Arnab</div>
+      <div class="of">son of Smt. Ruma Ghosh &amp; Shri Partha Ghosh, Behala</div>
+      <div class="when">Friday, 5 February 2027 · 7 pm</div>
+      <div class="venue">Swarnalata Banquet<br>41 Hazra Road, Kolkata 700026</div>
+      <div class="rsvp">With best compliments from the Mitra family<br>RSVP: +91 90000 00000 &nbsp;·&nbsp; hello@example.com</div>
+    </div>
+  </div>
+</div>
+
+<div class="tag" style="left:282px;top:960px">Front</div>
+<div class="tag" style="left:1046px;top:960px">Inside</div>
+<div class="label">SAMPLE · Nexvora Technologies</div>
+</body></html>

@@ -323,6 +323,9 @@ export function PriceCalculator() {
                           </p>
                         </div>
                       </div>
+                      <p className="mt-3 rounded-lg bg-amber-50 px-3 py-2 text-sm font-semibold leading-snug text-amber-950 ring-1 ring-inset ring-amber-300">
+                        ★ {p.highlight}
+                      </p>
                       <ul className="mt-3 space-y-1.5 border-t border-slate-200 pt-3 text-sm text-slate-700">
                         {[...p.includes, ...p.monthlyIncludes].map((line) => (
                           <li key={line} className="flex gap-2">
@@ -393,7 +396,7 @@ export function PriceCalculator() {
                     info
                   </span>
                   <span className="flex-1">
-                    What this total does not include
+                    What is not in the price
                   </span>
                   <span
                     aria-hidden="true"
@@ -464,7 +467,7 @@ export function PriceCalculator() {
                   <p className="mt-0.5 text-xs text-slate-500">
                     {count === 0
                       ? "Nothing selected yet"
-                      : `${count} item${count > 1 ? "s" : ""} selected · printing and ad money extra`}
+                      : `${count} item${count > 1 ? "s" : ""} selected · printing and extra ad money not included`}
                   </p>
                 </div>
                 {count > 0 && (

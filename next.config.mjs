@@ -14,6 +14,12 @@ const nextConfig = {
   // but the error looks alarming and costs half an hour to disbelieve.
   distDir: process.env.NEXT_DIST_DIR || ".next",
 
+  // /examples was folded into /projects on 2026-11-29. Old links and search
+  // results land on the new page instead of a 404.
+  async redirects() {
+    return [{ source: "/examples", destination: "/projects", permanent: true }];
+  },
+
   // The client demos.
   //
   // Each one is a whole standalone website in a single folder under

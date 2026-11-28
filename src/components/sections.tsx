@@ -120,7 +120,7 @@ const PROMISES = [
   {
     icon: "key",
     title: "Your business stays yours",
-    body: "Domain, hosting, Google account, Facebook page: registered in your name wherever it is practical. You can walk away with all of it.",
+    body: "Your domain, Google account and Facebook page are in your name. Your website stays online on my hosting while your plan is paid. If you leave, I hand over your domain and all your files.",
   },
   {
     icon: "warning",
@@ -154,7 +154,7 @@ const STEPS = [
   {
     icon: "payments",
     title: "You agree it, and I start",
-    body: "Nothing begins until you have the price and have said yes to it. How and when you pay is settled in that same conversation, in writing, so there is never a figure you did not expect.",
+    body: "Nothing begins until you have the price and have said yes to it. For a website you pay 50% to start and the rest when it is ready. Small jobs are paid when you are happy with the finished work.",
   },
   {
     icon: "notifications_active",
@@ -169,7 +169,7 @@ const STEPS = [
   {
     icon: "rocket_launch",
     title: "It goes online",
-    body: "Once you have approved it and the final payment is done, I put it live and hand over the accounts.",
+    body: "Once you have approved it and paid the rest, I put it live. Your monthly payment starts that day.",
   },
 ];
 
@@ -442,8 +442,8 @@ export function PuttingOff() {
           can be built too.
         </p>
         <p className="mt-5 rounded-2xl border-l-4 border-brand-500 bg-white px-5 py-4 font-medium text-slate-800 shadow-sm">
-          You hear the price before any work starts, the domain and hosting
-          stay under your control wherever practical, and you talk to the person doing the
+          You hear the price before any work starts, your domain and
+          accounts are in your name, and you talk to the person doing the
           work, not to a sales desk.
         </p>
       </Reveal>
@@ -848,16 +848,16 @@ export function Pricing() {
           How much will it cost?
         </h2>
         <p className="mt-5 leading-relaxed text-slate-600">
-          There is no single price for every business. A one-page website
-          and a full online shop are not the same job. A simple site may
-          need a few pages. A business application may need a database, a
-          login, an admin panel and a lot more besides.
+          Every website is one of three plans: Care, Grow and Grow Plus.
+          Each plan is one price for the website and a small payment every
+          month. Small jobs have fixed prices too, all written on the Price
+          page.
         </p>
         <p className="mt-4 leading-relaxed text-slate-600">
-          So I am not going to put a made-up &ldquo;starting from
-          ₹X&rdquo; on this page just to get you to call. Once I know what
-          you actually need, I will look at it properly and give you a
-          number for it.
+          Only bigger work, like an online shop, custom software or an
+          app, gets its own number. Once I know what you actually need, I
+          will look at it properly and tell you that number before any
+          work starts.
         </p>
         <p className="mt-4 leading-relaxed text-slate-600">
           No surprise invoice later because the job quietly became
@@ -869,13 +869,13 @@ export function Pricing() {
       <Reveal delay={120} className="self-start">
         <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6 shadow-sm sm:p-8">
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">
-            For suitable projects
+            How it works
           </p>
           <p className="mt-4 text-2xl font-bold tracking-tight sm:text-3xl">
             One agreed price for the agreed work.
           </p>
           <p className="mt-1 text-2xl font-bold tracking-tight text-slate-500 sm:text-3xl">
-            Payment on the terms we settle with it.
+            Websites: 50% in advance, the rest when it is ready.
           </p>
           <ul className="mt-7 space-y-3 border-t border-slate-200 pt-6 text-sm text-slate-700">
             {[
@@ -932,7 +932,7 @@ export function Pricing() {
                 Small jobs
               </p>
               <h2 className="mt-4 text-2xl font-bold tracking-tight sm:text-3xl 2xl:text-4xl">
-                Small job? ₹299 to ₹5,999, and usually back the same day.
+                Small job? ₹299 to ₹5,999, usually back in one to three days.
               </h2>
               <p className="mt-4 leading-relaxed text-slate-700">
                 Not everything is a website. Sometimes you need one poster
@@ -942,9 +942,9 @@ export function Pricing() {
               </p>
               <p className="mt-3 leading-relaxed text-slate-700">
                 I do. Send it on WhatsApp with whatever details and photos
-                you have. The smallest jobs come back within minutes of me
-                reading your message. If it needs a change, say so and it
-                comes back changed.
+                you have. Most small jobs come back in one to three days,
+                and the simplest ones the same day. If it needs a change,
+                say so and it comes back changed.
               </p>
             </div>
 
@@ -955,7 +955,8 @@ export function Pricing() {
               <ul className="mt-4 space-y-3 text-sm text-slate-700">
                 {[
                   "You are told the price before I touch it.",
-                  "Nothing in this range needs an advance conversation. Pay when you are happy with it.",
+                  "Want to see what you get first? There is a sample of every job on the Demos page.",
+                  "Small jobs are paid when you are happy with the finished work.",
                   "Design prices are for the design only. Want it printed and delivered? WhatsApp me the quantity and your pincode and I will tell you the total cost.",
                   "₹5,999 is where this band ends, not where the work does. An online shop, custom software or a Play Store app gets a proper look and its own number.",
                   "Domain, hosting and any advertising money are separate, and never inside these figures.",
@@ -1107,6 +1108,15 @@ export function Pricing() {
                     or {rupees(yearly(p.monthly))} a year (2 months free)
                   </p>
                 </div>
+
+                {/* The one line that sells this plan, set apart so it is the
+                    first thing read after the price. */}
+                <p className="mt-5 flex gap-2.5 rounded-xl bg-gradient-to-br from-amber-50 to-orange-50 px-4 py-3 text-[15px] font-semibold leading-snug text-amber-950 ring-1 ring-inset ring-amber-300">
+                  <span aria-hidden="true" className="material-symbols-rounded mt-px shrink-0 text-[22px] text-amber-600">
+                    star
+                  </span>
+                  <span>{p.highlight}</span>
+                </p>
 
                 <div className="mt-6 flex-1 border-t border-slate-100 pt-5">
                   <p className="text-xs font-semibold uppercase tracking-[0.15em] text-slate-500">
@@ -1305,7 +1315,7 @@ export function Pricing() {
             >
               info
             </span>
-            What no price on this page includes
+            What is not in the price
           </h2>
           <p className="mt-3 max-w-3xl leading-relaxed text-amber-900/90">
             These are running costs. They are paid to the provider, in
@@ -1439,8 +1449,9 @@ export function Examples() {
         </h2>
         <p className="mt-3 text-slate-600">
           Not mock-ups or template previews, but screenshots of software that
-          is running right now, with real people using it. Open any of
-          them and look for yourself.
+          is running right now. Each card says whether it is my own
+          product, a client&apos;s site or a demo. Open any of them and look
+          for yourself.
         </p>
       </Reveal>
 
@@ -1674,10 +1685,9 @@ export function Products() {
           I also build my own software
         </h2>
         <p className="mt-3 text-slate-600">
-          Nexvora is not only a service business. These are products I
-          built and still run for real businesses, which means I know
-          what happens to software after it goes live, not just up to the
-          day it launches.
+          Nexvora is not only a service business. These are my own
+          products. Some are live, some are coming soon, and one is a
+          demo. Each card says which.
         </p>
       </Reveal>
 
@@ -1827,7 +1837,7 @@ export function WhyIStarted() {
         </p>
         <p className="mt-4 leading-relaxed text-slate-600">
           What they get instead is a quotation written for a company ten
-          times their size, a yearly maintenance charge on top, and a
+          times their size, running costs nobody explained, and a
           marketing retainer they cannot justify. So most of them stay
           offline, or end up with a half-finished page nobody ever updates.
         </p>
@@ -2294,7 +2304,7 @@ export function Contact() {
               Message any time. I reply the same working day.
             </p>
             <p className="mt-3 leading-relaxed text-slate-600">
-              There is no form to fill in and no office hours to catch. Send a
+              Fill in the short form, or just send a
               message, a voice note or a photograph of something you have
               written down, and you will hear back from me, not from an
               assistant, and not next week.

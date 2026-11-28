@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="sample-size" content="1800x1000">
+<title>Website repair sample</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Hind+Siliguri:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    margin: 0; width: 1800px; height: 1000px; overflow: hidden; position: relative;
+    font-family: Inter, sans-serif; color: #1c1c1c;
+    background: linear-gradient(135deg, #eef1f5 0%, #e3e8ef 100%);
+  }
+  .pane { position: absolute; top: 108px; width: 820px; }
+  .pane.before { left: 60px; }
+  .pane.after { left: 920px; }
+  .tagline { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+  .pill { font-weight: 800; font-size: 20px; letter-spacing: .16em; padding: 9px 22px; border-radius: 999px; color: #fff; }
+  .before .pill { background: #c8372d; }
+  .after .pill { background: #1f8a4c; }
+  .tagline .note { font-size: 17px; color: #4b5563; font-weight: 500; }
+
+  .win { width: 820px; height: 740px; border-radius: 14px; overflow: hidden; background: #fff; box-shadow: 0 30px 70px rgba(20,30,50,.18), 0 2px 6px rgba(0,0,0,.08); display: flex; flex-direction: column; position: relative; }
+  .chrome { height: 78px; flex: none; background: #f1f3f5; border-bottom: 1px solid #dde1e6; }
+  .tabs { height: 36px; display: flex; align-items: flex-end; padding: 0 12px; gap: 8px; }
+  .dots { display: flex; gap: 7px; margin-right: 10px; align-self: center; }
+  .dots i { width: 12px; height: 12px; border-radius: 50%; display: block; }
+  .tab { background: #fff; border-radius: 9px 9px 0 0; height: 28px; padding: 0 14px; display: flex; align-items: center; gap: 8px; font-size: 12.5px; color: #333; width: 230px; }
+  .tab .fav { width: 14px; height: 14px; border-radius: 3px; flex: none; }
+  .bar { height: 42px; display: flex; align-items: center; gap: 12px; padding: 0 14px; background: #fff; }
+  .nav { margin-left: 30px; display: flex; gap: 12px; color: #6b7280; font-size: 16px; }
+  .url { flex: 1; height: 30px; border-radius: 15px; background: #f1f3f5; display: flex; align-items: center; gap: 8px; padding: 0 14px; font-size: 13.5px; color: #333; }
+  .warn { color: #c8372d; font-weight: 600; display: flex; align-items: center; gap: 5px; }
+  .warn::after { content: ""; width: 1px; height: 14px; background: #c9ccd1; margin-left: 4px; }
+  .lock { display: flex; align-items: center; color: #1f8a4c; }
+
+  /* ---------- BEFORE page ---------- */
+  .old { flex: 1; font-family: "Times New Roman", Times, serif; background: #fdfdf6; position: relative; overflow: hidden; }
+  .old .hdr { background: #7b1f3a; color: #ffe; padding: 10px 16px; height: 70px; position: relative; }
+  .old .hdr .nm { font-size: 30px; font-weight: bold; font-style: italic; }
+  .old .menu { position: absolute; left: 230px; top: 26px; display: flex; gap: 2px; }
+  .old .menu a { background: #f3d14b; color: #00e; text-decoration: underline; font-size: 17px; padding: 4px 6px; border: 2px outset #f3d14b; white-space: nowrap; }
+  .old .menu a:nth-child(4) { margin-left: -18px; margin-top: 12px; }
+  .old .marq { background: #ffef9e; color: #b00; font-size: 15px; padding: 3px 10px; white-space: nowrap; overflow: hidden; border-bottom: 1px solid #d6c56a; }
+  .broken { margin: 18px 0 0 18px; width: 470px; height: 250px; border: 1px solid #b7b7b7; background: #f4f4f4; position: relative; }
+  .broken .bi { position: absolute; left: 10px; top: 10px; display: flex; gap: 6px; align-items: center; font-family: Arial, sans-serif; font-size: 13px; color: #666; }
+  .old h2 { position: absolute; left: 170px; top: 200px; font-size: 40px; color: #7b1f3a; width: 520px; line-height: .95; }
+  .old h2 + p { position: absolute; left: 300px; top: 236px; font-size: 22px; color: #333; width: 480px; }
+  .old .side { position: absolute; right: 16px; top: 120px; width: 270px; font-size: 16px; color: #222; line-height: 1.25; }
+  .old .side b { color: #7b1f3a; }
+  .old .btn { position: absolute; left: 30px; top: 400px; width: 170px; height: 40px; background: linear-gradient(#ddd,#aaa); border: 2px outset #ccc; font-size: 17px; white-space: nowrap; overflow: visible; padding: 8px 6px; color: #333; }
+  .old .err { position: absolute; left: 34px; top: 452px; font-family: Arial, sans-serif; font-size: 13px; color: #c8372d; }
+  .old .grid { position: absolute; left: 18px; top: 490px; display: flex; gap: 12px; }
+  .old .grid div { width: 150px; height: 120px; background-size: cover; background-position: center; border: 3px ridge #c9a; }
+  .old .grid div.stretch { width: 230px; background-size: 100% 100%; }
+  .old .grid div.miss { background: #f4f4f4; border: 1px solid #b7b7b7; position: relative; }
+  .old .foot { position: absolute; left: 0; right: 0; bottom: 0; background: #7b1f3a; color: #ffe; font-size: 13px; padding: 7px 16px; }
+  .old .counter { position: absolute; right: 16px; bottom: 38px; font-family: "Courier New", monospace; background: #000; color: #0f0; font-size: 13px; padding: 3px 7px; }
+  .old .pop { position: absolute; right: 40px; top: 380px; width: 250px; background: #fff; border: 1px solid #999; box-shadow: 3px 3px 0 #999; font-family: Arial, sans-serif; font-size: 13px; padding: 10px 12px; color: #333; transform: rotate(-1deg); }
+  .old .pop b { color: #c8372d; display: block; margin-bottom: 4px; }
+
+  /* markers */
+  .mk { position: absolute; width: 30px; height: 30px; border-radius: 50%; color: #fff; font-weight: 800; font-size: 15px; display: grid; place-items: center; box-shadow: 0 3px 8px rgba(0,0,0,.25); z-index: 5; border: 2px solid #fff; font-family: Inter, sans-serif; }
+  .before .mk { background: #c8372d; }
+  .after .mk { background: #1f8a4c; }
+
+  /* ---------- AFTER page ---------- */
+  .new { flex: 1; background: #fffaf4; position: relative; overflow: hidden; }
+  .new .hdr { height: 64px; display: flex; align-items: center; justify-content: space-between; padding: 0 26px; background: #fff; border-bottom: 1px solid #f0e6d8; }
+  .new .logo { display: flex; flex-direction: column; line-height: 1; }
+  .new .logo b { font-family: "Playfair Display", serif; font-size: 23px; color: #7b1f3a; }
+  .new .logo span { font-family: "Hind Siliguri", sans-serif; font-size: 13px; color: #b0814a; margin-top: 3px; }
+  .new .links { display: flex; gap: 22px; font-size: 14px; color: #3d3530; font-weight: 500; align-items: center; }
+  .new .links .cta { background: #7b1f3a; color: #fff; padding: 8px 14px; border-radius: 8px; font-weight: 600; }
+  .new .hero { height: 330px; position: relative; background: url(../../../public/demo/saree/images/shop-browsing.jpg) center 40%/cover; }
+  .new .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(40,10,20,.85) 0%, rgba(40,10,20,.55) 50%, rgba(40,10,20,.05) 100%); }
+  .new .hero .in { position: absolute; left: 34px; top: 52px; z-index: 2; color: #fff; width: 420px; }
+  .new .hero .ey { font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: #f2c98a; font-weight: 700; }
+  .new .hero h2 { font-family: "Playfair Display", serif; font-size: 40px; line-height: 1.1; margin-top: 10px; }
+  .new .hero p { font-size: 15px; color: #f3e7e1; margin-top: 12px; line-height: 1.5; }
+  .new .hero .btns { display: flex; gap: 10px; margin-top: 20px; }
+  .new .b1 { background: #25a35a; color: #fff; padding: 11px 18px; border-radius: 9px; font-weight: 700; font-size: 14px; display: flex; gap: 7px; align-items: center; }
+  .new .b2 { background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.5); color: #fff; padding: 11px 18px; border-radius: 9px; font-weight: 600; font-size: 14px; }
+  .new .sec { padding: 18px 26px 0; }
+  .new .sec h3 { font-size: 18px; color: #2b2320; display: flex; justify-content: space-between; align-items: baseline; }
+  .new .sec h3 span { font-size: 13px; color: #7b1f3a; font-weight: 600; }
+  .new .cards { display: flex; gap: 14px; margin-top: 14px; }
+  .new .card { flex: 1; background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 8px rgba(60,30,20,.08); }
+  .new .card .im { height: 108px; background-size: cover; background-position: center; }
+  .new .card .tx { padding: 10px 12px; }
+  .new .card .t { font-weight: 700; font-size: 14px; }
+  .new .card .p { font-size: 13px; color: #7b1f3a; font-weight: 700; margin-top: 3px; }
+  .new .foot { position: absolute; left: 0; right: 0; bottom: 0; height: 42px; background: #2b1a1d; color: #e8d9cc; font-size: 12.5px; display: flex; align-items: center; justify-content: space-between; padding: 0 26px; }
+
+  .legend { margin-top: 18px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .legend div { background: #fff; border-radius: 10px; padding: 8px 12px 8px 8px; font-size: 13.5px; color: #374151; display: flex; gap: 8px; align-items: center; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .legend i { width: 22px; height: 22px; border-radius: 50%; color: #fff; font-style: normal; font-weight: 800; font-size: 12px; display: grid; place-items: center; flex: none; }
+  .before .legend i { background: #c8372d; }
+  .after .legend i { background: #1f8a4c; }
+
+  .arrow { position: absolute; left: 880px; top: 470px; width: 40px; height: 40px; z-index: 6; border-radius: 50%; background: #111827; display: grid; place-items: center; box-shadow: 0 6px 16px rgba(0,0,0,.25); transform: translateX(-50%); margin-left: 20px; }
+  .title { position: absolute; left: 60px; top: 38px; font-size: 26px; font-weight: 800; color: #111827; }
+  .title span { font-weight: 500; color: #6b7280; font-size: 18px; margin-left: 10px; }
+  .label { position: absolute; right: 30px; top: 40px; background: #fff; color: #4b5563; font-size: 13px; font-weight: 600; letter-spacing: .08em; padding: 7px 14px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+</style>
+</head>
+<body>
+  <div class="title">Website repair <span>Same shop, same web address, now working properly.</span></div>
+  <div class="label">SAMPLE · Nexvora Technologies</div>
+
+  <!-- BEFORE -->
+  <div class="pane before">
+    <div class="tagline"><div class="pill">BEFORE</div><div class="note">What customers were seeing</div></div>
+    <div class="win">
+      <div class="chrome">
+        <div class="tabs">
+          <div class="dots"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i></div>
+          <div class="tab"><span class="fav" style="background:#ccc"></span>Tant Ghar - Home Page</div>
+        </div>
+        <div class="bar">
+          <div class="nav"><span>&#8592;</span><span>&#8594;</span><span>&#8635;</span></div>
+          <div class="url"><span class="warn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#c8372d" stroke-width="2.4"><path d="M12 3 2 21h20L12 3z"/><path d="M12 10v5M12 18v.5" stroke-linecap="round"/></svg>Not secure</span><span style="color:#6b7280">http://www.example.com/index_new_final.html</span></div>
+        </div>
+      </div>
+      <div class="old">
+        <div class="hdr"><div class="nm">Tant Ghar</div>
+          <div class="menu"><a>HOME</a><a>About Us</a><a>SAREES</a><a>Contact&nbsp;Us</a><a>Gallery</a><a>Offers!!</a></div>
+        </div>
+        <div class="marq">*** WELCOME TO OUR WEBSITE *** PUJA OFFER 2019 *** NEW STOCK ARRIVED *** WELCOME TO OUR W</div>
+        <div class="broken"><div class="bi"><svg width="18" height="18" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="2" fill="#fff" stroke="#888"/><path d="M5 17l4-5 3 3 3-4 4 6z" fill="#7cb342"/><circle cx="8" cy="8" r="2" fill="#f9a825"/><path d="M14 3l-3 7 4 2-3 9" stroke="#f4f4f4" stroke-width="2.4" fill="none"/></svg>banner_final2.jpg</div></div>
+        <h2>Pure Handloom Sarees of Bengal Since 1987</h2>
+        <p>Tant, Jamdani, Baluchari and Garad sarees at best price in Shyambazar</p>
+        <div class="side"><b>CONTACT:-</b> Ph: 033-2555XXXX (not working pls call mobile) Shop timing 10 to 8 Sunday closed. For order mail us at tantghar_shop2009@ ...</div>
+        <div class="btn">CLICK HERE TO ORDER ON WHATSAPP</div>
+        <div class="err">Error 404: page not found</div>
+        <div class="grid">
+          <div class="stretch" style="background-image:url(../../../public/demo/saree/images/green-saree.jpg)"></div>
+          <div class="miss"><div class="bi" style="position:absolute;left:8px;top:8px;font-family:Arial;font-size:12px;color:#666;display:flex;gap:5px;align-items:center"><svg width="16" height="16" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="2" fill="#fff" stroke="#888"/><path d="M5 17l4-5 3 3 3-4 4 6z" fill="#7cb342"/><circle cx="8" cy="8" r="2" fill="#f9a825"/><path d="M14 3l-3 7 4 2-3 9" stroke="#f4f4f4" stroke-width="2.4" fill="none"/></svg>IMG_2041.JPG</div></div>
+          <div style="background-image:url(../../../public/demo/saree/images/orange-saree.jpg);filter:blur(1.6px) saturate(.6)"></div>
+        </div>
+        <div class="pop"><b>This site can’t load the map</b>Google Maps did not load correctly on this page.</div>
+        <div class="counter">Visitors: 004127</div>
+        <div class="foot">© 2019 Tant Ghar. All rights reserved. | Best viewed in Internet Explorer</div>
+
+        <div class="mk" style="left:420px;top:0px">2</div>
+        <div class="mk" style="left:440px;top:118px">3</div>
+        <div class="mk" style="left:640px;top:196px">4</div>
+        <div class="mk" style="left:14px;top:384px">5</div>
+      </div>
+      <div class="mk" style="left:10px;top:42px;width:28px;height:28px">1</div>
+    </div>
+    <div class="legend">
+      <div><i>1</i>“Not secure”</div>
+      <div><i>2</i>Menu broken</div>
+      <div><i>3</i>Photos missing</div>
+      <div><i>4</i>Text on text</div>
+      <div><i>5</i>WhatsApp button broken</div>
+    </div>
+  </div>
+
+  <div class="arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+
+  <!-- AFTER -->
+  <div class="pane after">
+    <div class="tagline"><div class="pill">AFTER</div><div class="note">Same website, repaired</div></div>
+    <div class="win">
+      <div class="chrome">
+        <div class="tabs">
+          <div class="dots"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i></div>
+          <div class="tab"><span class="fav" style="background:#7b1f3a"></span>Tant Ghar · Handloom Sarees</div>
+        </div>
+        <div class="bar">
+          <div class="nav"><span>&#8592;</span><span>&#8594;</span><span>&#8635;</span></div>
+          <div class="url"><span class="lock"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1f8a4c" stroke-width="2.4"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><span>https://www.example.com</span></div>
+        </div>
+      </div>
+      <div class="new">
+        <div class="hdr">
+          <div class="logo"><b>Tant Ghar</b><span>তাঁত ঘর · শ্যামবাজার</span></div>
+          <div class="links"><span>Sarees</span><span>New arrivals</span><span>About</span><span>Visit us</span><span class="cta">Call now</span></div>
+        </div>
+        <div class="hero"><div class="in">
+          <div class="ey">Handloom sarees since 1987</div>
+          <h2>Tant, Jamdani and Baluchari from Bengal’s looms</h2>
+          <p>Open 10 am – 8 pm, Monday to Saturday. Shyambazar five-point crossing.</p>
+          <div class="btns">
+            <div class="b1"><svg width="16" height="16" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Order on WhatsApp</div>
+            <div class="b2">See this week’s stock</div>
+          </div>
+        </div></div>
+        <div class="sec">
+          <h3>New this week <span>View all sarees →</span></h3>
+          <div class="cards">
+            <div class="card"><div class="im" style="background-image:url(../../../public/demo/saree/images/green-saree.jpg)"></div><div class="tx"><div class="t">Dhakai Jamdani</div><div class="p">₹4,800</div></div></div>
+            <div class="card"><div class="im" style="background-image:url(../../../public/demo/saree/images/orange-saree.jpg)"></div><div class="tx"><div class="t">Shantipur Tant</div><div class="p">₹1,350</div></div></div>
+            <div class="card"><div class="im" style="background-image:url(../../../public/demo/saree/images/banarasi-blue.jpg)"></div><div class="tx"><div class="t">Silk Baluchari</div><div class="p">₹12,500</div></div></div>
+          </div>
+        </div>
+        <div class="foot"><span>12 Bidhan Sarani, Shyambazar, Kolkata 700004 · +91 90000 00000</span><span>© 2026 Tant Ghar</span></div>
+
+        <div class="mk" style="left:300px;top:17px">2</div>
+        <div class="mk" style="left:760px;top:84px">3</div>
+        <div class="mk" style="left:420px;top:120px">4</div>
+        <div class="mk" style="left:212px;top:322px">5</div>
+      </div>
+      <div class="mk" style="left:10px;top:42px;width:28px;height:28px">1</div>
+    </div>
+    <div class="legend">
+      <div><i>1</i>Secure padlock</div>
+      <div><i>2</i>Clean menu</div>
+      <div><i>3</i>Photos fixed</div>
+      <div><i>4</i>Readable text</div>
+      <div><i>5</i>WhatsApp button works</div>
+    </div>
+  </div>
+</body>
+</html>

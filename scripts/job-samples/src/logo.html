@@ -1,0 +1,94 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<meta name="sample-size" content="1600x1000">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Poppins:wght@400;500;600&family=Hind+Siliguri:wght@600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{margin:0;width:1600px;height:1000px;overflow:hidden;font-family:Poppins,sans-serif;background:#eceae6;position:relative;color:#23303b}
+:root{--coral:#f2705a;--teal:#1f9e94;--sun:#f7b733;--leaf:#5bb346;--ink:#23303b}
+.main{position:absolute;left:40px;top:40px;width:880px;height:920px;background:#fffdf8;border-radius:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.06)}
+.main .k{position:absolute;left:36px;top:30px;font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#8b8f94;font-weight:600}
+.lockup{display:flex;flex-direction:column;align-items:center}
+.wm{font-family:'Baloo 2',cursive;font-weight:800;color:var(--ink);line-height:.9;letter-spacing:-1px}
+.wm span:nth-child(1){color:var(--coral)}
+.sub{font-weight:600;letter-spacing:6px;text-transform:uppercase;color:var(--teal)}
+.bn{font-family:'Hind Siliguri';color:#8b8f94}
+.grid{position:absolute;left:950px;top:40px;width:610px;height:920px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:250px 250px 1fr;gap:20px}
+.tile{border-radius:20px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.tile .k{position:absolute;left:20px;top:16px;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;font-weight:600}
+.dark{background:#1d2a35;color:#9fb0bf}
+.mono{background:#fff;color:#8b8f94;border:1px solid #e1ddd5}
+.coral{background:var(--coral);color:rgba(255,255,255,.8)}
+.small{background:#fff;color:#8b8f94;border:1px solid #e1ddd5;gap:26px;align-items:flex-end;padding-top:20px;padding-bottom:0}
+.small .sz{margin-bottom:56px}
+.sz{display:flex;flex-direction:column;align-items:center;gap:10px;font-size:11px;color:#9a9ea3}
+.wide{grid-column:1 / span 2;background:#fff;border:1px solid #e1ddd5;color:#8b8f94;flex-direction:column;align-items:stretch;justify-content:flex-start;padding:52px 26px 22px}
+.sw{display:flex;gap:14px}
+.sw div{flex:1}
+.sw i{display:block;height:84px;border-radius:14px}
+.sw b{display:block;font-size:14px;color:var(--ink);margin-top:10px;font-weight:600}
+.sw span{font-size:12px;color:#8b8f94}
+.type{display:flex;justify-content:space-between;align-items:flex-end;margin-top:30px;border-top:1px solid #eee8de;padding-top:22px}
+.type .a{font-family:'Baloo 2';font-size:56px;font-weight:800;line-height:1;color:var(--ink)}
+.type .t{font-size:13px;color:#6b737a;line-height:1.6;text-align:right}
+.app{width:120px;height:120px;border-radius:28px;background:var(--teal);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 18px rgba(31,158,148,.35)}
+.label{position:absolute;right:44px;bottom:12px;font-size:12px;letter-spacing:1.5px;color:#8b8f94;z-index:3}
+</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+  <g id="mark">
+    <ellipse cx="60" cy="98" rx="46" ry="20" fill="var(--c1,#f2705a)" stroke="var(--s,none)" stroke-width="3.5"/>
+    <ellipse cx="62" cy="68" rx="32" ry="15" fill="var(--c2,#1f9e94)" stroke="var(--s,none)" stroke-width="3.5" transform="rotate(-6 62 68)"/>
+    <ellipse cx="58" cy="45" rx="19" ry="11" fill="var(--c3,#f7b733)" stroke="var(--s,none)" stroke-width="3.5" transform="rotate(5 58 45)"/>
+    <path d="M58 34c0-10 4-17 12-20-1 9-5 15-12 20z" fill="var(--c4,#5bb346)"/>
+    <path d="M57 34c-2-7-7-11-13-11 1 6 6 10 13 11z" fill="var(--c4,#5bb346)"/>
+    <circle cx="50" cy="96" r="2.6" fill="var(--e,#23303b)"/><circle cx="70" cy="96" r="2.6" fill="var(--e,#23303b)"/>
+    <path d="M53 104q7 5 14 0" fill="none" stroke="var(--e,#23303b)" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+</defs></svg>
+
+<div class="main">
+  <div class="k">Primary logo</div>
+  <div class="lockup">
+    <svg width="300" height="300" viewBox="0 0 120 120"><use href="#mark"/></svg>
+    <div class="wm" style="font-size:150px;margin-top:6px"><span>peb</span><span>bles</span></div>
+    <div class="sub" style="font-size:22px;margin-top:18px">Play School · Behala</div>
+    <div class="bn" style="font-size:22px;margin-top:10px">পেবলস প্লে স্কুল</div>
+  </div>
+  <div style="position:absolute;left:36px;bottom:30px;font-size:14px;color:#8b8f94">Pebbles stacked like a little tower, with a sprout on top: small children, growing every day.</div>
+</div>
+
+<div class="grid">
+  <div class="tile dark"><div class="k">On dark</div>
+    <div style="display:flex;align-items:center;gap:12px">
+      <svg width="72" height="72" viewBox="0 0 120 120" style="--e:#1d2a35"><use href="#mark"/></svg>
+      <div><div class="wm" style="font-size:46px;color:#fff"><span>peb</span><span>bles</span></div><div class="sub" style="font-size:10px;letter-spacing:3px;color:#7fd3cb">Play School</div></div>
+    </div></div>
+  <div class="tile mono"><div class="k">Black &amp; white</div>
+    <div style="display:flex;align-items:center;gap:12px">
+      <svg width="72" height="72" viewBox="0 0 120 120" style="--c1:#111;--c2:#555;--c3:#999;--c4:#111;--e:#fff"><use href="#mark"/></svg>
+      <div><div class="wm" style="font-size:46px;color:#111"><span style="color:#111">peb</span><span>bles</span></div><div class="sub" style="font-size:10px;letter-spacing:3px;color:#111">Play School</div></div>
+    </div></div>
+  <div class="tile coral"><div class="k">One colour</div>
+    <div style="display:flex;flex-direction:column;align-items:center">
+      <svg width="110" height="110" viewBox="0 0 120 120" style="--c1:#fff;--c2:#fff;--c3:#fff;--c4:#fff;--e:#f2705a;--s:#f2705a"><use href="#mark"/></svg>
+      <div class="wm" style="font-size:48px;color:#fff;margin-top:2px"><span style="color:#fff">pebbles</span></div>
+    </div></div>
+  <div class="tile small"><div class="k">Small sizes</div>
+    <div class="sz"><div class="app"><svg width="96" height="96" viewBox="0 0 120 120" style="--c1:#fff;--c2:#ffe1d9;--c3:#f7b733;--c4:#fff;--e:#1f9e94"><use href="#mark"/></svg></div>App / profile</div>
+    <div class="sz"><svg width="48" height="48" viewBox="0 0 120 120"><use href="#mark"/></svg>48 px</div>
+    <div class="sz"><svg width="24" height="24" viewBox="0 0 120 120"><use href="#mark"/></svg>24 px</div>
+  </div>
+  <div class="tile wide"><div class="k">Colours &amp; type</div>
+    <div class="sw">
+      <div><i style="background:#f2705a"></i><b>Coral</b><span>#F2705A</span></div>
+      <div><i style="background:#1f9e94"></i><b>Teal</b><span>#1F9E94</span></div>
+      <div><i style="background:#f7b733"></i><b>Sun</b><span>#F7B733</span></div>
+      <div><i style="background:#5bb346"></i><b>Leaf</b><span>#5BB346</span></div>
+      <div><i style="background:#23303b"></i><b>Ink</b><span>#23303B</span></div>
+    </div>
+    <div class="type"><div class="a">Aa Bb 123</div><div class="t">Headings: Baloo 2, ExtraBold<br>Text: Poppins, Regular and Medium<br>Bengali: Hind Siliguri</div></div>
+  </div>
+</div>
+<div class="label">SAMPLE · Nexvora Technologies</div>
+</body></html>

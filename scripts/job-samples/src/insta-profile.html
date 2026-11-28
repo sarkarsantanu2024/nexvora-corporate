@@ -1,0 +1,155 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="sample-size" content="1400x1400">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Hind+Siliguri:wght@500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{margin:0;width:1400px;height:1400px;overflow:hidden;font-family:Inter,sans-serif;color:#1d1d1f;
+ background:radial-gradient(circle at 20% 15%,#ffe9dc 0,#fbe3ec 35%,#efe6ff 70%,#e8f1ff 100%);position:relative}
+.blob{position:absolute;border-radius:50%;filter:blur(2px);opacity:.55}
+.b1{width:520px;height:520px;background:#ffd3bf;left:-140px;bottom:-120px}
+.b2{width:380px;height:380px;background:#e3d4ff;right:-90px;top:-80px}
+.intro{position:absolute;left:90px;top:300px;width:430px}
+.kicker{font-size:15px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#c2410c}
+.intro h1{font-family:"Playfair Display",serif;font-size:54px;line-height:1.08;margin:18px 0 22px;color:#2a1a12}
+.intro p{font-size:20px;line-height:1.55;color:#5b4a40}
+.checks{margin-top:34px;display:flex;flex-direction:column;gap:16px}
+.checks div{display:flex;align-items:center;gap:14px;font-size:19px;font-weight:500;color:#3a2a20}
+.checks span{width:30px;height:30px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 4px 12px rgba(194,65,12,.18);color:#c2410c;font-weight:800;font-size:16px}
+/* phone */
+.phone{position:absolute;left:640px;top:80px;width:600px;height:1240px;border-radius:72px;background:#121212;padding:16px;
+ box-shadow:0 60px 120px rgba(80,40,60,.30),0 20px 40px rgba(80,40,60,.18),inset 0 0 0 2px #2c2c2c}
+.screen{width:100%;height:100%;border-radius:58px;background:#fff;overflow:hidden;position:relative}
+.notch{position:absolute;top:14px;left:50%;transform:translateX(-50%);width:150px;height:36px;background:#121212;border-radius:20px;z-index:5}
+.status{height:62px;display:flex;justify-content:space-between;align-items:flex-end;padding:0 40px 6px;font-size:17px;font-weight:600}
+.status .r{display:flex;gap:7px;align-items:center}
+.topbar{display:flex;align-items:center;justify-content:space-between;padding:12px 26px 8px}
+.topbar .u{font-size:22px;font-weight:700;display:flex;align-items:center;gap:6px}
+.topbar .icons{display:flex;gap:22px}
+.prof{display:flex;align-items:center;padding:12px 26px 0;gap:28px}
+.ring{width:118px;height:118px;border-radius:50%;padding:4px;background:conic-gradient(from 200deg,#f9a03f,#e1306c,#a83ad8,#f9a03f)}
+.ring>div{width:100%;height:100%;border-radius:50%;border:4px solid #fff;background:#fff6ee;display:grid;place-items:center;overflow:hidden}
+.logo{text-align:center;line-height:1}
+.logo b{display:block;font-family:"Playfair Display",serif;font-size:30px;color:#b45309}
+.logo i{font-style:normal;font-size:10px;letter-spacing:.18em;color:#7c4a1e;font-weight:700}
+.stats{flex:1;display:flex;justify-content:space-around;text-align:center}
+.stats b{display:block;font-size:21px;font-weight:700}
+.stats span{font-size:15px;color:#333}
+.bio{padding:14px 26px 0;font-size:16px;line-height:1.45}
+.bio .nm{font-weight:700;font-size:16.5px}
+.bio .bn{font-family:"Hind Siliguri",sans-serif;font-weight:600;color:#555;font-size:15.5px}
+.bio .cat{color:#737373}
+.bio .link{color:#00376b;font-weight:600}
+.bio .addr{color:#737373;font-size:15px}
+.btns{display:flex;gap:8px;padding:14px 26px 0}
+.btns div{flex:1;background:#efefef;border-radius:10px;text-align:center;font-weight:600;font-size:15.5px;padding:10px 0}
+.btns .pri{background:#0095f6;color:#fff}
+.hl{display:flex;gap:20px;padding:18px 26px 0}
+.hl div{text-align:center;font-size:13px;color:#262626;width:72px}
+.hl .c{width:72px;height:72px;border-radius:50%;border:2px solid #dbdbdb;padding:3px;margin-bottom:6px}
+.hl .c img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block}
+.tabs{display:flex;margin-top:16px;border-top:1px solid #efefef}
+.tabs div{flex:1;display:grid;place-items:center;height:50px}
+.tabs .on{border-top:2px solid #111;margin-top:-1px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
+.grid div{aspect-ratio:1/1;position:relative;overflow:hidden}
+.grid img{width:100%;height:100%;object-fit:cover;display:block}
+.grid .tag{position:absolute;left:8px;bottom:8px;background:rgba(255,255,255,.92);color:#7c2d12;font-size:11.5px;font-weight:700;padding:4px 8px;border-radius:6px}
+.nav{position:absolute;bottom:0;left:0;right:0;height:84px;background:#fff;border-top:1px solid #efefef;display:flex;justify-content:space-around;align-items:flex-start;padding-top:18px}
+.nav .me{width:30px;height:30px;border-radius:50%;border:2px solid #111;background:#fff6ee;font-family:"Playfair Display",serif;font-size:13px;color:#b45309;display:grid;place-items:center;font-weight:700}
+.label{position:absolute;right:28px;bottom:24px;font-size:13px;font-weight:600;letter-spacing:.06em;color:#6b5a66;background:rgba(255,255,255,.75);padding:8px 14px;border-radius:999px}
+</style>
+</head>
+<body>
+<div class="blob b1"></div><div class="blob b2"></div>
+
+<div class="intro">
+  <div class="kicker">Instagram set-up</div>
+  <h1>Your shop on Instagram, done properly</h1>
+  <p>A business profile that tells people what you sell, where you are, and how to order, in the first glance.</p>
+  <div class="checks">
+    <div><span>✓</span>Business account with category</div>
+    <div><span>✓</span>Clear bio, timing and address</div>
+    <div><span>✓</span>Call, WhatsApp and directions buttons</div>
+    <div><span>✓</span>Highlights for menu, orders and timing</div>
+    <div><span>✓</span>First posts with your own photos</div>
+  </div>
+</div>
+
+<div class="phone"><div class="screen">
+  <div class="notch"></div>
+  <div class="status"><span>9:41</span><span class="r">
+    <svg width="20" height="13" viewBox="0 0 20 13"><rect x="0" y="9" width="3.5" height="4" rx="1" fill="#111"/><rect x="5.5" y="6" width="3.5" height="7" rx="1" fill="#111"/><rect x="11" y="3" width="3.5" height="10" rx="1" fill="#111"/><rect x="16.5" y="0" width="3.5" height="13" rx="1" fill="#111"/></svg>
+    <svg width="28" height="14" viewBox="0 0 28 14"><rect x="1" y="1" width="23" height="12" rx="3.5" fill="none" stroke="#111" stroke-width="1.4"/><rect x="3" y="3" width="17" height="8" rx="2" fill="#111"/><rect x="25.5" y="4.5" width="2" height="5" rx="1" fill="#111"/></svg></span></div>
+
+  <div class="topbar">
+    <div class="u">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4"><path d="M15 5l-7 7 7 7"/></svg>
+      mitali.bakehouse
+    </div>
+    <div class="icons"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10 21a2 2 0 0 0 4 0"/></svg><svg width="26" height="26" viewBox="0 0 24 24" fill="#111"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></div>
+  </div>
+
+  <div class="prof">
+    <div class="ring"><div><div class="logo"><b>Mitali</b><i>BAKE HOUSE</i></div></div></div>
+    <div class="stats">
+      <div><b>148</b><span>posts</span></div>
+      <div><b>1.2K</b><span>followers</span></div>
+      <div><b>210</b><span>following</span></div>
+    </div>
+  </div>
+
+  <div class="bio">
+    <div class="nm">Mitali Bake House <span class="bn">· মিতালি বেক হাউস</span></div>
+    <div class="cat">Bakery</div>
+    <div>🎂 Fresh cakes, pastries and cookies, baked every morning</div>
+    <div>🎉 Birthday &amp; anniversary cakes on order (1 day notice)</div>
+    <div>🕘 Open daily 9 am to 9:30 pm · Home delivery in Behala</div>
+    <div class="link">🔗 www.example.com</div>
+    <div class="addr">📍 22 Diamond Harbour Road, Behala, Kolkata 700034</div>
+  </div>
+
+  <div class="btns">
+    <div class="pri">Follow</div><div>Message</div><div>Call</div><div>Directions</div>
+  </div>
+
+  <div class="hl">
+    <div><div class="c"><img src="../../../public/demo/bakery/images/birthday-choc.jpg"></div>Cakes</div>
+    <div><div class="c"><img src="../../../public/demo/bakery/images/pastries.jpg"></div>Pastries</div>
+    <div><div class="c"><img src="../../../public/demo/bakery/images/choc-slices.jpg"></div>Desserts</div>
+    <div><div class="c"><img src="../../../public/demo/bakery/images/wedding-cake.jpg"></div>Orders</div>
+    <div><div class="c"><img src="../../../public/demo/bakery/images/counter.jpg"></div>Our shop</div>
+  </div>
+
+  <div class="tabs">
+    <div class="on"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg></div>
+    <div><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8e8e8e" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M10 9l5 3-5 3z" fill="#8e8e8e"/></svg></div>
+    <div><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8e8e8e" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="12" cy="10" r="3"/><path d="M7 19c1-3 3-4 5-4s4 1 5 4"/></svg></div>
+  </div>
+
+  <div class="grid">
+    <div><img src="../../../public/demo/bakery/images/drip-cake.jpg"><span class="tag">New: Drip cake</span></div>
+    <div><img src="../../../public/demo/bakery/images/pastry-plate.jpg"></div>
+    <div><img src="../../../public/demo/bakery/images/birthday-gold.jpg"></div>
+    <div><img src="../../../public/demo/bakery/images/hero.jpg"></div>
+    <div><img src="../../../public/demo/bakery/images/cookies.jpg"></div>
+    <div><img src="../../../public/demo/bakery/images/fruit-cake.jpg"></div>
+    <div><img src="../../../public/demo/bakery/images/choc-slices.jpg"></div>
+    <div><img src="../../../public/demo/bakery/images/display.jpg"></div>
+    <div><img src="../../../public/demo/bakery/images/cake-cutting.jpg"></div>
+  </div>
+
+  <div class="nav">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M12 8v8M8 12h8"/></svg>
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M10 9l5 3-5 3z"/></svg>
+    <div class="me">M</div>
+  </div>
+</div></div>
+
+<div class="label">SAMPLE · Nexvora Technologies</div>
+</body>
+</html>
