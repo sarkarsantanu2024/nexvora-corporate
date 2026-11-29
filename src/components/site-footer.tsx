@@ -13,7 +13,7 @@ export function SiteFooter() {
     <div aria-hidden="true" className="pointer-events-none absolute inset-0">
       <div className="absolute inset-0 bg-grid-dark opacity-40" />
       <div className="absolute -left-32 -top-40 h-[26rem] w-[26rem] rounded-full bg-brand-600/25 blur-[130px]" />
-      <div className="absolute -right-24 top-0 h-[20rem] w-[20rem] rounded-full bg-violet-600/20 blur-[130px]" />
+      <div className="absolute right-0 top-0 h-[20rem] w-[20rem] rounded-full bg-violet-600/20 blur-[130px]" />
     </div>
 
     {/* The reason the whole business exists, on every page of the site. */}

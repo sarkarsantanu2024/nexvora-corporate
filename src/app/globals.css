@@ -237,6 +237,14 @@ h6 {
     @apply translate-y-0 opacity-100;
   }
 
+  /* For the last control on the right of a bar: the tooltip lines up with
+     the control's right edge instead of hanging past the edge of the
+     screen. A centred one there made every page 15px wider than the
+     window, so the page could be dragged sideways. */
+  .tip-end::after {
+    @apply left-auto right-0 translate-x-0;
+  }
+
   /* For a control pinned to the left edge of the screen, where a tooltip
      hanging underneath would run off the bottom or the side. */
   .tip-right::after {
