@@ -24,7 +24,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: "My job is very small. Will you even take it?",
-    a: "Yes, and there is a whole price band for it: ₹299 to ₹5,999. A poster, a visiting card, a brochure, a flex or sunpack board, social media post designs, a Facebook page or YouTube channel set up, a quotation or bill format, an Excel sheet that calculates, a QR-code menu page, or your existing website made into a phone app. Design prices are for the design only: if you want it printed and delivered, send me the quantity and your pincode and I will tell you the total. Most small jobs come back in one to three days, the simplest ones the same day. A lot of people start here before they ask me about a website, which is a sensible way to do it.",
+    a: "Yes, and there is a whole price band for it: ₹299 to ₹5,999. A poster, a visiting card, a brochure, a flex or sunpack board, social media post designs, a Facebook page or YouTube channel set up, a quotation or bill format, an Excel sheet that calculates, a QR-code menu page, a digital visiting card, or your existing website made into a phone app. Design prices are for the design only: if you want it printed and delivered, send me the quantity and your pincode and I will tell you the total. Most small jobs come back in one to three days, the simplest ones the same day. A lot of people start here before they ask me about a website, which is a sensible way to do it.",
   },
   {
     q: "How does the payment work?",

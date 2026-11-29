@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Websites, social media and printing for your business, all over India. Call or WhatsApp +91 98042 43159.">
+<link rel="canonical" href="https://www.nexvoratechnologies.co.in/santanu">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://www.nexvoratechnologies.co.in/santanu">
+<meta property="og:title" content="Santanu Sarkar | Nexvora Technologies">
+<meta property="og:description" content="Websites, social media and printing for your business, all over India. Call or WhatsApp +91 98042 43159.">
+<meta property="og:image" content="https://www.nexvoratechnologies.co.in/santanu/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a1128">
+<link rel="icon" href="/santanu/photo.jpg">
+<title>Santanu Sarkar | Digital Card</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Baloo+Da+2:wght@600;700;800&family=Hind:wght@400;500;600&family=Hind+Siliguri:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* LAYOUT: one centred phone-width column: card with photo, promise, digital services, printing services, all-India note, contact with QR.
+   COLOUR and TYPE: Nexvora navy dominant, sky cyan accent; Baloo headings, Hind body (Latin, Bengali and Devanagari). */
+:root{--bg:#e9edf5;--card:#ffffff;--ink:#0a1128;--mut:#56607a;--line:#e1e6f0;--navy:#0a1128;--cy:#4cc9f0;--tile:#f3f6fb;--btn:#0a1128;--btnink:#ffffff;
+ --head:"Baloo 2","Baloo Da 2",system-ui,sans-serif;--body:"Hind","Hind Siliguri",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#050914;--card:#0e1530;--ink:#eef2fb;--mut:#a3acc4;--line:#1f2a4d;--tile:#141d3d;--btn:#4cc9f0;--btnink:#0a1128;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#050914;--card:#0e1530;--ink:#eef2fb;--mut:#a3acc4;--line:#1f2a4d;--tile:#141d3d;--btn:#4cc9f0;--btnink:#0a1128;color-scheme:dark}
+:root[lang=bn]{--head:"Baloo Da 2",system-ui,sans-serif;--body:"Hind Siliguri",system-ui,sans-serif}
+[hidden]{display:none!important}img{max-width:100%}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--body);overflow-x:clip}
+h1,h2,h3{font-family:var(--head);line-height:1.15;margin:0;text-wrap:balance}
+.wrap{max-width:460px;margin:0 auto;padding:18px 14px 40px}
+.hero{background:var(--navy);color:#fff;border-radius:22px;padding:22px 22px 22px;position:relative;overflow:hidden;box-shadow:0 18px 40px -18px rgba(10,17,40,.6)}
+.hero svg.bgart{position:absolute;right:-40px;top:-30px;width:230px;height:230px;pointer-events:none}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;position:relative}
+.photo{width:108px;height:108px;border-radius:50%;object-fit:cover;border:4px solid var(--cy);background:#fff;display:block}
+.lang{position:relative}
+.lang select{appearance:none;-webkit-appearance:none;background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:30px;padding:7px 30px 7px 12px;font:600 14px var(--body);cursor:pointer}
+.lang select option{color:#0a1128;background:#fff}
+.lang::after{content:"";position:absolute;right:12px;top:50%;width:7px;height:7px;border-right:2px solid #fff;border-bottom:2px solid #fff;transform:translateY(-70%) rotate(45deg);pointer-events:none}
+.hero h1{font-size:36px;font-weight:800;margin-top:14px;position:relative}
+.hero .alt{font-size:15px;opacity:.8;position:relative}
+.role{margin:8px 0 0;font-size:16px;position:relative;max-width:32ch}
+.logo{display:block;width:180px;height:auto;margin-top:14px;position:relative}
+.acts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:18px;position:relative}
+.acts a{display:flex;flex-direction:column;align-items:center;gap:4px;min-height:64px;justify-content:center;border-radius:14px;background:rgba(255,255,255,.1);color:#fff;text-decoration:none;font-size:13px;font-weight:600;text-align:center}
+.acts a.main{background:var(--cy);color:var(--navy)}
+.acts svg{width:24px;height:24px}
+.promise{margin:14px 0 0;background:var(--card);border-radius:18px;padding:16px 18px;display:flex;gap:14px;align-items:center;border:2px solid var(--cy)}
+.promise b{font:700 20px/1.25 var(--head);display:block}
+.promise span{font-size:14px;color:var(--mut)}
+.promise .tag{flex:none;width:52px;height:52px;border-radius:50%;background:var(--navy);color:var(--cy);display:grid;place-items:center;font:800 24px var(--head)}
+section.box{background:var(--card);border-radius:18px;padding:20px 16px;margin-top:14px}
+section.box h2{font-size:24px;font-weight:700}
+section.box>p{margin:4px 0 0;color:var(--mut);font-size:14px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:14px}
+.tiles a{display:flex;gap:10px;align-items:center;background:var(--tile);border-radius:12px;padding:10px;min-height:58px;text-decoration:none;color:var(--ink)}
+.tiles a:active{transform:scale(.98)}
+.tiles a:last-child:nth-child(odd){grid-column:1/-1}
+.ic{flex:none;width:36px;height:36px;border-radius:10px;background:var(--navy);display:grid;place-items:center}
+.ic svg{width:20px;height:20px;stroke:var(--cy);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tiles b{display:block;font-weight:600;font-size:14.5px;line-height:1.25}
+.btns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:14px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:12px;font:600 15px var(--body);text-decoration:none;border:0;cursor:pointer;width:100%;padding:0 10px;text-align:center}
+.btn.n{background:var(--btn);color:var(--btnink)}
+.btn.o{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.india{display:flex;gap:14px;align-items:center;margin-top:12px}
+.india .ic{width:52px;height:52px;border-radius:14px}
+.india .ic svg{width:28px;height:28px}
+.india p{margin:0;font-size:15px}
+.india b{display:block;font:700 19px/1.2 var(--head)}
+.qrwrap{display:flex;gap:16px;align-items:center;margin-top:14px;flex-wrap:wrap}
+#qr{background:#fff;padding:10px;border-radius:12px;width:160px;height:160px;flex:none}
+#qr img,#qr canvas{width:140px!important;height:140px!important;display:block}
+.qrwrap p{flex:1 1 160px;margin:0;font-size:15px}
+.contact{list-style:none;padding:0;margin:12px 0 0}
+.contact li{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid var(--line);font-size:15px}
+.contact li:first-child{border-top:0}
+.contact a{color:var(--ink);font-weight:600;overflow-wrap:anywhere;text-align:right}
+.foot{text-align:center;color:var(--mut);font-size:13px;margin-top:20px}
+#msg{min-height:20px;text-align:center;font-size:14px;color:var(--mut);margin-top:6px}
+a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(--cy);outline-offset:2px}
+@media (prefers-reduced-motion:no-preference){.hero{animation:rise .5s ease-out both}@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="hero">
+    <svg class="bgart" viewBox="0 0 230 230" aria-hidden="true"><circle cx="150" cy="80" r="80" fill="#4cc9f0" opacity=".14"/><circle cx="150" cy="80" r="52" fill="none" stroke="#4cc9f0" stroke-opacity=".4" stroke-width="2"/></svg>
+    <div class="top">
+      <img class="photo" src="/santanu/photo.jpg" alt="Santanu Sarkar" width="108" height="108">
+      <label class="lang"><span hidden data-t="langLabel">Language</span>
+        <select id="lang" aria-label="Language">
+          <option value="en">English</option>
+          <option value="bn">বাংলা</option>
+          <option value="hi">हिन्दी</option>
+        </select>
+      </label>
+    </div>
+    <h1 data-t="name">Santanu Sarkar</h1>
+    <div class="alt" data-t="alt" hidden></div>
+    <p class="role" data-t="role"></p>
+    <img class="logo" src="/santanu/nexvora-logo.png" alt="Nexvora Technologies" width="180" height="36">
+    <nav class="acts" aria-label="Contact">
+      <a class="main" href="tel:+919804243159"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span data-t="call"></span></a>
+      <a id="waTop" href="https://wa.me/919804243159" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20l1.4-4A8 8 0 1 1 8 18.6z"/><path d="M9 9.5c.5 2 2 3.5 4.5 4.5l1-1.2 2 .8"/></svg>WhatsApp</a>
+      <a href="mailto:sarkarsantanu69@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span data-t="email"></span></a>
+      <a href="https://www.nexvoratechnologies.co.in/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><span data-t="web"></span></a>
+    </nav>
+  </header>
+
+  <div class="promise"><div class="tag" aria-hidden="true">₹</div><div><b data-t="promise"></b><span data-t="promiseSub"></span></div></div>
+
+  <section class="box" aria-labelledby="dg">
+    <h2 id="dg" data-t="digital"></h2>
+    <p data-t="tapHint"></p>
+    <div class="tiles" id="digitalTiles"></div>
+    <div class="btns">
+      <a class="btn n" href="https://www.nexvoratechnologies.co.in/demos" target="_blank" rel="noopener" data-t="samples"></a>
+      <a class="btn o" href="https://www.nexvoratechnologies.co.in/price" target="_blank" rel="noopener" data-t="prices"></a>
+    </div>
+  </section>
+
+  <section class="box" aria-labelledby="pr">
+    <h2 id="pr" data-t="print"></h2>
+    <p data-t="printHint"></p>
+    <div class="tiles" id="printTiles"></div>
+  </section>
+
+  <section class="box" aria-labelledby="ar">
+    <h2 id="ar" data-t="where"></h2>
+    <div class="india">
+      <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+      <p><b data-t="allIndia"></b><span data-t="whereSub"></span></p>
+    </div>
+  </section>
+
+  <section class="box" aria-labelledby="ct">
+    <h2 id="ct" data-t="contact"></h2>
+    <ul class="contact">
+      <li><span data-t="phoneLabel"></span><a href="tel:+919804243159">+91 98042 43159</a></li>
+      <li><span data-t="email"></span><a href="mailto:sarkarsantanu69@gmail.com">sarkarsantanu69@gmail.com</a></li>
+      <li><span data-t="web"></span><a href="https://www.nexvoratechnologies.co.in/" target="_blank" rel="noopener">nexvoratechnologies.co.in</a></li>
+      <li><span>Facebook</span><a href="https://www.facebook.com/nexvoratechnologies" target="_blank" rel="noopener">nexvoratechnologies</a></li>
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/santanusarkar86/" target="_blank" rel="noopener">santanusarkar86</a></li>
+    </ul>
+    <div class="qrwrap" id="qrbox" hidden>
+      <div id="qr" role="img" aria-label="QR code to save Santanu Sarkar's contact"></div>
+      <p data-t="qr"></p>
+    </div>
+    <button class="btn o" id="copy" type="button" style="margin-top:14px" data-t="copy"></button>
+    <div id="msg" aria-live="polite"></div>
+  </section>
+
+  <p class="foot">Nexvora Technologies · We Build. We Operate. We Grow.</p>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+{
+const PH="919804243159";
+const T={
+ en:{name:"Santanu Sarkar",alt:"",role:"IT professional. Websites, social media and printing for your business, all in one place.",call:"Call",email:"Email",web:"Website",
+  promise:"Every service below market price",promiseSub:"That is my promise. Compare the price once.",
+  digital:"Digital services",tapHint:"Tap any service to ask about it on WhatsApp.",samples:"See sample websites",prices:"See all prices",
+  print:"Printing services",printHint:"Design and printing, both done. WhatsApp the quantity and your pincode and I will tell you the total with delivery.",
+  where:"Where I work",allIndia:"All over India",whereSub:"Everything is done on WhatsApp and phone, so it does not matter which town or village you are in. If needed, I can also visit your place.",
+  contact:"Contact",phoneLabel:"Phone / WhatsApp",qr:"<b>Scan to save my number.</b> Point your phone camera at it and the contact is saved.",
+  copy:"Copy number and details",copied:"Copied",hello:"Hello Santanu",ask:s=>"Hello Santanu, I want to know about "+s+"."},
+ bn:{name:"শান্তনু সরকার",alt:"Santanu Sarkar",role:"IT প্রফেশনাল। ব্যবসার ওয়েবসাইট, সোশ্যাল মিডিয়া আর প্রিন্টিং-এর সব কাজ এক জায়গায়।",call:"কল",email:"ইমেল",web:"ওয়েবসাইট",
+  promise:"সব সার্ভিস বাজারদরের চেয়ে কম দামে",promiseSub:"এটা আমার প্রমিস। একবার দাম মিলিয়ে দেখুন।",
+  digital:"ডিজিটাল সার্ভিস",tapHint:"যেকোনো সার্ভিসে ট্যাপ করুন, সরাসরি WhatsApp-এ জিজ্ঞেস করতে পারবেন।",samples:"স্যাম্পল ওয়েবসাইট দেখুন",prices:"সব দাম দেখুন",
+  print:"প্রিন্টিং সার্ভিস",printHint:"ডিজাইন আর প্রিন্ট, দুটোই করে দেওয়া হয়। কত পিস লাগবে আর আপনার পিনকোড WhatsApp করুন, ডেলিভারি সহ মোট দাম জানিয়ে দেব।",
+  where:"কোথায় কাজ করি",allIndia:"সারা ভারত জুড়ে",whereSub:"সব কাজ WhatsApp আর ফোনে হয়, তাই আপনি যে শহরে বা গ্রামেই থাকুন, কোনো অসুবিধা নেই। দরকার হলে আমি আপনার কাছে গিয়েও দেখা করতে পারি।",
+  contact:"যোগাযোগ",phoneLabel:"ফোন / WhatsApp",qr:"<b>স্ক্যান করে নম্বর সেভ করুন।</b> ফোনের ক্যামেরা দিয়ে স্ক্যান করলেই কন্টাক্ট সেভ হয়ে যাবে।",
+  copy:"নম্বর আর ডিটেলস কপি করুন",copied:"কপি হয়ে গেছে",hello:"নমস্কার শান্তনুবাবু",ask:s=>"নমস্কার শান্তনুবাবু, আমি "+s+"-এর ব্যাপারে জানতে চাই।"},
+ hi:{name:"शांतनु सरकार",alt:"Santanu Sarkar",role:"IT प्रोफ़ेशनल। आपके बिज़नेस की वेबसाइट, सोशल मीडिया और प्रिंटिंग का सारा काम एक जगह।",call:"कॉल",email:"ईमेल",web:"वेबसाइट",
+  promise:"हर सर्विस बाज़ार भाव से कम दाम में",promiseSub:"यह मेरा वादा है। एक बार दाम मिलाकर देखिए।",
+  digital:"डिजिटल सर्विस",tapHint:"किसी भी सर्विस पर टैप करें, सीधे WhatsApp पर पूछ सकते हैं।",samples:"सैंपल वेबसाइट देखें",prices:"सारे दाम देखें",
+  print:"प्रिंटिंग सर्विस",printHint:"डिज़ाइन और प्रिंट, दोनों किया जाता है। कितने पीस चाहिए और अपना पिनकोड WhatsApp करें, डिलीवरी के साथ कुल दाम बता दूँगा।",
+  where:"कहाँ काम करता हूँ",allIndia:"पूरे भारत में",whereSub:"सारा काम WhatsApp और फ़ोन पर होता है, इसलिए आप किसी भी शहर या गाँव में हों, कोई दिक्कत नहीं। ज़रूरत हो तो मैं आपके यहाँ आकर भी मिल सकता हूँ।",
+  contact:"संपर्क",phoneLabel:"फ़ोन / WhatsApp",qr:"<b>स्कैन करके नंबर सेव करें।</b> फ़ोन के कैमरे से स्कैन करते ही कॉन्टैक्ट सेव हो जाएगा।",
+  copy:"नंबर और डिटेल्स कॉपी करें",copied:"कॉपी हो गया",hello:"नमस्ते शांतनु जी",ask:s=>"नमस्ते शांतनु जी, मुझे "+s+" के बारे में जानना है।"}
+};
+const I={
+ web:'<rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8"/>',
+ app:'<rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/>',
+ shop:'<path d="M4 9l1.5-5h13L20 9M4 9v11h16V9M4 9h16M9 20v-6h6v6"/>',
+ soft:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 16v-3M11 16V9M15 16v-5"/>',
+ reel:'<rect x="4" y="3" width="16" height="18" rx="3"/><path d="M10 9l5 3-5 3z"/>',
+ grow:'<path d="M4 18l6-6 4 4 6-8"/><path d="M15 8h5v5"/>',
+ lead:'<circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M17 8v6M14 11h6"/>',
+ pin:'<path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>',
+ social:'<circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.2 10.8l7.6-3.6M8.2 13.2l7.6 3.6"/>',
+ chat:'<path d="M4 20l1.4-4A8 8 0 1 1 8 18.6z"/>',
+ vcard:'<rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="8.5" cy="12" r="2"/><path d="M13 10.5h5M13 13.5h4"/>',
+ qr:'<rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM20 14v.01M20 20h-3v-2M14 20v.01"/>',
+ doc:'<path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 16h5"/>',
+ xls:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 4v16M15 4v16"/>',
+ fix:'<path d="M14.5 5.5a4 4 0 0 0 4.9 4.9L21 12l-9 9-3-3 9-9-1.6-1.6a4 4 0 0 0-4.9-4.9z"/>',
+ card:'<rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 10h6M7 14h4"/>',
+ leaf:'<path d="M6 3h12v18H6z"/><path d="M9 7h6M9 11h6M9 15h4"/>',
+ book:'<path d="M4 5c3-1.5 5-1.5 8 0v15c-3-1.5-5-1.5-8 0zM12 5c3-1.5 5-1.5 8 0v15c-3-1.5-5-1.5-8 0z"/>',
+ cat:'<rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M8 7h3v3H8zM13 7h3v3h-3zM8 13h3v3H8zM13 13h3v3h-3z"/>',
+ menu:'<path d="M7 3v8M5 3v4a2 2 0 0 0 4 0V3M7 11v10M16 3c-2 1-3 3.5-3 6h3v12"/>',
+ inv:'<rect x="3" y="6" width="18" height="13" rx="1.5"/><path d="M3 7l9 6 9-6"/>',
+ pad:'<path d="M6 3h12v18H6z"/><path d="M9 7h6M9 11h6M9 15h6"/>',
+ logo:'<circle cx="12" cy="12" r="8"/><path d="M8.5 15.5L12 8l3.5 7.5M9.8 13h4.4"/>',
+ ban:'<path d="M4 4v17M20 4v17M4 6h16v9H4z"/><path d="M8 10.5h8"/>',
+ vin:'<path d="M5 4h14v12l-3 4H5z"/><path d="M16 20v-4h3"/>',
+ glow:'<rect x="3" y="7" width="18" height="10" rx="2"/><path d="M7 12h10M12 2v3M5 4l1.5 2M19 4l-1.5 2"/>',
+ sun:'<rect x="3" y="5" width="18" height="12" rx="1"/><path d="M3 9h18M8 21l2-4M16 21l-2-4"/>',
+ hoard:'<rect x="2" y="3" width="20" height="11" rx="1"/><path d="M8 14v7M16 14v7M6 21h12"/>'
+};
+const DIG=[
+ ["web","Website, with monthly care","মাসিক দেখাশোনা সহ ওয়েবসাইট","मासिक देखभाल के साथ वेबसाइट"],
+ ["app","Your website as a phone app (PWA)","ওয়েবসাইট থেকে ফোন অ্যাপ (PWA)","वेबसाइट से फ़ोन ऐप (PWA)"],
+ ["shop","Online store","অনলাইন স্টোর","ऑनलाइन स्टोर"],
+ ["soft","Business management software","বিজনেস ম্যানেজমেন্ট সফটওয়্যার","बिज़नेस मैनेजमेंट सॉफ़्टवेयर"],
+ ["reel","Social media posts and reels","সোশ্যাল মিডিয়া পোস্ট ও রিল","सोशल मीडिया पोस्ट और रील"],
+ ["grow","Facebook ads around your shop","দোকানের আশেপাশে Facebook বিজ্ঞাপন","दुकान के आसपास Facebook विज्ञापन"],
+ ["lead","New customer leads","নতুন কাস্টমার লিড","नए ग्राहक लीड"],
+ ["pin","Google Business Profile","Google বিজনেস প্রোফাইল","Google बिज़नेस प्रोफ़ाइल"],
+ ["social","Facebook, Instagram and YouTube set up","Facebook, Instagram ও YouTube সেট আপ","Facebook, Instagram और YouTube सेट अप"],
+ ["chat","WhatsApp Business with catalogue","ক্যাটালগ সহ WhatsApp Business","कैटलॉग के साथ WhatsApp Business"],
+ ["vcard","Digital v-card, like this one","ডিজিটাল ভি-কার্ড, ঠিক এইরকম","डिजिटल वी-कार्ड, बिल्कुल ऐसा"],
+ ["qr","QR-code menu or price list","QR কোড মেনু বা রেট লিস্ট","QR कोड मेन्यू या रेट लिस्ट"],
+ ["doc","Quotation, bill and company profile","কোটেশন, বিল ও কোম্পানি প্রোফাইল","कोटेशन, बिल और कंपनी प्रोफ़ाइल"],
+ ["xls","Excel sheet and presentation","এক্সেল শিট ও প্রেজেন্টেশন","एक्सेल शीट और प्रेज़ेंटेशन"],
+ ["fix","Repair to your old website","পুরনো ওয়েবসাইট সারাই","पुरानी वेबसाइट की मरम्मत"]
+];
+const PRN=[
+ ["card","Visiting card","ভিজিটিং কার্ড","विज़िटिंग कार्ड"],
+ ["leaf","Poster and leaflet","পোস্টার ও লিফলেট","पोस्टर और लीफ़लेट"],
+ ["book","Brochure","ব্রোশিওর","ब्रोशर"],
+ ["cat","Catalogue","ক্যাটালগ","कैटलॉग"],
+ ["menu","Menu card and rate chart","মেনু কার্ড ও রেট চার্ট","मेन्यू कार्ड और रेट चार्ट"],
+ ["inv","Wedding, puja and event card","বিয়ে, পুজো ও অনুষ্ঠানের কার্ড","शादी, पूजा और कार्यक्रम कार्ड"],
+ ["pad","Letterhead, bill book and envelope","লেটারহেড, বিল বই ও খাম","लेटरहेड, बिल बुक और लिफ़ाफ़ा"],
+ ["logo","Logo design","লোগো ডিজাইন","लोगो डिज़ाइन"],
+ ["ban","Flex and banner","ফ্লেক্স ও ব্যানার","फ़्लेक्स और बैनर"],
+ ["vin","Vinyl print","ভিনাইল প্রিন্ট","विनाइल प्रिंट"],
+ ["glow","Glow sign board","গ্লো সাইন বোর্ড","ग्लो साइन बोर्ड"],
+ ["sun","Sunpack board","সানপ্যাক বোর্ড","सनपैक बोर्ड"],
+ ["hoard","Hoarding","হোর্ডিং","होर्डिंग"]
+];
+const COL={en:1,bn:2,hi:3};
+const wa=t=>"https://wa.me/"+PH+"?text="+encodeURIComponent(t);
+const tiles=(list,L)=>list.map(r=>`<a href="${wa(T[L].ask(r[COL[L]]))}" target="_blank" rel="noopener"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24">${I[r[0]]}</svg></span><b>${r[COL[L]]}</b></a>`).join("");
+function render(L){
+ const t=T[L];
+ document.documentElement.lang=L;
+ document.querySelectorAll("[data-t]").forEach(el=>{const v=t[el.dataset.t];if(typeof v==="string"){if(el.dataset.t==="qr")el.innerHTML=v;else el.textContent=v}});
+ const alt=document.querySelector(".alt");alt.hidden=!t.alt;
+ document.getElementById("waTop").href=wa(t.hello);
+ document.getElementById("digitalTiles").innerHTML=tiles(DIG,L);
+ document.getElementById("printTiles").innerHTML=tiles(PRN,L);
+ document.getElementById("msg").textContent="";
+}
+const sel=document.getElementById("lang");
+let start="en";
+try{const s=localStorage.getItem("vcard-lang");if(T[s])start=s}catch(e){}
+sel.value=start;render(start);
+sel.addEventListener("change",()=>{render(sel.value);try{localStorage.setItem("vcard-lang",sel.value)}catch(e){}});
+const VC="BEGIN:VCARD\nVERSION:3.0\nN:Sarkar;Santanu;;;\nFN:Santanu Sarkar\nORG:Nexvora Technologies\nTITLE:Websites, social media and printing for business\nTEL;TYPE=CELL:+919804243159\nEMAIL:sarkarsantanu69@gmail.com\nURL:https://www.nexvoratechnologies.co.in/\nEND:VCARD";
+try{if(window.QRCode){new QRCode(document.getElementById("qr"),{text:VC,width:140,height:140,colorDark:"#0a1128",colorLight:"#ffffff",correctLevel:QRCode.CorrectLevel.M});document.getElementById("qrbox").hidden=false}}catch(e){}
+const TXT="Santanu Sarkar, Nexvora Technologies\nPhone / WhatsApp: +91 98042 43159\nEmail: sarkarsantanu69@gmail.com\nWebsite: https://www.nexvoratechnologies.co.in/\nFacebook: https://www.facebook.com/nexvoratechnologies";
+document.getElementById("copy").addEventListener("click",()=>{const m=document.getElementById("msg");const L=sel.value;
+ if(!navigator.clipboard){m.textContent="+91 98042 43159";return}
+ navigator.clipboard.writeText(TXT).then(()=>{m.textContent=T[L].copied},()=>{m.textContent="+91 98042 43159"})});
+}
+</script>
+
+</body>
+</html>

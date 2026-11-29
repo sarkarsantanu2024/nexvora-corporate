@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sample digital visiting card | Nexvora Technologies</title>
+<meta name="description" content="A sample digital visiting card for a made-up hardware and paint shop, made by Nexvora Technologies.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Baloo+Da+2:wght@600;700;800&family=Hind:wght@400;500;600&family=Hind+Siliguri:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Sample v-card for an invented shop. Every button goes to Nexvora's own
+   WhatsApp and phone, as on every other sample (see ../README.md). */
+:root{--bg:#f1ede6;--card:#fff;--ink:#1d1a16;--mut:#6b6359;--line:#e7e0d5;--brand:#c2410c;--deep:#7c2d12;--tile:#f7f3ec;
+ --head:"Baloo 2","Baloo Da 2",system-ui,sans-serif;--body:"Hind","Hind Siliguri",system-ui,sans-serif}
+:root[lang=bn]{--head:"Baloo Da 2",system-ui,sans-serif;--body:"Hind Siliguri",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--body);overflow-x:clip}
+h1,h2{font-family:var(--head);line-height:1.15;margin:0}
+.strip{background:#1d1a16;color:#fff;font-size:13px;text-align:center;padding:8px 14px}
+.strip a{color:#fdba74;font-weight:600}
+.wrap{max-width:460px;margin:0 auto;padding:16px 14px 40px}
+.hero{border-radius:22px;overflow:hidden;background:var(--deep);color:#fff;box-shadow:0 18px 40px -18px rgba(124,45,18,.6)}
+.cover{height:150px;background:url(../hardware-paint/images/hero.jpg) center/cover;position:relative}
+.lang{position:absolute;right:12px;top:12px}
+.lang select{appearance:none;-webkit-appearance:none;background:rgba(0,0,0,.55);color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:30px;padding:6px 28px 6px 12px;font:600 14px var(--body)}
+.lang select option{color:#111;background:#fff}
+.lang::after{content:"";position:absolute;right:11px;top:50%;width:7px;height:7px;border-right:2px solid #fff;border-bottom:2px solid #fff;transform:translateY(-70%) rotate(45deg);pointer-events:none}
+.body{padding:0 20px 20px;position:relative}
+.logo{width:92px;height:92px;border-radius:22px;background:var(--brand);border:4px solid var(--deep);margin-top:-46px;display:grid;place-items:center;font:800 34px/1 var(--head);color:#fff}
+.hero h1{font-size:30px;margin-top:10px}
+.hero .who{opacity:.85;font-size:15px}
+.hero .tag{margin:8px 0 0;font-size:15px}
+.acts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:16px}
+.acts a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:62px;border-radius:14px;background:rgba(255,255,255,.12);color:#fff;text-decoration:none;font-size:13px;font-weight:600}
+.acts a.main{background:#fdba74;color:#431407}
+.acts svg{width:22px;height:22px}
+.box{background:var(--card);border-radius:18px;padding:18px 16px;margin-top:14px}
+.box h2{font-size:22px}
+.box>p{margin:4px 0 0;color:var(--mut);font-size:14px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+.tiles a{display:flex;gap:10px;align-items:center;background:var(--tile);border-radius:12px;padding:8px;text-decoration:none;color:var(--ink);font-weight:600;font-size:14px;line-height:1.25}
+.tiles img{width:44px;height:44px;border-radius:10px;object-fit:cover;flex:none}
+.hours{list-style:none;margin:10px 0 0;padding:0}
+.hours li{display:flex;justify-content:space-between;padding:8px 0;border-top:1px solid var(--line);font-size:15px}
+.hours li:first-child{border-top:0}
+.qrwrap{display:flex;gap:14px;align-items:center;margin-top:12px}
+#qr{background:#fff;padding:8px;border-radius:12px;border:1px solid var(--line);flex:none}
+#qr img,#qr canvas{width:120px!important;height:120px!important;display:block}
+.qrwrap p{margin:0;font-size:15px}
+.note{text-align:center;color:var(--mut);font-size:13px;margin-top:18px}
+a:focus-visible,select:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="strip">Sample digital visiting card by Nexvora Technologies. <a href="https://www.nexvoratechnologies.co.in/demos">See all samples</a> · <a href="https://wa.me/919804243159?text=I%20want%20a%20digital%20visiting%20card%20like%20the%20sample" target="_blank" rel="noopener">Get one like this</a></div>
+<div class="wrap">
+  <header class="hero">
+    <div class="cover">
+      <label class="lang"><select id="lang" aria-label="Language"><option value="en">English</option><option value="bn">বাংলা</option><option value="hi">हिन्दी</option></select></label>
+    </div>
+    <div class="body">
+      <div class="logo" aria-hidden="true">BH</div>
+      <h1 data-t="shop"></h1>
+      <div class="who" data-t="who"></div>
+      <p class="tag" data-t="tag"></p>
+      <nav class="acts" aria-label="Contact">
+        <a class="main" href="tel:+919804243159"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span data-t="call"></span></a>
+        <a class="wa" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20l1.4-4A8 8 0 1 1 8 18.6z"/></svg>WhatsApp</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Barasat+Kolkata" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-t="map"></span></a>
+        <a href="https://www.facebook.com/nexvoratechnologies" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg>Facebook</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="box">
+    <h2 data-t="whatH"></h2>
+    <p data-t="whatP"></p>
+    <div class="tiles" id="tiles"></div>
+  </section>
+
+  <section class="box">
+    <h2 data-t="hoursH"></h2>
+    <ul class="hours">
+      <li><span data-t="d1"></span><b>9:00 am to 9:00 pm</b></li>
+      <li><span data-t="d2"></span><b>9:00 am to 1:30 pm</b></li>
+      <li><span data-t="addrL"></span><b data-t="addr"></b></li>
+    </ul>
+  </section>
+
+  <section class="box">
+    <h2 data-t="saveH"></h2>
+    <div class="qrwrap"><div id="qr" role="img" aria-label="QR code to save the contact"></div><p data-t="saveP"></p></div>
+  </section>
+
+  <p class="note" data-t="note"></p>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+{
+const PH="919804243159";
+const T={
+ en:{shop:"Bose Hardware & Paints",who:"Amit Bose, owner",tag:"Paint, pipes, taps, switches and tools. Free home delivery in Barasat.",call:"Call",map:"Map",
+  whatH:"What we sell",whatP:"Tap anything to ask the price on WhatsApp.",hoursH:"Shop timings",d1:"Monday to Saturday",d2:"Sunday",addrL:"Address",addr:"12 Station Road, Barasat",
+  saveH:"Save our number",saveP:"Scan with your phone camera and the shop's number is saved.",note:"Sample card. The shop, name, address and timings are made up.",
+  items:["Wall paint and colour mixing","Pipes and fittings","Taps and bathroom fittings","Switches and wires","Hand tools","Cement and putty"],
+  ask:s=>"Hello, I saw the sample v-card. I want to ask about "+s+"."},
+ bn:{shop:"বোস হার্ডওয়্যার অ্যান্ড পেন্টস",who:"অমিত বোস, মালিক",tag:"রং, পাইপ, কল, সুইচ আর যন্ত্রপাতি। বারাসাতে বাড়িতে ফ্রি ডেলিভারি।",call:"কল",map:"ম্যাপ",
+  whatH:"আমাদের কাছে যা পাবেন",whatP:"যেকোনোটায় ট্যাপ করে WhatsApp-এ দাম জিজ্ঞেস করুন।",hoursH:"দোকানের সময়",d1:"সোম থেকে শনি",d2:"রবিবার",addrL:"ঠিকানা",addr:"১২ স্টেশন রোড, বারাসাত",
+  saveH:"নম্বর সেভ করুন",saveP:"ফোনের ক্যামেরা দিয়ে স্ক্যান করুন, দোকানের নম্বর সেভ হয়ে যাবে।",note:"এটা স্যাম্পল কার্ড। দোকান, নাম, ঠিকানা আর সময় বানানো।",
+  items:["দেওয়ালের রং ও কালার মেশানো","পাইপ ও ফিটিংস","কল ও বাথরুম ফিটিংস","সুইচ ও তার","হাতের যন্ত্রপাতি","সিমেন্ট ও পুটি"],
+  ask:s=>"নমস্কার, স্যাম্পল ভি-কার্ড দেখলাম। "+s+"-এর ব্যাপারে জানতে চাই।"},
+ hi:{shop:"बोस हार्डवेयर एंड पेंट्स",who:"अमित बोस, मालिक",tag:"पेंट, पाइप, नल, स्विच और औज़ार। बारासात में घर पर फ़्री डिलीवरी।",call:"कॉल",map:"मैप",
+  whatH:"हमारे यहाँ क्या मिलता है",whatP:"किसी पर भी टैप करके WhatsApp पर दाम पूछें।",hoursH:"दुकान का समय",d1:"सोमवार से शनिवार",d2:"रविवार",addrL:"पता",addr:"12 स्टेशन रोड, बारासात",
+  saveH:"नंबर सेव करें",saveP:"फ़ोन के कैमरे से स्कैन करें, दुकान का नंबर सेव हो जाएगा।",note:"यह सैंपल कार्ड है। दुकान, नाम, पता और समय बनाए हुए हैं।",
+  items:["दीवार का पेंट और कलर मिक्सिंग","पाइप और फ़िटिंग","नल और बाथरूम फ़िटिंग","स्विच और तार","हाथ के औज़ार","सीमेंट और पुट्टी"],
+  ask:s=>"नमस्ते, सैंपल वी-कार्ड देखा। "+s+" के बारे में पूछना है।"}
+};
+const IMG=["swatches","fittings","taps","switches","wrenches","cement"];
+const wa=t=>"https://wa.me/"+PH+"?text="+encodeURIComponent(t);
+function render(L){
+ const t=T[L];document.documentElement.lang=L;
+ document.querySelectorAll("[data-t]").forEach(el=>{el.textContent=t[el.dataset.t]});
+ document.querySelector(".acts .wa").href=wa(t.ask(t.shop));
+ document.getElementById("tiles").innerHTML=t.items.map((s,i)=>`<a href="${wa(t.ask(s))}" target="_blank" rel="noopener"><img src="../hardware-paint/images/${IMG[i]}.jpg" alt="" loading="lazy">${s}</a>`).join("");
+}
+const sel=document.getElementById("lang");
+let L=new URLSearchParams(location.search).get("lang");
+if(!T[L])L="en";
+sel.value=L;render(L);
+sel.addEventListener("change",()=>render(sel.value));
+try{new QRCode(document.getElementById("qr"),{text:"BEGIN:VCARD\nVERSION:3.0\nFN:Bose Hardware and Paints (sample)\nTEL;TYPE=CELL:+919804243159\nURL:https://www.nexvoratechnologies.co.in/demos\nEND:VCARD",width:120,height:120,colorDark:"#1d1a16",colorLight:"#ffffff",correctLevel:QRCode.CorrectLevel.M})}catch(e){}
+}
+</script>
+</body>
+</html>
