@@ -61,7 +61,7 @@ export function ContactDock() {
               <path d={WHATSAPP_PATH} />
             </svg>
           </span>
-          <span className="sm:hidden">WhatsApp me</span>
+          <span className="whitespace-nowrap sm:hidden">WhatsApp</span>
         </a>
 
         <a
@@ -79,6 +79,24 @@ export function ContactDock() {
             </span>
           </span>
           <span className="sm:hidden">Call me</span>
+        </a>
+
+        {/* Santanu's digital visiting card (public/santanu), kept one tap
+            away so he can open and share it from any page. */}
+        <a
+          href="/santanu"
+          target="_blank"
+          rel="noopener"
+          aria-label="My digital visiting card"
+          data-tip="My visiting card"
+          className="tip tip-right flex flex-1 items-center justify-center gap-2 bg-ink py-4 text-[0.95rem] font-semibold text-white transition sm:h-14 sm:w-14 sm:flex-none sm:gap-0 sm:rounded-full sm:py-0 sm:shadow-lift sm:ring-1 sm:ring-inset sm:ring-white/25 sm:hover:brightness-125"
+        >
+          <span className="grid h-6 w-6 shrink-0 place-items-center sm:h-7 sm:w-7">
+            <span aria-hidden="true" className="material-symbols-rounded text-[22px] sm:text-[26px]">
+              contact_page
+            </span>
+          </span>
+          <span className="sm:hidden">My card</span>
         </a>
       </div>
     </>
