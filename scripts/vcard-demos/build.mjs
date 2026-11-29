@@ -5,8 +5,9 @@
 //   node scripts/vcard-demos/build.mjs salon gym  just these
 //
 // Output: public/demo/<slug>/card/index.html, served at /demo/<slug>/card.
-// The card's own words (labels, buttons, share box) come in English, Bengali
-// and Hindi. The business details stay as the demo has them, in English.
+// Everything on the card comes in English, Bengali and Hindi. The Bengali and
+// Hindi for each business (kind, tagline, services, prices, timings) is in
+// scripts/vcard-demos/i18n/<slug>.json; the name and address stay in English.
 // Every button goes to Nexvora's own WhatsApp and phone, as on every demo.
 import fs from "node:fs";
 import path from "node:path";
@@ -14,6 +15,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const DATA = path.join(ROOT, "scripts/care-demos/data");
+const I18N = path.join(ROOT, "scripts/vcard-demos/i18n");
 const SITE = "https://www.nexvoratechnologies.co.in";
 const PH = "919804243159";
 
@@ -77,7 +79,13 @@ function page(d) {
   const card = `${SITE}/demo/${d.slug}/card`;
   const items = d.services.items.map((i) => ({ t: i.t, p: i.price || "" }));
   const vcf = `BEGIN:VCARD\nVERSION:3.0\nFN:${d.name} (sample)\nTEL;TYPE=CELL:+${PH}\nURL:${card}\nEND:VCARD`;
-  const biz = { name: d.name, items: items.map((i) => i.t) };
+  const tr = JSON.parse(fs.readFileSync(path.join(I18N, d.slug + ".json"), "utf8"));
+  const C = { en: { short: d.short, tag: d.hero.h1, items, hours: d.contact.hours }, bn: tr.bn, hi: tr.hi };
+  for (const L of ["bn", "hi"]) {
+    if (C[L].items.length !== items.length || C[L].hours.length !== d.contact.hours.length)
+      throw new Error(d.slug + ": " + L + " translation does not match the data");
+  }
+  const biz = { name: d.name, C };
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -141,10 +149,12 @@ h1,h2{font-family:var(--head);line-height:1.15;margin:0}
 .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
 .tiles a{display:flex;flex-direction:column;justify-content:center;gap:2px;background:var(--soft);border-radius:12px;padding:10px 12px;text-decoration:none;color:var(--ink);font-weight:600;font-size:14px;line-height:1.25;min-height:64px}
 .tiles small{color:var(--deep);font-weight:600;font-size:13px}
+.tiles small:empty{display:none}
 .tiles a:last-child:nth-child(odd){grid-column:1/-1}
 .hours{list-style:none;margin:10px 0 0;padding:0}
 .hours li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--line);font-size:15px}
 .hours li b{text-align:right;font-weight:600}
+.hours li>span{min-width:5em}
 .hours li:first-child{border-top:0}
 .qrwrap{display:flex;gap:14px;align-items:center;margin-top:12px}
 #qr{background:#fff;padding:8px;border-radius:12px;border:1px solid var(--line);flex:none}
@@ -168,8 +178,8 @@ a:focus-visible,select:focus-visible,button:focus-visible,input:focus-visible{ou
     <div class="body">
       <div class="logo" aria-hidden="true">${esc(initials(d.name))}</div>
       <h1>${esc(d.name)}</h1>
-      <div class="who">${esc(d.short)}</div>
-      <p class="tag">${esc(d.hero.h1)}</p>
+      <div class="who" id="who">${esc(d.short)}</div>
+      <p class="tag" id="tag">${esc(d.hero.h1)}</p>
       <nav class="acts" aria-label="Contact">
         <a class="main" href="tel:+${PH}">${svg("call")}<span data-t="call"></span></a>
         <a id="waAsk" href="#" target="_blank" rel="noopener">${svg("wa")}WhatsApp</a>
@@ -191,14 +201,14 @@ a:focus-visible,select:focus-visible,button:focus-visible,input:focus-visible{ou
     <h2 data-t="whatH"></h2>
     <p data-t="whatP"></p>
     <div class="tiles" id="tiles">
-${items.map((i, n) => `      <a data-i="${n}" href="#" target="_blank" rel="noopener">${esc(i.t)}${i.p ? `<small>${esc(i.p)}</small>` : ""}</a>`).join("\n")}
+${items.map((i, n) => `      <a data-i="${n}" href="#" target="_blank" rel="noopener"><span>${esc(i.t)}</span><small>${esc(i.p)}</small></a>`).join("\n")}
     </div>
   </section>
 
   <section class="box">
     <h2 data-t="hoursH"></h2>
     <ul class="hours">
-${d.contact.hours.map((h) => `      <li><span>${esc(h.d)}</span><b>${esc(h.t)}</b></li>`).join("\n")}
+${d.contact.hours.map((h) => `      <li data-h><span>${esc(h.d)}</span><b>${esc(h.t)}</b></li>`).join("\n")}
       <li><span data-t="addrL"></span><b>${esc(d.contact.address)}</b></li>
     </ul>
   </section>
@@ -224,7 +234,9 @@ function render(L){
  t=T[L];document.documentElement.lang=L;
  document.querySelectorAll("[data-t]").forEach(el=>{el.textContent=t[el.dataset.t]});
  $("waAsk").href=wa(PH,fill(t.ask,{s:B.name}));
- document.querySelectorAll("#tiles a").forEach(a=>{a.href=wa(PH,fill(t.ask,{s:B.items[a.dataset.i]}))});
+ const c=B.C[L];$("who").textContent=c.short;$("tag").textContent=c.tag;
+ document.querySelectorAll("#tiles a").forEach(a=>{const it=c.items[a.dataset.i];a.firstChild.textContent=it.t;a.lastChild.textContent=it.p;a.href=wa(PH,fill(t.ask,{s:it.t}))});
+ document.querySelectorAll("[data-h]").forEach((li,n)=>{li.firstChild.textContent=c.hours[n].d;li.lastChild.textContent=c.hours[n].t});
  $("shareWa").setAttribute("aria-label",t.shareWa);$("shareWa").title=t.shareWa;
  $("shareMore").setAttribute("aria-label",t.shareMore);$("shareMore").title=t.shareMore;
  $("shareClose").setAttribute("aria-label",t.close);
