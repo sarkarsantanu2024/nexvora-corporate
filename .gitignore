@@ -16,3 +16,6 @@ next-env.d.ts
 
 # Facebook post designs and their generator (marketing work, kept local)
 /fb-posts/
+
+# Sales kit sources (leaflets, agreement, playbook, invoice): kept local
+/sales-kit/
