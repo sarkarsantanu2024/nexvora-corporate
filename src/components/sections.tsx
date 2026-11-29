@@ -863,214 +863,16 @@ export function Pricing() {
     id="price"
     className="scroll-mt-32 band band-plain"
   >
-    <div className="shell grid gap-12 pb-12 pt-16 sm:pt-20 lg:grid-cols-2 lg:gap-16 2xl:pt-24">
-      <Reveal className="max-w-2xl">
-        <p className="text-sm font-semibold uppercase tracking-[0.2em] text-brand-600">
-          Price
-        </p>
-        <h2 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl 2xl:text-5xl">
-          How much will it cost?
-        </h2>
-        <p className="mt-5 leading-relaxed text-slate-600">
-          Every website is one of three plans: Care, Grow and Grow Plus.
-          Each plan is one price for the website and a small payment every
-          month. Small jobs have fixed prices too, all written on the Price
-          page.
-        </p>
-        <p className="mt-4 leading-relaxed text-slate-600">
-          Only bigger work, like an online shop, custom software or an
-          app, gets its own number. Once I know what you actually need, I
-          will look at it properly and tell you that number before any
-          work starts.
-        </p>
-        <p className="mt-4 leading-relaxed text-slate-600">
-          No surprise invoice later because the job quietly became
-          &ldquo;more complicated&rdquo; without anyone discussing it with
-          you.
-        </p>
-      </Reveal>
-
-      <Reveal delay={120} className="self-start">
-        <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6 shadow-sm sm:p-8">
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">
-            How it works
-          </p>
-          <p className="mt-4 text-2xl font-bold tracking-tight sm:text-3xl">
-            One agreed price for the agreed work.
-          </p>
-          <p className="mt-1 text-2xl font-bold tracking-tight text-slate-500 sm:text-3xl">
-            Websites: 50% in advance, the rest when it is ready.
-          </p>
-          <ul className="mt-7 space-y-3 border-t border-slate-200 pt-6 text-sm text-slate-700">
-            {[
-              "You know the price before the work begins.",
-              "What is included and what is not are both written down.",
-              "Changes within what we agreed are not a fresh bill.",
-              "A proper invoice for every job.",
-            ].map((line) => (
-              <li key={line} className="flex gap-2.5">
-                <span
-                  aria-hidden="true"
-                  className="material-symbols-rounded shrink-0 text-[20px] text-brand-600"
-                >
-                  check_circle
-                </span>
-                <span className="leading-snug">{line}</span>
-              </li>
-            ))}
-          </ul>
-          <a
-            href={CONTACT.whatsappHref}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-7 inline-flex w-full items-center justify-center gap-2.5 rounded-xl bg-[#25D366] px-6 py-3.5 text-sm font-semibold text-white shadow-lift transition hover:brightness-105"
-          >
-            <svg
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-              className="h-5 w-5"
-              fill="currentColor"
-            >
-              <path d={WHATSAPP_PATH} />
-            </svg>
-            Ask me what yours would cost
-          </a>
-        </div>
-      </Reveal>
-    </div>
-
-    {/* The small end of the price list — the one part of this section
-        that does carry numbers, because here they are real. */}
-    <div className="shell pb-16 sm:pb-20 2xl:pb-24">
-      <Reveal>
-        <div className="rounded-[1.75rem] border border-brand-200 bg-brand-50/60 p-6 shadow-sm sm:p-9">
-          <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-end lg:gap-12">
-            <div>
-              <p className="inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold uppercase tracking-widest text-brand-700 shadow-sm">
-                <span
-                  aria-hidden="true"
-                  className="material-symbols-rounded text-[18px]"
-                >
-                  bolt
-                </span>
-                Small jobs
-              </p>
-              <h2 className="mt-4 text-2xl font-bold tracking-tight sm:text-3xl 2xl:text-4xl">
-                Small job? ₹299 to ₹5,999, usually back in one to three days.
-              </h2>
-              <p className="mt-4 leading-relaxed text-slate-700">
-                Not everything is a website. Sometimes you need one poster
-                for tomorrow&apos;s offer, a bill format, a presentation
-                by Monday, or a QR-code menu page, and nobody wants to
-                quote for work that small.
-              </p>
-              <p className="mt-3 leading-relaxed text-slate-700">
-                I do. Send it on WhatsApp with whatever details and photos
-                you have. Most small jobs come back in one to three days,
-                and the simplest ones the same day. If it needs a change,
-                say so and it comes back changed.
-              </p>
-            </div>
-
-            <div className="rounded-2xl border border-white bg-white p-5 shadow-sm sm:p-6">
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">
-                How this one works
-              </p>
-              <ul className="mt-4 space-y-3 text-sm text-slate-700">
-                {[
-                  "You are told the price before I touch it.",
-                  "Want to see what you get first? There is a sample of every job on the Demos page.",
-                  "Small jobs are paid when you are happy with the finished work.",
-                  "Design prices are for the design only. Want it printed and delivered? WhatsApp me the quantity and your pincode and I will tell you the total cost.",
-                  "₹5,999 is where this band ends, not where the work does. An online shop, custom software or a Play Store app gets a proper look and its own number.",
-                  "Domain, hosting and any advertising money are separate, and never inside these figures.",
-                ].map((line) => (
-                  <li key={line} className="flex gap-2.5">
-                    <span
-                      aria-hidden="true"
-                      className="material-symbols-rounded shrink-0 text-[20px] text-brand-600"
-                    >
-                      check_circle
-                    </span>
-                    <span className="leading-snug">{line}</span>
-                  </li>
-                ))}
-              </ul>
-              <a
-                href={CONTACT.whatsappHref}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-6 inline-flex w-full items-center justify-center gap-2.5 rounded-xl bg-[#25D366] px-5 py-3.5 text-sm font-semibold text-white shadow-lift transition hover:brightness-105"
-              >
-                <svg
-                  viewBox="0 0 24 24"
-                  aria-hidden="true"
-                  className="h-5 w-5"
-                  fill="currentColor"
-                >
-                  <path d={WHATSAPP_PATH} />
-                </svg>
-                Send me a small job now
-              </a>
-            </div>
-          </div>
-
-          {/* Every number here comes from pricing.ts, the same list the
-              calculator adds up — so the page and the panel can never
-              disagree about what something costs. */}
-          <div className="mt-8 grid gap-4 border-t border-brand-200/70 pt-8 sm:grid-cols-2 2xl:grid-cols-4">
-            {PRICE_GROUPS.map((g) => (
-              <div
-                key={g.id}
-                className="group flex h-full flex-col rounded-2xl border border-white bg-white p-5 shadow-sm sm:p-6"
-              >
-                <span className="icon-tile-soft h-11 w-11">
-                  <span
-                    aria-hidden="true"
-                    className="material-symbols-rounded text-[22px]"
-                  >
-                    {g.icon}
-                  </span>
-                </span>
-                <h4 className="mt-4 font-semibold tracking-tight">
-                  {g.title}
-                </h4>
-                <p className="mt-1.5 text-sm leading-relaxed text-slate-600">
-                  {g.lead}
-                </p>
-                <ul className="mt-4 divide-y divide-slate-100 border-t border-slate-100 text-sm">
-                  {g.items.map((item) => (
-                    <li
-                      key={item.id}
-                      className="flex items-baseline justify-between gap-3 py-2"
-                    >
-                      <span className="leading-snug text-slate-700">
-                        {item.label}
-                      </span>
-                      <span className="shrink-0 font-semibold tabular-nums text-slate-900">
-                        {rupees(item.price)}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-
-          <p className="mt-6 text-sm text-slate-600">
-            Not on the list? Ask anyway. If it is small and I can do it,
-            it is priced the same way.
-          </p>
-        </div>
-      </Reveal>
-
+    {/* The website plans come first: they are what most people open
+        this page for. The intro and the small jobs follow. */}
+    <div className="shell pt-16 sm:pt-20 2xl:pt-24">
       {/* The three website plans. No struck-through "worth" total: a
           crossed-out price is the oldest trick on a sales page, and on a
           site whose whole argument is that it does not do sales tricks it
           costs more trust than it earns. Three cards side by side on a
           desktop, one under the other on a phone. */}
-      <Reveal delay={100}>
-        <div id="plans" className="mt-12 scroll-mt-32">
+      <Reveal>
+        <div id="plans" className="scroll-mt-32">
           <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">
             Website plans: one price for the website, a small amount every month
           </h2>
@@ -1324,6 +1126,208 @@ export function Pricing() {
               </tbody>
             </table>
           </div>
+        </div>
+      </Reveal>
+    </div>
+
+    <div className="shell grid gap-12 pb-12 pt-16 sm:pt-20 lg:grid-cols-2 lg:gap-16 2xl:pt-24">
+      <Reveal className="max-w-2xl">
+        <p className="text-sm font-semibold uppercase tracking-[0.2em] text-brand-600">
+          Price
+        </p>
+        <h2 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl 2xl:text-5xl">
+          How much will it cost?
+        </h2>
+        <p className="mt-5 leading-relaxed text-slate-600">
+          Every website is one of three plans: Care, Grow and Grow Plus.
+          Each plan is one price for the website and a small payment every
+          month. Small jobs have fixed prices too, all written on the Price
+          page.
+        </p>
+        <p className="mt-4 leading-relaxed text-slate-600">
+          Only bigger work, like an online shop, custom software or an
+          app, gets its own number. Once I know what you actually need, I
+          will look at it properly and tell you that number before any
+          work starts.
+        </p>
+        <p className="mt-4 leading-relaxed text-slate-600">
+          No surprise invoice later because the job quietly became
+          &ldquo;more complicated&rdquo; without anyone discussing it with
+          you.
+        </p>
+      </Reveal>
+
+      <Reveal delay={120} className="self-start">
+        <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6 shadow-sm sm:p-8">
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">
+            How it works
+          </p>
+          <p className="mt-4 text-2xl font-bold tracking-tight sm:text-3xl">
+            One agreed price for the agreed work.
+          </p>
+          <p className="mt-1 text-2xl font-bold tracking-tight text-slate-500 sm:text-3xl">
+            Websites: 50% in advance, the rest when it is ready.
+          </p>
+          <ul className="mt-7 space-y-3 border-t border-slate-200 pt-6 text-sm text-slate-700">
+            {[
+              "You know the price before the work begins.",
+              "What is included and what is not are both written down.",
+              "Changes within what we agreed are not a fresh bill.",
+              "A proper invoice for every job.",
+            ].map((line) => (
+              <li key={line} className="flex gap-2.5">
+                <span
+                  aria-hidden="true"
+                  className="material-symbols-rounded shrink-0 text-[20px] text-brand-600"
+                >
+                  check_circle
+                </span>
+                <span className="leading-snug">{line}</span>
+              </li>
+            ))}
+          </ul>
+          <a
+            href={CONTACT.whatsappHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-7 inline-flex w-full items-center justify-center gap-2.5 rounded-xl bg-[#25D366] px-6 py-3.5 text-sm font-semibold text-white shadow-lift transition hover:brightness-105"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              className="h-5 w-5"
+              fill="currentColor"
+            >
+              <path d={WHATSAPP_PATH} />
+            </svg>
+            Ask me what yours would cost
+          </a>
+        </div>
+      </Reveal>
+    </div>
+
+    {/* The small end of the price list — the one part of this section
+        that does carry numbers, because here they are real. */}
+    <div className="shell pb-16 sm:pb-20 2xl:pb-24">
+      <Reveal>
+        <div className="rounded-[1.75rem] border border-brand-200 bg-brand-50/60 p-6 shadow-sm sm:p-9">
+          <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-end lg:gap-12">
+            <div>
+              <p className="inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold uppercase tracking-widest text-brand-700 shadow-sm">
+                <span
+                  aria-hidden="true"
+                  className="material-symbols-rounded text-[18px]"
+                >
+                  bolt
+                </span>
+                Small jobs
+              </p>
+              <h2 className="mt-4 text-2xl font-bold tracking-tight sm:text-3xl 2xl:text-4xl">
+                Small job? ₹299 to ₹5,999, usually back in one to three days.
+              </h2>
+              <p className="mt-4 leading-relaxed text-slate-700">
+                Not everything is a website. Sometimes you need one poster
+                for tomorrow&apos;s offer, a bill format, a presentation
+                by Monday, or a QR-code menu page, and nobody wants to
+                quote for work that small.
+              </p>
+              <p className="mt-3 leading-relaxed text-slate-700">
+                I do. Send it on WhatsApp with whatever details and photos
+                you have. Most small jobs come back in one to three days,
+                and the simplest ones the same day. If it needs a change,
+                say so and it comes back changed.
+              </p>
+            </div>
+
+            <div className="rounded-2xl border border-white bg-white p-5 shadow-sm sm:p-6">
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">
+                How this one works
+              </p>
+              <ul className="mt-4 space-y-3 text-sm text-slate-700">
+                {[
+                  "You are told the price before I touch it.",
+                  "Want to see what you get first? There is a sample of every job on the Demos page.",
+                  "Small jobs are paid when you are happy with the finished work.",
+                  "Design prices are for the design only. Want it printed and delivered? WhatsApp me the quantity and your pincode and I will tell you the total cost.",
+                  "₹5,999 is where this band ends, not where the work does. An online shop, custom software or a Play Store app gets a proper look and its own number.",
+                  "Domain, hosting and any advertising money are separate, and never inside these figures.",
+                ].map((line) => (
+                  <li key={line} className="flex gap-2.5">
+                    <span
+                      aria-hidden="true"
+                      className="material-symbols-rounded shrink-0 text-[20px] text-brand-600"
+                    >
+                      check_circle
+                    </span>
+                    <span className="leading-snug">{line}</span>
+                  </li>
+                ))}
+              </ul>
+              <a
+                href={CONTACT.whatsappHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-6 inline-flex w-full items-center justify-center gap-2.5 rounded-xl bg-[#25D366] px-5 py-3.5 text-sm font-semibold text-white shadow-lift transition hover:brightness-105"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  className="h-5 w-5"
+                  fill="currentColor"
+                >
+                  <path d={WHATSAPP_PATH} />
+                </svg>
+                Send me a small job now
+              </a>
+            </div>
+          </div>
+
+          {/* Every number here comes from pricing.ts, the same list the
+              calculator adds up — so the page and the panel can never
+              disagree about what something costs. */}
+          <div className="mt-8 grid gap-4 border-t border-brand-200/70 pt-8 sm:grid-cols-2 2xl:grid-cols-4">
+            {PRICE_GROUPS.map((g) => (
+              <div
+                key={g.id}
+                className="group flex h-full flex-col rounded-2xl border border-white bg-white p-5 shadow-sm sm:p-6"
+              >
+                <span className="icon-tile-soft h-11 w-11">
+                  <span
+                    aria-hidden="true"
+                    className="material-symbols-rounded text-[22px]"
+                  >
+                    {g.icon}
+                  </span>
+                </span>
+                <h4 className="mt-4 font-semibold tracking-tight">
+                  {g.title}
+                </h4>
+                <p className="mt-1.5 text-sm leading-relaxed text-slate-600">
+                  {g.lead}
+                </p>
+                <ul className="mt-4 divide-y divide-slate-100 border-t border-slate-100 text-sm">
+                  {g.items.map((item) => (
+                    <li
+                      key={item.id}
+                      className="flex items-baseline justify-between gap-3 py-2"
+                    >
+                      <span className="leading-snug text-slate-700">
+                        {item.label}
+                      </span>
+                      <span className="shrink-0 font-semibold tabular-nums text-slate-900">
+                        {rupees(item.price)}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+
+          <p className="mt-6 text-sm text-slate-600">
+            Not on the list? Ask anyway. If it is small and I can do it,
+            it is priced the same way.
+          </p>
         </div>
       </Reveal>
 

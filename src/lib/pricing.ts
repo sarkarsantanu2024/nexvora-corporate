@@ -246,7 +246,6 @@ export const PLAN_RULES = {
   lines: [
     "Website price: 50% in advance, the rest when your website is ready.",
     "The monthly payment starts on the day your website goes live.",
-    "Monthly plans run for at least 6 months.",
     "Pay for a year at once and get 2 months free.",
     "If a monthly payment is 15 days late, the website goes offline until it is paid.",
     "If you leave, your domain and all your files are handed over to you.",

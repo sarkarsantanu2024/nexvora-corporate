@@ -36,7 +36,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: "What happens after the website is live? Do I have to pay every month?",
-    a: "Yes. The monthly payment is part of every plan and starts on the day your website goes live: ₹299 for Care, ₹899 for Grow, ₹1,399 for Grow Plus. It pays for keeping the website online (hosting) and for renewing your domain each year, plus backups, your changes and the posts your plan lists, and on Grow and Grow Plus the banners and ads too. Monthly plans run for at least 6 months. Pay for a year at once and get 2 months free.",
+    a: "Yes. The monthly payment is part of every plan and starts on the day your website goes live: ₹299 for Care, ₹899 for Grow, ₹1,399 for Grow Plus. It pays for keeping the website online (hosting) and for renewing your domain each year, plus backups, your changes and the posts your plan lists, and on Grow and Grow Plus the banners and ads too. You can stop any time with one WhatsApp message. Pay for a year at once and get 2 months free.",
   },
   {
     q: "What happens if I stop paying the monthly amount?",

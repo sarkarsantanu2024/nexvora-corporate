@@ -25,10 +25,10 @@ import { CONTACT, OG_IMAGE, SITE_URL } from "@/lib/site";
  */
 
 /** Shown at the top of every legal page and in the footer. */
-export const LEGAL_UPDATED = "29 November 2026";
+export const LEGAL_UPDATED = "30 November 2026";
 
 /** The same date, for the sitemap. */
-export const LEGAL_UPDATED_AT = new Date("2026-11-29");
+export const LEGAL_UPDATED_AT = new Date("2026-11-30");
 
 export type LegalBlock =
   | { p: string }
@@ -366,13 +366,13 @@ export const LEGAL_DOCS: LegalDoc[] = [
         heading: "The monthly plans",
         blocks: [
           {
-            p: "Every website plan has a monthly payment, and it starts on the day the website goes live. Monthly plans run for at least 6 months. If a monthly payment is 15 days late, the website goes offline until it is paid. If you leave, your domain and all your files are handed over to you.",
+            p: "Every website plan has a monthly payment, and it starts on the day the website goes live. If a monthly payment is 15 days late, the website goes offline until it is paid. If you leave, your domain and all your files are handed over to you.",
           },
           {
             p: "Each plan states out loud what it includes each month: how many posts and designs, and that small changes are unlimited. That allowance does not roll over into the next month. Looking after what already exists is inside the plan; building something new is not, and the price page lists exactly which is which.",
           },
           {
-            p: "You can stop a plan after the first 6 months. See the refunds page for what happens to money already paid. If I ever have to stop offering a plan, you get a month's notice.",
+            p: "You can stop a plan whenever you like with one WhatsApp message. See the refunds page for what happens to money already paid. If I ever have to stop offering a plan, you get a month's notice.",
           },
         ],
       },
@@ -539,7 +539,7 @@ export const LEGAL_DOCS: LegalDoc[] = [
         heading: "The monthly plans",
         blocks: [
           {
-            p: "After the first 6 months, stop whenever you like. There is no notice period and no cancellation charge. Send one WhatsApp message.",
+            p: "Stop whenever you like. There is no notice period and no cancellation charge. Send one WhatsApp message.",
           },
           {
             list: [
