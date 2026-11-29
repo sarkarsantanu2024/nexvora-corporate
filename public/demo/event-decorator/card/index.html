@@ -61,10 +61,12 @@ h1,h2{font-family:var(--head);line-height:1.15;margin:0}
 .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
 .tiles a{display:flex;flex-direction:column;justify-content:center;gap:2px;background:var(--soft);border-radius:12px;padding:10px 12px;text-decoration:none;color:var(--ink);font-weight:600;font-size:14px;line-height:1.25;min-height:64px}
 .tiles small{color:var(--deep);font-weight:600;font-size:13px}
+.tiles small:empty{display:none}
 .tiles a:last-child:nth-child(odd){grid-column:1/-1}
 .hours{list-style:none;margin:10px 0 0;padding:0}
 .hours li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--line);font-size:15px}
 .hours li b{text-align:right;font-weight:600}
+.hours li>span{min-width:5em}
 .hours li:first-child{border-top:0}
 .qrwrap{display:flex;gap:14px;align-items:center;margin-top:12px}
 #qr{background:#fff;padding:8px;border-radius:12px;border:1px solid var(--line);flex:none}
@@ -88,8 +90,8 @@ a:focus-visible,select:focus-visible,button:focus-visible,input:focus-visible{ou
     <div class="body">
       <div class="logo" aria-hidden="true">SD</div>
       <h1>Sanyal Decorators &amp; Tent House</h1>
-      <div class="who">Decoration · Tollygunge</div>
-      <p class="tag">The stage, the flowers, the tent. One phone call.</p>
+      <div class="who" id="who">Decoration · Tollygunge</div>
+      <p class="tag" id="tag">The stage, the flowers, the tent. One phone call.</p>
       <nav class="acts" aria-label="Contact">
         <a class="main" href="tel:+919804243159"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span data-t="call"></span></a>
         <a id="waAsk" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20l1.4-4A8 8 0 1 1 8 18.6z"/><path d="M9 9.5c.5 2 2 3.5 4.5 4.5l1-1.2 2 .8"/></svg>WhatsApp</a>
@@ -111,21 +113,21 @@ a:focus-visible,select:focus-visible,button:focus-visible,input:focus-visible{ou
     <h2 data-t="whatH"></h2>
     <p data-t="whatP"></p>
     <div class="tiles" id="tiles">
-      <a data-i="0" href="#" target="_blank" rel="noopener">Wedding stage and mandap<small>From ₹45,000</small></a>
-      <a data-i="1" href="#" target="_blank" rel="noopener">Flower decoration<small>From ₹8,000</small></a>
-      <a data-i="2" href="#" target="_blank" rel="noopener">Haldi and mehendi<small>From ₹12,000</small></a>
-      <a data-i="3" href="#" target="_blank" rel="noopener">Birthday and annaprashan<small>From ₹3,500</small></a>
-      <a data-i="4" href="#" target="_blank" rel="noopener">Lights<small>From ₹6,000</small></a>
-      <a data-i="5" href="#" target="_blank" rel="noopener">Pandal, chairs and sound<small>Chairs from ₹18 each</small></a>
+      <a data-i="0" href="#" target="_blank" rel="noopener"><span>Wedding stage and mandap</span><small>From ₹45,000</small></a>
+      <a data-i="1" href="#" target="_blank" rel="noopener"><span>Flower decoration</span><small>From ₹8,000</small></a>
+      <a data-i="2" href="#" target="_blank" rel="noopener"><span>Haldi and mehendi</span><small>From ₹12,000</small></a>
+      <a data-i="3" href="#" target="_blank" rel="noopener"><span>Birthday and annaprashan</span><small>From ₹3,500</small></a>
+      <a data-i="4" href="#" target="_blank" rel="noopener"><span>Lights</span><small>From ₹6,000</small></a>
+      <a data-i="5" href="#" target="_blank" rel="noopener"><span>Pandal, chairs and sound</span><small>Chairs from ₹18 each</small></a>
     </div>
   </section>
 
   <section class="box">
     <h2 data-t="hoursH"></h2>
     <ul class="hours">
-      <li><span>Monday to Saturday</span><b>9 am – 9 pm</b></li>
-      <li><span>Sunday</span><b>10 am – 6 pm</b></li>
-      <li><span>Event days</span><b>Team on site from 5 am</b></li>
+      <li data-h><span>Monday to Saturday</span><b>9 am – 9 pm</b></li>
+      <li data-h><span>Sunday</span><b>10 am – 6 pm</b></li>
+      <li data-h><span>Event days</span><b>Team on site from 5 am</b></li>
       <li><span data-t="addrL"></span><b>14B Deshapran Sasmal Road, Tollygunge, Kolkata 700033</b></li>
     </ul>
   </section>
@@ -140,7 +142,7 @@ a:focus-visible,select:focus-visible,button:focus-visible,input:focus-visible{ou
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script>
 {
-const PH="919804243159",CARD="https://www.nexvoratechnologies.co.in/demo/event-decorator/card",B={"name":"Sanyal Decorators & Tent House","items":["Wedding stage and mandap","Flower decoration","Haldi and mehendi","Birthday and annaprashan","Lights","Pandal, chairs and sound"]};
+const PH="919804243159",CARD="https://www.nexvoratechnologies.co.in/demo/event-decorator/card",B={"name":"Sanyal Decorators & Tent House","C":{"en":{"short":"Decoration · Tollygunge","tag":"The stage, the flowers, the tent. One phone call.","items":[{"t":"Wedding stage and mandap","p":"From ₹45,000"},{"t":"Flower decoration","p":"From ₹8,000"},{"t":"Haldi and mehendi","p":"From ₹12,000"},{"t":"Birthday and annaprashan","p":"From ₹3,500"},{"t":"Lights","p":"From ₹6,000"},{"t":"Pandal, chairs and sound","p":"Chairs from ₹18 each"}],"hours":[{"d":"Monday to Saturday","t":"9 am – 9 pm"},{"d":"Sunday","t":"10 am – 6 pm"},{"d":"Event days","t":"Team on site from 5 am"}]},"bn":{"short":"ডেকোরেশন · টালিগঞ্জ","tag":"স্টেজ, ফুল, টেন্ট। একটা ফোনেই সব।","items":[{"t":"বিয়ের স্টেজ আর মণ্ডপ","p":"₹45,000 থেকে"},{"t":"ফুলের সাজ","p":"₹8,000 থেকে"},{"t":"গায়ে হলুদ আর মেহেন্দি","p":"₹12,000 থেকে"},{"t":"জন্মদিন আর অন্নপ্রাশন","p":"₹3,500 থেকে"},{"t":"লাইট","p":"₹6,000 থেকে"},{"t":"প্যান্ডেল, চেয়ার আর সাউন্ড","p":"প্রতি চেয়ার ₹18 থেকে"}],"hours":[{"d":"সোমবার থেকে শনিবার","t":"সকাল 9টা – রাত 9টা"},{"d":"রবিবার","t":"সকাল 10টা – সন্ধে 6টা"},{"d":"অনুষ্ঠানের দিন","t":"ভোর 5টা থেকে টিম হাজির"}]},"hi":{"short":"डेकोरेशन · टॉलीगंज","tag":"स्टेज, फूल, टेंट। बस एक फ़ोन कीजिए।","items":[{"t":"शादी का स्टेज और मंडप","p":"₹45,000 से"},{"t":"फूलों की सजावट","p":"₹8,000 से"},{"t":"हल्दी और मेहंदी","p":"₹12,000 से"},{"t":"बर्थडे और अन्नप्राशन","p":"₹3,500 से"},{"t":"लाइट्स","p":"₹6,000 से"},{"t":"पंडाल, कुर्सियाँ और साउंड","p":"हर कुर्सी ₹18 से"}],"hours":[{"d":"सोमवार से शनिवार","t":"सुबह 9 – रात 9"},{"d":"रविवार","t":"सुबह 10 – शाम 6"},{"d":"इवेंट के दिन","t":"सुबह 5 बजे से टीम मौके पर"}]}}};
 const T={"en":{"call":"Call","map":"Map","site":"Website","whatH":"What we offer","whatP":"Tap any one to ask on WhatsApp.","hoursH":"Timings","addrL":"Address","saveH":"Save our number","saveP":"Scan with your phone camera and our number is saved.","note":"Sample card. The business, name, address and timings are made up.","shareWa":"Send on WhatsApp","shareMore":"Share link","linkCopied":"Link copied. Paste it in any chat.","numL":"Send this card to: WhatsApp number","numPh":"10-digit mobile number","send":"Send","pick":"Or choose from my WhatsApp chats","bad":"Please write a 10-digit mobile number.","close":"Close","ask":"Hello, I saw your card. I want to ask about {s}.","shareText":"{n}. See our services, prices and timings here:"},"bn":{"call":"কল","map":"ম্যাপ","site":"ওয়েবসাইট","whatH":"আমাদের কাজ","whatP":"যেকোনোটায় ট্যাপ করে WhatsApp-এ জিজ্ঞেস করুন।","hoursH":"সময়","addrL":"ঠিকানা","saveH":"নম্বর সেভ করুন","saveP":"ফোনের ক্যামেরা দিয়ে স্ক্যান করুন, আমাদের নম্বর সেভ হয়ে যাবে।","note":"এটা স্যাম্পল কার্ড। ব্যবসা, নাম, ঠিকানা আর সময় বানানো।","shareWa":"WhatsApp-এ পাঠান","shareMore":"লিংক শেয়ার করুন","linkCopied":"লিংক কপি হয়েছে। যেকোনো চ্যাটে পেস্ট করুন।","numL":"কার্ডটা কাকে পাঠাবেন? WhatsApp নম্বর লিখুন","numPh":"১০ সংখ্যার মোবাইল নম্বর","send":"পাঠান","pick":"অথবা WhatsApp-এর চ্যাট থেকে বেছে নিন","bad":"১০ সংখ্যার মোবাইল নম্বর লিখুন।","close":"বন্ধ করুন","ask":"নমস্কার, আপনার কার্ড দেখলাম। {s} নিয়ে জানতে চাই।","shareText":"{n}। আমাদের কাজ, দাম আর সময় এখানে দেখুন:"},"hi":{"call":"कॉल","map":"मैप","site":"वेबसाइट","whatH":"हमारी सेवाएँ","whatP":"किसी पर भी टैप करके WhatsApp पर पूछें।","hoursH":"समय","addrL":"पता","saveH":"नंबर सेव करें","saveP":"फ़ोन के कैमरे से स्कैन करें, हमारा नंबर सेव हो जाएगा।","note":"यह सैंपल कार्ड है। बिज़नेस, नाम, पता और समय बनाए हुए हैं।","shareWa":"WhatsApp पर भेजें","shareMore":"लिंक शेयर करें","linkCopied":"लिंक कॉपी हो गया। किसी भी चैट में पेस्ट करें।","numL":"कार्ड किसे भेजना है? WhatsApp नंबर लिखें","numPh":"10 अंकों का मोबाइल नंबर","send":"भेजें","pick":"या WhatsApp की चैट में से चुनें","bad":"10 अंकों का मोबाइल नंबर लिखें।","close":"बंद करें","ask":"नमस्ते, आपका कार्ड देखा। {s} के बारे में पूछना है।","shareText":"{n}। हमारी सेवाएँ, दाम और समय यहाँ देखें:"}};
 const $=id=>document.getElementById(id);
 const fill=(s,o)=>s.replace(/\{(\w)\}/g,(_,k)=>o[k]);
@@ -151,7 +153,9 @@ function render(L){
  t=T[L];document.documentElement.lang=L;
  document.querySelectorAll("[data-t]").forEach(el=>{el.textContent=t[el.dataset.t]});
  $("waAsk").href=wa(PH,fill(t.ask,{s:B.name}));
- document.querySelectorAll("#tiles a").forEach(a=>{a.href=wa(PH,fill(t.ask,{s:B.items[a.dataset.i]}))});
+ const c=B.C[L];$("who").textContent=c.short;$("tag").textContent=c.tag;
+ document.querySelectorAll("#tiles a").forEach(a=>{const it=c.items[a.dataset.i];a.firstChild.textContent=it.t;a.lastChild.textContent=it.p;a.href=wa(PH,fill(t.ask,{s:it.t}))});
+ document.querySelectorAll("[data-h]").forEach((li,n)=>{li.firstChild.textContent=c.hours[n].d;li.lastChild.textContent=c.hours[n].t});
  $("shareWa").setAttribute("aria-label",t.shareWa);$("shareWa").title=t.shareWa;
  $("shareMore").setAttribute("aria-label",t.shareMore);$("shareMore").title=t.shareMore;
  $("shareClose").setAttribute("aria-label",t.close);

@@ -61,10 +61,12 @@ h1,h2{font-family:var(--head);line-height:1.15;margin:0}
 .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
 .tiles a{display:flex;flex-direction:column;justify-content:center;gap:2px;background:var(--soft);border-radius:12px;padding:10px 12px;text-decoration:none;color:var(--ink);font-weight:600;font-size:14px;line-height:1.25;min-height:64px}
 .tiles small{color:var(--deep);font-weight:600;font-size:13px}
+.tiles small:empty{display:none}
 .tiles a:last-child:nth-child(odd){grid-column:1/-1}
 .hours{list-style:none;margin:10px 0 0;padding:0}
 .hours li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid var(--line);font-size:15px}
 .hours li b{text-align:right;font-weight:600}
+.hours li>span{min-width:5em}
 .hours li:first-child{border-top:0}
 .qrwrap{display:flex;gap:14px;align-items:center;margin-top:12px}
 #qr{background:#fff;padding:8px;border-radius:12px;border:1px solid var(--line);flex:none}
@@ -88,8 +90,8 @@ a:focus-visible,select:focus-visible,button:focus-visible,input:focus-visible{ou
     <div class="body">
       <div class="logo" aria-hidden="true">NN</div>
       <h1>Nupur Nritya Academy</h1>
-      <div class="who">Dance · Lake Market</div>
-      <p class="tag">Learn to dance the way it was taught to us.</p>
+      <div class="who" id="who">Dance · Lake Market</div>
+      <p class="tag" id="tag">Learn to dance the way it was taught to us.</p>
       <nav class="acts" aria-label="Contact">
         <a class="main" href="tel:+919804243159"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span data-t="call"></span></a>
         <a id="waAsk" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20l1.4-4A8 8 0 1 1 8 18.6z"/><path d="M9 9.5c.5 2 2 3.5 4.5 4.5l1-1.2 2 .8"/></svg>WhatsApp</a>
@@ -111,21 +113,21 @@ a:focus-visible,select:focus-visible,button:focus-visible,input:focus-visible{ou
     <h2 data-t="whatH"></h2>
     <p data-t="whatP"></p>
     <div class="tiles" id="tiles">
-      <a data-i="0" href="#" target="_blank" rel="noopener">Kids' foundation<small>₹800 a month</small></a>
-      <a data-i="1" href="#" target="_blank" rel="noopener">Bharatanatyam<small>From ₹1,200 a month</small></a>
-      <a data-i="2" href="#" target="_blank" rel="noopener">Kathak<small>From ₹1,200 a month</small></a>
-      <a data-i="3" href="#" target="_blank" rel="noopener">Rabindra Nritya<small>₹900 a month</small></a>
-      <a data-i="4" href="#" target="_blank" rel="noopener">Bollywood and fitness<small>₹1,000 a month</small></a>
-      <a data-i="5" href="#" target="_blank" rel="noopener">Group and wedding choreography</a>
+      <a data-i="0" href="#" target="_blank" rel="noopener"><span>Kids' foundation</span><small>₹800 a month</small></a>
+      <a data-i="1" href="#" target="_blank" rel="noopener"><span>Bharatanatyam</span><small>From ₹1,200 a month</small></a>
+      <a data-i="2" href="#" target="_blank" rel="noopener"><span>Kathak</span><small>From ₹1,200 a month</small></a>
+      <a data-i="3" href="#" target="_blank" rel="noopener"><span>Rabindra Nritya</span><small>₹900 a month</small></a>
+      <a data-i="4" href="#" target="_blank" rel="noopener"><span>Bollywood and fitness</span><small>₹1,000 a month</small></a>
+      <a data-i="5" href="#" target="_blank" rel="noopener"><span>Group and wedding choreography</span><small></small></a>
     </div>
   </section>
 
   <section class="box">
     <h2 data-t="hoursH"></h2>
     <ul class="hours">
-      <li><span>Monday to Friday</span><b>4 pm – 8:30 pm</b></li>
-      <li><span>Saturday</span><b>9 am – 8:30 pm</b></li>
-      <li><span>Sunday</span><b>8:30 am – 1 pm</b></li>
+      <li data-h><span>Monday to Friday</span><b>4 pm – 8:30 pm</b></li>
+      <li data-h><span>Saturday</span><b>9 am – 8:30 pm</b></li>
+      <li data-h><span>Sunday</span><b>8:30 am – 1 pm</b></li>
       <li><span data-t="addrL"></span><b>12A Lake View Road, 1st floor, Lake Market, Kolkata 700029</b></li>
     </ul>
   </section>
@@ -140,7 +142,7 @@ a:focus-visible,select:focus-visible,button:focus-visible,input:focus-visible{ou
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script>
 {
-const PH="919804243159",CARD="https://www.nexvoratechnologies.co.in/demo/dance/card",B={"name":"Nupur Nritya Academy","items":["Kids' foundation","Bharatanatyam","Kathak","Rabindra Nritya","Bollywood and fitness","Group and wedding choreography"]};
+const PH="919804243159",CARD="https://www.nexvoratechnologies.co.in/demo/dance/card",B={"name":"Nupur Nritya Academy","C":{"en":{"short":"Dance · Lake Market","tag":"Learn to dance the way it was taught to us.","items":[{"t":"Kids' foundation","p":"₹800 a month"},{"t":"Bharatanatyam","p":"From ₹1,200 a month"},{"t":"Kathak","p":"From ₹1,200 a month"},{"t":"Rabindra Nritya","p":"₹900 a month"},{"t":"Bollywood and fitness","p":"₹1,000 a month"},{"t":"Group and wedding choreography","p":""}],"hours":[{"d":"Monday to Friday","t":"4 pm – 8:30 pm"},{"d":"Saturday","t":"9 am – 8:30 pm"},{"d":"Sunday","t":"8:30 am – 1 pm"}]},"bn":{"short":"নাচ · লেক মার্কেট","tag":"যেভাবে আমরা শিখেছি, সেভাবেই নাচ শিখুন।","items":[{"t":"ছোটদের বেসিক","p":"মাসে ₹800"},{"t":"ভরতনাট্যম","p":"মাসে ₹1,200 থেকে"},{"t":"কত্থক","p":"মাসে ₹1,200 থেকে"},{"t":"রবীন্দ্র নৃত্য","p":"মাসে ₹900"},{"t":"বলিউড আর ফিটনেস","p":"মাসে ₹1,000"},{"t":"গ্রুপ আর বিয়ের কোরিওগ্রাফি","p":""}],"hours":[{"d":"সোমবার থেকে শুক্রবার","t":"বিকেল 4টে – রাত 8:30"},{"d":"শনিবার","t":"সকাল 9টা – রাত 8:30"},{"d":"রবিবার","t":"সকাল 8:30 – দুপুর 1টা"}]},"hi":{"short":"डांस · लेक मार्केट","tag":"डांस वैसे सीखिए, जैसे हमें सिखाया गया था।","items":[{"t":"बच्चों की बेसिक क्लास","p":"₹800 महीना"},{"t":"भरतनाट्यम","p":"₹1,200/महीना से"},{"t":"कथक","p":"₹1,200/महीना से"},{"t":"रवींद्र नृत्य","p":"₹900 महीना"},{"t":"बॉलीवुड और फिटनेस","p":"₹1,000 महीना"},{"t":"ग्रुप और शादी की कोरियोग्राफी","p":""}],"hours":[{"d":"सोमवार से शुक्रवार","t":"शाम 4 – रात 8:30"},{"d":"शनिवार","t":"सुबह 9 – रात 8:30"},{"d":"रविवार","t":"सुबह 8:30 – दोपहर 1"}]}}};
 const T={"en":{"call":"Call","map":"Map","site":"Website","whatH":"What we offer","whatP":"Tap any one to ask on WhatsApp.","hoursH":"Timings","addrL":"Address","saveH":"Save our number","saveP":"Scan with your phone camera and our number is saved.","note":"Sample card. The business, name, address and timings are made up.","shareWa":"Send on WhatsApp","shareMore":"Share link","linkCopied":"Link copied. Paste it in any chat.","numL":"Send this card to: WhatsApp number","numPh":"10-digit mobile number","send":"Send","pick":"Or choose from my WhatsApp chats","bad":"Please write a 10-digit mobile number.","close":"Close","ask":"Hello, I saw your card. I want to ask about {s}.","shareText":"{n}. See our services, prices and timings here:"},"bn":{"call":"কল","map":"ম্যাপ","site":"ওয়েবসাইট","whatH":"আমাদের কাজ","whatP":"যেকোনোটায় ট্যাপ করে WhatsApp-এ জিজ্ঞেস করুন।","hoursH":"সময়","addrL":"ঠিকানা","saveH":"নম্বর সেভ করুন","saveP":"ফোনের ক্যামেরা দিয়ে স্ক্যান করুন, আমাদের নম্বর সেভ হয়ে যাবে।","note":"এটা স্যাম্পল কার্ড। ব্যবসা, নাম, ঠিকানা আর সময় বানানো।","shareWa":"WhatsApp-এ পাঠান","shareMore":"লিংক শেয়ার করুন","linkCopied":"লিংক কপি হয়েছে। যেকোনো চ্যাটে পেস্ট করুন।","numL":"কার্ডটা কাকে পাঠাবেন? WhatsApp নম্বর লিখুন","numPh":"১০ সংখ্যার মোবাইল নম্বর","send":"পাঠান","pick":"অথবা WhatsApp-এর চ্যাট থেকে বেছে নিন","bad":"১০ সংখ্যার মোবাইল নম্বর লিখুন।","close":"বন্ধ করুন","ask":"নমস্কার, আপনার কার্ড দেখলাম। {s} নিয়ে জানতে চাই।","shareText":"{n}। আমাদের কাজ, দাম আর সময় এখানে দেখুন:"},"hi":{"call":"कॉल","map":"मैप","site":"वेबसाइट","whatH":"हमारी सेवाएँ","whatP":"किसी पर भी टैप करके WhatsApp पर पूछें।","hoursH":"समय","addrL":"पता","saveH":"नंबर सेव करें","saveP":"फ़ोन के कैमरे से स्कैन करें, हमारा नंबर सेव हो जाएगा।","note":"यह सैंपल कार्ड है। बिज़नेस, नाम, पता और समय बनाए हुए हैं।","shareWa":"WhatsApp पर भेजें","shareMore":"लिंक शेयर करें","linkCopied":"लिंक कॉपी हो गया। किसी भी चैट में पेस्ट करें।","numL":"कार्ड किसे भेजना है? WhatsApp नंबर लिखें","numPh":"10 अंकों का मोबाइल नंबर","send":"भेजें","pick":"या WhatsApp की चैट में से चुनें","bad":"10 अंकों का मोबाइल नंबर लिखें।","close":"बंद करें","ask":"नमस्ते, आपका कार्ड देखा। {s} के बारे में पूछना है।","shareText":"{n}। हमारी सेवाएँ, दाम और समय यहाँ देखें:"}};
 const $=id=>document.getElementById(id);
 const fill=(s,o)=>s.replace(/\{(\w)\}/g,(_,k)=>o[k]);
@@ -151,7 +153,9 @@ function render(L){
  t=T[L];document.documentElement.lang=L;
  document.querySelectorAll("[data-t]").forEach(el=>{el.textContent=t[el.dataset.t]});
  $("waAsk").href=wa(PH,fill(t.ask,{s:B.name}));
- document.querySelectorAll("#tiles a").forEach(a=>{a.href=wa(PH,fill(t.ask,{s:B.items[a.dataset.i]}))});
+ const c=B.C[L];$("who").textContent=c.short;$("tag").textContent=c.tag;
+ document.querySelectorAll("#tiles a").forEach(a=>{const it=c.items[a.dataset.i];a.firstChild.textContent=it.t;a.lastChild.textContent=it.p;a.href=wa(PH,fill(t.ask,{s:it.t}))});
+ document.querySelectorAll("[data-h]").forEach((li,n)=>{li.firstChild.textContent=c.hours[n].d;li.lastChild.textContent=c.hours[n].t});
  $("shareWa").setAttribute("aria-label",t.shareWa);$("shareWa").title=t.shareWa;
  $("shareMore").setAttribute("aria-label",t.shareMore);$("shareMore").title=t.shareMore;
  $("shareClose").setAttribute("aria-label",t.close);
