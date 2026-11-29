@@ -21,8 +21,14 @@ h1,h2{font-family:var(--head);line-height:1.15;margin:0}
 .strip a{color:#fdba74;font-weight:600}
 .wrap{max-width:460px;margin:0 auto;padding:16px 14px 40px}
 .hero{border-radius:22px;overflow:hidden;background:var(--deep);color:#fff;box-shadow:0 18px 40px -18px rgba(124,45,18,.6)}
-.cover{height:150px;background:url(../hardware-paint/images/hero.jpg) center/cover;position:relative}
-.lang{position:absolute;right:12px;top:12px}
+.cover{height:150px;background:url(/demo/hardware-paint/images/hero.jpg) center/cover;position:relative}
+.tools{position:absolute;right:12px;top:12px;display:flex;align-items:center;gap:8px}
+.lang{position:relative}
+.iconbtn{width:34px;height:34px;flex:none;display:grid;place-items:center;border-radius:50%;background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.4);color:#fff;cursor:pointer;padding:0;text-decoration:none}
+.iconbtn svg{width:17px;height:17px}
+.iconbtn.wa{background:#25D366;border-color:#25D366}
+#shareMsg{position:absolute;right:0;top:42px;width:200px;text-align:right;font-size:13px;line-height:1.3;color:#fff;background:rgba(0,0,0,.65);padding:4px 8px;border-radius:8px}
+#shareMsg:empty{display:none}
 .lang select{appearance:none;-webkit-appearance:none;background:rgba(0,0,0,.55);color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:30px;padding:6px 28px 6px 12px;font:600 14px var(--body)}
 .lang select option{color:#111;background:#fff}
 .lang::after{content:"";position:absolute;right:11px;top:50%;width:7px;height:7px;border-right:2px solid #fff;border-bottom:2px solid #fff;transform:translateY(-70%) rotate(45deg);pointer-events:none}
@@ -57,7 +63,12 @@ a:focus-visible,select:focus-visible{outline:3px solid var(--brand);outline-offs
 <div class="wrap">
   <header class="hero">
     <div class="cover">
-      <label class="lang"><select id="lang" aria-label="Language"><option value="en">English</option><option value="bn">বাংলা</option><option value="hi">हिन्दी</option></select></label>
+      <div class="tools">
+        <a id="shareWa" class="iconbtn wa" href="#" target="_blank" rel="noopener" aria-label="Send on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20l1.4-4A8 8 0 1 1 8 18.6z"/><path d="M9 9.5c.5 2 2 3.5 4.5 4.5l1-1.2 2 .8"/></svg></a>
+        <button id="shareMore" class="iconbtn" type="button" aria-label="Share link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.2 10.8l7.6-3.6M8.2 13.2l7.6 3.6"/></svg></button>
+        <label class="lang"><select id="lang" aria-label="Language"><option value="en">English</option><option value="bn">বাংলা</option><option value="hi">हिन्दी</option></select></label>
+        <div id="shareMsg" aria-live="polite"></div>
+      </div>
     </div>
     <div class="body">
       <div class="logo" aria-hidden="true">BH</div>
@@ -104,31 +115,41 @@ const T={
   whatH:"What we sell",whatP:"Tap anything to ask the price on WhatsApp.",hoursH:"Shop timings",d1:"Monday to Saturday",d2:"Sunday",addrL:"Address",addr:"12 Station Road, Barasat",
   saveH:"Save our number",saveP:"Scan with your phone camera and the shop's number is saved.",note:"Sample card. The shop, name, address and timings are made up.",
   items:["Wall paint and colour mixing","Pipes and fittings","Taps and bathroom fittings","Switches and wires","Hand tools","Cement and putty"],
+  shareWa:"Send on WhatsApp",shareMore:"Share link",linkCopied:"Link copied. Paste it in any chat.",shareText:"Bose Hardware & Paints, Barasat. Paint, pipes, taps, switches and tools. See everything here:",
   ask:s=>"Hello, I saw the sample v-card. I want to ask about "+s+"."},
  bn:{shop:"বোস হার্ডওয়্যার অ্যান্ড পেন্টস",who:"অমিত বোস, মালিক",tag:"রং, পাইপ, কল, সুইচ আর যন্ত্রপাতি। বারাসাতে বাড়িতে ফ্রি ডেলিভারি।",call:"কল",map:"ম্যাপ",
   whatH:"আমাদের কাছে যা পাবেন",whatP:"যেকোনোটায় ট্যাপ করে WhatsApp-এ দাম জিজ্ঞেস করুন।",hoursH:"দোকানের সময়",d1:"সোম থেকে শনি",d2:"রবিবার",addrL:"ঠিকানা",addr:"১২ স্টেশন রোড, বারাসাত",
   saveH:"নম্বর সেভ করুন",saveP:"ফোনের ক্যামেরা দিয়ে স্ক্যান করুন, দোকানের নম্বর সেভ হয়ে যাবে।",note:"এটা স্যাম্পল কার্ড। দোকান, নাম, ঠিকানা আর সময় বানানো।",
   items:["দেওয়ালের রং ও কালার মেশানো","পাইপ ও ফিটিংস","কল ও বাথরুম ফিটিংস","সুইচ ও তার","হাতের যন্ত্রপাতি","সিমেন্ট ও পুটি"],
+  shareWa:"WhatsApp-এ পাঠান",shareMore:"লিংক শেয়ার করুন",linkCopied:"লিংক কপি হয়েছে। যেকোনো চ্যাটে পেস্ট করুন।",shareText:"বোস হার্ডওয়্যার অ্যান্ড পেন্টস, বারাসাত। রং, পাইপ, কল, সুইচ আর যন্ত্রপাতি। সব এখানে দেখুন:",
   ask:s=>"নমস্কার, স্যাম্পল ভি-কার্ড দেখলাম। "+s+"-এর ব্যাপারে জানতে চাই।"},
  hi:{shop:"बोस हार्डवेयर एंड पेंट्स",who:"अमित बोस, मालिक",tag:"पेंट, पाइप, नल, स्विच और औज़ार। बारासात में घर पर फ़्री डिलीवरी।",call:"कॉल",map:"मैप",
   whatH:"हमारे यहाँ क्या मिलता है",whatP:"किसी पर भी टैप करके WhatsApp पर दाम पूछें।",hoursH:"दुकान का समय",d1:"सोमवार से शनिवार",d2:"रविवार",addrL:"पता",addr:"12 स्टेशन रोड, बारासात",
   saveH:"नंबर सेव करें",saveP:"फ़ोन के कैमरे से स्कैन करें, दुकान का नंबर सेव हो जाएगा।",note:"यह सैंपल कार्ड है। दुकान, नाम, पता और समय बनाए हुए हैं।",
   items:["दीवार का पेंट और कलर मिक्सिंग","पाइप और फ़िटिंग","नल और बाथरूम फ़िटिंग","स्विच और तार","हाथ के औज़ार","सीमेंट और पुट्टी"],
+  shareWa:"WhatsApp पर भेजें",shareMore:"लिंक शेयर करें",linkCopied:"लिंक कॉपी हो गया। किसी भी चैट में पेस्ट करें।",shareText:"बोस हार्डवेयर एंड पेंट्स, बारासात। पेंट, पाइप, नल, स्विच और औज़ार। सब यहाँ देखें:",
   ask:s=>"नमस्ते, सैंपल वी-कार्ड देखा। "+s+" के बारे में पूछना है।"}
 };
 const IMG=["swatches","fittings","taps","switches","wrenches","cement"];
 const wa=t=>"https://wa.me/"+PH+"?text="+encodeURIComponent(t);
+const CARD="https://www.nexvoratechnologies.co.in/demo/vcard";
 function render(L){
  const t=T[L];document.documentElement.lang=L;
  document.querySelectorAll("[data-t]").forEach(el=>{el.textContent=t[el.dataset.t]});
  document.querySelector(".acts .wa").href=wa(t.ask(t.shop));
- document.getElementById("tiles").innerHTML=t.items.map((s,i)=>`<a href="${wa(t.ask(s))}" target="_blank" rel="noopener"><img src="../hardware-paint/images/${IMG[i]}.jpg" alt="" loading="lazy">${s}</a>`).join("");
+ const sw=document.getElementById("shareWa");sw.href="https://wa.me/?text="+encodeURIComponent(t.shareText+" "+CARD);sw.setAttribute("aria-label",t.shareWa);sw.title=t.shareWa;
+ const sm=document.getElementById("shareMore");sm.setAttribute("aria-label",t.shareMore);sm.title=t.shareMore;
+ document.getElementById("shareMsg").textContent="";
+ document.getElementById("tiles").innerHTML=t.items.map((s,i)=>`<a href="${wa(t.ask(s))}" target="_blank" rel="noopener"><img src="/demo/hardware-paint/images/${IMG[i]}.jpg" alt="" loading="lazy">${s}</a>`).join("");
 }
 const sel=document.getElementById("lang");
 let L=new URLSearchParams(location.search).get("lang");
 if(!T[L])L="en";
 sel.value=L;render(L);
 sel.addEventListener("change",()=>render(sel.value));
+document.getElementById("shareMore").addEventListener("click",()=>{const t=T[sel.value];const m=document.getElementById("shareMsg");
+ if(navigator.share){navigator.share({title:t.shop,text:t.shareText,url:CARD}).catch(()=>{});return}
+ if(navigator.clipboard){navigator.clipboard.writeText(CARD).then(()=>{m.textContent=t.linkCopied},()=>{m.textContent=CARD})}else{m.textContent=CARD}});
 try{new QRCode(document.getElementById("qr"),{text:"BEGIN:VCARD\nVERSION:3.0\nFN:Bose Hardware and Paints (sample)\nTEL;TYPE=CELL:+919804243159\nURL:https://www.nexvoratechnologies.co.in/demos\nEND:VCARD",width:120,height:120,colorDark:"#1d1a16",colorLight:"#ffffff",correctLevel:QRCode.CorrectLevel.M})}catch(e){}
 }
 </script>
