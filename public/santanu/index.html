@@ -63,7 +63,11 @@ section.box>p{margin:4px 0 0;color:var(--mut);font-size:14px}
 .tiles b{display:block;font-weight:600;font-size:14.5px;line-height:1.25}
 .share{position:relative;margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.18)}
 .share>b{display:block;font-size:14px;font-weight:600;opacity:.9}
-.shareBtns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px}
+.shareBtns{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin-top:8px}
+.shareBtns a{white-space:nowrap}
+.tools{display:flex;align-items:center;gap:8px;position:relative}
+.iconbtn{width:36px;height:36px;flex:none;display:grid;place-items:center;border-radius:50%;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);color:#fff;cursor:pointer;padding:0}
+.iconbtn svg{width:18px;height:18px}
 .shareBtns a,.shareBtns button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;border-radius:12px;font:600 15px var(--body);text-decoration:none;cursor:pointer;border:0;padding:0 8px;text-align:center}
 .shareBtns svg{width:20px;height:20px;flex:none}
 .sw{background:#25D366;color:#fff}
@@ -99,13 +103,16 @@ a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(
     <svg class="bgart" viewBox="0 0 230 230" aria-hidden="true"><circle cx="150" cy="80" r="80" fill="#4cc9f0" opacity=".14"/><circle cx="150" cy="80" r="52" fill="none" stroke="#4cc9f0" stroke-opacity=".4" stroke-width="2"/></svg>
     <div class="top">
       <img class="photo" src="/santanu/photo.jpg" alt="Santanu Sarkar" width="108" height="108">
-      <label class="lang"><span hidden data-t="langLabel">Language</span>
-        <select id="lang" aria-label="Language">
-          <option value="en">English</option>
-          <option value="bn">বাংলা</option>
-          <option value="hi">हिन्दी</option>
-        </select>
-      </label>
+      <div class="tools">
+        <button id="shareMore" class="iconbtn" type="button" aria-label="Share link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.2 10.8l7.6-3.6M8.2 13.2l7.6 3.6"/></svg></button>
+        <label class="lang">
+          <select id="lang" aria-label="Language">
+            <option value="en">English</option>
+            <option value="bn">বাংলা</option>
+            <option value="hi">हिन्दी</option>
+          </select>
+        </label>
+      </div>
     </div>
     <h1 data-t="name">Santanu Sarkar</h1>
     <div class="alt" data-t="alt" hidden></div>
@@ -121,7 +128,6 @@ a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(
       <b data-t="shareH"></b>
       <div class="shareBtns">
         <a id="shareWa" class="sw" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20l1.4-4A8 8 0 1 1 8 18.6z"/></svg><span data-t="shareWa"></span></a>
-        <button id="shareMore" class="so" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.2 10.8l7.6-3.6M8.2 13.2l7.6 3.6"/></svg><span data-t="shareMore"></span></button>
       </div>
       <div id="shareMsg" aria-live="polite"></div>
     </div>
@@ -280,6 +286,7 @@ function render(L){
  document.getElementById("waTop").href=wa(t.hello);
  document.getElementById("shareWa").href="https://wa.me/?text="+encodeURIComponent(t.shareText+" "+CARD);
  document.getElementById("shareMsg").textContent="";
+ const sm=document.getElementById("shareMore");sm.setAttribute("aria-label",t.shareMore);sm.title=t.shareMore;
  document.getElementById("digitalTiles").innerHTML=tiles(DIG,L);
  document.getElementById("printTiles").innerHTML=tiles(PRN,L);
  document.getElementById("msg").textContent="";
