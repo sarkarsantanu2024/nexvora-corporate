@@ -1664,6 +1664,17 @@ export function Demos() {
                   Grow plan
                   <span className="block text-xs font-medium text-brand-100">Full website</span>
                 </a>
+                {/* Same business as a digital visiting card, built from the
+                    same data by scripts/vcard-demos/build.mjs. */}
+                <a
+                  href={`/demo/${d.slug}/card`}
+                  target="_blank"
+                  rel="noopener"
+                  className="col-span-2 flex items-center justify-center gap-2 rounded-xl border border-slate-300 px-3 py-2 text-sm font-semibold text-slate-800 transition hover:border-brand-400 hover:text-brand-700"
+                >
+                  <span className="material-symbols-rounded text-[18px]" aria-hidden="true">contact_page</span>
+                  Digital visiting card
+                </a>
               </div>
             )}
             </div>

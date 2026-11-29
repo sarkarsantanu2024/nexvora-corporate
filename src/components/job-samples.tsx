@@ -4,9 +4,6 @@ import { SampleCard } from "@/components/sample-button";
 import { PRICE_GROUPS, rupees } from "@/lib/pricing";
 import { hasSample } from "@/lib/samples";
 
-/** Samples that also exist as a working page, opened from the sample viewer. */
-const LIVE_SAMPLES: Record<string, string> = { vcard: "/demo/vcard/" };
-
 /**
  * Small-job samples on the Demos page: one picture per job on the price list,
  * grouped the same way, so a customer sees what a poster, a visiting card or a
@@ -54,7 +51,6 @@ export function JobSamples() {
                   id={item.id}
                   label={item.label}
                   price={rupees(item.price)}
-                  live={LIVE_SAMPLES[item.id]}
                 />
               ))}
             </div>

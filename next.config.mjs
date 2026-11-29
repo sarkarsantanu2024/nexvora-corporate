@@ -17,7 +17,12 @@ const nextConfig = {
   // /examples was folded into /projects on 2026-11-29. Old links and search
   // results land on the new page instead of a 404.
   async redirects() {
-    return [{ source: "/examples", destination: "/projects", permanent: true }];
+    return [
+      { source: "/examples", destination: "/projects", permanent: true },
+      // The single v-card sample was replaced by one card per demo
+      // (/demo/<slug>/card) on 2026-11-29. Links already sent still open a card.
+      { source: "/demo/vcard", destination: "/demo/salon/card", permanent: false },
+    ];
   },
 
   // The client demos.
@@ -45,6 +50,9 @@ const nextConfig = {
       // The Care plan sample of each demo: a one-page site built by
       // scripts/care-demos/build.mjs into public/demo/<slug>/care/.
       { source: "/demo/:slug/care", destination: "/demo/:slug/care/index.html" },
+      // The digital visiting card sample of each demo, built by
+      // scripts/vcard-demos/build.mjs into public/demo/<slug>/card/.
+      { source: "/demo/:slug/card", destination: "/demo/:slug/card/index.html" },
       // The Pro Store sample is a multi-page shop (/demo/craft-store/shop,
       // /products/<slug>, /checkout, /admin ...) run by one page with a
       // client-side router. Real files in its folder (photos, scripts) are
