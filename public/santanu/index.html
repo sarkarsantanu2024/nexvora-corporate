@@ -30,7 +30,15 @@
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--body);overflow-x:clip}
 h1,h2,h3{font-family:var(--head);line-height:1.15;margin:0;text-wrap:balance}
-.wrap{max-width:460px;margin:0 auto;padding:18px 14px 40px}
+.wrap{max-width:460px;margin:0 auto;padding:18px 14px 40px;position:relative}
+.sharebox{position:absolute;left:14px;right:14px;top:76px;z-index:5;background:#fff;color:#0a1128;border-radius:16px;padding:14px;box-shadow:0 16px 40px rgba(0,0,0,.35)}
+.sharebox label{display:block;font-weight:600;font-size:15px;margin-bottom:8px;padding-right:30px}
+.sharebox .row{display:flex;gap:8px}
+.sharebox input{flex:1;min-width:0;font:16px var(--body);padding:10px 12px;border:1.5px solid #c7cdd8;border-radius:10px;color:#0a1128}
+.sharebox .send{background:#25D366;color:#053;border:0;border-radius:10px;padding:0 16px;font:700 15px var(--body);cursor:pointer}
+.sharebox .err{color:#b91c1c;font-size:14px;margin:6px 0 0}
+.sharebox .pick{display:inline-block;margin-top:10px;font-size:14px;color:#1d4ed8;font-weight:600}
+.sharebox .x{position:absolute;right:8px;top:8px;width:30px;height:30px;border:0;background:none;font-size:22px;line-height:1;cursor:pointer;color:#555}
 .hero{background:var(--navy);color:#fff;border-radius:22px;padding:22px 22px 22px;position:relative;overflow:hidden;box-shadow:0 18px 40px -18px rgba(10,17,40,.6)}
 .hero svg.bgart{position:absolute;right:-40px;top:-30px;width:230px;height:230px;pointer-events:none}
 .top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;position:relative}
@@ -107,7 +115,7 @@ a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(
     <div class="top">
       <img class="photo" src="/santanu/photo.jpg" alt="Santanu Sarkar" width="108" height="108">
       <div class="tools">
-        <a id="shareWa" class="iconbtn wa" href="#" target="_blank" rel="noopener" aria-label="Send on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20l1.4-4A8 8 0 1 1 8 18.6z"/><path d="M9 9.5c.5 2 2 3.5 4.5 4.5l1-1.2 2 .8"/></svg></a>
+        <button id="shareWa" class="iconbtn wa" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Send on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20l1.4-4A8 8 0 1 1 8 18.6z"/><path d="M9 9.5c.5 2 2 3.5 4.5 4.5l1-1.2 2 .8"/></svg></button>
         <div id="shareMsg" aria-live="polite"></div>
         <button id="shareMore" class="iconbtn" type="button" aria-label="Share link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.2 10.8l7.6-3.6M8.2 13.2l7.6 3.6"/></svg></button>
         <label class="lang">
@@ -130,6 +138,13 @@ a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(
       <a href="https://www.nexvoratechnologies.co.in/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><span data-t="web"></span></a>
     </nav>
   </header>
+  <form class="sharebox" id="sharebox" hidden novalidate>
+    <button class="x" type="button" id="shareClose">×</button>
+    <label for="num" data-t="numL"></label>
+    <div class="row"><input id="num" type="tel" inputmode="numeric" autocomplete="tel" maxlength="16"><button class="send" type="submit" data-t="send"></button></div>
+    <p class="err" id="numErr" hidden data-t="bad"></p>
+    <a class="pick" id="pick" href="#" target="_blank" rel="noopener" data-t="pick"></a>
+  </form>
 
   <div class="promise"><div class="tag" aria-hidden="true">₹</div><div><b data-t="promise"></b><span data-t="promiseSub"></span></div></div>
 
@@ -188,7 +203,7 @@ const T={
   print:"Printing services",printHint:"Design and printing, both done. WhatsApp the quantity and your pincode and I will tell you the total with delivery.",
   where:"Where I work",allIndia:"All over India",whereSub:"Everything is done on WhatsApp and phone, so it does not matter which town or village you are in. If needed, I can also visit your place.",
   contact:"Contact",phoneLabel:"Phone / WhatsApp",qr:"<b>Scan to save my number.</b> Point your phone camera at it and the contact is saved.",
-  shareH:"Share this card with a friend or customer",shareWa:"Send on WhatsApp",shareMore:"Share link",linkCopied:"Link copied. Paste it in any chat.",
+  shareH:"Share this card with a friend or customer",shareWa:"Send on WhatsApp",shareMore:"Share link",linkCopied:"Link copied. Paste it in any chat.",numL:"Send this card to: WhatsApp number",numPh:"10-digit mobile number",send:"Send",pick:"Or choose from my WhatsApp chats",bad:"Please write a 10-digit mobile number.",close:"Close",
   shareText:"Santanu Sarkar, Nexvora Technologies. Websites, social media and printing for your business. See all services here:",
   copy:"Copy number and details",copied:"Copied",hello:"Hello Santanu",ask:s=>"Hello Santanu, I want to know about "+s+"."},
  bn:{name:"শান্তনু সরকার",alt:"Santanu Sarkar",role:"IT প্রফেশনাল। ব্যবসার ওয়েবসাইট, সোশ্যাল মিডিয়া আর প্রিন্টিং-এর সব কাজ এক জায়গায়।",call:"কল",email:"ইমেল",web:"ওয়েবসাইট",
@@ -197,7 +212,7 @@ const T={
   print:"প্রিন্টিং সার্ভিস",printHint:"ডিজাইন আর প্রিন্ট, দুটোই করে দেওয়া হয়। কত পিস লাগবে আর আপনার পিনকোড WhatsApp করুন, ডেলিভারি সহ মোট দাম জানিয়ে দেব।",
   where:"কোথায় কাজ করি",allIndia:"সারা ভারত জুড়ে",whereSub:"সব কাজ WhatsApp আর ফোনে হয়, তাই আপনি যে শহরে বা গ্রামেই থাকুন, কোনো অসুবিধা নেই। দরকার হলে আমি আপনার কাছে গিয়েও দেখা করতে পারি।",
   contact:"যোগাযোগ",phoneLabel:"ফোন / WhatsApp",qr:"<b>স্ক্যান করে নম্বর সেভ করুন।</b> ফোনের ক্যামেরা দিয়ে স্ক্যান করলেই কন্টাক্ট সেভ হয়ে যাবে।",
-  shareH:"এই কার্ডটা বন্ধু বা কাস্টমারকে পাঠান",shareWa:"WhatsApp-এ পাঠান",shareMore:"লিংক শেয়ার করুন",linkCopied:"লিংক কপি হয়েছে। যেকোনো চ্যাটে পেস্ট করুন।",
+  shareH:"এই কার্ডটা বন্ধু বা কাস্টমারকে পাঠান",shareWa:"WhatsApp-এ পাঠান",shareMore:"লিংক শেয়ার করুন",linkCopied:"লিংক কপি হয়েছে। যেকোনো চ্যাটে পেস্ট করুন।",numL:"কার্ডটা কাকে পাঠাবেন? WhatsApp নম্বর লিখুন",numPh:"১০ সংখ্যার মোবাইল নম্বর",send:"পাঠান",pick:"অথবা WhatsApp-এর চ্যাট থেকে বেছে নিন",bad:"১০ সংখ্যার মোবাইল নম্বর লিখুন।",close:"বন্ধ করুন",
   shareText:"শান্তনু সরকার, Nexvora Technologies। ব্যবসার ওয়েবসাইট, সোশ্যাল মিডিয়া আর প্রিন্টিং। সব সার্ভিস এখানে দেখুন:",
   copy:"নম্বর আর ডিটেলস কপি করুন",copied:"কপি হয়ে গেছে",hello:"নমস্কার শান্তনুবাবু",ask:s=>"নমস্কার শান্তনুবাবু, আমি "+s+"-এর ব্যাপারে জানতে চাই।"},
  hi:{name:"शांतनु सरकार",alt:"Santanu Sarkar",role:"IT प्रोफ़ेशनल। आपके बिज़नेस की वेबसाइट, सोशल मीडिया और प्रिंटिंग का सारा काम एक जगह।",call:"कॉल",email:"ईमेल",web:"वेबसाइट",
@@ -206,7 +221,7 @@ const T={
   print:"प्रिंटिंग सर्विस",printHint:"डिज़ाइन और प्रिंट, दोनों किया जाता है। कितने पीस चाहिए और अपना पिनकोड WhatsApp करें, डिलीवरी के साथ कुल दाम बता दूँगा।",
   where:"कहाँ काम करता हूँ",allIndia:"पूरे भारत में",whereSub:"सारा काम WhatsApp और फ़ोन पर होता है, इसलिए आप किसी भी शहर या गाँव में हों, कोई दिक्कत नहीं। ज़रूरत हो तो मैं आपके यहाँ आकर भी मिल सकता हूँ।",
   contact:"संपर्क",phoneLabel:"फ़ोन / WhatsApp",qr:"<b>स्कैन करके नंबर सेव करें।</b> फ़ोन के कैमरे से स्कैन करते ही कॉन्टैक्ट सेव हो जाएगा।",
-  shareH:"यह कार्ड दोस्त या ग्राहक को भेजें",shareWa:"WhatsApp पर भेजें",shareMore:"लिंक शेयर करें",linkCopied:"लिंक कॉपी हो गया। किसी भी चैट में पेस्ट करें।",
+  shareH:"यह कार्ड दोस्त या ग्राहक को भेजें",shareWa:"WhatsApp पर भेजें",shareMore:"लिंक शेयर करें",linkCopied:"लिंक कॉपी हो गया। किसी भी चैट में पेस्ट करें।",numL:"कार्ड किसे भेजना है? WhatsApp नंबर लिखें",numPh:"10 अंकों का मोबाइल नंबर",send:"भेजें",pick:"या WhatsApp की चैट में से चुनें",bad:"10 अंकों का मोबाइल नंबर लिखें।",close:"बंद करें",
   shareText:"शांतनु सरकार, Nexvora Technologies। बिज़नेस की वेबसाइट, सोशल मीडिया और प्रिंटिंग। सारी सर्विस यहाँ देखें:",
   copy:"नंबर और डिटेल्स कॉपी करें",copied:"कॉपी हो गया",hello:"नमस्ते शांतनु जी",ask:s=>"नमस्ते शांतनु जी, मुझे "+s+" के बारे में जानना है।"}
 };
@@ -282,7 +297,8 @@ function render(L){
  document.querySelectorAll("[data-t]").forEach(el=>{const v=t[el.dataset.t];if(typeof v==="string"){if(el.dataset.t==="qr")el.innerHTML=v;else el.textContent=v}});
  const alt=document.querySelector(".alt");alt.hidden=!t.alt;
  document.getElementById("waTop").href=wa(t.hello);
- document.getElementById("shareWa").href="https://wa.me/?text="+encodeURIComponent(t.shareText+" "+CARD);
+ document.getElementById("pick").href="https://wa.me/?text="+encodeURIComponent(t.shareText+" "+CARD);
+ document.getElementById("num").placeholder=t.numPh;document.getElementById("shareClose").setAttribute("aria-label",t.close);
  document.getElementById("shareMsg").textContent="";
  const sm=document.getElementById("shareMore");sm.setAttribute("aria-label",t.shareMore);sm.title=t.shareMore;
  const sw=document.getElementById("shareWa");sw.setAttribute("aria-label",t.shareWa);sw.title=t.shareWa;
@@ -298,8 +314,19 @@ sel.addEventListener("change",()=>{render(sel.value);try{localStorage.setItem("v
 const VC="BEGIN:VCARD\nVERSION:3.0\nN:Sarkar;Santanu;;;\nFN:Santanu Sarkar\nORG:Nexvora Technologies\nTITLE:Websites, social media and printing for business\nTEL;TYPE=CELL:+919804243159\nEMAIL:sarkarsantanu69@gmail.com\nURL:https://www.nexvoratechnologies.co.in/\nEND:VCARD";
 try{if(window.QRCode){new QRCode(document.getElementById("qr"),{text:VC,width:140,height:140,colorDark:"#0a1128",colorLight:"#ffffff",correctLevel:QRCode.CorrectLevel.M});document.getElementById("qrbox").hidden=false}}catch(e){}
 const TXT="Santanu Sarkar, Nexvora Technologies\nPhone / WhatsApp: +91 98042 43159\nEmail: sarkarsantanu69@gmail.com\nWebsite: https://www.nexvoratechnologies.co.in/\nFacebook: https://www.facebook.com/nexvoratechnologies";
+// WhatsApp icon: a box to type the customer's number, then WhatsApp opens
+// that chat with the card ready to send. Or pick a chat inside WhatsApp.
+const box=document.getElementById("sharebox"),num=document.getElementById("num"),err=document.getElementById("numErr");
+function openBox(on){box.hidden=!on;document.getElementById("shareWa").setAttribute("aria-expanded",on);err.hidden=true;if(on){document.getElementById("shareMsg").textContent="";num.focus()}}
+document.getElementById("shareWa").addEventListener("click",()=>openBox(box.hidden));
+document.getElementById("shareClose").addEventListener("click",()=>openBox(false));
+document.addEventListener("keydown",e=>{if(e.key==="Escape")openBox(false)});
+box.addEventListener("submit",e=>{e.preventDefault();const t=T[sel.value];
+ let n=num.value.replace(/\D/g,"").replace(/^0+/,"");if(n.length===10)n="91"+n;
+ if(!/^91[6-9]\d{9}$/.test(n)){err.hidden=false;num.focus();return}
+ err.hidden=true;window.open("https://wa.me/"+n+"?text="+encodeURIComponent(t.shareText+" "+CARD),"_blank","noopener");openBox(false)});
 // Copy link: the phone's own share sheet where there is one, else the clipboard.
-document.getElementById("shareMore").addEventListener("click",()=>{const t=T[sel.value];const m=document.getElementById("shareMsg");
+document.getElementById("shareMore").addEventListener("click",()=>{openBox(false);const t=T[sel.value];const m=document.getElementById("shareMsg");
  if(navigator.share){navigator.share({title:"Santanu Sarkar",text:t.shareText,url:CARD}).catch(()=>{});return}
  if(navigator.clipboard){navigator.clipboard.writeText(CARD).then(()=>{m.textContent=t.linkCopied},()=>{m.textContent=CARD})}else{m.textContent=CARD}});
 document.getElementById("copy").addEventListener("click",()=>{const m=document.getElementById("msg");const L=sel.value;

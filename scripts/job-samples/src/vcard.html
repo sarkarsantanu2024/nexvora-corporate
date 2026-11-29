@@ -34,13 +34,17 @@
     <p>Send it on WhatsApp, print the QR on your counter. Customers call, chat or save your number in one tap.</p>
   </div>
   <div class="stage">
-    <div><div class="phone"><iframe src="../../../public/demo/vcard/index.html?lang=en"></iframe></div><div class="cap">English</div></div>
-    <div><div class="phone"><iframe src="../../../public/demo/vcard/index.html?lang=bn"></iframe></div><div class="cap">বাংলা, one tap away</div></div>
+    <!-- The phones show the real demo cards (scripts/vcard-demos), which use
+         site paths like /demo/salon/images, so render this one with the site
+         running on port 3190 (see next.config.mjs for the verify build). -->
+    <div><div class="phone"><iframe src="http://localhost:3190/demo/salon/card/index.html?lang=en"></iframe></div><div class="cap">English</div></div>
+    <div><div class="phone"><iframe src="http://localhost:3190/demo/restaurant/card/index.html?lang=bn"></iframe></div><div class="cap">বাংলা, one tap away</div></div>
     <div class="side">
       <h2>What is on the card</h2>
       <ul>
-        <li><b>✓</b>Call, WhatsApp, map and Facebook buttons</li>
-        <li><b>✓</b>What you sell, with photos. Each one opens WhatsApp with the question ready</li>
+        <li><b>✓</b>Call, WhatsApp, map and website buttons</li>
+        <li><b>✓</b>What you offer, with prices. Each one opens WhatsApp with the question ready</li>
+        <li><b>✓</b>Type a customer's number and send the card to them on WhatsApp</li>
         <li><b>✓</b>Shop timings and address</li>
         <li><b>✓</b>QR code that saves your number in the phone</li>
         <li><b>✓</b>English, Bengali and Hindi</li>
