@@ -200,6 +200,30 @@ const PLAIN_EXAMPLES = [
     said: "I have an Excel file and want software instead.",
     built: "A small application that does the same job without breaking.",
   },
+  {
+    said: "I have no time to post on Facebook and Instagram.",
+    built: "Posts made for you every month, with festival banners on the right days.",
+  },
+  {
+    said: "I want more people from my area to come to my shop.",
+    built: "A small Facebook ad shown only to people living near your shop.",
+  },
+  {
+    said: "I want my customers to keep my shop on their phone.",
+    built: "Your website as a phone app they install from a link, no Play Store needed.",
+  },
+  {
+    said: "I keep forgetting who has not paid.",
+    built: "Software that shows who owes what, and sends WhatsApp reminders in one tap.",
+  },
+  {
+    said: "I want one link I can send that has all my details.",
+    built: "A digital visiting card with call, WhatsApp, your services and a QR code.",
+  },
+  {
+    said: "I need a banner, visiting cards and a leaflet for my shop.",
+    built: "The designs made, and printed and delivered to your pincode if you want.",
+  },
 ];
 
 // The transparent version. Saying who this is not for is what makes the rest
