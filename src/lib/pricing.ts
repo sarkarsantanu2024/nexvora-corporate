@@ -74,6 +74,8 @@ export const PRICE_GROUPS: PriceGroup[] = [
       { id: "wa-business", label: "WhatsApp Business with catalogue", price: 699 },
       { id: "gbp", label: "Google Business Profile set up", price: 799 },
       { id: "posts-5", label: "Five social media post designs", price: 599 },
+      // Added 2026-11-29. A one-page card on its own link (sample: /demo/vcard).
+      { id: "vcard", label: "Digital visiting card: one link with call, WhatsApp, your services and a QR to save your number, in up to 3 languages", price: 799 },
     ],
   },
   {

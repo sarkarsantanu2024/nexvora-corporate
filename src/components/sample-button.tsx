@@ -8,7 +8,7 @@ import { X } from "lucide-react";
  * full sample picture (public/samples/<id>.jpg, made by scripts/job-samples)
  * in a full-screen viewer, so a customer sees the work before paying for it.
  */
-export function SampleCard({ id, label, price }: { id: string; label: string; price: string }) {
+export function SampleCard({ id, label, price, live }: { id: string; label: string; price: string; live?: string }) {
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
@@ -66,6 +66,17 @@ export function SampleCard({ id, label, price }: { id: string; label: string; pr
               Sample: {label} · {price}
               <span className="ml-2 font-normal text-white/70">(made-up business, to show the work)</span>
             </p>
+            {live && (
+              <a
+                href={live}
+                target="_blank"
+                rel="noopener"
+                onClick={(e) => e.stopPropagation()}
+                className="ml-auto shrink-0 rounded-xl bg-white px-4 py-2.5 text-sm font-semibold text-ink transition hover:bg-brand-50"
+              >
+                Open the live sample
+              </a>
+            )}
             <button
               type="button"
               onClick={() => setOpen(false)}

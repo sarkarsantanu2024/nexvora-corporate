@@ -39,6 +39,8 @@ const nextConfig = {
   // served as itself and never rewritten.
   async rewrites() {
     return [
+      // Santanu's own digital visiting card, the link he sends customers.
+      { source: "/santanu", destination: "/santanu/index.html" },
       { source: "/demo/:slug", destination: "/demo/:slug/index.html" },
       // The Care plan sample of each demo: a one-page site built by
       // scripts/care-demos/build.mjs into public/demo/<slug>/care/.
