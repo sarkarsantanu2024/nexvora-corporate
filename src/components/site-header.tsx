@@ -181,7 +181,7 @@ export function SiteHeader() {
               rel="noopener noreferrer"
               aria-label="Message us on WhatsApp"
               data-tip="Message us on WhatsApp"
-              className="tip grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-[#25D366] text-white shadow-lift ring-1 ring-inset ring-white/30 transition duration-300 hover:brightness-105"
+              className="tip tip-end grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-[#25D366] text-white shadow-lift ring-1 ring-inset ring-white/30 transition duration-300 hover:brightness-105"
             >
               <svg
                 viewBox="0 0 24 24"
