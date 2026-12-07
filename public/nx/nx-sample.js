@@ -95,12 +95,12 @@
     box.querySelector(".nxs-wa").focus();
   }
 
-  // Visitors who come from Santanu's own page (/demo/nexvora) are shown one
+  // Visitors who come from Santanu's own page (/offer) are shown one
   // price only. The main site shows other prices, so they must not land on
   // it. Links from that page add ?basic or ?nx; this tab then remembers it,
   // and any link that would leave the sample for the main site goes back to
-  // /demo/nexvora instead.
-  var NX_HOME = "/demo/nexvora";
+  // /offer instead.
+  var NX_HOME = "/offer";
   var flag = /[?&](basic|nx)(&|=|$)/.test(location.search);
   var nxOnly = flag;
   try {
@@ -111,12 +111,12 @@
   function leavesSample(a) {
     var u;
     try { u = new URL(a.getAttribute("href"), location.href); } catch (err) { return false; }
-    if (/(^|\.)nexvoratechnologies\.co\.in$/i.test(u.hostname)) return !/^\/demo\/nexvora(\/|$)/.test(u.pathname);
+    if (/(^|\.)nexvoratechnologies\.co\.in$/i.test(u.hostname)) return !/^\/(offer|demo\/nexvora)(\/|$)/.test(u.pathname);
     if (u.origin !== location.origin) return false;
     var p = u.pathname;
     var m = location.pathname.match(/^\/demo\/[^/]+/);
     var base = m ? m[0] : "";
-    if (/^\/demo\/nexvora(\/|$)/.test(p) || p === location.pathname) return false;
+    if (/^\/(offer|demo\/nexvora)(\/|$)/.test(p) || p === location.pathname) return false;
     if (/\.(jpe?g|png|webp|svg|pdf)$/i.test(p)) return false;
     if (base && p.indexOf(base + "/") === 0) return false; // the sample's own pages
     if (base && p === base && !/\/(care|card)\/?$/.test(location.pathname)) return false; // home of a multi-page sample
