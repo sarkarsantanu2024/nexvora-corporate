@@ -84,13 +84,14 @@ h2{font-size:clamp(1.8rem,3.8vw,3rem)}
 .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
 .burger[aria-expanded="true"] span:nth-child(2){opacity:0}
 .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-.hd__tel{display:none;align-items:center;gap:8px;color:#fff;font-weight:700;font-size:.95rem;white-space:nowrap}
-.hd__tel svg{width:30px;height:30px;padding:7px;border-radius:50%;background:rgba(255,255,255,.12)}
-.hd__tel:hover{color:#c9d6ff}
+.hd__act{display:flex;align-items:center;gap:10px}
+.hd__tel{display:none;align-items:center;gap:10px;height:42px;padding:0 16px 0 5px;border-radius:999px;background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px rgba(255,255,255,.18);color:#fff;font-weight:700;font-size:.9rem;white-space:nowrap;transition:background .2s}
+.hd__tel svg{width:32px;height:32px;padding:8px;border-radius:50%;background:var(--blue,#2563eb);color:#fff}
+.hd__tel:hover,.lang summary:hover{background:rgba(255,255,255,.16)}
 @media(min-width:900px){.hd__tel{display:flex}}
-@media(min-width:1100px){.hd nav{display:flex;margin-right:10px}.burger{display:none}}
+@media(min-width:1100px){.hd nav{display:flex;margin-right:6px}.burger{display:none}.hd__act{padding-left:22px;border-left:1px solid rgba(255,255,255,.16)}}
 @media(min-width:1100px) and (max-width:1279px){.hd nav{gap:20px}.hd__in{gap:14px}}
-@media(max-width:600px){.hd__in{gap:10px}.hd .btn span{display:none}.hd .btn{width:42px;padding:0}.hd__logo img{height:26px}.hd .lang{display:none}}
+@media(max-width:600px){.hd__in{gap:10px}.hd__act{gap:8px}.hd .btn span{display:none}.hd .btn{width:42px;padding:0}.hd__logo img{height:26px}.hd .lang{display:none}}
 
 /* mobile drawer */
 .dr{position:fixed;inset:0;z-index:70;visibility:hidden;transition:visibility 0s .45s}
@@ -355,9 +356,11 @@ h2{font-size:clamp(1.8rem,3.8vw,3rem)}
   <a class="hd__logo" href="/offer/bn" aria-label="Nexvora Technologies"><img src="/logo-wordmark-white.png" alt="Nexvora Technologies" width="159" height="32"></a>
   <span class="hd__sp"></span>
   <nav aria-label="Sections"><a href="#website">ওয়েবসাইট</a><a href="#services">অন্য কাজ</a><a href="#projects">বড় কাজ</a><a href="#contact">যোগাযোগ</a></nav>
+  <div class="hd__act">
   <details class="lang"><summary aria-label="Language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span>বাংলা</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="lang__menu"><a href="/offer/website-for-jewellery-shop" hreflang="en" lang="en">English</a><a href="/offer/bn/website-for-jewellery-shop" hreflang="bn" lang="bn" aria-current="page">বাংলা</a><a href="/offer/hi/website-for-jewellery-shop" hreflang="hi" lang="hi">हिन्दी</a></div></details>
   <a class="hd__tel" href="tel:+919804243159" aria-label="ফোন করুন +91 98042 43159"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 3h3l1.5 4.1-2 1.4a12.4 12.4 0 0 0 6.4 6.4l1.4-2 4.1 1.5v3a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 4.6 5.2 2 2 0 0 1 6.6 3Z"/></svg>+91 98042 43159</a>
   <a class="btn btn--wa" href="https://wa.me/919804243159?text=%E0%A6%A8%E0%A6%AE%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A6%B0%2C%20Nexvora-%E0%A6%B0%20%E0%A6%AA%E0%A6%BE%E0%A6%A4%E0%A6%BE%20%E0%A6%A6%E0%A7%87%E0%A6%96%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A5%A4%20%E0%A6%86%E0%A6%AE%E0%A6%BE%E0%A6%B0%20%E0%A6%A6%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0%3A%20%E0%A6%AC%E0%A7%87%E0%A6%B8%E0%A6%BF%E0%A6%95%20%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%AC%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%9F%20(%E0%A6%B8%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%B0%20%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8)" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.2 1.3-1.9 1.4-.5.1-1.1.2-3.2-.7-2.7-1.1-4.4-3.9-4.5-4-.1-.2-1.1-1.4-1.1-2.7s.7-1.9 1-2.2c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 2 .9 2.1c.1.2.1.3 0 .5s-.2.4-.3.5l-.4.5c-.1.1-.3.3-.1.6s.6 1.1 1.4 1.8c1 .9 1.8 1.1 2.1 1.3.3.1.4.1.6-.1s.7-.8.9-1.1c.2-.3.4-.2.6-.1s1.6.8 1.8.9c.3.1.4.2.5.3.1.2.1.7-.1 1.3Z"/></svg><span>WhatsApp</span></a>
+  </div>
   <button class="burger" type="button" aria-label="মেনু" aria-expanded="false" aria-controls="dr"><span></span><span></span><span></span></button>
 </div></header>
 

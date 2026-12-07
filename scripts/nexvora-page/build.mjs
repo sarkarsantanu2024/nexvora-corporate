@@ -605,13 +605,14 @@ h2{font-size:clamp(1.8rem,3.8vw,3rem)}
 .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
 .burger[aria-expanded="true"] span:nth-child(2){opacity:0}
 .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-.hd__tel{display:none;align-items:center;gap:8px;color:#fff;font-weight:700;font-size:.95rem;white-space:nowrap}
-.hd__tel svg{width:30px;height:30px;padding:7px;border-radius:50%;background:rgba(255,255,255,.12)}
-.hd__tel:hover{color:#c9d6ff}
+.hd__act{display:flex;align-items:center;gap:10px}
+.hd__tel{display:none;align-items:center;gap:10px;height:42px;padding:0 16px 0 5px;border-radius:999px;background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px rgba(255,255,255,.18);color:#fff;font-weight:700;font-size:.9rem;white-space:nowrap;transition:background .2s}
+.hd__tel svg{width:32px;height:32px;padding:8px;border-radius:50%;background:var(--blue,#2563eb);color:#fff}
+.hd__tel:hover,.lang summary:hover{background:rgba(255,255,255,.16)}
 @media(min-width:900px){.hd__tel{display:flex}}
-@media(min-width:1100px){.hd nav{display:flex;margin-right:10px}.burger{display:none}}
+@media(min-width:1100px){.hd nav{display:flex;margin-right:6px}.burger{display:none}.hd__act{padding-left:22px;border-left:1px solid rgba(255,255,255,.16)}}
 @media(min-width:1100px) and (max-width:1279px){.hd nav{gap:20px}.hd__in{gap:14px}}
-@media(max-width:600px){.hd__in{gap:10px}.hd .btn span{display:none}.hd .btn{width:42px;padding:0}.hd__logo img{height:26px}.hd .lang{display:none}}
+@media(max-width:600px){.hd__in{gap:10px}.hd__act{gap:8px}.hd .btn span{display:none}.hd .btn{width:42px;padding:0}.hd__logo img{height:26px}.hd .lang{display:none}}
 
 /* mobile drawer */
 .dr{position:fixed;inset:0;z-index:70;visibility:hidden;transition:visibility 0s .45s}
@@ -935,9 +936,11 @@ ${alternates}
   <a class="hd__logo" href="${href(lang)}" aria-label="Nexvora Technologies"><img src="/logo-wordmark-white.png" alt="Nexvora Technologies" width="159" height="32"></a>
   <span class="hd__sp"></span>
   <nav aria-label="Sections">${c.nav.map((n, i) => `<a href="#${ids[i]}">${esc(n)}</a>`).join("")}</nav>
+  <div class="hd__act">
   <details class="lang"><summary aria-label="Language">${ICON.globe}<span>${C[lang].langFull}</span>${ICON.caret}</summary><div class="lang__menu">${langLinks}</div></details>
   <a class="hd__tel" href="${TEL}" aria-label="${esc(c.callBtn)} ${PHONE}">${ICON.call}${PHONE}</a>
   <a class="btn btn--wa" href="${waMain}" target="_blank" rel="noopener" aria-label="WhatsApp">${ICON.wa}<span>${esc(c.talk)}</span></a>
+  </div>
   <button class="burger" type="button" aria-label="${esc(x.menu)}" aria-expanded="false" aria-controls="dr"><span></span><span></span><span></span></button>
 </div></header>
 
