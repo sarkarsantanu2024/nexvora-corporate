@@ -38,7 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: PRIORITY[l.href] ?? 0.6,
     })),
-    // Nexvora's own services page, in three languages (public/demo/nexvora,
+    // Nexvora's own services page, in three languages (public/offer,
     // built by scripts/nexvora-page/build.mjs). The only indexed demo.
     // Plus one landing page per business type and language; the list is
     // written by that builder.

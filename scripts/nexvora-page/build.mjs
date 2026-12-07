@@ -5,9 +5,9 @@
 //   node scripts/nexvora-page/build.mjs
 //
 // Writes three static pages, one per language, so Google indexes each:
-//   public/demo/nexvora/index.html     English    /demo/nexvora
-//   public/demo/nexvora/bn/index.html  Bengali    /demo/nexvora/bn
-//   public/demo/nexvora/hi/index.html  Hindi      /demo/nexvora/hi
+//   public/offer/index.html     English    /offer
+//   public/offer/bn/index.html  Bengali    /offer/bn
+//   public/offer/hi/index.html  Hindi      /offer/hi
 //
 // His rules for this page (2026-12-07):
 // - The only price shown is the basic website: one page, five sections,
@@ -28,9 +28,9 @@ import { execFileSync } from "node:child_process";
 import sharp from "sharp";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
-const OUT = path.join(ROOT, "public/demo/nexvora");
+const OUT = path.join(ROOT, "public/offer");
 const SITE = "https://www.nexvoratechnologies.co.in";
-const BASE = "/demo/nexvora";
+const BASE = "/offer";
 const PHONE = "+91 98042 43159";
 const TEL = "tel:+919804243159";
 const WA_NUM = "919804243159";
@@ -86,7 +86,7 @@ const SAMPLE_META = [
   ["activity-center", "edu", "Kids activity centre", "বাচ্চাদের অ্যাক্টিভিটি সেন্টার", "बच्चों का एक्टिविटी सेंटर"],
 ];
 const careHtml = (slug) => path.join(ROOT, "public/demo", slug, "care/index.html");
-const webShot = (slug) => path.join(ROOT, "public/demo/nexvora/img/web", `${slug}.jpg`);
+const webShot = (slug) => path.join(ROOT, "public/offer/img/web", `${slug}.jpg`);
 const careSlugs = fs.readdirSync(path.join(ROOT, "public/demo")).filter((s) => fs.existsSync(careHtml(s)));
 for (const s of careSlugs) {
   if (SAMPLE_META.some((m) => m[0] === s)) continue;
@@ -113,7 +113,7 @@ const GROUPS = ["all", "shop", "health", "edu", "food", "pro"];
 // card tint per sample: its brand colour (the most saturated pixel of the
 // logo badge, top left of its screen), mixed 86% toward white
 for (const s of SAMPLES) {
-  const { data, info } = await sharp(path.join(ROOT, "public/demo/nexvora/img/web", `${s.slug}.jpg`)).extract({ left: 0, top: 0, width: 60, height: 60 }).raw().toBuffer({ resolveWithObject: true });
+  const { data, info } = await sharp(path.join(ROOT, "public/offer/img/web", `${s.slug}.jpg`)).extract({ left: 0, top: 0, width: 60, height: 60 }).raw().toBuffer({ resolveWithObject: true });
   let best = [99, 102, 241], top = -1;
   for (let i = 0; i < data.length; i += info.channels) {
     const px = [data[i], data[i + 1], data[i + 2]];
@@ -126,7 +126,7 @@ for (const s of SAMPLES) {
 
 // One landing page per business type and language, so a search such as
 // "website for beauty parlour" lands on a page that opens with that sample:
-//   /demo/nexvora/website-for-<url>, /demo/nexvora/bn/..., /demo/nexvora/hi/...
+//   /offer/website-for-<url>, /offer/bn/..., /offer/hi/...
 // en: [after "your", for the title, what the site shows]
 // bn / hi: [possessive used before "website", what the site shows]
 const TYPES = {
@@ -190,6 +190,7 @@ const X = {
     menu: "Menu",
     servP: "Tap a design to see it full size. If you want it printed too, we tell you the cost on WhatsApp.",
     design: "one time",
+    ribbon: "Winter offer",
     close: "Close",
     prev: "Previous",
     next: "Next",
@@ -201,6 +202,7 @@ const X = {
     menu: "মেনু",
     servP: "ডিজাইনে ট্যাপ করে বড় করে দেখুন। ছাপাতেও চাইলে খরচ WhatsApp-এ জানিয়ে দেব।",
     design: "একবার",
+    ribbon: "শীতের অফার",
     close: "বন্ধ করুন",
     prev: "আগের",
     next: "পরের",
@@ -212,6 +214,7 @@ const X = {
     menu: "मेनू",
     servP: "डिज़ाइन पर टैप करके बड़ा देखें। छपाई भी चाहिए तो ख़र्च WhatsApp पर बता देंगे।",
     design: "एक बार",
+    ribbon: "सर्दी का ऑफ़र",
     close: "बंद करें",
     prev: "पिछला",
     next: "अगला",
@@ -420,7 +423,7 @@ const C = {
 };
 
 // Pictures for the sample cards: job samples live in /samples, the
-// screenshots made for this page in /demo/nexvora/img.
+// screenshots made for this page in /offer/img.
 const PIC = (id) => (/^(card-|store$|ad-sample$|posts-sample$)/.test(id) ? `${IMG}/${id}.jpg` : `/samples/${id}.jpg`);
 const LIVE = { store: "/demo/craft-store?nx", "card-salon": "/demo/salon/card", "card-jewellery": "/demo/jewellery/card" };
 
@@ -428,7 +431,7 @@ const LIVE = { store: "/demo/craft-store?nx", "card-salon": "/demo/salon/card", 
 // Each opens in a new tab and holds at least 3 different designs, one per
 // A4 page. Built with headless Chrome from the pictures below.
 const S = (id) => `public/samples/${id}.jpg`;
-const N = (id) => `public/demo/nexvora/img/${id}.jpg`;
+const N = (id) => `public/offer/img/${id}.jpg`;
 // Prices come from the main site's price list, so the two never disagree.
 const PRICES = Object.fromEntries([...fs.readFileSync(path.join(ROOT, "src/lib/pricing.ts"), "utf8").matchAll(/\{ id: "([^"]+)", label: "[^"]*", price: (\d+) \}/g)].map((m) => [m[1], Number(m[2])]));
 // Every design sample: one card in the "More services" gallery and one page
@@ -737,6 +740,10 @@ h2{font-size:clamp(1.8rem,3.8vw,3rem)}
 @media(min-width:1100px){.wgrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}}
 .wc{position:relative;display:flex;flex-direction:column;border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 0 0 1px var(--line);transition:transform .3s,box-shadow .3s}
 .wc[hidden]{display:none}
+/* winter offer ribbon across the top left corner of every card */
+.wc__rb{position:absolute;z-index:4;top:22px;left:-48px;width:190px;padding:7px 0;transform:rotate(-45deg);background:linear-gradient(90deg,#0284c7,#2563eb);color:#fff;text-align:center;font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;box-shadow:0 4px 12px rgba(2,32,90,.3);pointer-events:none}
+.wc__rb::before,.wc__rb::after{content:"";position:absolute;left:0;right:0;height:1px;background:rgba(255,255,255,.35)}.wc__rb::before{top:3px}.wc__rb::after{bottom:3px}
+@media(max-width:759px){.wc__rb{top:16px;left:-50px;width:170px;padding:5px 0;font-size:.6rem}}
 .wc:hover{transform:translateY(-6px);box-shadow:0 0 0 1px transparent,0 26px 50px rgba(11,18,51,.12)}
 .wc.hit{box-shadow:0 0 0 2px var(--blue),0 22px 46px rgba(59,91,253,.2)}
 .wc__stage{position:relative;display:block;aspect-ratio:5/4;overflow:hidden;background:radial-gradient(120% 90% at 50% 0%,#fff 0%,transparent 60%),var(--t,#eef1ff)}
@@ -990,7 +997,7 @@ ${alternates}
   <div class="gal">
   <div class="fil">${GROUPS.map((g, i) => `<button type="button" data-g="${g}" aria-pressed="${i ? "false" : "true"}">${esc(x.groups[g])}<small>${counts[g]}</small></button>`).join("")}</div>
   <div class="wgrid">${order.map((s) => `
-    <a class="wc${s.slug === focus ? " hit" : ""}" href="/demo/${s.slug}/care?basic" target="_blank" rel="noopener" data-g="${s.g}" style="--t:${s.tint}"><span class="wc__stage"><span class="wc__ph"><img src="${IMG}/web/${s.slug}.jpg" alt="${esc(s.name)}, ${esc(s.type[lang])}" loading="lazy" width="360" height="760"></span></span><span class="wc__t"><span><b>${esc(s.name)}</b><small>${esc(s.type[lang])}</small><span class="wc__p"><b>${rs(PRICE)}</b> + ${rs(MONTHLY)} ${esc(c.perMonth)}</span></span><span class="wc__go">${ICON.arrow}</span></span></a>`).join("")}
+    <a class="wc${s.slug === focus ? " hit" : ""}" href="/demo/${s.slug}/care?basic" target="_blank" rel="noopener" data-g="${s.g}" style="--t:${s.tint}"><span class="wc__rb">❄ ${esc(x.ribbon)}</span><span class="wc__stage"><span class="wc__ph"><img src="${IMG}/web/${s.slug}.jpg" alt="${esc(s.name)}, ${esc(s.type[lang])}" loading="lazy" width="360" height="760"></span></span><span class="wc__t"><span><b>${esc(s.name)}</b><small>${esc(s.type[lang])}</small><span class="wc__p"><b>${rs(PRICE)}</b> + ${rs(MONTHLY)} ${esc(c.perMonth)}</span></span><span class="wc__go">${ICON.arrow}</span></span></a>`).join("")}
   </div>
   </div>
 </div></section>
@@ -1000,7 +1007,7 @@ ${alternates}
   <div class="gal">
   <div class="fil"><button type="button" data-g="all" aria-pressed="true">${esc(x.groups.all)}<small>${DESIGNS.length}</small></button>${c.services.map(([t], i) => `<button type="button" data-g="s${i}" aria-pressed="false">${esc(t)}<small>${PDFS[i].files.length}</small></button>`).join("")}</div>
   <div class="wgrid">${DESIGNS.map((d) => `
-    <a class="wc" href="${d.href}" target="_blank" rel="noopener" data-g="s${d.svc}" style="--t:${d.tint}"><span class="wc__stage">${d.phone ? `<span class="wc__ph"><img src="${d.src}" alt="${esc(d.kind[lang])}, ${esc(d.client)}" loading="lazy"></span>` : `<span class="wc__sh${d.wide ? " wc__sh--w" : ""}"><img src="${d.src}" alt="${esc(d.kind[lang])}, ${esc(d.client)}" loading="lazy"></span>`}</span><span class="wc__t"><span><b>${esc(d.kind[lang])}</b><small>${esc(d.client)}</small><span class="wc__p">${d.price ? `<b>${rs(d.price)}</b> ${esc(x.design)}` : esc(c.ask)}</span></span><span class="wc__go">${ICON.arrow}</span></span></a>`).join("")}
+    <a class="wc" href="${d.href}" target="_blank" rel="noopener" data-g="s${d.svc}" style="--t:${d.tint}"><span class="wc__rb">❄ ${esc(x.ribbon)}</span><span class="wc__stage">${d.phone ? `<span class="wc__ph"><img src="${d.src}" alt="${esc(d.kind[lang])}, ${esc(d.client)}" loading="lazy"></span>` : `<span class="wc__sh${d.wide ? " wc__sh--w" : ""}"><img src="${d.src}" alt="${esc(d.kind[lang])}, ${esc(d.client)}" loading="lazy"></span>`}</span><span class="wc__t"><span><b>${esc(d.kind[lang])}</b><small>${esc(d.client)}</small><span class="wc__p">${d.price ? `<b>${rs(d.price)}</b> ${esc(x.design)}` : esc(c.ask)}</span></span><span class="wc__go">${ICON.arrow}</span></span></a>`).join("")}
   </div>
   </div>
   <div class="gal__cta">${c.services.map(([t], i) => `<a href="${PDFS[i].url}" target="_blank" rel="noopener">${ICON.doc}${esc(t)} (PDF)</a>`).join("")}<a class="btn btn--dark" href="${wa(c.waText + c.servH)}" target="_blank" rel="noopener">${ICON.wa}${esc(c.ask)}</a></div>
@@ -1105,7 +1112,7 @@ for (const p of PDFS) {
   <h1>${esc(d.kind.en)}</h1><p class="for">Made for <b>${esc(d.client)}</b></p>
   <p class="n">${d.price ? `${rs(d.price)} one time` : "Ask the price on WhatsApp"} · Sample ${i + 1} of ${p.files.length}</p>
   <div class="im"><img src="${fileUrl(d.file)}" alt=""></div>
-  <footer><b>WhatsApp or call ${PHONE}</b><span>nexvoratechnologies.co.in/demo/nexvora</span></footer>
+  <footer><b>WhatsApp or call ${PHONE}</b><span>nexvoratechnologies.co.in/offer</span></footer>
 </section>`).join("");
   const html = `<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet"><style>
 @page{size:A4;margin:0}*{box-sizing:border-box;margin:0}body{font-family:"Plus Jakarta Sans",sans-serif;color:#0b1233}

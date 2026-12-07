@@ -22,6 +22,10 @@ const nextConfig = {
       // The single v-card sample was replaced by one card per demo
       // (/demo/<slug>/card) on 2026-11-29. Links already sent still open a card.
       { source: "/demo/vcard", destination: "/demo/salon/card", permanent: false },
+      // Nexvora's own offer page lived at /demo/nexvora for one day
+      // (2026-12-07). Links and posts already shared land on /offer.
+      { source: "/demo/nexvora", destination: "/offer", permanent: true },
+      { source: "/demo/nexvora/:path*", destination: "/offer/:path*", permanent: true },
     ];
   },
 
@@ -46,13 +50,14 @@ const nextConfig = {
     return [
       // Santanu's own digital visiting card, the link he sends customers.
       { source: "/santanu", destination: "/santanu/index.html" },
-      // Nexvora's own services page in Bengali and Hindi (built by
-      // scripts/nexvora-page/build.mjs). Must come before /demo/:slug/... rules.
-      { source: "/demo/nexvora/:lang(bn|hi)", destination: "/demo/nexvora/:lang/index.html" },
-      // One landing page per business type, e.g. /demo/nexvora/website-for-gym
-      // and /demo/nexvora/bn/website-for-gym (same builder).
-      { source: "/demo/nexvora/:page(website-for-[a-z-]+)", destination: "/demo/nexvora/:page/index.html" },
-      { source: "/demo/nexvora/:lang(bn|hi)/:page(website-for-[a-z-]+)", destination: "/demo/nexvora/:lang/:page/index.html" },
+      // Nexvora's own offer page (public/offer, built by
+      // scripts/nexvora-page/build.mjs) in English, Bengali and Hindi, and one
+      // landing page per business type, e.g. /offer/website-for-gym and
+      // /offer/bn/website-for-gym.
+      { source: "/offer", destination: "/offer/index.html" },
+      { source: "/offer/:lang(bn|hi)", destination: "/offer/:lang/index.html" },
+      { source: "/offer/:page(website-for-[a-z-]+)", destination: "/offer/:page/index.html" },
+      { source: "/offer/:lang(bn|hi)/:page(website-for-[a-z-]+)", destination: "/offer/:lang/:page/index.html" },
       { source: "/demo/:slug", destination: "/demo/:slug/index.html" },
       // The Care plan sample of each demo: a one-page site built by
       // scripts/care-demos/build.mjs into public/demo/<slug>/care/.
@@ -82,9 +87,9 @@ const nextConfig = {
   async headers() {
     return [
       {
-        // Every demo except /demo/nexvora, which is Nexvora's own real
-        // services page (real number, real prices) and is meant to be found.
-        source: "/demo/:path((?!nexvora(?:/|$)).*)",
+        // Every demo. Nexvora's own offer page lives at /offer and is
+        // meant to be found.
+        source: "/demo/:path*",
         headers: [
           { key: "X-Robots-Tag", value: "noindex, nofollow" },
         ],

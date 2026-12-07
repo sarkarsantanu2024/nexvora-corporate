@@ -1,6 +1,6 @@
-// Screenshots of every one-page sample (/demo/<slug>/care?basic) for the /demo/nexvora grid.
+// Screenshots of every one-page sample (/demo/<slug>/care?basic) for the /offer grid.
 // Needs the dev server: node scripts/nexvora-page/shots.mjs [slug ...]   (all when none; port 3190 or NX_PORT)
-// Writes public/demo/nexvora/img/web/<slug>.jpg (first phone screen, sample strip cropped off).
+// Writes public/offer/img/web/<slug>.jpg (first phone screen, sample strip cropped off).
 //
 // Headless Chrome will not make a window narrower than about 500px, so a page
 // "shot at 390" is really laid out at 500 and cropped. Each sample is loaded
@@ -16,7 +16,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..")
 const PORT = process.env.NX_PORT || "3190";
 const ONLY = process.argv.slice(2);
 const CHROME = "C:/Program Files/Google/Chrome/Application/chrome.exe";
-const OUT = path.join(ROOT, "public/demo/nexvora/img/web");
+const OUT = path.join(ROOT, "public/offer/img/web");
 const SCALE = 1.5;
 const W = 390;
 const H = 780;
