@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { LEGAL_LINKS, LEGAL_UPDATED_AT } from "@/lib/legal";
 import { NAV_LINKS, SITE_URL } from "@/lib/site";
+import NEXVORA_PAGES from "@/nx/nexvora-pages.json";
 
 const SITE = SITE_URL;
 
@@ -36,6 +37,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: UPDATED,
       changeFrequency: "monthly" as const,
       priority: PRIORITY[l.href] ?? 0.6,
+    })),
+    // Nexvora's own services page, in three languages (public/demo/nexvora,
+    // built by scripts/nexvora-page/build.mjs). The only indexed demo.
+    // Plus one landing page per business type and language; the list is
+    // written by that builder.
+    ...NEXVORA_PAGES.map((p) => ({
+      url: `${SITE}${p}`,
+      lastModified: new Date("2026-12-07"),
+      changeFrequency: "monthly" as const,
+      priority: /website-for-/.test(p) ? 0.8 : 0.9,
     })),
     // The legal pages. Listed so they are indexed and can be produced when
     // somebody asks whether the business has them, but priced at the bottom

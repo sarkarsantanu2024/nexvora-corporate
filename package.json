@@ -9,7 +9,8 @@
     "lint": "next lint",
     "nx:annotate": "node scripts/nx-annotate.mjs",
     "nx:lang": "node scripts/nx-lang.mjs",
-    "nx:seed-owner": "node scripts/nx-seed-owner.mjs"
+    "nx:seed-owner": "node scripts/nx-seed-owner.mjs",
+    "nx:samples": "node scripts/care-demos/build.mjs && node scripts/nexvora-page/build.mjs"
   },
   "dependencies": {
     "@neondatabase/serverless": "^1.2.0",

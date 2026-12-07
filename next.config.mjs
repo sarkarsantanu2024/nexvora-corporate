@@ -46,6 +46,13 @@ const nextConfig = {
     return [
       // Santanu's own digital visiting card, the link he sends customers.
       { source: "/santanu", destination: "/santanu/index.html" },
+      // Nexvora's own services page in Bengali and Hindi (built by
+      // scripts/nexvora-page/build.mjs). Must come before /demo/:slug/... rules.
+      { source: "/demo/nexvora/:lang(bn|hi)", destination: "/demo/nexvora/:lang/index.html" },
+      // One landing page per business type, e.g. /demo/nexvora/website-for-gym
+      // and /demo/nexvora/bn/website-for-gym (same builder).
+      { source: "/demo/nexvora/:page(website-for-[a-z-]+)", destination: "/demo/nexvora/:page/index.html" },
+      { source: "/demo/nexvora/:lang(bn|hi)/:page(website-for-[a-z-]+)", destination: "/demo/nexvora/:lang/:page/index.html" },
       { source: "/demo/:slug", destination: "/demo/:slug/index.html" },
       // The Care plan sample of each demo: a one-page site built by
       // scripts/care-demos/build.mjs into public/demo/<slug>/care/.
@@ -75,7 +82,9 @@ const nextConfig = {
   async headers() {
     return [
       {
-        source: "/demo/:path*",
+        // Every demo except /demo/nexvora, which is Nexvora's own real
+        // services page (real number, real prices) and is meant to be found.
+        source: "/demo/:path((?!nexvora(?:/|$)).*)",
         headers: [
           { key: "X-Robots-Tag", value: "noindex, nofollow" },
         ],
