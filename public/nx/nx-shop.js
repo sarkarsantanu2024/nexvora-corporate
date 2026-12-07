@@ -22,7 +22,7 @@
  */
 (function () {
   "use strict";
-  var WA_NUMBER = "919804243159";
+  var WA_NUMBER = "911234567890";
 
   var fmt;
   try {

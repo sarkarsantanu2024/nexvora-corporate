@@ -17,7 +17,9 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..")
 const DATA = path.join(ROOT, "scripts/care-demos/data");
 const I18N = path.join(ROOT, "scripts/vcard-demos/i18n");
 const SITE = "https://www.nexvoratechnologies.co.in";
-const PH = "919804243159";
+// Made-up number (2026-12-07): real people phoned the demos. The strip
+// below keeps Nexvora's real number; /nx/nx-sample.js explains the rest.
+const PH = "911234567890";
 
 const esc = (s) =>
   String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
@@ -165,7 +167,7 @@ a:focus-visible,select:focus-visible,button:focus-visible,input:focus-visible{ou
 </style>
 </head>
 <body>
-<div class="strip">Sample digital visiting card by Nexvora Technologies. <a href="${SITE}/demos">See all samples</a> · <a href="https://wa.me/${PH}?text=${encodeURIComponent("I want a digital visiting card like the " + d.name + " sample")}" target="_blank" rel="noopener">Get one like this</a></div>
+<div class="strip">Sample digital visiting card by Nexvora Technologies. <a href="${SITE}/demos">See all samples</a> · <a href="https://wa.me/919804243159?text=${encodeURIComponent("I want a digital visiting card like the " + d.name + " sample")}" target="_blank" rel="noopener">Get one like this</a></div>
 <div class="wrap">
   <header class="hero">
     <div class="cover">
@@ -265,6 +267,7 @@ $("shareMore").addEventListener("click",()=>{openBox(false);const m=$("shareMsg"
 try{new QRCode($("qr"),{text:${JSON.stringify(vcf)},width:120,height:120,colorDark:"#1d1a16",colorLight:"#ffffff",correctLevel:QRCode.CorrectLevel.M})}catch(e){}
 }
 </script>
+<script src="/nx/nx-sample.js" defer></script>
 </body>
 </html>
 `;

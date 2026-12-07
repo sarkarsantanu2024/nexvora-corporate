@@ -27,9 +27,15 @@ purpose. A new demo must not be a recolour of an existing one.
   Technologies, with links to the main site, to `/demos` ("See all samples")
   and a WhatsApp link ("Get one like this"). A line in the footer says the
   business, address and prices are examples.
-- **Every WhatsApp and call button goes to Nexvora's own number**
-  (`wa.me/919804243159`, `tel:+919804243159`), with a message that names the
-  sample. A curious visitor reaches Santanu, not a dead placeholder.
+- **Every WhatsApp and call button shows a made-up number**, +91 12345 67890
+  (`wa.me/911234567890`, `tel:+911234567890`). Changed on 2026-12-07: people
+  looking for a real lawyer, tailor or doctor found the demos and phoned
+  Santanu's own number. A number starting with 1 is not a valid Indian
+  mobile, so it can never ring a stranger. `/nx/nx-sample.js` (load it in
+  every demo, before `</body>`) catches a tap on any of these buttons and
+  shows a box: "This is a sample website, the number is not real", with
+  WhatsApp and call buttons that go to Nexvora. Never put the real number
+  back on a demo's own buttons; only the sample strip and that box carry it.
 - **A floating dock of social buttons** — WhatsApp, call, Facebook, YouTube,
   Instagram and Google Maps — small (36px) on the right edge, halfway down,
   on every screen size. It sits off-screen while the page is scrolling and
