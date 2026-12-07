@@ -27,7 +27,7 @@ export async function POST(req: Request) {
   const token = process.env.LEADS_TOKEN;
   if (!url || !token) {
     console.warn("lead not stored: LEADS_SHEET_URL / LEADS_TOKEN not set", name, digits);
-    return NextResponse.json({ ok: true, stored: false });
+    return NextResponse.json({ ok: true, stored: false, why: "settings missing" });
   }
   const row = {
     token,
@@ -40,10 +40,17 @@ export async function POST(req: Request) {
   };
   try {
     const r = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(row), redirect: "follow" });
-    const j = (await r.json().catch(() => null)) as { ok?: boolean } | null;
-    return NextResponse.json({ ok: true, stored: !!j?.ok });
+    const text = await r.text();
+    let j: { ok?: boolean } | null = null;
+    try { j = JSON.parse(text); } catch {}
+    if (j?.ok) return NextResponse.json({ ok: true, stored: true });
+    // Why it failed, without echoing any secret: a wrong token, or a page
+    // that is not the script's answer (wrong URL, or access not "Anyone").
+    const why = j ? "sheet refused (secret word differs)" : `sheet answered ${r.status}, not JSON${/accounts\.google|ServiceLogin/i.test(text) ? " (asks for Google login: access is not Anyone)" : ""}`;
+    console.error("lead not stored:", why);
+    return NextResponse.json({ ok: true, stored: false, why });
   } catch (err) {
     console.error("lead not stored", err);
-    return NextResponse.json({ ok: true, stored: false });
+    return NextResponse.json({ ok: true, stored: false, why: "could not reach the sheet URL" });
   }
 }
