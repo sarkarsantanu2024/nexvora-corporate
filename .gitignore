@@ -19,3 +19,6 @@ next-env.d.ts
 
 # Sales kit sources (leaflets, agreement, playbook, invoice): kept local
 /sales-kit/
+
+# Local working notes, not part of the site
+HANDOFF-online-stores.md
