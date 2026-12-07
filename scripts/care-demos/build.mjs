@@ -26,9 +26,9 @@ import path from "node:path";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, "$1")), "../..");
 const DATA = path.join(ROOT, "scripts/care-demos/data");
-const WA = "https://wa.me/919804243159";
-const TEL = "tel:+919804243159";
-const PHONE = "+91 98042 43159";
+const WA = "https://wa.me/911234567890";
+const TEL = "tel:+911234567890";
+const PHONE = "+91 12345 67890";
 const CARE = { website: "₹6,999", monthly: "₹299" };
 // One header for every page (Santanu, 2026-11-29: logo left, menu, call and
 // WhatsApp icons right), so only the other sections vary.
@@ -548,6 +548,11 @@ button{font:inherit;cursor:pointer}
   <p><span class="tag">CARE PLAN SAMPLE</span>One-page website: <b>${CARE.website}</b> + <b>${CARE.monthly}/month</b><span class="made">. Made by <a href="https://www.nexvoratechnologies.co.in/">Nexvora Technologies</a></span></p>
   <nav aria-label="Sample links"><a href="/demo/${d.slug}">See the Grow plan version</a><a class="cmp" href="/price#plans">Compare plans</a><a href="/demos">All samples</a></nav>
 </div></div>
+<script>
+// Opened from Nexvora's services page (/demo/nexvora) with ?basic: show that
+// page's basic website price instead of the Care plan price, and link back.
+if(location.search.indexOf("basic")>-1){var ps=document.querySelector(".plan-strip p"),pn=document.querySelector(".plan-strip nav");ps.innerHTML='<span class="tag">SAMPLE WEBSITE</span>One-page website: <b>₹3,000</b> + <b>₹399/month</b>';pn.innerHTML=window.top!==window.self?"":'<a href="/demo/nexvora">Back to Nexvora</a>';document.addEventListener("DOMContentLoaded",function(){var fn=document.querySelector(".footer__note");if(fn)fn.innerHTML='This is a sample website made by <a href="/demo/nexvora">Nexvora Technologies</a>. The business, address and prices are examples.'})}
+</script>
 
 ${header(d, wa)}
 
@@ -585,6 +590,7 @@ ${contact(d, L.c, wa)}
   });
 })();
 </script>
+<script src="/nx/nx-sample.js" defer></script>
 </body>
 </html>
 <!-- layout h${L.h} s${L.s} a${L.a} v${L.v} c${L.c} -->

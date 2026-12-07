@@ -370,7 +370,7 @@
     name: "Mati Kotha Crafts",
     tagline: "Handmade in Bengal. Delivered across India.",
     address: "14 Lake Terrace, Kolkata 700029",
-    phone: "+919804243159", phoneDisplay: "+91 98042 43159",
+    phone: "+911234567890", phoneDisplay: "+91 12345 67890",
     email: "hello@matikotha.example",
     gstin: "19ABCDE1234F1Z5",
     freeShipAt: 999, shipFee: 79, codFee: 49, expressFee: 149, giftWrap: 49,

@@ -713,7 +713,7 @@
     name: "Kolom Khata Stationers",
     sub: "Retail and wholesale · College Street · Since 1979",
     address: "18 College Row, College Street, Kolkata 700009",
-    phone: "+919804243159", phoneDisplay: "+91 98042 43159",
+    phone: "+911234567890", phoneDisplay: "+91 12345 67890",
     email: "orders@kolomkhata.example",
     gstin: "19ABCDE1234F1Z5",
     hours: "Mon to Sat, 9:30 am to 8 pm",
