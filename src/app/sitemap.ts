@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { LEGAL_LINKS, LEGAL_UPDATED_AT } from "@/lib/legal";
 import { NAV_LINKS, SITE_URL } from "@/lib/site";
 import NEXVORA_PAGES from "@/nx/nexvora-pages.json";
+import { BS_ALL_SERVICES } from "@/lib/business-solutions";
 
 const SITE = SITE_URL;
 
@@ -16,6 +17,7 @@ const UPDATED = new Date("2026-08-20");
 const PRIORITY: Record<string, number> = {
   "/what-i-can-do": 0.9,
   "/price": 0.9,
+  "/business-solutions": 0.8,
   "/projects": 0.8,
   "/demos": 0.8,
   "/how-it-works": 0.8,
@@ -37,6 +39,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: UPDATED,
       changeFrequency: "monthly" as const,
       priority: PRIORITY[l.href] ?? 0.6,
+    })),
+    // One page per Business Solutions service (src/lib/business-solutions.ts).
+    ...BS_ALL_SERVICES.map(({ service }) => ({
+      url: `${SITE}/business-solutions/${service.slug}`,
+      lastModified: new Date("2026-12-08"),
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
     })),
     // Nexvora's own services page, in three languages (public/offer,
     // built by scripts/nexvora-page/build.mjs). The only indexed demo.

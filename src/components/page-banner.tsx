@@ -21,6 +21,8 @@ export type Banner = {
    * which is nothing but a step backwards for someone already reading it.
    */
   onPricePage?: boolean;
+  /** Replaces the two default buttons, for a page that needs its own. */
+  actions?: React.ReactNode;
 };
 
 /**
@@ -51,6 +53,7 @@ export function PageBanner({
   motif,
   image,
   onPricePage,
+  actions,
 }: Banner) {
   return (
     <section className="relative isolate overflow-hidden bg-ink text-white">
@@ -105,6 +108,7 @@ export function PageBanner({
           </p>
 
           <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
+            {actions ?? (<>
             <a
               href={CONTACT.whatsappHref}
               target="_blank"
@@ -130,6 +134,7 @@ export function PageBanner({
                 <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" />
               </Link>
             )}
+            </>)}
           </div>
         </Reveal>
 

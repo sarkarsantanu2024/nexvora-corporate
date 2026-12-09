@@ -1,0 +1,874 @@
+{
+  "cat-web": {
+    "src": "/bs/p16659308.jpg",
+    "alt": "A young Indian man smiling at his laptop in an office",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/16659308/",
+    "w": 1600,
+    "h": 1000
+  },
+  "cat-growth": {
+    "src": "/bs/p36317181.jpg",
+    "alt": "A shopkeeper checking stock in a busy Indian grocery shop",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/36317181/",
+    "w": 1600,
+    "h": 1000
+  },
+  "cat-design": {
+    "src": "/bs/p17115287.jpg",
+    "alt": "A pencil sketch on a desk with drawing tools",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/17115287/",
+    "w": 1600,
+    "h": 1000
+  },
+  "cat-ai": {
+    "src": "/bs/p4307866.jpg",
+    "alt": "An Indian woman helping a man with work on his laptop",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/4307866/",
+    "w": 1600,
+    "h": 1000
+  },
+  "cat-docs": {
+    "src": "/bs/p33175649.jpg",
+    "alt": "Hands working through papers with a calculator",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/33175649/",
+    "w": 1600,
+    "h": 1000
+  },
+  "cat-edu": {
+    "src": "/bs/p33745692.jpg",
+    "alt": "Indian school students studying in a library",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/33745692/",
+    "w": 1600,
+    "h": 1000
+  },
+  "cat-tech": {
+    "src": "/bs/p6424590.jpg",
+    "alt": "Program code on a laptop screen in a dark room",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/6424590/",
+    "w": 1600,
+    "h": 1000
+  },
+  "cat-store": {
+    "src": "/bs/p12935064.jpg",
+    "alt": "A customer paying by phone at a shop counter",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/12935064/",
+    "w": 1600,
+    "h": 1000
+  },
+  "business-website-development": {
+    "src": "/bs/p7129651.jpg",
+    "alt": "A smiling man working on a laptop at his desk",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/7129651/",
+    "w": 1600,
+    "h": 1000
+  },
+  "website-redesign": {
+    "src": "/bs/p69432.jpg",
+    "alt": "A laptop and a phone on a wooden table",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/69432/",
+    "w": 1600,
+    "h": 1000
+  },
+  "landing-page-development": {
+    "src": "/bs/p577210.jpg",
+    "alt": "A laptop showing charts and numbers",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/577210/",
+    "w": 1600,
+    "h": 1000
+  },
+  "portfolio-website": {
+    "src": "/bs/p9474025.jpg",
+    "alt": "A young man working at home",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/9474025/",
+    "w": 1600,
+    "h": 1000
+  },
+  "ecommerce-website": {
+    "src": "/bs/p12935051.jpg",
+    "alt": "Paying by phone at a shop counter",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/12935051/",
+    "w": 1600,
+    "h": 1000
+  },
+  "web-application-development": {
+    "src": "/bs/p546819.jpg",
+    "alt": "Program code on a computer monitor",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/546819/",
+    "w": 1600,
+    "h": 1000
+  },
+  "responsive-website": {
+    "src": "/bs/p5053765.jpg",
+    "alt": "Hands holding a phone with an app open",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/5053765/",
+    "w": 1600,
+    "h": 1000
+  },
+  "pwa-development": {
+    "src": "/bs/p39325077.jpg",
+    "alt": "A hand holding a phone with a social media app",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/39325077/",
+    "w": 1600,
+    "h": 1000
+  },
+  "website-speed-optimisation": {
+    "src": "/bs/p577195.jpg",
+    "alt": "A laptop showing graphs on a desk",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/577195/",
+    "w": 1600,
+    "h": 1000
+  },
+  "website-seo": {
+    "src": "/bs/p106344.jpg",
+    "alt": "A tablet showing a web analytics dashboard",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/106344/",
+    "w": 1600,
+    "h": 1000
+  },
+  "domain-and-hosting": {
+    "src": "/bs/p4383298.jpg",
+    "alt": "Lines of code on a dark screen",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/4383298/",
+    "w": 1600,
+    "h": 1000
+  },
+  "website-maintenance": {
+    "src": "/bs/p4307818.jpg",
+    "alt": "A man in a turban working on a laptop at home",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/4307818/",
+    "w": 1600,
+    "h": 1000
+  },
+  "website-content-updates": {
+    "src": "/bs/p4307970.jpg",
+    "alt": "An Indian woman typing on a laptop at home",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/4307970/",
+    "w": 1600,
+    "h": 1000
+  },
+  "business-growth-strategy": {
+    "src": "/bs/p7429477.jpg",
+    "alt": "Two people working together at a laptop",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/7429477/",
+    "w": 1600,
+    "h": 1000
+  },
+  "digital-marketing-plan": {
+    "src": "/bs/p3183186.jpg",
+    "alt": "A team planning around a table with laptops and notes",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/3183186/",
+    "w": 1600,
+    "h": 1000
+  },
+  "competitor-analysis": {
+    "src": "/bs/p7698715.jpg",
+    "alt": "A small team discussing work around a laptop",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/7698715/",
+    "w": 1600,
+    "h": 1000
+  },
+  "local-business-marketing": {
+    "src": "/bs/p36317181.jpg",
+    "alt": "A shopkeeper checking stock in a busy Indian grocery shop",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/36317181/",
+    "w": 1600,
+    "h": 1000
+  },
+  "social-media-marketing": {
+    "src": "/bs/p39325077.jpg",
+    "alt": "A hand holding a phone with a social media app",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/39325077/",
+    "w": 1600,
+    "h": 1000
+  },
+  "facebook-instagram-setup": {
+    "src": "/bs/p5053765.jpg",
+    "alt": "Hands holding a phone with an app open",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/5053765/",
+    "w": 1600,
+    "h": 1000
+  },
+  "social-media-content-plan": {
+    "src": "/bs/p3183186.jpg",
+    "alt": "A team planning around a table with laptops and notes",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/3183186/",
+    "w": 1600,
+    "h": 1000
+  },
+  "google-business-profile": {
+    "src": "/bs/p15598851.jpg",
+    "alt": "A young Indian man on a phone call with his laptop open",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/15598851/",
+    "w": 1600,
+    "h": 1000
+  },
+  "seo-audit": {
+    "src": "/bs/p106344.jpg",
+    "alt": "A tablet showing a web analytics dashboard",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/106344/",
+    "w": 1600,
+    "h": 1000
+  },
+  "local-seo": {
+    "src": "/bs/p15598851.jpg",
+    "alt": "A young Indian man on a phone call with his laptop open",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/15598851/",
+    "w": 1600,
+    "h": 1000
+  },
+  "lead-generation-strategy": {
+    "src": "/bs/p4308091.jpg",
+    "alt": "An Indian man and woman working together at a table",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/4308091/",
+    "w": 1600,
+    "h": 1000
+  },
+  "promotional-campaign": {
+    "src": "/bs/p40530211.jpg",
+    "alt": "A Happy Diwali sign with festive lights",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/40530211/",
+    "w": 1600,
+    "h": 1000
+  },
+  "online-ads-setup": {
+    "src": "/bs/p577195.jpg",
+    "alt": "A laptop showing graphs on a desk",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/577195/",
+    "w": 1600,
+    "h": 1000
+  },
+  "logo-design": {
+    "src": "/bs/p17115287.jpg",
+    "alt": "A pencil sketch on a desk with drawing tools",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/17115287/",
+    "w": 1600,
+    "h": 1000
+  },
+  "business-card-design": {
+    "src": "/bs/p8947637.jpg",
+    "alt": "Blank business cards on a textured surface",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/8947637/",
+    "w": 1600,
+    "h": 1000
+  },
+  "letterhead-design": {
+    "src": "/bs/p4464878.jpg",
+    "alt": "A white card on dark pinstripe cloth",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/4464878/",
+    "w": 1600,
+    "h": 1000
+  },
+  "brochure-design": {
+    "src": "/bs/p8490097.jpg",
+    "alt": "Blank cards and a pencil on a table",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/8490097/",
+    "w": 1600,
+    "h": 1000
+  },
+  "company-profile-design": {
+    "src": "/bs/p17065769.jpg",
+    "alt": "Folders and a calculator on an office desk",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/17065769/",
+    "w": 1600,
+    "h": 1000
+  },
+  "product-catalogue-design": {
+    "src": "/bs/p6169022.jpg",
+    "alt": "Cardboard boxes on a steel shelf",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/6169022/",
+    "w": 1600,
+    "h": 1000
+  },
+  "posters-and-banners": {
+    "src": "/bs/p40530211.jpg",
+    "alt": "A Happy Diwali sign with festive lights",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/40530211/",
+    "w": 1600,
+    "h": 1000
+  },
+  "social-media-creatives": {
+    "src": "/bs/p39325077.jpg",
+    "alt": "A hand holding a phone with a social media app",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/39325077/",
+    "w": 1600,
+    "h": 1000
+  },
+  "festival-designs": {
+    "src": "/bs/p4078516.jpg",
+    "alt": "Lit diyas with marigold flowers for Diwali",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/4078516/",
+    "w": 1600,
+    "h": 1000
+  },
+  "menu-card-design": {
+    "src": "/bs/p40530206.jpg",
+    "alt": "A restaurant table with a served dish and a lamp",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/40530206/",
+    "w": 1600,
+    "h": 1000
+  },
+  "presentation-design": {
+    "src": "/bs/p7693107.jpg",
+    "alt": "People in a meeting in front of a whiteboard",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/7693107/",
+    "w": 1600,
+    "h": 1000
+  },
+  "branding-kit": {
+    "src": "/bs/p4466420.jpg",
+    "alt": "Black business cards on a white background",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/4466420/",
+    "w": 1600,
+    "h": 1000
+  },
+  "ai-business-solutions": {
+    "src": "/bs/p4307866.jpg",
+    "alt": "An Indian woman helping a man with work on his laptop",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/4307866/",
+    "w": 1600,
+    "h": 1000
+  },
+  "ai-chatbot": {
+    "src": "/bs/p46924.jpg",
+    "alt": "A phone showing the WhatsApp app",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/46924/",
+    "w": 1600,
+    "h": 1000
+  },
+  "whatsapp-automation": {
+    "src": "/bs/p4132538.jpg",
+    "alt": "A hand holding a phone showing the WhatsApp logo",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/4132538/",
+    "w": 1600,
+    "h": 1000
+  },
+  "automated-follow-ups": {
+    "src": "/bs/p33307657.jpg",
+    "alt": "A hand holding a phone with the WhatsApp start screen",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/33307657/",
+    "w": 1600,
+    "h": 1000
+  },
+  "lead-management-automation": {
+    "src": "/bs/p4308091.jpg",
+    "alt": "An Indian man and woman working together at a table",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/4308091/",
+    "w": 1600,
+    "h": 1000
+  },
+  "workflow-automation": {
+    "src": "/bs/p7698715.jpg",
+    "alt": "A small team discussing work around a laptop",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/7698715/",
+    "w": 1600,
+    "h": 1000
+  },
+  "email-automation": {
+    "src": "/bs/p6392976.jpg",
+    "alt": "A woman working on her laptop at a table",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/6392976/",
+    "w": 1600,
+    "h": 1000
+  },
+  "document-processing-automation": {
+    "src": "/bs/p8297220.jpg",
+    "alt": "A person working through documents with a calculator",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/8297220/",
+    "w": 1600,
+    "h": 1000
+  },
+  "custom-ai-assistant": {
+    "src": "/bs/p6392977.jpg",
+    "alt": "A woman taking notes beside her laptop",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/6392977/",
+    "w": 1600,
+    "h": 1000
+  },
+  "ai-integration": {
+    "src": "/bs/p6424586.jpg",
+    "alt": "Colourful program code on a screen",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/6424586/",
+    "w": 1600,
+    "h": 1000
+  },
+  "automated-reporting": {
+    "src": "/bs/p106344.jpg",
+    "alt": "A tablet showing a web analytics dashboard",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/106344/",
+    "w": 1600,
+    "h": 1000
+  },
+  "business-proposal": {
+    "src": "/bs/p8296970.jpg",
+    "alt": "A person writing notes beside a calculator",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/8296970/",
+    "w": 1600,
+    "h": 1000
+  },
+  "business-plan": {
+    "src": "/bs/p3183186.jpg",
+    "alt": "A team planning around a table with laptops and notes",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/3183186/",
+    "w": 1600,
+    "h": 1000
+  },
+  "company-profile": {
+    "src": "/bs/p17065769.jpg",
+    "alt": "Folders and a calculator on an office desk",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/17065769/",
+    "w": 1600,
+    "h": 1000
+  },
+  "project-report": {
+    "src": "/bs/p33175651.jpg",
+    "alt": "A report with charts beside a calculator",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/33175651/",
+    "w": 1600,
+    "h": 1000
+  },
+  "pdf-creation": {
+    "src": "/bs/p6863329.jpg",
+    "alt": "Tax papers and a calculator on a table",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/6863329/",
+    "w": 1600,
+    "h": 1000
+  },
+  "powerpoint-presentation": {
+    "src": "/bs/p7693107.jpg",
+    "alt": "People in a meeting in front of a whiteboard",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/7693107/",
+    "w": 1600,
+    "h": 1000
+  },
+  "excel-reports-dashboards": {
+    "src": "/bs/p577210.jpg",
+    "alt": "A laptop showing charts and numbers",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/577210/",
+    "w": 1600,
+    "h": 1000
+  },
+  "data-organisation": {
+    "src": "/bs/p8296974.jpg",
+    "alt": "Papers, folders and a calculator on a desk",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/8296974/",
+    "w": 1600,
+    "h": 1000
+  },
+  "data-entry": {
+    "src": "/bs/p8297220.jpg",
+    "alt": "A person working through documents with a calculator",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/8297220/",
+    "w": 1600,
+    "h": 1000
+  },
+  "letters-and-emails": {
+    "src": "/bs/p6392976.jpg",
+    "alt": "A woman working on her laptop at a table",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/6392976/",
+    "w": 1600,
+    "h": 1000
+  },
+  "quotation-invoice-formats": {
+    "src": "/bs/p33175649.jpg",
+    "alt": "Hands working through papers with a calculator",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/33175649/",
+    "w": 1600,
+    "h": 1000
+  },
+  "document-conversion": {
+    "src": "/bs/p6863329.jpg",
+    "alt": "Tax papers and a calculator on a table",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/6863329/",
+    "w": 1600,
+    "h": 1000
+  },
+  "business-documentation": {
+    "src": "/bs/p7680749.jpg",
+    "alt": "A hand using a calculator beside paperwork",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/7680749/",
+    "w": 1600,
+    "h": 1000
+  },
+  "school-project": {
+    "src": "/bs/p18012463.jpg",
+    "alt": "Two Indian schoolboys studying at a desk",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/18012463/",
+    "w": 1600,
+    "h": 1000
+  },
+  "college-project": {
+    "src": "/bs/p4622108.jpg",
+    "alt": "Indian college students studying with a laptop on the grass",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/4622108/",
+    "w": 1600,
+    "h": 1000
+  },
+  "ai-assisted-project": {
+    "src": "/bs/p15598845.jpg",
+    "alt": "A young Indian man working on a laptop outdoors",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/15598845/",
+    "w": 1600,
+    "h": 1000
+  },
+  "project-report-pdf": {
+    "src": "/bs/p16504587.jpg",
+    "alt": "A young woman reading in a library",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/16504587/",
+    "w": 1600,
+    "h": 1000
+  },
+  "subject-notes": {
+    "src": "/bs/p16461275.jpg",
+    "alt": "A student reading a book in a library",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/16461275/",
+    "w": 1600,
+    "h": 1000
+  },
+  "chapter-notes": {
+    "src": "/bs/p33745692.jpg",
+    "alt": "Indian school students studying in a library",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/33745692/",
+    "w": 1600,
+    "h": 1000
+  },
+  "question-answer-preparation": {
+    "src": "/bs/p3231358.jpg",
+    "alt": "Indian schoolgirls listening in a classroom",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/3231358/",
+    "w": 1600,
+    "h": 1000
+  },
+  "worksheets": {
+    "src": "/bs/p35152622.jpg",
+    "alt": "Children learning in a rural Indian classroom",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/35152622/",
+    "w": 1600,
+    "h": 1000
+  },
+  "practice-papers": {
+    "src": "/bs/p18012463.jpg",
+    "alt": "Two Indian schoolboys studying at a desk",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/18012463/",
+    "w": 1600,
+    "h": 1000
+  },
+  "study-materials": {
+    "src": "/bs/p16461275.jpg",
+    "alt": "A student reading a book in a library",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/16461275/",
+    "w": 1600,
+    "h": 1000
+  },
+  "educational-presentation": {
+    "src": "/bs/p3231358.jpg",
+    "alt": "Indian schoolgirls listening in a classroom",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/3231358/",
+    "w": 1600,
+    "h": 1000
+  },
+  "training-materials": {
+    "src": "/bs/p7693107.jpg",
+    "alt": "People in a meeting in front of a whiteboard",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/7693107/",
+    "w": 1600,
+    "h": 1000
+  },
+  "custom-learning-resources": {
+    "src": "/bs/p15598845.jpg",
+    "alt": "A young Indian man working on a laptop outdoors",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/15598845/",
+    "w": 1600,
+    "h": 1000
+  },
+  "website-bug-fixing": {
+    "src": "/bs/p1921326.jpg",
+    "alt": "Colourful source code on a computer screen",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/1921326/",
+    "w": 1600,
+    "h": 1000
+  },
+  "html-css-javascript-fix": {
+    "src": "/bs/p5125366.jpg",
+    "alt": "Colourful code on a screen",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/5125366/",
+    "w": 1600,
+    "h": 1000
+  },
+  "react-nextjs-support": {
+    "src": "/bs/p6424586.jpg",
+    "alt": "Colourful program code on a screen",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/6424586/",
+    "w": 1600,
+    "h": 1000
+  },
+  "vue-angular-support": {
+    "src": "/bs/p34804020.jpg",
+    "alt": "Close view of program code on a monitor",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/34804020/",
+    "w": 1600,
+    "h": 1000
+  },
+  "api-integration": {
+    "src": "/bs/p10816120.jpg",
+    "alt": "Program code on a dark screen",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/10816120/",
+    "w": 1600,
+    "h": 1000
+  },
+  "database-assistance": {
+    "src": "/bs/p4383298.jpg",
+    "alt": "Lines of code on a dark screen",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/4383298/",
+    "w": 1600,
+    "h": 1000
+  },
+  "frontend-development": {
+    "src": "/bs/p6424590.jpg",
+    "alt": "Program code on a laptop screen in a dark room",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/6424590/",
+    "w": 1600,
+    "h": 1000
+  },
+  "web-app-troubleshooting": {
+    "src": "/bs/p4307845.jpg",
+    "alt": "A man in a turban working on a laptop",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/4307845/",
+    "w": 1600,
+    "h": 1000
+  },
+  "app-performance-optimisation": {
+    "src": "/bs/p577195.jpg",
+    "alt": "A laptop showing graphs on a desk",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/577195/",
+    "w": 1600,
+    "h": 1000
+  },
+  "pwa-troubleshooting": {
+    "src": "/bs/p5053765.jpg",
+    "alt": "Hands holding a phone with an app open",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/5053765/",
+    "w": 1600,
+    "h": 1000
+  },
+  "website-migration": {
+    "src": "/bs/p10834810.jpg",
+    "alt": "Stacked boxes in a warehouse",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/10834810/",
+    "w": 1600,
+    "h": 1000
+  },
+  "technical-audit": {
+    "src": "/bs/p4307821.jpg",
+    "alt": "A man focused on his laptop at a table",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/4307821/",
+    "w": 1600,
+    "h": 1000
+  },
+  "software-maintenance": {
+    "src": "/bs/p546819.jpg",
+    "alt": "Program code on a computer monitor",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/546819/",
+    "w": 1600,
+    "h": 1000
+  },
+  "custom-technical-solutions": {
+    "src": "/bs/p16659308.jpg",
+    "alt": "A young Indian man smiling at his laptop in an office",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/16659308/",
+    "w": 1600,
+    "h": 1000
+  },
+  "online-store-development": {
+    "src": "/bs/p69432.jpg",
+    "alt": "A laptop and a phone on a wooden table",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/69432/",
+    "w": 1600,
+    "h": 1000
+  },
+  "product-catalogue-setup": {
+    "src": "/bs/p6169020.jpg",
+    "alt": "Boxes and parcels on a shelf",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/6169020/",
+    "w": 1600,
+    "h": 1000
+  },
+  "product-descriptions": {
+    "src": "/bs/p36317181.jpg",
+    "alt": "A shopkeeper checking stock in a busy Indian grocery shop",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/36317181/",
+    "w": 1600,
+    "h": 1000
+  },
+  "online-ordering-system": {
+    "src": "/bs/p11818239.jpg",
+    "alt": "Indian food served on plates",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/11818239/",
+    "w": 1600,
+    "h": 1000
+  },
+  "qr-menu-system": {
+    "src": "/bs/p278430.jpg",
+    "alt": "A phone screen showing a QR code",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/278430/",
+    "w": 1600,
+    "h": 1000
+  },
+  "digital-business-catalogue": {
+    "src": "/bs/p69432.jpg",
+    "alt": "A laptop and a phone on a wooden table",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/69432/",
+    "w": 1600,
+    "h": 1000
+  },
+  "online-payment-integration": {
+    "src": "/bs/p12935064.jpg",
+    "alt": "A customer paying by phone at a shop counter",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/12935064/",
+    "w": 1600,
+    "h": 1000
+  },
+  "inventory-management": {
+    "src": "/bs/p4487360.jpg",
+    "alt": "Two workers carrying parcels in a warehouse",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/4487360/",
+    "w": 1600,
+    "h": 1000
+  },
+  "order-management": {
+    "src": "/bs/p6170408.jpg",
+    "alt": "A man sorting boxes on a shelf",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/6170408/",
+    "w": 1600,
+    "h": 1000
+  },
+  "customer-management": {
+    "src": "/bs/p36317181.jpg",
+    "alt": "A shopkeeper checking stock in a busy Indian grocery shop",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/36317181/",
+    "w": 1600,
+    "h": 1000
+  },
+  "business-process-improvement": {
+    "src": "/bs/p7429477.jpg",
+    "alt": "Two people working together at a laptop",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/7429477/",
+    "w": 1600,
+    "h": 1000
+  },
+  "digital-business-setup": {
+    "src": "/bs/p15598851.jpg",
+    "alt": "A young Indian man on a phone call with his laptop open",
+    "by": "Pexels",
+    "page": "https://www.pexels.com/photo/15598851/",
+    "w": 1600,
+    "h": 1000
+  }
+}

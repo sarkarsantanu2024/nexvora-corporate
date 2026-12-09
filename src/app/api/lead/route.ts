@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { clip, formatMobile, indianMobile } from "@/lib/form-input";
 
 export const dynamic = "force-dynamic";
 
@@ -9,19 +10,15 @@ export const dynamic = "force-dynamic";
    Vercel only: the repo is public. `website` is a hidden trap field that
    only bots fill in. */
 
-const clip = (v: unknown, n: number) => String(v ?? "").replace(/[\u0000-\u001f]/g, " ").trim().slice(0, n);
-
 export async function POST(req: Request) {
   const b = (await req.json().catch(() => null)) as Record<string, unknown> | null;
   if (!b) return NextResponse.json({ ok: false }, { status: 400 });
   if (clip(b.website, 50)) return NextResponse.json({ ok: true }); // a bot; pretend it worked
 
   const name = clip(b.name, 60);
-  let digits = String(b.phone ?? "").replace(/\D/g, "");
-  if (digits.length === 12 && digits.startsWith("91")) digits = digits.slice(2);
-  if (digits.length === 11 && digits.startsWith("0")) digits = digits.slice(1);
+  const digits = indianMobile(b.phone);
   if (name.length < 2) return NextResponse.json({ ok: false, error: "name" }, { status: 400 });
-  if (!/^[6-9]\d{9}$/.test(digits) || /^(\d)\1{9}$/.test(digits)) return NextResponse.json({ ok: false, error: "phone" }, { status: 400 });
+  if (!digits) return NextResponse.json({ ok: false, error: "phone" }, { status: 400 });
 
   const url = process.env.LEADS_SHEET_URL;
   const token = process.env.LEADS_TOKEN;
@@ -32,7 +29,7 @@ export async function POST(req: Request) {
   const row = {
     token,
     name,
-    phone: "+91 " + digits.slice(0, 5) + " " + digits.slice(5),
+    phone: formatMobile(digits),
     demo: clip(b.demo, 80),
     page: clip(b.page, 200),
     lang: clip(b.lang, 5),

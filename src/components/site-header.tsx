@@ -142,13 +142,13 @@ export function SiteHeader() {
           {/* Nine links since Projects was added (2026-11-29). They no longer
               fit beside the wordmark and buttons on a 1024px screen, so the
               full menu starts at 1280px and the menu button covers below. */}
-          <div className="hidden items-center gap-6 xl:flex 2xl:gap-8">
+          <div className="hidden items-center gap-5 xl:flex 2xl:gap-8">
             {NAV_LINKS.map((l) => (
               <Link
                 key={l.href}
                 href={l.href}
                 aria-current={pathname === l.href ? "page" : undefined}
-                className={`nav-link ${pathname === l.href ? "is-current" : ""}`}
+                className={`${l.highlight ? "nav-cta" : "nav-link"} ${pathname === l.href ? "is-current" : ""}`}
               >
                 {l.label}
               </Link>
@@ -211,7 +211,21 @@ export function SiteHeader() {
             className="border-t border-slate-200 bg-white xl:hidden"
           >
             <div className="shell-wide flex flex-col py-2">
-              {NAV_LINKS.map((l) => (
+              {NAV_LINKS.map((l) =>
+                l.highlight ? (
+                  <Link
+                    key={l.href}
+                    href={l.href}
+                    onClick={() => setOpen(false)}
+                    aria-current={pathname === l.href ? "page" : undefined}
+                    className={`nav-cta my-2 min-h-[48px] w-full justify-between ${pathname === l.href ? "is-current" : ""}`}
+                  >
+                    {l.label}
+                    <span aria-hidden="true" className="material-symbols-rounded text-[20px] text-brand-500">
+                      chevron_right
+                    </span>
+                  </Link>
+                ) : (
                 <Link
                   key={l.href}
                   href={l.href}
@@ -229,7 +243,8 @@ export function SiteHeader() {
                     chevron_right
                   </span>
                 </Link>
-              ))}
+                ),
+              )}
               <a
                 href={CONTACT.whatsappHref}
                 target="_blank"
