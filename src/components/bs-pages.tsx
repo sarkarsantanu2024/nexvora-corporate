@@ -23,6 +23,7 @@ import {
 } from "@/lib/bs-i18n";
 import { PageBanner } from "@/components/page-banner";
 import { Reveal } from "@/components/reveal";
+import { bsSearchTerms } from "@/lib/bs-search";
 import { ServiceEnquiryForm, type EnquiryFormText } from "@/components/service-enquiry-form";
 import { BsAiReviewed, BsCustom, BsFaq, BsFinalCta, BsHowWeWork, BsPayment, BsServices } from "@/components/sections";
 
@@ -269,12 +270,14 @@ export function BsServicePage({ lang, slug }: { lang: BsLang; slug: string }) {
   const requestHref = `#request-${category.id}--${service.slug}`;
   const price = bsPriceParts(service, lang);
   const priced = service.price !== null;
+  const terms = bsSearchTerms(slug, lang);
 
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Service",
     "@id": `${url}#service`,
     name,
+    ...(terms.length ? { alternateName: terms } : {}),
     description: detail.summary,
     url,
     inLanguage: BS_HTML_LANG[lang],
@@ -472,6 +475,18 @@ export function BsServicePage({ lang, slug }: { lang: BsLang; slug: string }) {
           <Link href={`${bsPath(lang)}#services`} className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-brand-700 hover:underline">
             {d.seeAll}
           </Link>
+          {terms.length ? (
+            <div className="mt-10 border-t border-slate-200 pt-6">
+              <h2 className="text-sm font-semibold text-slate-500">{d.alsoSearched}</h2>
+              <ul className="mt-3 flex flex-wrap gap-2">
+                {terms.map((x) => (
+                  <li key={x} className="rounded-full border border-slate-200 bg-white px-3 py-1 text-sm text-slate-600">
+                    {x}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ) : null}
         </div>
       </section>
 

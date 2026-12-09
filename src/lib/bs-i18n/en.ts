@@ -178,6 +178,7 @@ const EN: BsText = {
     moreIn: "More in {category}",
     seeAll: "See all 8 categories",
     photo: "Photo from Pexels",
+    alsoSearched: "People also search for",
     askText: "Hello Nexvora, I want to know more about: {name} ({price}).\n{url}",
     shareText: "{name}, {price}, by Nexvora Technologies:\n{url}",
   },

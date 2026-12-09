@@ -28,6 +28,7 @@ import { HeroHeading } from "@/components/hero-heading";
 import { CAPABILITIES, CONTACT } from "@/lib/site";
 import { WORK } from "@/lib/work";
 import { BS_AI_POINTS, BS_CATEGORIES, BS_PAYMENT, BS_STEPS, bsPhoto } from "@/lib/business-solutions";
+import { bsAllTerms } from "@/lib/bs-search";
 import { BS_TEXT, bsDetailIn, bsName, bsPath, bsPriceShortIn, fill, type BsLang } from "@/lib/bs-i18n";
 
 const WHATSAPP_PATH =
@@ -2443,6 +2444,7 @@ function bsCatalogData(lang: BsLang): CatalogCategory[] {
           en.keywords[s.slug],
           lang === "en" ? "" : t.keywords[s.slug],
           bsDetailIn(s.slug, lang)?.summary,
+          bsAllTerms(s.slug),
         ]
           .filter(Boolean)
           .join(" ")

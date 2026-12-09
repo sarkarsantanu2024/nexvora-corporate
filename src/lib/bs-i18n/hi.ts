@@ -408,6 +408,7 @@ const HI: BsText = {
     moreIn: "{category} में और सर्विस",
     seeAll: "सभी 8 कैटेगरी देखें",
     photo: "फ़ोटो: Pexels",
+    alsoSearched: "लोग ऐसे भी खोजते हैं",
     askText: "नमस्ते Nexvora, मुझे इसके बारे में और जानना है: {name} ({price})।\n{url}",
     shareText: "{name}, {price}, Nexvora Technologies की ओर से:\n{url}",
   },
