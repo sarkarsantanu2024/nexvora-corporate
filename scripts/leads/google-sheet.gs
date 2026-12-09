@@ -25,6 +25,7 @@ var ENQ_HEAD = ["Time", "Ref", "Name", "Mobile", "Email", "Category", "Service",
 var ENQ_WIDTHS = [160, 100, 150, 150, 190, 230, 230, 360, 130, 110, 110, 130, 260];
 var LEADS_TAB = "Demo leads";
 var REQUESTS_TAB = "Service requests";
+var STYLE_VERSION = "2";
 var STATUSES = ["New", "Called", "Quoted", "Paid", "In progress", "Delivered", "Not interested"];
 
 function doPost(e) {
@@ -71,8 +72,8 @@ function onOpen() {
 }
 
 /**
- * Gives the tabs clear names and the tidy look, once. A tab that already has
- * its header frozen is left alone, so this costs nothing after the first time.
+ * Gives the tabs clear names, and redoes the look once whenever STYLE_VERSION
+ * changes, so a new design applies without pressing Run.
  */
 function setup() {
   var ss = SpreadsheetApp.getActiveSpreadsheet();
@@ -80,18 +81,20 @@ function setup() {
   if (leads.getName() === "Sheet1") leads.setName(LEADS_TAB);
   var old = ss.getSheetByName("Enquiries");
   if (old && !ss.getSheetByName(REQUESTS_TAB)) old.setName(REQUESTS_TAB);
-  if (leads.getLastRow() > 0 && leads.getFrozenRows() === 0) styleLeads(leads);
-  var req = ss.getSheetByName(REQUESTS_TAB);
-  if (req && req.getLastRow() > 0 && req.getFrozenRows() === 0) styleEnquiries(req);
+  var props = PropertiesService.getDocumentProperties();
+  if (props.getProperty("styleVersion") !== STYLE_VERSION) {
+    formatSheets();
+    props.setProperty("styleVersion", STYLE_VERSION);
+  }
 }
 
 /** To redo the look by hand: pick formatSheets in the toolbar and press Run. */
 function formatSheets() {
   var ss = SpreadsheetApp.getActiveSpreadsheet();
-  setup();
-  styleLeads(ss.getSheets()[0]);
+  var leads = ss.getSheets()[0];
+  if (leads.getLastRow() > 0) styleLeads(leads);
   var req = ss.getSheetByName(REQUESTS_TAB);
-  if (req) styleEnquiries(req);
+  if (req && req.getLastRow() > 0) styleEnquiries(req);
 }
 
 function styleLeads(sh) { style(sh, LEAD_WIDTHS); }
@@ -110,6 +113,8 @@ function styleEnquiries(sh) {
 /** Dark header that stays on top, readable widths, wrapped text, light stripes. */
 function style(sh, widths) {
   var n = widths.length;
+  sh.getBandings().forEach(function (b) { b.remove(); });
+  sh.getRange(1, 1, 1, sh.getMaxColumns()).setBackground(null);
   sh.getRange(1, 1, 1, n).setFontWeight("bold").setFontColor("#ffffff").setBackground("#0b1020").setVerticalAlignment("middle");
   sh.setFrozenRows(1);
   sh.setRowHeight(1, 34);
@@ -117,8 +122,7 @@ function style(sh, widths) {
   var body = sh.getRange(2, 1, sh.getMaxRows() - 1, n);
   body.setVerticalAlignment("top").setWrap(true).setFontSize(10);
   sh.getRange("A2:A").setNumberFormat("dd mmm yyyy, h:mm am/pm");
-  sh.getBandings().forEach(function (b) { b.remove(); });
-  sh.getRange(1, 1, sh.getMaxRows(), n).applyRowBanding(SpreadsheetApp.BandingTheme.LIGHT_GREY, false, false);
+  body.applyRowBanding(SpreadsheetApp.BandingTheme.LIGHT_GREY, false, false);
 }
 
 /** The number as a link: tap it in the sheet and WhatsApp opens that chat. */
