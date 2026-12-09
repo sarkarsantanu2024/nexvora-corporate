@@ -148,6 +148,83 @@ h6 {
   animation: drift 18s ease-in-out infinite;
 }
 
+/* "Business Solutions" in the menu: a white pill whose border is a brand
+   gradient slowly turning around it. The gradient is a large square
+   (::before) rotated by transform, so the animation runs on the compositor
+   and repaints nothing; ::after is the white fill 2px inside it, and the
+   pill's own overflow:hidden + radius clips the rest. Both are absolutely
+   placed, so the pill's size and the menu's layout do not change. Only
+   this one link uses it. */
+@keyframes nav-cta-spin {
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+.nav-cta {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border-radius: 9999px;
+  padding: 0.5rem 1.05rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.25;
+  white-space: nowrap;
+  color: #0a1128;
+  /* Shows as a plain blue border if the pseudo-elements ever fail. */
+  background-color: #96b0ff;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.nav-cta::before {
+  content: "";
+  position: absolute;
+  z-index: -2;
+  left: 50%;
+  top: 50%;
+  width: max(200%, 12rem);
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  background: conic-gradient(#3b5bdb, #6a4ff0, #8b7bff, #dbe5ff, #96b0ff, #3b5bdb);
+  animation: nav-cta-spin 4.5s linear infinite;
+  will-change: transform;
+}
+
+.nav-cta::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 2px;
+  border-radius: inherit;
+  background: #ffffff;
+  transition: background-color 0.2s ease;
+}
+
+.nav-cta:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 22px -14px rgba(47, 74, 192, 0.7);
+}
+
+.nav-cta:hover::after,
+.nav-cta.is-current::after {
+  background: #f5f7ff;
+}
+
+.nav-cta.is-current {
+  color: #243a99;
+}
+
+.nav-cta:focus-visible {
+  outline: 2px solid #3b5bdb;
+  outline-offset: 3px;
+}
+
 /* Anyone who has asked their system for less motion gets none of it. */
 @media (prefers-reduced-motion: reduce) {
   html {
@@ -163,6 +240,15 @@ h6 {
   .animate-float-slow,
   .animate-drift {
     animation: none;
+  }
+
+  /* The border stays, still; the pill does not lift on hover. */
+  .nav-cta::before {
+    animation: none;
+  }
+
+  .nav-cta:hover {
+    transform: none;
   }
 
   /* The marquee stops and becomes a plain strip the reader scrolls itself. */

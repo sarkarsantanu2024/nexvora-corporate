@@ -70,8 +70,11 @@ export const CAPABILITIES: { icon: string; label: string }[] = [
 // be. Order is the one a nervous first-time buyer wants — what can you do for
 // me, how does this work, what does it cost, can I see it, who are you, and
 // the questions I am too embarrassed to ask.
-export const NAV_LINKS = [
+// `highlight` draws the link as the pill with the moving border (.nav-cta in
+// globals.css). Business Solutions only; one highlighted item is the limit.
+export const NAV_LINKS: { href: string; label: string; highlight?: boolean }[] = [
   { href: "/what-i-can-do", label: "What I can do" },
+  { href: "/business-solutions", label: "Business Solutions", highlight: true },
   { href: "/how-it-works", label: "How it works" },
   { href: "/price", label: "Price" },
   { href: "/demos", label: "Demos" },

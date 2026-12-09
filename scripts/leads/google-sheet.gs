@@ -22,6 +22,7 @@ function doPost(e) {
   var d = {};
   try { d = JSON.parse(e.postData.contents); } catch (err) { return out({ ok: false }); }
   if (d.token !== TOKEN) return out({ ok: false });
+  if (d.kind === "enquiry") return enquiry(d);
   var sh = SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
   if (sh.getLastRow() === 0) sh.appendRow(["Time", "Name", "WhatsApp", "Sample seen", "Page", "Language", "Came from"]);
   var row = [new Date(), d.name, "'" + d.phone, d.demo, d.page, d.lang, d.from];
@@ -29,6 +30,30 @@ function doPost(e) {
   if (NOTIFY_EMAIL) {
     MailApp.sendEmail(NOTIFY_EMAIL, "New lead: " + d.name + " " + d.phone,
       d.name + "\n" + d.phone + "\nhttps://wa.me/" + String(d.phone).replace(/\D/g, "") + "\n\nSample: " + d.demo + "\nPage: " + d.page);
+  }
+  return out({ ok: true });
+}
+
+/**
+ * Service requests from /business-solutions go to their own tab, "Enquiries",
+ * made the first time one arrives. Status starts as "New": change it by hand
+ * (Quoted, Paid, In progress, Delivered, Declined) as you work through them.
+ * Custom requirements are quoted on WhatsApp before any payment.
+ */
+function enquiry(d) {
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var sh = ss.getSheetByName("Enquiries") || ss.insertSheet("Enquiries");
+  if (sh.getLastRow() === 0) {
+    sh.appendRow(["Time", "Ref", "Name", "Mobile", "Email", "Category", "Service", "Requirement", "Budget", "Needed by", "Contact by", "Status", "Quote / notes"]);
+  }
+  sh.appendRow([new Date(), d.ref, d.name, "'" + d.phone, d.email, d.category, d.service, d.details, d.budget, d.needBy, d.contactBy, "New", ""]);
+  if (NOTIFY_EMAIL) {
+    MailApp.sendEmail(NOTIFY_EMAIL, "New enquiry " + d.ref + ": " + d.name + " (" + (d.service || d.category) + ")",
+      d.name + "\n" + d.phone + "\nhttps://wa.me/" + String(d.phone).replace(/\D/g, "") +
+      (d.email ? "\n" + d.email : "") +
+      "\n\nCategory: " + d.category + "\nService: " + (d.service || "-") +
+      "\nBudget: " + (d.budget || "-") + "\nNeeded by: " + (d.needBy || "-") + "\nContact by: " + d.contactBy +
+      "\n\n" + d.details);
   }
   return out({ ok: true });
 }
