@@ -401,6 +401,7 @@ const BN: BsText = {
     moreIn: "{category}-এ আরও",
     seeAll: "8টা ভাগই দেখুন",
     photo: "ছবি Pexels থেকে",
+    alsoSearched: "লোকে এভাবেও খোঁজেন",
     askText: "নমস্কার Nexvora, আমি এটা নিয়ে আরও জানতে চাই: {name} ({price})।\n{url}",
     shareText: "{name}, {price}, Nexvora Technologies:\n{url}",
   },

@@ -23,12 +23,15 @@ var LEAD_HEAD = ["Time", "Name", "WhatsApp", "Sample seen", "Page", "Language", 
 var LEAD_WIDTHS = [160, 150, 150, 260, 220, 90, 140];
 var ENQ_HEAD = ["Time", "Ref", "Name", "Mobile", "Email", "Category", "Service", "Requirement", "Budget", "Needed by", "Contact by", "Status", "Quote / notes"];
 var ENQ_WIDTHS = [160, 100, 150, 150, 190, 230, 230, 360, 130, 110, 110, 130, 260];
+var LEADS_TAB = "Demo leads";
+var REQUESTS_TAB = "Service requests";
 var STATUSES = ["New", "Called", "Quoted", "Paid", "In progress", "Delivered", "Not interested"];
 
 function doPost(e) {
   var d = {};
   try { d = JSON.parse(e.postData.contents); } catch (err) { return out({ ok: false }); }
   if (d.token !== TOKEN) return out({ ok: false });
+  setup();
   if (d.kind === "enquiry") return enquiry(d);
   var sh = SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
   if (sh.getLastRow() === 0) { sh.appendRow(LEAD_HEAD); styleLeads(sh); }
@@ -41,13 +44,13 @@ function doPost(e) {
 }
 
 /**
- * Service requests from /business-solutions go to their own tab, "Enquiries",
- * made the first time one arrives. Status starts as "New": pick another from
+ * Service requests from /business-solutions go to their own tab, "Service
+ * requests", made the first time one arrives. Status starts as "New": pick another from
  * the dropdown as you work through them.
  */
 function enquiry(d) {
   var ss = SpreadsheetApp.getActiveSpreadsheet();
-  var sh = ss.getSheetByName("Enquiries") || ss.insertSheet("Enquiries");
+  var sh = ss.getSheetByName(REQUESTS_TAB) || ss.insertSheet(REQUESTS_TAB);
   if (sh.getLastRow() === 0) { sh.appendRow(ENQ_HEAD); styleEnquiries(sh); }
   sh.appendRow([new Date(), t(d.ref), t(d.name), waLink(d.phone), t(d.email), t(d.category), t(d.service), t(d.details),
     t(d.budget), t(d.needBy), t(d.contactBy), "New", ""]);
@@ -62,12 +65,33 @@ function enquiry(d) {
   return out({ ok: true });
 }
 
-/** Run this once by hand (pick it in the toolbar, press Run) to tidy both tabs. */
+/** Runs by itself every time the sheet is opened. */
+function onOpen() {
+  setup();
+}
+
+/**
+ * Gives the tabs clear names and the tidy look, once. A tab that already has
+ * its header frozen is left alone, so this costs nothing after the first time.
+ */
+function setup() {
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var leads = ss.getSheets()[0];
+  if (leads.getName() === "Sheet1") leads.setName(LEADS_TAB);
+  var old = ss.getSheetByName("Enquiries");
+  if (old && !ss.getSheetByName(REQUESTS_TAB)) old.setName(REQUESTS_TAB);
+  if (leads.getLastRow() > 0 && leads.getFrozenRows() === 0) styleLeads(leads);
+  var req = ss.getSheetByName(REQUESTS_TAB);
+  if (req && req.getLastRow() > 0 && req.getFrozenRows() === 0) styleEnquiries(req);
+}
+
+/** To redo the look by hand: pick formatSheets in the toolbar and press Run. */
 function formatSheets() {
   var ss = SpreadsheetApp.getActiveSpreadsheet();
+  setup();
   styleLeads(ss.getSheets()[0]);
-  var enq = ss.getSheetByName("Enquiries");
-  if (enq) styleEnquiries(enq);
+  var req = ss.getSheetByName(REQUESTS_TAB);
+  if (req) styleEnquiries(req);
 }
 
 function styleLeads(sh) { style(sh, LEAD_WIDTHS); }

@@ -112,6 +112,8 @@ export type BsText = {
     moreIn: string;
     seeAll: string;
     photo: string;
+    /** Heading over the search phrases. */
+    alsoSearched: string;
     /** WhatsApp text to Nexvora. {name}, {price}, {url}. */
     askText: string;
     /** WhatsApp share text. {name}, {price}, {url}. */
