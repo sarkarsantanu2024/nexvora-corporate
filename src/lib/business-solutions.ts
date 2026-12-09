@@ -7,7 +7,7 @@
 // results we cannot stand behind.
 
 import { PACKAGES, itemById } from "@/lib/pricing";
-import { CONTACT, SITE_URL } from "@/lib/site";
+import { SITE_URL } from "@/lib/site";
 import PHOTOS from "./bs-photos.json";
 
 /** A price that also appears on /price is read from pricing.ts, never typed
@@ -308,27 +308,6 @@ export type BsDetail = {
 };
 
 export const bsServiceUrl = (s: BsService) => `${SITE_URL}/business-solutions/${s.slug}`;
-
-/** "₹999", "₹299/month" or "Ask for price", for the tight list rows. */
-export function bsPriceShort(s: BsService): string {
-  if (s.price === null) return "Ask for price";
-  const n = `₹${s.price.toLocaleString("en-IN")}`;
-  return s.unit === "a month" ? `${n}/month` : n;
-}
-
-/** WhatsApp to Nexvora, asking about one service. */
-export function bsAskHref(s: BsService): string {
-  const text = `Hello Nexvora, I want to know more about: ${s.name}${s.price === null ? "" : ` (${bsPriceText(s)})`}.
-${bsServiceUrl(s)}`;
-  return `${CONTACT.whatsappHref}?text=${encodeURIComponent(text)}`;
-}
-
-/** WhatsApp share: the person picks any contact to send this service to. */
-export function bsShareHref(s: BsService): string {
-  const text = `${s.name}${s.price === null ? "" : `, ${bsPriceText(s)}`}, by Nexvora Technologies:
-${bsServiceUrl(s)}`;
-  return `https://wa.me/?text=${encodeURIComponent(text)}`;
-}
 
 /** Free stock photos (Pexels), fetched by scripts/bs-photos/fetch.mjs into
     public/bs/. Keys: "cat-<category id>" and service slugs. A missing photo

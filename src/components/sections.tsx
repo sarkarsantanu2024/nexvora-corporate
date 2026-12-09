@@ -24,19 +24,11 @@ import { PRODUCTS } from "@/lib/products";
 import { SERVICES } from "@/lib/services";
 import { HeroChat } from "@/components/hero-chat";
 import { BsCatalog, type CatalogCategory } from "@/components/bs-catalog";
-import { BS_DETAILS } from "@/lib/bs-details";
 import { HeroHeading } from "@/components/hero-heading";
 import { CAPABILITIES, CONTACT } from "@/lib/site";
 import { WORK } from "@/lib/work";
-import {
-  BS_AI_POINTS,
-  BS_CATEGORIES,
-  BS_FAQS,
-  BS_PAYMENT,
-  BS_STEPS,
-  bsPhoto,
-  bsPriceShort,
-} from "@/lib/business-solutions";
+import { BS_AI_POINTS, BS_CATEGORIES, BS_PAYMENT, BS_STEPS, bsPhoto } from "@/lib/business-solutions";
+import { BS_TEXT, bsDetailIn, bsName, bsPath, bsPriceShortIn, fill, type BsLang } from "@/lib/bs-i18n";
 
 const WHATSAPP_PATH =
   "M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z";
@@ -2393,8 +2385,9 @@ export function Contact() {
 const sectionKicker = "text-sm font-semibold uppercase tracking-[0.2em] text-brand-600";
 const sectionTitle = "mt-3 text-3xl font-bold tracking-tight sm:text-4xl 2xl:text-5xl";
 
-/** Section B: the eight categories, each with its full service list. */
-export function BsServices() {
+/** Section B: search, popular jobs and the eight categories with prices. */
+export function BsServices({ lang = "en" }: { lang?: BsLang }) {
+  const t = BS_TEXT[lang];
   return (
   <section id="services" className="relative scroll-mt-32 overflow-hidden band band-tint">
     <div
@@ -2403,86 +2396,54 @@ export function BsServices() {
     />
     <div className="shell relative py-16 sm:py-20 2xl:py-24">
       <Reveal className="max-w-3xl">
-        <p className={sectionKicker}>What we can help you with</p>
-        <h2 className={sectionTitle}>One place for your business, digital and creative needs.</h2>
-        <p className="mt-4 leading-relaxed text-slate-600">
-          Whether you need a website, a business growth plan, a professional design, an AI-powered
-          solution, a document or technical support, Nexvora can help you get it done.
-        </p>
-        <p className="mt-3 font-semibold text-slate-900">
-          Tell us what you need. We will work out how to make it happen.
-        </p>
-        <p className="mt-3 text-sm text-slate-500">
-          Prices are starting prices, the same as on our Price page. Tap a service to see what is
-          included. You always get the exact price in writing before any work starts.
-        </p>
+        <p className={sectionKicker}>{t.list.kicker}</p>
+        <h2 className={sectionTitle}>{t.list.title}</h2>
+        <p className="mt-4 leading-relaxed text-slate-600">{t.list.intro}</p>
+        <p className="mt-3 font-semibold text-slate-900">{t.list.bold}</p>
+        <p className="mt-3 text-sm text-slate-500">{t.list.small}</p>
       </Reveal>
 
-      <BsCatalog categories={bsCatalogData()} popular={BS_POPULAR} />
+      <BsCatalog
+        categories={bsCatalogData(lang)}
+        popular={Object.entries(t.popular).map(([slug, label]) => ({ slug, label }))}
+        base={bsPath(lang)}
+        text={t.list}
+      />
     </div>
   </section>
   );
 }
 
-const BS_SHORT: Record<string, string> = {
-  web: "Websites", growth: "Marketing", design: "Design", ai: "AI and automation",
-  docs: "Documents", edu: "Education", tech: "Tech support", store: "Online selling",
-};
-
-/** Everyday words people type that are not in a service name. */
-const BS_ALIASES: Record<string, string> = {
-  "business-card-design": "visiting card",
-  "business-website-development": "site webpage shop",
-  "quotation-invoice-formats": "bill billing gst estimate",
-  "powerpoint-presentation": "ppt slides",
-  "presentation-design": "ppt slides",
-  "educational-presentation": "ppt slides",
-  "excel-reports-dashboards": "spreadsheet sheet",
-  "subject-notes": "study",
-  "chapter-notes": "study",
-  "google-business-profile": "google maps listing gmb",
-  "local-seo": "google maps",
-  "qr-menu-system": "restaurant hotel cafe",
-  "menu-card-design": "restaurant hotel cafe",
-  "posters-and-banners": "flex hoarding leaflet flyer pamphlet",
-  "festival-designs": "diwali puja eid durga",
-  "pwa-development": "app mobile",
-  "web-application-development": "app software",
-  "online-store-development": "shop sell online",
-  "ecommerce-website": "shop sell online store",
-  "website-bug-fixing": "error broken not working",
-  "data-entry": "typing",
-  "document-conversion": "pdf word typing",
-};
-
-const BS_POPULAR = [
-  { label: "Logo design", slug: "logo-design" },
-  { label: "Business website", slug: "business-website-development" },
-  { label: "Visiting card", slug: "business-card-design" },
-  { label: "School project", slug: "school-project" },
-  { label: "Google Business Profile", slug: "google-business-profile" },
-  { label: "QR menu", slug: "qr-menu-system" },
-  { label: "Excel sheet", slug: "excel-reports-dashboards" },
-  { label: "WhatsApp automation", slug: "whatsapp-automation" },
-];
-
-function bsCatalogData(): CatalogCategory[] {
+function bsCatalogData(lang: BsLang): CatalogCategory[] {
+  const t = BS_TEXT[lang];
+  const en = BS_TEXT.en;
   return BS_CATEGORIES.map((c) => {
     const ph = bsPhoto(`cat-${c.id}`);
+    const ct = t.categories[c.id] ?? { title: c.title, description: c.description, note: c.note };
     return {
       id: c.id,
       icon: c.icon,
-      title: c.title,
-      short: BS_SHORT[c.id] ?? c.title,
-      description: c.description,
-      note: c.note,
+      title: ct.title,
+      short: t.short[c.id] ?? ct.title,
+      description: ct.description,
+      note: ct.note,
       photo: ph ? { src: ph.src, alt: ph.alt } : undefined,
       services: c.services.map((s) => ({
-        name: s.name,
+        name: bsName(s, lang),
         slug: s.slug,
-        price: bsPriceShort(s),
+        price: bsPriceShortIn(s, lang),
         priced: s.price !== null,
-        keys: [s.name, c.title, BS_SHORT[c.id], BS_ALIASES[s.slug], BS_DETAILS[s.slug]?.summary]
+        // Search finds a service by its name in this language and in English,
+        // plus everyday words people type.
+        keys: [
+          bsName(s, lang),
+          s.name,
+          ct.title,
+          t.short[c.id],
+          en.keywords[s.slug],
+          lang === "en" ? "" : t.keywords[s.slug],
+          bsDetailIn(s.slug, lang)?.summary,
+        ]
           .filter(Boolean)
           .join(" ")
           .toLowerCase(),
@@ -2492,19 +2453,20 @@ function bsCatalogData(): CatalogCategory[] {
 }
 
 /** Section C: the seven steps from asking to delivery. */
-export function BsHowWeWork() {
+export function BsHowWeWork({ lang = "en" }: { lang?: BsLang }) {
+  const t = BS_TEXT[lang].how;
   return (
   <section id="how-we-work" className="scroll-mt-32 band band-plain">
     <div className="shell py-16 sm:py-20 2xl:py-24">
       <Reveal className="max-w-3xl">
-        <p className={sectionKicker}>How we work</p>
-        <h2 className={sectionTitle}>Seven simple steps</h2>
-        <p className="mt-3 text-slate-600">You always know the price and the delivery date before any work starts.</p>
+        <p className={sectionKicker}>{t.kicker}</p>
+        <h2 className={sectionTitle}>{t.title}</h2>
+        <p className="mt-3 text-slate-600">{t.intro}</p>
       </Reveal>
 
       <ol className="mt-11 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {BS_STEPS.map((s, i) => (
-          <Reveal as="li" key={s.title} delay={(i % 4) * 80} className="h-full">
+          <Reveal as="li" key={s.icon} delay={(i % 4) * 80} className="h-full">
             <div className="group h-full rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
               <div className="flex items-center gap-4">
                 <span className="icon-tile-soft h-11 w-11">
@@ -2512,10 +2474,10 @@ export function BsHowWeWork() {
                     {s.icon}
                   </span>
                 </span>
-                <span className="text-sm font-semibold text-slate-400">Step {i + 1}</span>
+                <span className="text-sm font-semibold text-slate-400">{fill(t.step, { n: i + 1 })}</span>
               </div>
-              <h3 className="mt-4 font-semibold tracking-tight">{s.title}</h3>
-              <p className="mt-1.5 text-sm leading-relaxed text-slate-600">{s.body}</p>
+              <h3 className="mt-4 font-semibold tracking-tight">{t.steps[i]?.title ?? s.title}</h3>
+              <p className="mt-1.5 text-sm leading-relaxed text-slate-600">{t.steps[i]?.body ?? s.body}</p>
             </div>
           </Reveal>
         ))}
@@ -2526,18 +2488,19 @@ export function BsHowWeWork() {
 }
 
 /** Payment and delivery policy. No payment is taken on the page. */
-export function BsPayment() {
+export function BsPayment({ lang = "en" }: { lang?: BsLang }) {
+  const t = BS_TEXT[lang].payment;
   return (
   <section id="payment" className="relative scroll-mt-32 overflow-hidden band band-tint">
     <div className="shell relative py-16 sm:py-20 2xl:py-24">
       <Reveal className="max-w-3xl">
-        <p className={sectionKicker}>Payment and delivery</p>
-        <h2 className={sectionTitle}>Clear about money from the start</h2>
+        <p className={sectionKicker}>{t.kicker}</p>
+        <h2 className={sectionTitle}>{t.title}</h2>
       </Reveal>
 
       <div className="mt-11 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {BS_PAYMENT.map((p, i) => (
-          <Reveal key={p.title} delay={(i % 3) * 80} className="h-full">
+          <Reveal key={p.icon} delay={(i % 3) * 80} className="h-full">
             <div className="group flex h-full gap-4 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
               <span className="icon-tile-soft h-11 w-11">
                 <span aria-hidden="true" className="material-symbols-rounded text-[22px]">
@@ -2545,8 +2508,8 @@ export function BsPayment() {
                 </span>
               </span>
               <span>
-                <span className="block font-semibold tracking-tight">{p.title}</span>
-                <span className="mt-1 block text-sm leading-relaxed text-slate-600">{p.body}</span>
+                <span className="block font-semibold tracking-tight">{t.items[i]?.title ?? p.title}</span>
+                <span className="mt-1 block text-sm leading-relaxed text-slate-600">{t.items[i]?.body ?? p.body}</span>
               </span>
             </div>
           </Reveal>
@@ -2555,15 +2518,15 @@ export function BsPayment() {
 
       <Reveal delay={120}>
         <p className="mt-8 max-w-3xl text-sm leading-relaxed text-slate-600">
-          There is no payment on this page. Payment details come with your quotation. See the{" "}
+          {t.noteBefore}{" "}
           <Link href="/refunds" className="font-semibold text-brand-700 underline-offset-2 hover:underline">
-            refund policy
+            {t.refund}
           </Link>{" "}
-          and{" "}
+          {t.and}{" "}
           <Link href="/terms" className="font-semibold text-brand-700 underline-offset-2 hover:underline">
-            terms
+            {t.terms}
           </Link>
-          .
+          {t.noteAfter}
         </p>
       </Reveal>
     </div>
@@ -2572,34 +2535,29 @@ export function BsPayment() {
 }
 
 /** Section D: how AI is used, and what a person still does. */
-export function BsAiReviewed() {
+export function BsAiReviewed({ lang = "en" }: { lang?: BsLang }) {
+  const t = BS_TEXT[lang].ai;
   return (
   <section id="ai-and-people" className="scroll-mt-32 band band-plain">
     <div className="shell grid gap-10 py-16 sm:py-20 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-16 2xl:py-24">
       <Reveal>
-        <p className={sectionKicker}>AI-powered, human-reviewed</p>
-        <h2 className={sectionTitle}>Smart work with AI. Quality checked by people.</h2>
-        <p className="mt-5 leading-relaxed text-slate-600">
-          We may use AI tools for research, first drafts, design ideas, document preparation,
-          development support and automation. It helps keep the work fast and the price low.
-        </p>
-        <p className="mt-4 leading-relaxed text-slate-600">
-          AI helps with parts of the work. It does not do the whole job on its own, and nothing it
-          makes reaches you without being checked.
-        </p>
+        <p className={sectionKicker}>{t.kicker}</p>
+        <h2 className={sectionTitle}>{t.title}</h2>
+        <p className="mt-5 leading-relaxed text-slate-600">{t.p1}</p>
+        <p className="mt-4 leading-relaxed text-slate-600">{t.p2}</p>
       </Reveal>
 
       <div className="grid gap-5 sm:grid-cols-2">
         {BS_AI_POINTS.map((p, i) => (
-          <Reveal key={p.title} delay={(i % 2) * 80} className="h-full">
+          <Reveal key={p.icon} delay={(i % 2) * 80} className="h-full">
             <div className="group h-full rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
               <span className="icon-tile-soft h-11 w-11">
                 <span aria-hidden="true" className="material-symbols-rounded text-[22px]">
                   {p.icon}
                 </span>
               </span>
-              <h3 className="mt-4 font-semibold tracking-tight">{p.title}</h3>
-              <p className="mt-1.5 text-sm leading-relaxed text-slate-600">{p.body}</p>
+              <h3 className="mt-4 font-semibold tracking-tight">{t.items[i]?.title ?? p.title}</h3>
+              <p className="mt-1.5 text-sm leading-relaxed text-slate-600">{t.items[i]?.body ?? p.body}</p>
             </div>
           </Reveal>
         ))}
@@ -2610,24 +2568,22 @@ export function BsAiReviewed() {
 }
 
 /** Section E: anything not in the eight lists. */
-export function BsCustom() {
+export function BsCustom({ lang = "en" }: { lang?: BsLang }) {
+  const t = BS_TEXT[lang].custom;
   return (
   <section className="band band-tint">
     <div className="shell py-14 sm:py-16">
       <Reveal>
         <div className="flex flex-col gap-6 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8 lg:flex-row lg:items-center lg:justify-between">
           <div className="max-w-2xl">
-            <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">Don&apos;t see what you need?</h2>
-            <p className="mt-3 leading-relaxed text-slate-600">
-              Every business has different needs. If yours is not listed, tell us what you are trying
-              to do. We will look at it and tell you honestly whether we can help.
-            </p>
+            <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">{t.title}</h2>
+            <p className="mt-3 leading-relaxed text-slate-600">{t.body}</p>
           </div>
           <a
             href="#request-custom"
             className="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-ink px-6 py-3.5 text-sm font-semibold text-white shadow-lift transition hover:bg-brand-800"
           >
-            Submit a custom requirement
+            {t.cta}
             <ArrowRight aria-hidden="true" className="h-4 w-4" />
           </a>
         </div>
@@ -2638,19 +2594,18 @@ export function BsCustom() {
 }
 
 /** Section F: the closing call. */
-export function BsFinalCta() {
+export function BsFinalCta({ lang = "en" }: { lang?: BsLang }) {
+  const t = BS_TEXT[lang].final;
   return (
   <section className="relative overflow-hidden border-b border-slate-200 bg-ink text-white">
     <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-grid-dark opacity-60" />
     <div className="shell relative py-16 text-center sm:py-20">
       <Reveal className="mx-auto max-w-2xl">
-        <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Let&apos;s get your work done.</h2>
-        <p className="mt-4 leading-relaxed text-slate-300">
-          Whether it is a small task or a complete business solution, start by telling us what you need.
-        </p>
+        <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">{t.title}</h2>
+        <p className="mt-4 leading-relaxed text-slate-300">{t.body}</p>
         <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
           <a
-            href={CONTACT.whatsappHref}
+            href={`${CONTACT.whatsappHref}?text=${encodeURIComponent(BS_TEXT[lang].hero.whatsappText)}`}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-2.5 rounded-xl bg-[#25D366] px-6 py-3.5 text-sm font-semibold text-white shadow-lift transition hover:brightness-105"
@@ -2658,13 +2613,13 @@ export function BsFinalCta() {
             <svg viewBox="0 0 24 24" aria-hidden="true" className="h-5 w-5 shrink-0" fill="currentColor">
               <path d={WHATSAPP_PATH} />
             </svg>
-            WhatsApp us
+            {t.whatsapp}
           </a>
           <a
             href="#request"
             className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/30 px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-white/10"
           >
-            Request a service
+            {t.request}
           </a>
         </div>
       </Reveal>
@@ -2674,20 +2629,19 @@ export function BsFinalCta() {
 }
 
 /** Questions about Business Solutions (same look as the home page FAQ). */
-export function BsFaq() {
+export function BsFaq({ lang = "en" }: { lang?: BsLang }) {
+  const t = BS_TEXT[lang].faq;
   return (
   <section id="questions" className="scroll-mt-32 band band-plain">
     <div className="shell grid gap-10 py-16 sm:py-20 lg:grid-cols-[minmax(0,26rem)_minmax(0,1fr)] lg:gap-16 2xl:py-24">
       <Reveal>
-        <p className={sectionKicker}>Questions</p>
-        <h2 className={sectionTitle}>Before you ask</h2>
-        <p className="mt-4 leading-relaxed text-slate-600">
-          If your question is not here, ask it on WhatsApp.
-        </p>
+        <p className={sectionKicker}>{t.kicker}</p>
+        <h2 className={sectionTitle}>{t.title}</h2>
+        <p className="mt-4 leading-relaxed text-slate-600">{t.intro}</p>
       </Reveal>
       <Reveal delay={100}>
         <div className="divide-y divide-slate-200 border-y border-slate-200">
-          {BS_FAQS.map((f) => (
+          {t.items.map((f) => (
             <details key={f.q} className="group py-4">
               <summary className="flex cursor-pointer list-none items-start justify-between gap-4 font-semibold tracking-tight marker:hidden">
                 <span>{f.q}</span>

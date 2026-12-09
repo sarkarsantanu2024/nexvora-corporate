@@ -3,6 +3,7 @@ import { LEGAL_LINKS, LEGAL_UPDATED_AT } from "@/lib/legal";
 import { NAV_LINKS, SITE_URL } from "@/lib/site";
 import NEXVORA_PAGES from "@/nx/nexvora-pages.json";
 import { BS_ALL_SERVICES } from "@/lib/business-solutions";
+import { BS_LANGS, bsPath } from "@/lib/bs-i18n";
 
 const SITE = SITE_URL;
 
@@ -40,13 +41,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: PRIORITY[l.href] ?? 0.6,
     })),
-    // One page per Business Solutions service (src/lib/business-solutions.ts).
-    ...BS_ALL_SERVICES.map(({ service }) => ({
-      url: `${SITE}/business-solutions/${service.slug}`,
-      lastModified: new Date("2026-12-08"),
+    // Business Solutions in Bengali and Hindi (the English page is in NAV_LINKS).
+    ...(["bn", "hi"] as const).map((lang) => ({
+      url: `${SITE}${bsPath(lang)}`,
+      lastModified: new Date("2026-12-09"),
       changeFrequency: "monthly" as const,
       priority: 0.7,
     })),
+    // One page per Business Solutions service, in all three languages.
+    ...BS_LANGS.flatMap((lang) =>
+      BS_ALL_SERVICES.map(({ service }) => ({
+        url: `${SITE}${bsPath(lang, service.slug)}`,
+        lastModified: new Date(lang === "en" ? "2026-12-08" : "2026-12-09"),
+        changeFrequency: "monthly" as const,
+        priority: lang === "en" ? 0.7 : 0.6,
+      })),
+    ),
     // Nexvora's own services page, in three languages (public/offer,
     // built by scripts/nexvora-page/build.mjs). The only indexed demo.
     // Plus one landing page per business type and language; the list is
