@@ -18,44 +18,98 @@
 var TOKEN = "change-me-to-a-long-random-word";
 var NOTIFY_EMAIL = ""; // put your email here to get an email for each lead, or leave empty
 
+
+var LEAD_HEAD = ["Time", "Name", "WhatsApp", "Sample seen", "Page", "Language", "Came from"];
+var LEAD_WIDTHS = [160, 150, 150, 260, 220, 90, 140];
+var ENQ_HEAD = ["Time", "Ref", "Name", "Mobile", "Email", "Category", "Service", "Requirement", "Budget", "Needed by", "Contact by", "Status", "Quote / notes"];
+var ENQ_WIDTHS = [160, 100, 150, 150, 190, 230, 230, 360, 130, 110, 110, 130, 260];
+var STATUSES = ["New", "Called", "Quoted", "Paid", "In progress", "Delivered", "Not interested"];
+
 function doPost(e) {
   var d = {};
   try { d = JSON.parse(e.postData.contents); } catch (err) { return out({ ok: false }); }
   if (d.token !== TOKEN) return out({ ok: false });
   if (d.kind === "enquiry") return enquiry(d);
   var sh = SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
-  if (sh.getLastRow() === 0) sh.appendRow(["Time", "Name", "WhatsApp", "Sample seen", "Page", "Language", "Came from"]);
-  var row = [new Date(), d.name, "'" + d.phone, d.demo, d.page, d.lang, d.from];
-  sh.appendRow(row);
+  if (sh.getLastRow() === 0) { sh.appendRow(LEAD_HEAD); styleLeads(sh); }
+  sh.appendRow([new Date(), t(d.name), waLink(d.phone), t(d.demo), t(d.page), t(d.lang), t(d.from)]);
   if (NOTIFY_EMAIL) {
     MailApp.sendEmail(NOTIFY_EMAIL, "New lead: " + d.name + " " + d.phone,
-      d.name + "\n" + d.phone + "\nhttps://wa.me/" + String(d.phone).replace(/\D/g, "") + "\n\nSample: " + d.demo + "\nPage: " + d.page);
+      d.name + "\n" + d.phone + "\nhttps://wa.me/" + digits(d.phone) + "\n\nSample: " + d.demo + "\nPage: " + d.page);
   }
   return out({ ok: true });
 }
 
 /**
  * Service requests from /business-solutions go to their own tab, "Enquiries",
- * made the first time one arrives. Status starts as "New": change it by hand
- * (Quoted, Paid, In progress, Delivered, Declined) as you work through them.
- * Custom requirements are quoted on WhatsApp before any payment.
+ * made the first time one arrives. Status starts as "New": pick another from
+ * the dropdown as you work through them.
  */
 function enquiry(d) {
   var ss = SpreadsheetApp.getActiveSpreadsheet();
   var sh = ss.getSheetByName("Enquiries") || ss.insertSheet("Enquiries");
-  if (sh.getLastRow() === 0) {
-    sh.appendRow(["Time", "Ref", "Name", "Mobile", "Email", "Category", "Service", "Requirement", "Budget", "Needed by", "Contact by", "Status", "Quote / notes"]);
-  }
-  sh.appendRow([new Date(), d.ref, d.name, "'" + d.phone, d.email, d.category, d.service, d.details, d.budget, d.needBy, d.contactBy, "New", ""]);
+  if (sh.getLastRow() === 0) { sh.appendRow(ENQ_HEAD); styleEnquiries(sh); }
+  sh.appendRow([new Date(), t(d.ref), t(d.name), waLink(d.phone), t(d.email), t(d.category), t(d.service), t(d.details),
+    t(d.budget), t(d.needBy), t(d.contactBy), "New", ""]);
   if (NOTIFY_EMAIL) {
     MailApp.sendEmail(NOTIFY_EMAIL, "New enquiry " + d.ref + ": " + d.name + " (" + (d.service || d.category) + ")",
-      d.name + "\n" + d.phone + "\nhttps://wa.me/" + String(d.phone).replace(/\D/g, "") +
+      d.name + "\n" + d.phone + "\nhttps://wa.me/" + digits(d.phone) +
       (d.email ? "\n" + d.email : "") +
       "\n\nCategory: " + d.category + "\nService: " + (d.service || "-") +
       "\nBudget: " + (d.budget || "-") + "\nNeeded by: " + (d.needBy || "-") + "\nContact by: " + d.contactBy +
       "\n\n" + d.details);
   }
   return out({ ok: true });
+}
+
+/** Run this once by hand (pick it in the toolbar, press Run) to tidy both tabs. */
+function formatSheets() {
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  styleLeads(ss.getSheets()[0]);
+  var enq = ss.getSheetByName("Enquiries");
+  if (enq) styleEnquiries(enq);
+}
+
+function styleLeads(sh) { style(sh, LEAD_WIDTHS); }
+
+function styleEnquiries(sh) {
+  style(sh, ENQ_WIDTHS);
+  var status = sh.getRange("L2:L");
+  status.setDataValidation(SpreadsheetApp.newDataValidation().requireValueInList(STATUSES, true).build());
+  var colour = { "New": "#fde68a", "Called": "#bfdbfe", "Quoted": "#ddd6fe", "Paid": "#bbf7d0",
+    "In progress": "#a5f3fc", "Delivered": "#86efac", "Not interested": "#e5e7eb" };
+  sh.setConditionalFormatRules(STATUSES.map(function (s) {
+    return SpreadsheetApp.newConditionalFormatRule().whenTextEqualTo(s).setBackground(colour[s]).setRanges([status]).build();
+  }));
+}
+
+/** Dark header that stays on top, readable widths, wrapped text, light stripes. */
+function style(sh, widths) {
+  var n = widths.length;
+  sh.getRange(1, 1, 1, n).setFontWeight("bold").setFontColor("#ffffff").setBackground("#0b1020").setVerticalAlignment("middle");
+  sh.setFrozenRows(1);
+  sh.setRowHeight(1, 34);
+  for (var i = 0; i < n; i++) sh.setColumnWidth(i + 1, widths[i]);
+  var body = sh.getRange(2, 1, sh.getMaxRows() - 1, n);
+  body.setVerticalAlignment("top").setWrap(true).setFontSize(10);
+  sh.getRange("A2:A").setNumberFormat("dd mmm yyyy, h:mm am/pm");
+  sh.getBandings().forEach(function (b) { b.remove(); });
+  sh.getRange(1, 1, sh.getMaxRows(), n).applyRowBanding(SpreadsheetApp.BandingTheme.LIGHT_GREY, false, false);
+}
+
+/** The number as a link: tap it in the sheet and WhatsApp opens that chat. */
+function waLink(phone) {
+  var p = String(phone || "");
+  if (!digits(p)) return t(p);
+  return '=HYPERLINK("https://wa.me/' + digits(p) + '","' + p.replace(/"/g, "") + '")';
+}
+
+function digits(p) { return String(p || "").replace(/\D/g, ""); }
+
+/** Text typed by visitors is stored as plain text, never run as a formula. */
+function t(v) {
+  var s = v == null ? "" : String(v);
+  return /^[=+\-@]/.test(s) ? "'" + s : s;
 }
 
 function out(o) {

@@ -407,6 +407,12 @@ h6 {
       system-ui, sans-serif;
   }
 
+  /* Letter spacing pulls Bengali and Devanagari letters apart (the joined
+     letters break), so pages in those languages never use it. */
+  :where(:lang(bn), :lang(hi)) {
+    letter-spacing: normal !important;
+  }
+
   /* Faint engineering grid, used behind pale sections so they are not blank
      white rectangles. */
   .bg-grid {
