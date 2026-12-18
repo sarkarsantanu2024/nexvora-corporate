@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { GoogleAnalytics } from "@next/third-parties/google";
 import { BackToTop } from "@/components/back-to-top";
 import { ContactDock } from "@/components/contact-dock";
+import { OnSiteBookingModal } from "@/components/on-site-booking-modal";
 import { PriceCalculator } from "@/components/price-calculator";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
@@ -233,6 +234,7 @@ export default function RootLayout({
               <PriceCalculator />
               <ContactDock />
               <BackToTop />
+              <OnSiteBookingModal />
             </>
           }
         >

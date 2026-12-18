@@ -83,3 +83,11 @@ export const NAV_LINKS: { href: string; label: string; highlight?: boolean }[] =
   { href: "/faq", label: "FAQ" },
   { href: "/contact", label: "Contact" },
 ];
+
+// Pages that belong under a menu item rather than beside it. The desktop menu
+// is full at 1280px, so these show indented under their parent in the phone
+// menu, in the footer, and on the parent page itself; the parent stays
+// highlighted while one of them is open.
+export const SUB_LINKS: { href: string; label: string; parent: string }[] = [
+  { href: "/on-site-services", label: "On-Site Services", parent: "/business-solutions" },
+];

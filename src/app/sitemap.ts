@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { LEGAL_LINKS, LEGAL_UPDATED_AT } from "@/lib/legal";
-import { NAV_LINKS, SITE_URL } from "@/lib/site";
+import { NAV_LINKS, SITE_URL, SUB_LINKS } from "@/lib/site";
 import NEXVORA_PAGES from "@/nx/nexvora-pages.json";
 import { BS_ALL_SERVICES } from "@/lib/business-solutions";
 import { BS_LANGS, bsPath } from "@/lib/bs-i18n";
@@ -40,6 +40,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: UPDATED,
       changeFrequency: "monthly" as const,
       priority: PRIORITY[l.href] ?? 0.6,
+    })),
+    // Pages listed under a menu item (On-Site Services).
+    ...SUB_LINKS.map((l) => ({
+      url: `${SITE}${l.href}`,
+      lastModified: new Date("2026-12-18"),
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
     })),
     // Business Solutions in Bengali and Hindi (the English page is in NAV_LINKS).
     ...(["bn", "hi"] as const).map((lang) => ({

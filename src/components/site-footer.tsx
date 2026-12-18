@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { SocialLinks } from "@/components/social-links";
 import { LEGAL_LINKS } from "@/lib/legal";
-import { CAPABILITIES, CONTACT, NAV_LINKS } from "@/lib/site";
+import { CAPABILITIES, CONTACT, NAV_LINKS, SUB_LINKS } from "@/lib/site";
 
 const YEAR = 2026;
 
@@ -67,6 +67,15 @@ export function SiteFooter() {
               >
                 {l.label}
               </Link>
+              {SUB_LINKS.filter((s) => s.parent === l.href).map((s) => (
+                <Link
+                  key={s.href}
+                  href={s.href}
+                  className="mt-2 block border-l border-white/15 pl-3 text-slate-400 transition hover:text-white"
+                >
+                  {s.label}
+                </Link>
+              ))}
             </li>
           ))}
         </ul>
