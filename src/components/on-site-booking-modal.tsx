@@ -73,34 +73,28 @@ export function OnSiteBookingModal() {
       onClick={(e) => {
         if (e.target === e.currentTarget) close();
       }}
-      className="m-0 mt-auto max-h-[94dvh] w-full max-w-none overflow-y-auto rounded-t-2xl border-0 bg-white p-0 text-slate-900 shadow-2xl backdrop:bg-black/60 sm:m-auto sm:max-h-[92dvh] sm:w-[min(56rem,calc(100%-2rem))] sm:rounded-xl"
+      className={`m-0 mt-auto max-h-[94dvh] w-full max-w-none overflow-y-auto rounded-t-2xl border-0 bg-white p-0 text-slate-900 shadow-2xl backdrop:bg-black/60 sm:m-auto sm:max-h-[92dvh] sm:rounded-xl ${
+        step === "offer" ? "sm:w-[min(56rem,calc(100%-2rem))]" : "sm:w-[min(36rem,calc(100%-2rem))]"
+      }`}
     >
-      <div className="grid md:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)]">
-        {/* Real people at a real table, not an illustration. */}
-        <div className="relative hidden bg-slate-200 md:block">
-          <Image
-            src="/bs/p4307866.jpg"
-            alt=""
-            fill
-            sizes="(min-width:768px) 48rem, 1px"
-            quality={80}
-            className="object-cover object-[65%_center]"
-          />
-          {step === "offer" ? (
+      <div className={step === "offer" ? "grid md:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)]" : ""}>
+        {/* Real people at a real table, not an illustration. Offer screen only:
+            the form screen is the form alone. */}
+        {step === "offer" ? (
+          <div className="relative hidden bg-slate-200 md:block">
+            <Image
+              src="/bs/p4307866.jpg"
+              alt=""
+              fill
+              sizes="(min-width:768px) 48rem, 1px"
+              quality={80}
+              className="object-cover object-[65%_center]"
+            />
             <p className="absolute inset-x-0 bottom-0 bg-ink px-5 py-3 text-xs leading-snug text-slate-200">
               Anywhere in West Bengal, from Kolkata to Cooch Behar.
             </p>
-          ) : (
-            <div className="absolute inset-x-0 bottom-0 bg-ink px-5 py-4 text-sm leading-relaxed text-slate-200">
-              <p className="font-semibold text-white">How it works</p>
-              <ul className="mt-1.5 space-y-1">
-                <li>A developer reaches you within 3 days of booking, as per availability.</li>
-                <li>Up to 2 days working at your location.</li>
-                <li>Anything pending is finished remotely.</li>
-              </ul>
-            </div>
-          )}
-        </div>
+          </div>
+        ) : null}
 
         <div className="relative px-5 pb-6 pt-5 sm:px-8 sm:pb-8 sm:pt-7">
           <button
