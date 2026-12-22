@@ -19,7 +19,7 @@ const EN: BsText = {
     from: "From {p}",
     perMonth: "/month",
     units: {
-      "+ ₹299 a month": "+ ₹299 a month",
+      "+ ₹399 a month": "+ ₹399 a month",
       "a month": "a month",
       "for 10 products": "for 10 products",
       "for 5 designs": "for 5 designs",

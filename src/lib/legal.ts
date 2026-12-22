@@ -288,7 +288,7 @@ export const LEGAL_DOCS: LegalDoc[] = [
             list: [
               "Business email, billed by the email company. Your monthly plan pays for hosting and the yearly domain renewal",
               "Printing and courier, which are paid at what they actually cost",
-              "Ad money above what your plan includes (Grow and Grow Plus include up to ₹200 a month), and all lead generation ad money, paid to Google or Meta",
+              "Ad money above what your plan includes (Grow and Enterprise include up to ₹200 a month), and all lead generation ad money, paid to Google or Meta",
               "Payment gateway charges, which are a percentage taken by Razorpay or Stripe",
               "SMS and WhatsApp API charges, billed per message by the provider",
             ],

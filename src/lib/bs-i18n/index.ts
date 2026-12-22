@@ -57,7 +57,7 @@ export function bsPriceIn(s: BsService, lang: BsLang): string {
   return fill(t.price.from, { p: u ? `${rupees(s.price)} ${u}` : rupees(s.price) });
 }
 
-/** "₹999" or "₹299/month" for the tight list rows. */
+/** "₹999" or "₹399/month" for the tight list rows. */
 export function bsPriceShortIn(s: BsService, lang: BsLang): string {
   const t = BS_TEXT[lang];
   if (s.price === null) return t.price.ask;

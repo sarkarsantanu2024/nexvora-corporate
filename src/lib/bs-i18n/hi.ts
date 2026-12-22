@@ -18,7 +18,7 @@ const HI: BsText = {
     from: "{p} से शुरू",
     perMonth: "/महीना",
     units: {
-      "+ ₹299 a month": "+ ₹299 हर महीने",
+      "+ ₹399 a month": "+ ₹399 हर महीने",
       "a month": "हर महीने",
       "for 10 products": "10 प्रोडक्ट के लिए",
       "for 5 designs": "5 डिज़ाइन के लिए",

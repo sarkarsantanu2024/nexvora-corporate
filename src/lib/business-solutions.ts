@@ -59,13 +59,13 @@ export const BS_CATEGORIES: BsCategory[] = [
     title: "Website and digital development",
     description: "Build a professional online presence or improve your existing website.",
     services: [
-      { name: "Business website development", slug: "business-website-development", price: plan("care"), unit: "+ ₹299 a month" },
-      { name: "Website redesign", slug: "website-redesign", price: plan("care"), unit: "+ ₹299 a month" },
-      { name: "Landing page development", slug: "landing-page-development", price: plan("care"), unit: "+ ₹299 a month" },
-      { name: "Portfolio websites", slug: "portfolio-website", price: plan("care"), unit: "+ ₹299 a month" },
+      { name: "Business website development", slug: "business-website-development", price: plan("care"), unit: "+ ₹399 a month" },
+      { name: "Website redesign", slug: "website-redesign", price: plan("care"), unit: "+ ₹399 a month" },
+      { name: "Landing page development", slug: "landing-page-development", price: plan("care"), unit: "+ ₹399 a month" },
+      { name: "Portfolio websites", slug: "portfolio-website", price: plan("care"), unit: "+ ₹399 a month" },
       { name: "E-commerce websites", slug: "ecommerce-website", price: 14999 },
       { name: "Web application development", slug: "web-application-development", price: 19999 },
-      { name: "Responsive website development", slug: "responsive-website", price: plan("care"), unit: "+ ₹299 a month" },
+      { name: "Responsive website development", slug: "responsive-website", price: plan("care"), unit: "+ ₹399 a month" },
       { name: "PWA development", slug: "pwa-development", price: item("pwa") },
       { name: "Website speed optimisation", slug: "website-speed-optimisation", price: item("site-repair") },
       { name: "Website SEO improvements", slug: "website-seo", price: 1999 },
@@ -275,7 +275,7 @@ export function bsCategoryTitle(id: string): string {
   return BS_CATEGORIES.find((c) => c.id === id)?.title ?? "";
 }
 
-/** "From ₹1,499", "From ₹299 a month", or "Price on request". */
+/** "From ₹1,499", "From ₹399 a month", or "Price on request". */
 export function bsPriceText(s: BsService): string {
   if (s.price === null) return "Price on request";
   return `From ₹${s.price.toLocaleString("en-IN")}${s.unit ? " " + s.unit : ""}`;

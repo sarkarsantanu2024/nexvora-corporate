@@ -116,9 +116,9 @@ export const PRICE_GROUPS: PriceGroup[] = [
  * Every plan is a one-time website price plus a monthly price, and the
  * monthly part is not optional: it is what keeps the website live. Each
  * plan's monthly service includes everything in the plan before it, and the
- * first line of Grow and Grow Plus says so out loud.
+ * first line of Grow and Enterprise says so out loud.
  *
- * Grow Plus is the Grow website plus a phone app (PWA), and more monthly
+ * Enterprise is the Grow website plus a phone app (PWA), and more monthly
  * work. Each plan has one `highlight`: the line that sells it, shown big. The yearly price is ten months for twelve: 2 months free.
  *
  * Nothing in here may name another website price; the Business & Custom
@@ -161,7 +161,7 @@ export const PACKAGES: Package[] = [
     name: "Care",
     tagline: "A good-looking website, looked after every month",
     price: 6999,
-    monthly: 299,
+    monthly: 399,
     includes: [
       "One-page website with four sections: Home, About, Services and Contact",
       "Good, clean design that opens quickly on any phone",
@@ -182,8 +182,8 @@ export const PACKAGES: Package[] = [
     name: "Grow",
     tagline: "Five pages, your own edit panel, and posts every month",
     label: "Recommended",
-    price: 13999,
-    monthly: 899,
+    price: 14999,
+    monthly: 999,
     featured: true,
     includes: [
       "Five separate pages: Home, About, Services, Gallery and Contact",
@@ -203,11 +203,11 @@ export const PACKAGES: Package[] = [
   },
   {
     id: "grow-plus",
-    name: "Grow Plus",
-    tagline: "Grow, plus your own phone app and software to run your whole business",
+    name: "Enterprise",
+    tagline: "Your own phone app and business software",
     label: "Most complete",
-    price: 16999,
-    monthly: 1399,
+    price: 24999,
+    monthly: 1499,
     highlight: "Your own phone app, and software to run your customers, bills and money",
     includes: [
       "Everything in the Grow website: five pages, premium design, contact form and edit panel",
@@ -314,7 +314,7 @@ export const NOT_INCLUDED: {
   {
     icon: "dns",
     label: "Edit panel and business software",
-    note: "The edit panel (Grow and Grow Plus) and the business management system (Grow Plus) run on Nexvora's own servers. They stay on while the monthly plan is paid. If you ever leave, you get all your text, photos and business records to take with you.",
+    note: "The edit panel (Grow and Enterprise) and the business management system (Enterprise) run on Nexvora's own servers. They stay on while the monthly plan is paid. If you ever leave, you get all your text, photos and business records to take with you.",
   },
   {
     icon: "local_shipping",
@@ -324,7 +324,7 @@ export const NOT_INCLUDED: {
   {
     icon: "campaign",
     label: "Advertising money",
-    note: "Grow and Grow Plus include up to ₹200 a month for one local Facebook ad. Anything above that, and all lead generation ad money, is paid by you directly to Facebook.",
+    note: "Grow and Enterprise include up to ₹200 a month for one local Facebook ad. Anything above that, and all lead generation ad money, is paid by you directly to Facebook.",
   },
   {
     icon: "credit_card",
@@ -334,7 +334,7 @@ export const NOT_INCLUDED: {
   {
     icon: "sms",
     label: "SMS and WhatsApp API charges",
-    note: "Only if your job needs automatic messages. Charged by the provider, per message. The one-tap WhatsApp reminders in Grow Plus cost nothing extra.",
+    note: "Only if your job needs automatic messages. Charged by the provider, per message. The one-tap WhatsApp reminders in Enterprise cost nothing extra.",
   },
 ];
 

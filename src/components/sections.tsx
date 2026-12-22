@@ -1143,7 +1143,7 @@ export function Pricing() {
           How much will it cost?
         </h2>
         <p className="mt-5 leading-relaxed text-slate-600">
-          Every website is one of three plans: Care, Grow and Grow Plus.
+          Every website is one of three plans: Care, Grow and Enterprise.
           Each plan is one price for the website and a small payment every
           month. Small jobs have fixed prices too, all written on the Price
           page.
@@ -1600,7 +1600,7 @@ export function Demos() {
         <p className="mt-3 text-slate-600">
           Every Grow plan sample has a <b className="font-semibold text-slate-800">Login</b> button at the top. Log in with
           username <b className="font-semibold text-slate-800">demo</b> and password <b className="font-semibold text-slate-800">123</b> to
-          see the owner&apos;s side: the edit panel from the Grow plan and the business management system from Grow Plus, filled with sample records. Nothing you do there is saved anywhere but your own phone or computer.
+          see the owner&apos;s side: the edit panel from the Grow plan and the business management system from Enterprise, filled with sample records. Nothing you do there is saved anywhere but your own phone or computer.
         </p>
       </Reveal>
 

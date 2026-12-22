@@ -26,10 +26,10 @@ export type BsText = {
   price: {
     /** "From {p}", where {p} is "₹999". */
     from: string;
-    /** After a monthly price in tight lists: "₹299/month". */
+    /** After a monthly price in tight lists: "₹399/month". */
     perMonth: string;
     /** The words after a price, keyed by the English words. */
-    units: Record<"+ ₹299 a month" | "a month" | "for 10 products" | "for 5 designs" | "per chapter" | "per update", string>;
+    units: Record<"+ ₹399 a month" | "a month" | "for 10 products" | "for 5 designs" | "per chapter" | "per update", string>;
     onRequest: string;
     ask: string;
   };

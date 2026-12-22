@@ -17,7 +17,7 @@ const BN: BsText = {
     from: "{p} থেকে শুরু",
     perMonth: "/মাস",
     units: {
-      "+ ₹299 a month": "+ প্রতি মাসে ₹299",
+      "+ ₹399 a month": "+ প্রতি মাসে ₹399",
       "a month": "প্রতি মাসে",
       "for 10 products": "10টা জিনিসের জন্য",
       "for 5 designs": "5টা ডিজাইনের জন্য",

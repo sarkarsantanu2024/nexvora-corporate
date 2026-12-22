@@ -12,15 +12,15 @@ export const FAQS: Faq[] = [
   },
   {
     q: "How much will it cost?",
-    a: "Every website is one of three plans, each a one-time website price plus a monthly payment. Care is ₹6,999 plus ₹299 a month: a one-page website, 4 social media posts a month, backups and unlimited small changes, with the hosting and the yearly domain renewal paid from the plan. Grow is ₹13,999 plus ₹899 a month: five pages, a contact form and your own edit panel, plus 8 social media posts, Google Business Profile updates, festival banners and a small local Facebook ad every month. Grow Plus is ₹16,999 plus ₹1,399 a month: the Grow website as a phone app your customers install from a link, with 12 posts, 2 print designs a month, a lead generation campaign and full business management software. Small jobs run from ₹299. Anything bigger, like an online shop or an app, gets its own number. You will know that number before any work starts.",
+    a: "Every website is one of three plans, each a one-time website price plus a monthly payment. Care is ₹6,999 plus ₹399 a month: a one-page website, 4 social media posts a month, backups and unlimited small changes, with the hosting and the yearly domain renewal paid from the plan. Grow is ₹14,999 plus ₹999 a month: five pages, a contact form and your own edit panel, plus 8 social media posts, Google Business Profile updates, festival banners and a small local Facebook ad every month. Enterprise is ₹24,999 plus ₹1,499 a month: the Grow website as a phone app your customers install from a link, with 12 posts, 2 print designs a month, a lead generation campaign and full business management software. Small jobs run from ₹299. Anything bigger, like an online shop or an app, gets its own number. You will know that number before any work starts.",
   },
   {
     q: "Can I change my website myself?",
-    a: "Yes, on the Grow and Grow Plus plans. A Login button on your website opens a private edit panel that matches your website section by section. You can change text, photos, prices, phone number, address and social links any time, and hide a section you have no content for yet. The design stays protected, so nothing can break. On the Care plan, just WhatsApp me the change: small changes are unlimited.",
+    a: "Yes, on the Grow and Enterprise plans. A Login button on your website opens a private edit panel that matches your website section by section. You can change text, photos, prices, phone number, address and social links any time, and hide a section you have no content for yet. The design stays protected, so nothing can break. On the Care plan, just WhatsApp me the change: small changes are unlimited.",
   },
   {
     q: "What does the business management software do?",
-    a: "It comes with the Grow Plus plan. You and your staff log in from your own website and see one simple screen for the business: customers, payments, bills, earnings, profit and loss, and a monthly or yearly report you can save as PDF. The screens change with the kind of business: a coaching centre sees students, batches and fees; a shop sees items, stock and bills; a clinic sees patients and appointments. It is made for a phone and for someone who has never used software before. One tap opens WhatsApp with a ready-made reminder for anyone who owes you money.",
+    a: "It comes with the Enterprise plan. You and your staff log in from your own website and see one simple screen for the business: customers, payments, bills, earnings, profit and loss, and a monthly or yearly report you can save as PDF. The screens change with the kind of business: a coaching centre sees students, batches and fees; a shop sees items, stock and bills; a clinic sees patients and appointments. It is made for a phone and for someone who has never used software before. One tap opens WhatsApp with a ready-made reminder for anyone who owes you money.",
   },
   {
     q: "My job is very small. Will you even take it?",
@@ -36,7 +36,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: "What happens after the website is live? Do I have to pay every month?",
-    a: "Yes. The monthly payment is part of every plan and starts on the day your website goes live: ₹299 for Care, ₹899 for Grow, ₹1,399 for Grow Plus. It pays for keeping the website online (hosting) and for renewing your domain each year, plus backups, your changes and the posts your plan lists, and on Grow and Grow Plus the banners and ads too. You can stop any time with one WhatsApp message. Pay for a year at once and get 2 months free.",
+    a: "Yes. The monthly payment is part of every plan and starts on the day your website goes live: ₹399 for Care, ₹999 for Grow, ₹1,499 for Enterprise. It pays for keeping the website online (hosting) and for renewing your domain each year, plus backups, your changes and the posts your plan lists, and on Grow and Enterprise the banners and ads too. You can stop any time with one WhatsApp message. Pay for a year at once and get 2 months free.",
   },
   {
     q: "What happens if I stop paying the monthly amount?",

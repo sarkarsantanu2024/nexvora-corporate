@@ -29,7 +29,7 @@ const DATA = path.join(ROOT, "scripts/care-demos/data");
 const WA = "https://wa.me/911234567890";
 const TEL = "tel:+911234567890";
 const PHONE = "+91 12345 67890";
-const CARE = { website: "₹6,999", monthly: "₹299" };
+const CARE = { website: "₹6,999", monthly: "₹399" };
 // One header for every page (Santanu, 2026-11-29: logo left, menu, call and
 // WhatsApp icons right), so only the other sections vary.
 const SHAPES = { h: 1, s: 4, a: 4, v: 5, c: 3 };
