@@ -15,7 +15,7 @@ Nexvora Technologies
 Phone / WhatsApp: +91 98042 43159
 Email: sarkarsantanu69@gmail.com
 Web: https://www.nexvoratechnologies.co.in
-Registered MSME · Udyam UDYAM-WB-10-021416
+Registered MSME · Udyam UDYAM-WB-10-0214167
 ```
 
 ---
@@ -338,7 +338,7 @@ Post one a week. Each is under the 1,500 character limit.
 > **If something changes, you hear it from me**
 > If a date is going to slip, or something cannot be done the way you want it, you hear it from me
 > the same day — even when the news is not good. Registered MSME,
-> Udyam UDYAM-WB-10-021416, and a proper invoice for every job.
+> Udyam UDYAM-WB-10-0214167, and a proper invoice for every job.
 
 > **Not just websites**
 > Excel sheets that calculate properly. PowerPoint decks for a pitch or a class. Bio-data and CVs.
@@ -378,7 +378,7 @@ How we work: send the requirement on WhatsApp and agree one fixed price before a
 told when work begins, when it is ready to review and when it goes live. Domain, hosting and every
 account is registered in your name, not ours.
 
-Registered MSME · Udyam UDYAM-WB-10-021416 · Kolkata, West Bengal.
+Registered MSME · Udyam UDYAM-WB-10-0214167 · Kolkata, West Bengal.
 ```
 
 **YouTube channel about**

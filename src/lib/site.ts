@@ -36,7 +36,7 @@ export const CONTACT = {
   state: "West Bengal",
   country: "India",
   location: "Kolkata, West Bengal, India",
-  udyam: "UDYAM-WB-10-021416",
+  udyam: "UDYAM-WB-10-0214167",
 };
 
 // The shorthand people scan for before they read a word of copy. Icons are
