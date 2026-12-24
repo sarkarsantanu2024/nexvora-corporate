@@ -475,3 +475,36 @@ h6 {
     "GRAD" 0,
     "opsz" 48;
 }
+
+/* The free website builder button in the header: a soft glowing ring and a
+   shine that sweeps across every few seconds, so it is the first thing seen.
+   Still for anyone who asked for reduced motion. */
+.free-cta {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  box-shadow: 0 0 0 0 rgba(251, 191, 36, 0.75);
+  animation: free-cta-glow 2.4s ease-out infinite;
+}
+.free-cta::after {
+  content: "";
+  position: absolute;
+  inset: -2px auto -2px -60%;
+  width: 45%;
+  z-index: -1;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.7), transparent);
+  transform: skewX(-20deg);
+  animation: free-cta-shine 3.2s ease-in-out infinite;
+}
+@keyframes free-cta-glow {
+  0% { box-shadow: 0 0 0 0 rgba(251, 191, 36, 0.75); }
+  70% { box-shadow: 0 0 0 9px rgba(251, 191, 36, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(251, 191, 36, 0); }
+}
+@keyframes free-cta-shine {
+  0%, 55% { left: -60%; }
+  100% { left: 130%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .free-cta, .free-cta::after { animation: none; }
+}

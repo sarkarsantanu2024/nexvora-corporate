@@ -60,7 +60,7 @@ export function Gallery() {
   if (!me?.customer) return <div className="grid min-h-[60vh] place-items-center text-slate-500">{t.studio.loading}</div>;
 
   return (
-    <div className="mx-auto max-w-6xl px-5 py-10">
+    <div className="shell py-10">
       <div className="flex flex-wrap items-start justify-between gap-4">
         <div>
           <h1 className="font-display text-3xl font-bold text-ink sm:text-4xl">{t.gallery.title}</h1>

@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import type { ReactNode } from "react";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { PromiseCarousel } from "@/components/promise-carousel";
 import { Reveal } from "@/components/reveal";
@@ -25,6 +26,7 @@ import { SERVICES } from "@/lib/services";
 import { HeroChat } from "@/components/hero-chat";
 import { BsCatalog, type CatalogCategory } from "@/components/bs-catalog";
 import { HeroHeading } from "@/components/hero-heading";
+import { HeroSlider } from "@/components/hero-slider";
 import { CAPABILITIES, CONTACT } from "@/lib/site";
 import { WORK } from "@/lib/work";
 import { BS_AI_POINTS, BS_CATEGORIES, BS_PAYMENT, BS_STEPS, bsPhoto } from "@/lib/business-solutions";
@@ -254,6 +256,212 @@ const CAPABILITY_ROWS = [
   CAPABILITIES.slice(Math.ceil(CAPABILITIES.length / 2)),
 ];
 
+/* ---------------------------------------------------------------------------
+   The banner's slides. Each one is a whole banner: a short label, a heading,
+   one or two lines, the buttons and a picture, laid out like the first. The
+   first slide (inside Hero) holds the page's h1; these use h2.
+--------------------------------------------------------------------------- */
+
+function HeroSlide({ children }: { children: ReactNode }) {
+  return <div className="shell grid grid-cols-1 items-center gap-10 pb-4 pt-8 sm:pt-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,42%)] lg:gap-14 lg:pt-10 2xl:pt-12 max-lg:[&>*:nth-child(2)]:hidden">{children}</div>;
+}
+
+function SlideBadge({ children, tone = "brand" }: { children: ReactNode; tone?: "brand" | "green" }) {
+  return (
+    <p className={`inline-flex items-center gap-2.5 rounded-full border bg-white py-1.5 pl-2 pr-4 text-xs font-semibold uppercase tracking-widest shadow-sm sm:text-sm ${tone === "green" ? "border-emerald-100 text-emerald-700" : "border-brand-100 text-brand-700"}`}>
+      <span className={`grid h-6 w-6 place-items-center rounded-full ${tone === "green" ? "bg-emerald-50" : "bg-brand-50"}`}>
+        <span className={`h-1.5 w-1.5 rounded-full ${tone === "green" ? "bg-emerald-500" : "bg-brand-600"}`} />
+      </span>
+      {children}
+    </p>
+  );
+}
+
+function SlideTitle({ children, accent }: { children: ReactNode; accent: string }) {
+  return (
+    <h2 className="mt-6 text-[1.9rem] font-bold leading-[1.2] tracking-tight sm:text-4xl sm:leading-[1.2] lg:text-[2.9rem] 2xl:text-[3.4rem]">
+      {children}{" "}
+      <span className="bg-gradient-to-r from-brand-600 to-violet-600 bg-clip-text text-transparent">{accent}</span>
+    </h2>
+  );
+}
+
+function SlideButtons({ primary, secondary }: { primary: { href: string; title: string; sub: string; external?: boolean }; secondary: { href: string; title: string; sub: string; icon: string } }) {
+  const P = primary.external ? "a" : Link;
+  return (
+    <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+      <P
+        href={primary.href}
+        {...(primary.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+        className="group inline-flex items-center gap-3.5 rounded-2xl bg-gradient-to-br from-brand-600 to-violet-600 px-5 py-3.5 text-white shadow-lift transition duration-300 hover:brightness-110 sm:px-6"
+      >
+        <span className="mr-auto text-left">
+          <span className="block text-base font-semibold leading-tight">{primary.title}</span>
+          <span className="block text-sm text-brand-100">{primary.sub}</span>
+        </span>
+        <ArrowRight className="h-5 w-5 shrink-0 transition group-hover:translate-x-0.5" />
+      </P>
+      <Link href={secondary.href} className="group inline-flex items-center gap-3.5 rounded-2xl border border-slate-200 bg-white px-5 py-3.5 shadow-sm transition duration-300 hover:border-brand-300 hover:shadow-lift sm:px-6">
+        <span className="icon-tile h-11 w-11">
+          <span aria-hidden="true" className="material-symbols-rounded text-[24px]">
+            {secondary.icon}
+          </span>
+        </span>
+        <span className="mr-auto text-left">
+          <span className="block text-base font-semibold leading-tight">{secondary.title}</span>
+          <span className="block text-sm text-slate-500">{secondary.sub}</span>
+        </span>
+        <ArrowUpRight className="h-5 w-5 shrink-0 text-slate-400 transition group-hover:text-brand-600" />
+      </Link>
+    </div>
+  );
+}
+
+function SlideChecks({ items }: { items: string[] }) {
+  return (
+    <ul className="mt-6 hidden flex-wrap gap-x-5 gap-y-2.5 text-sm font-medium text-slate-700 sm:flex">
+      {items.map((t) => (
+        <li key={t} className="inline-flex items-center gap-2">
+          <span aria-hidden="true" className="material-symbols-rounded text-[20px] text-brand-600">
+            check_circle
+          </span>
+          {t}
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+const demoCard = (slug: string) => VISIBLE_DEMOS.find((d) => d.slug === slug);
+
+function FreeBuilderSlide() {
+  const shot = demoCard("restaurant");
+  return (
+    <HeroSlide>
+      <div>
+        <SlideBadge tone="green">New · Free website builder</SlideBadge>
+        <SlideTitle accent="Free.">Make your business website yourself.</SlideTitle>
+        <p className="mt-4 max-w-xl text-base leading-relaxed text-slate-600 lg:text-lg">
+          Pick a ready one-page website for your kind of business, put in your own name, photos, prices and phone number, and watch it change as you type.
+        </p>
+        <p className="mt-3 hidden max-w-xl text-base font-medium leading-relaxed text-slate-800 sm:block lg:text-lg">
+          Making it and seeing it costs nothing. Put it online for ₹499 a month, only when you are ready.
+        </p>
+        <SlideButtons primary={{ href: "/free", title: "Build my website free", sub: "No payment to start" }} secondary={{ href: "/free#designs", title: "See the designs", sub: "Shops, food, clinics, classes", icon: "web" }} />
+        <SlideChecks items={["32 ready designs", "English, বাংলা and हिन्दी", "Change it from your phone"]} />
+      </div>
+      {/* The builder itself: the form on the left, the website on the right. */}
+      <div className="relative mx-auto w-full max-w-xl">
+        <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xl">
+          <div className="flex items-center gap-1.5 border-b border-slate-100 bg-slate-50 px-3 py-2">
+            <span className="h-2.5 w-2.5 rounded-full bg-rose-400" />
+            <span className="h-2.5 w-2.5 rounded-full bg-amber-300" />
+            <span className="h-2.5 w-2.5 rounded-full bg-emerald-400" />
+            <span className="ml-3 truncate rounded bg-white px-2 py-0.5 text-[11px] text-slate-500 ring-1 ring-slate-200">nexvoratechnologies.co.in/free</span>
+          </div>
+          <div className="grid grid-cols-[38%_1fr]">
+            <div className="space-y-3 border-r border-slate-100 p-3 sm:p-4">
+              <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400">Top bar</div>
+              {[
+                ["Business name", "Your shop name"],
+                ["Line under the name", "Since 1998"],
+                ["Phone", "+91 98xxx xxxxx"],
+              ].map(([l, v]) => (
+                <div key={l}>
+                  <div className="text-[10px] font-semibold text-slate-500 sm:text-[11px]">{l}</div>
+                  <div className="mt-1 truncate rounded-lg border border-slate-200 px-2 py-1.5 text-[11px] text-slate-800 sm:text-xs">{v}</div>
+                </div>
+              ))}
+              <div className="rounded-lg bg-brand-600 py-1.5 text-center text-[11px] font-bold text-white sm:text-xs">Saved</div>
+            </div>
+            <div className="relative aspect-[4/5] sm:aspect-[5/6]">
+              {shot ? <Image src={shot.image} alt="" fill sizes="(min-width: 1024px) 360px, 60vw" className="object-cover" /> : null}
+              <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent" />
+              <div className="absolute inset-x-0 top-0 flex items-center gap-2 bg-white/95 px-3 py-2">
+                <span className="grid h-6 w-6 place-items-center rounded-full bg-rose-700 text-[10px] font-bold text-white">YS</span>
+                <span className="truncate text-xs font-bold text-slate-900">Your shop name</span>
+              </div>
+              <div className="absolute inset-x-0 bottom-0 p-3 text-white sm:p-4">
+                <div className="text-base font-bold leading-tight sm:text-lg">Fresh food, two minutes from the market</div>
+                <div className="mt-2 inline-flex rounded-full bg-emerald-500 px-3 py-1 text-[11px] font-bold">WhatsApp us</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="absolute -bottom-5 -left-3 rounded-2xl bg-white px-4 py-3 text-sm font-semibold text-slate-800 shadow-xl ring-1 ring-slate-100 sm:-left-6">
+          <span className="text-emerald-600">●</span> Changes show as you type
+        </div>
+      </div>
+    </HeroSlide>
+  );
+}
+
+function PricesSlide() {
+  return (
+    <HeroSlide>
+      <div>
+        <SlideBadge>Prices, written down</SlideBadge>
+        <SlideTitle accent="from ₹6,999.">A business website</SlideTitle>
+        <p className="mt-4 max-w-xl text-base leading-relaxed text-slate-600 lg:text-lg">
+          Three plans. Each is a one-time website price plus a small monthly payment that covers the hosting, social media posts and your changes.
+        </p>
+        <p className="mt-3 hidden max-w-xl text-base font-medium leading-relaxed text-slate-800 sm:block lg:text-lg">Small jobs from ₹299. Bigger work gets its own number before anything starts.</p>
+        <SlideButtons primary={{ href: "/price", title: "See all prices", sub: "What each plan includes" }} secondary={{ href: "/price#plans", title: "Compare the plans", sub: "Care, Grow and Enterprise", icon: "compare" }} />
+        <SlideChecks items={["One agreed price for the agreed work", "Payment agreed before work starts", "Your accounts stay in your name"]} />
+      </div>
+      <div className="mx-auto grid w-full max-w-xl gap-3">
+        {PACKAGES.map((p, k) => (
+          <Link
+            key={p.id}
+            href="/price#plans"
+            className={`group flex items-center gap-4 rounded-2xl border bg-white p-4 shadow-sm transition hover:shadow-lift sm:p-5 ${p.featured ? "border-brand-300 ring-4 ring-brand-100 lg:-ml-6" : "border-slate-200"}`}
+            style={{ transitionDelay: `${k * 60}ms` }}
+          >
+            <span className={`grid h-12 w-12 shrink-0 place-items-center rounded-2xl text-lg font-bold ${p.featured ? "bg-gradient-to-br from-brand-600 to-violet-600 text-white" : "bg-brand-50 text-brand-700"}`}>{p.name[0]}</span>
+            <span className="min-w-0 flex-1">
+              <span className="flex flex-wrap items-center gap-2">
+                <span className="text-lg font-bold text-slate-900">{p.name}</span>
+                {p.label ? <span className="rounded-full bg-brand-50 px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-brand-700">{p.label}</span> : null}
+              </span>
+              <span className="mt-0.5 block truncate text-sm text-slate-500">{p.tagline}</span>
+            </span>
+            <span className="shrink-0 text-right">
+              <span className="block text-xl font-bold text-slate-900">{rupees(p.price)}</span>
+              <span className="block text-sm text-slate-500">+ {rupees(p.monthly)}/month</span>
+            </span>
+          </Link>
+        ))}
+      </div>
+    </HeroSlide>
+  );
+}
+
+function SamplesSlide() {
+  const picks = ["restaurant", "salon", "clinic", "coaching", "saree", "gym"].map(demoCard).filter((d): d is NonNullable<typeof d> => !!d);
+  return (
+    <HeroSlide>
+      <div>
+        <SlideBadge>Sample websites</SlideBadge>
+        <SlideTitle accent="your kind of business.">See a website made for</SlideTitle>
+        <p className="mt-4 max-w-xl text-base leading-relaxed text-slate-600 lg:text-lg">
+          Restaurants, salons, clinics, coaching centres, shops and more. Open one on your phone and see how your own could look and work.
+        </p>
+        <p className="mt-3 hidden max-w-xl text-base font-medium leading-relaxed text-slate-800 sm:block lg:text-lg">Every sample comes in a simple one-page version and a bigger five-page one.</p>
+        <SlideButtons primary={{ href: "/demos", title: "See the samples", sub: `${VISIBLE_DEMOS.length} businesses to look at` }} secondary={{ href: "/projects", title: "Things I have built", sub: "Real projects, written up", icon: "work" }} />
+        <SlideChecks items={["Opens fast on any phone", "WhatsApp, call and map buttons", "Your own photos and prices"]} />
+      </div>
+      <div className="mx-auto grid w-full max-w-xl grid-cols-2 gap-3 sm:grid-cols-3">
+        {picks.map((d, k) => (
+          <Link key={d.slug} href={`/demo/${d.slug}/`} className={`group relative overflow-hidden rounded-2xl shadow-md ring-1 ring-slate-200 ${k % 3 === 1 ? "sm:translate-y-6" : ""}`}>
+            <Image src={d.image} alt={d.alt} width={360} height={460} sizes="(min-width: 1024px) 190px, 45vw" className="aspect-[4/5] w-full object-cover transition duration-500 group-hover:scale-105" />
+            <span className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/75 to-transparent p-3 text-sm font-semibold leading-tight text-white">{d.name}</span>
+          </Link>
+        ))}
+      </div>
+    </HeroSlide>
+  );
+}
+
 export function Hero() {
   return (
   <section className="relative overflow-hidden bg-gradient-to-b from-brand-50 via-white to-white">
@@ -263,7 +471,10 @@ export function Hero() {
       <div className="animate-drift absolute -right-32 top-0 h-[28rem] w-[28rem] rounded-full bg-violet-400/25 blur-[120px] [animation-delay:-6s]" />
     </div>
 
-    <div className="shell relative grid items-center gap-14 py-14 sm:py-20 lg:grid-cols-[minmax(0,1fr)_minmax(0,44%)] lg:gap-16 lg:py-24 2xl:py-28">
+    <div className="relative">
+      <HeroSlider labels={["Free website builder", "Talk to me", "Prices", "Sample websites"]} durations={[8000, 8000, 7000, 7000]}>
+        <FreeBuilderSlide />
+        <HeroSlide>
       <Reveal>
         <p className="inline-flex items-center gap-2.5 rounded-full border border-brand-100 bg-white py-1.5 pl-2 pr-4 text-xs font-semibold uppercase tracking-widest text-brand-700 shadow-sm sm:text-sm">
           <span className="grid h-6 w-6 place-items-center rounded-full bg-brand-50">
@@ -272,24 +483,24 @@ export function Hero() {
           Based in Kolkata, working with small businesses across India
         </p>
         <HeroHeading />
-        <p className="mt-7 max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg 2xl:text-xl">
+        <p className="mt-4 max-w-xl text-base leading-relaxed text-slate-600 lg:text-lg">
           I build simple, professional websites and online services for
           shops, tutors, teachers, photographers, clinics, freelancers,
           small businesses and people starting something new.
         </p>
-        <p className="mt-4 max-w-xl text-base font-medium leading-relaxed text-slate-800 sm:text-lg">
+        <p className="mt-3 hidden max-w-xl text-base font-medium leading-relaxed text-slate-800 sm:block lg:text-lg">
           You can tell me on WhatsApp what you need, and I will tell you what is
           possible and what it will cost.
         </p>
 
-        <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+        <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
           <a
             href={CONTACT.whatsappHref}
             target="_blank"
             rel="noopener noreferrer"
-            className="group inline-flex items-center gap-3.5 rounded-2xl bg-gradient-to-br from-brand-600 to-violet-600 px-5 py-4 text-white shadow-lift transition duration-300 hover:brightness-110 sm:px-6"
+            className="group inline-flex items-center gap-3.5 rounded-2xl bg-gradient-to-br from-brand-600 to-violet-600 px-5 py-3.5 text-white shadow-lift transition duration-300 hover:brightness-110 sm:px-6"
           >
-            <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-white/15 ring-1 ring-inset ring-white/25">
+            <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-white/15 ring-1 ring-inset ring-white/25">
               <svg
                 viewBox="0 0 24 24"
                 aria-hidden="true"
@@ -311,9 +522,9 @@ export function Hero() {
           </a>
           <Link
             href="/what-i-can-do"
-            className="group inline-flex items-center gap-3.5 rounded-2xl border border-slate-200 bg-white px-5 py-4 shadow-sm transition duration-300 hover:border-brand-300 hover:shadow-lift sm:px-6"
+            className="group inline-flex items-center gap-3.5 rounded-2xl border border-slate-200 bg-white px-5 py-3.5 shadow-sm transition duration-300 hover:border-brand-300 hover:shadow-lift sm:px-6"
           >
-            <span className="icon-tile h-12 w-12">
+            <span className="icon-tile h-11 w-11">
               <span
                 aria-hidden="true"
                 className="material-symbols-rounded text-[24px]"
@@ -334,7 +545,7 @@ export function Hero() {
         </div>
 
         {/* The four terms a first-time buyer is quietly checking for. */}
-        <ul className="mt-8 flex flex-wrap gap-x-5 gap-y-2.5 text-sm font-medium text-slate-700">
+        <ul className="mt-6 hidden flex-wrap gap-x-5 gap-y-2.5 text-sm font-medium text-slate-700 sm:flex">
           {[
             "One agreed price for the agreed work",
             "Small jobs from ₹299, websites from ₹6,999",
@@ -362,8 +573,17 @@ export function Hero() {
           itself, playing live: the enquiry arrives, the dots appear, the
           answer goes back. See hero-chat for why it quotes no price. */}
       <Reveal delay={120}>
-        <HeroChat />
+        {/* Scaled down so the banner stays short; the layout box is the scaled height. */}
+        <div className="h-[30rem] 2xl:h-[33rem]">
+          <div className="origin-top scale-[.72] 2xl:scale-[.8]">
+            <HeroChat />
+          </div>
+        </div>
       </Reveal>
+        </HeroSlide>
+        <PricesSlide />
+        <SamplesSlide />
+      </HeroSlider>
     </div>
 
     {/* The shorthand, on a band of its own. It stays because people scan
