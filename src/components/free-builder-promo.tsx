@@ -44,7 +44,7 @@ export function FreeBuilderPromo() {
     <section className="relative overflow-hidden bg-gradient-to-br from-ink via-[#141d4a] to-[#2a1d6b] py-16 text-white sm:py-20" aria-labelledby="free-promo-title">
       <div className="pointer-events-none absolute -left-24 top-10 h-72 w-72 rounded-full bg-brand-600/30 blur-3xl" />
       <div className="pointer-events-none absolute -right-24 bottom-0 h-80 w-80 rounded-full bg-violet-600/30 blur-3xl" />
-      <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-5 lg:grid-cols-[1fr_1.15fr]">
+      <div className="shell relative grid items-center gap-12 lg:grid-cols-[1fr_1.15fr] lg:gap-16">
         <div>
           <span className="inline-flex rounded-full bg-emerald-400/15 px-3 py-1 text-sm font-bold text-emerald-300">New · Free</span>
           <h2 id="free-promo-title" className="mt-4 font-display text-3xl font-bold leading-tight sm:text-4xl">
@@ -54,7 +54,7 @@ export function FreeBuilderPromo() {
             Pick a ready website for your kind of business, put in your own name, photos, prices and phone number, and see it on a phone and a computer. Making and previewing costs nothing.
           </p>
           <ul className="mt-6 space-y-2 text-base text-white/85">
-            {["40 ready websites: shops, food, clinics, classes and more", "English, বাংলা and हिन्दी", "Online with Nexvora hosting for ₹499 a month, only when you are ready"].map((x) => (
+            {["32 ready one-page websites: shops, food, clinics, classes and more", "English, বাংলা and हिन्दी", "Online with Nexvora hosting for ₹499 a month, only when you are ready"].map((x) => (
               <li key={x} className="flex gap-2.5">
                 <svg viewBox="0 0 24 24" className="mt-1 h-5 w-5 shrink-0 text-emerald-300" fill="none" stroke="currentColor" strokeWidth={2.5} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <path d="M20 6 9 17l-5-5" />

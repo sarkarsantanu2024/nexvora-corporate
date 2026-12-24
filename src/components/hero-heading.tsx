@@ -74,7 +74,7 @@ export function HeroHeading() {
   }, [still]);
 
   return (
-    <h1 className="mt-6 grid text-[2.1rem] font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl 2xl:text-[4.2rem]">
+    <h1 className="mt-6 grid text-[1.9rem] font-bold leading-[1.3] tracking-tight sm:text-4xl sm:leading-[1.3] lg:text-[2.9rem] 2xl:text-[3.4rem]">
       {VERSIONS.map((v, i) => {
         const on = still ? i === 0 : i === active;
         return (

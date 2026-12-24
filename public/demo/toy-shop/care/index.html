@@ -117,12 +117,13 @@ button{font:inherit;cursor:pointer}
 .s2 .slider::after{background:linear-gradient(90deg,rgba(0,0,0,.82) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.05) 80%)}
 .s2 .hero__text{max-width:820px;border-left:4px solid var(--accent);padding-left:clamp(1rem,3vw,2rem)}
 .s3{align-items:center}
-.s3 .slider::after{background:rgba(0,0,0,.15)}
+.s3 .slider::after{background:linear-gradient(270deg,rgba(0,0,0,.8) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.08) 85%)}
 .s3 .wrap{display:flex;justify-content:flex-end}
-.hero__card{max-width:680px;background:var(--bg);color:var(--ink);border-radius:24px;padding:clamp(1.6rem,4vw,2.6rem);box-shadow:0 30px 60px -25px rgba(0,0,0,.5);margin-block:3rem}
-.full .hero__card h1{color:var(--ink);font-size:clamp(2.1rem,4.4vw,3.6rem)}
-.full .hero__card .hero__p{color:var(--muted)}
-.full .hero__card .btn--line{color:var(--accent);border-color:var(--accent)}
+.hero__card{max-width:680px;background:transparent;color:#fff;padding-block:clamp(1.6rem,4vw,2.6rem);margin-block:3rem}
+.full .hero__card h1{color:#fff;font-size:clamp(2.1rem,4.4vw,3.6rem);text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.full .hero__card .hero__p{color:rgba(255,255,255,.92)}
+.s3 .eyebrow{background:rgba(255,255,255,.16);color:#fff}
+.full .hero__card .btn--line{color:#fff;border-color:rgba(255,255,255,.8)}
 .s3 .arrow{top:auto;bottom:16px;transform:none}.s3 .arrow.prev{left:24px}.s3 .arrow.next{left:76px;right:auto}.s3 .dots{left:auto;right:24px;transform:none}
 @media (max-width:860px){
   .full{min-height:78vh}
@@ -133,7 +134,10 @@ button{font:inherit;cursor:pointer}
   .s3{flex-direction:column;align-items:stretch;min-height:0}
   .s3 .slider{position:relative;height:64vw;min-height:280px}
   .s3 .wrap{justify-content:center}
-  .s3 .hero__card{margin-top:-3rem;margin-bottom:1.5rem;max-width:none}
+  .s3 .hero__card{margin-top:0;margin-bottom:1.5rem;max-width:none;color:var(--ink)}
+  .full.s3 .hero__card h1{color:var(--ink);text-shadow:none}.full.s3 .hero__card .hero__p{color:var(--muted)}
+  .s3 .eyebrow{background:var(--soft);color:var(--accent-dark)}.full.s3 .hero__card .btn--line{color:var(--accent);border-color:var(--accent)}
+  .s3 .slider::after{background:none}
   .s3 .arrow{top:40%;bottom:auto;transform:translateY(-50%)}.s3 .arrow.prev{left:14px}.s3 .arrow.next{left:auto;right:14px}.s3 .dots{left:50%;right:auto;bottom:3.6rem;transform:translateX(-50%)}
   .hero h1{font-size:clamp(2rem,8.5vw,2.6rem)}
 }

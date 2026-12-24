@@ -67,7 +67,8 @@ export function SiteHeader() {
                 number, an address or an email address — and this bar is where
                 someone checks whether the business is near them before they
                 read anything else. They drop out by width, not by preference:
-                the email below sm, the address below lg. */}
+                the email below sm, the address below 2xl (it makes room for
+                the free website builder button). */}
             <a
               href={CONTACT.emailHref}
               className="hidden items-center gap-2 transition hover:text-white sm:flex"
@@ -80,7 +81,7 @@ export function SiteHeader() {
               </span>
               <span>{CONTACT.email}</span>
             </a>
-            <span className="hidden items-center gap-2 lg:flex">
+            <span className="hidden items-center gap-2 2xl:flex">
               <span
                 aria-hidden="true"
                 className="material-symbols-rounded text-[19px] text-white/80"
@@ -93,6 +94,13 @@ export function SiteHeader() {
           <div className="flex items-center gap-2 sm:gap-3">
             {/* Opens the on-site booking modal (components/on-site-booking-modal).
                 On a phone it is in the menu instead; this strip has no room. */}
+            {/* The free website builder is the news; it is on every page. */}
+            <Link
+              href="/free"
+              className="free-cta mr-1 hidden h-8 items-center gap-1.5 rounded-full bg-amber-400 px-4 text-xs font-bold text-ink transition hover:scale-[1.04] hover:bg-amber-300 sm:inline-flex"
+            >
+              Make your website free
+            </Link>
             <a
               href="#book-visit"
               className="mr-1 hidden h-8 items-center gap-1.5 rounded-full bg-white px-3 text-xs font-semibold text-ink transition hover:bg-brand-50 sm:inline-flex"
@@ -302,6 +310,13 @@ export function SiteHeader() {
                 </svg>
                 Message us on WhatsApp
               </a>
+              <Link
+                href="/free"
+                onClick={() => setOpen(false)}
+                className="free-cta mb-3 flex min-h-[48px] items-center justify-center gap-2 rounded-xl bg-amber-400 text-sm font-bold text-ink"
+              >
+                Make your website free
+              </Link>
               <a
                 href="#book-visit"
                 onClick={() => setOpen(false)}
