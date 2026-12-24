@@ -55,6 +55,7 @@ export default function SectionPage({ params }: { params: { section: string } })
   const values = content[sec.id] ?? {};
   const hidden = isHidden(values);
   const hideable = canHideSection(sec.id);
+  const contactHere = sec.id === "visit" || /^contact-\d+$/.test(sec.id) ? schema.sections.find((s) => s.id === "contact" && s.fields.length) ?? null : null;
   const saveWord = saveState === "saving" ? t(lang, "saving") : saveState === "error" ? t(lang, "saveError") : saveState === "saved" ? t(lang, "saved") : "";
 
   return (
@@ -91,6 +92,16 @@ export default function SectionPage({ params }: { params: { section: string } })
           <Card className="grid min-w-0 grid-cols-1 gap-5">
             {sec.fields.map((f) => (
               <FieldEditor key={f.key} field={f} value={values[f.key] as FieldValue | undefined} lang={lang} onChange={(v) => setField(sec.id, f.key, v)} />
+            ))}
+          </Card>
+        ) : null}
+        {/* The section with the address and map also holds the map link and
+            numbers, which are kept with the page-wide contact details. */}
+        {contactHere ? (
+          <Card className="mt-6 grid min-w-0 grid-cols-1 gap-5">
+            <div className="indic text-lg font-semibold text-slate-900">{contactHere.label[lang]}</div>
+            {[...contactHere.fields].sort((a, b) => Number(b.type === "map") - Number(a.type === "map")).map((f) => (
+              <FieldEditor key={f.key} field={f} value={(content.contact ?? {})[f.key] as FieldValue | undefined} lang={lang} onChange={(v) => setField("contact", f.key, v)} />
             ))}
           </Card>
         ) : null}

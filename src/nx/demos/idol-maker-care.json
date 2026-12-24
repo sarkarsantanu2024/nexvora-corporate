@@ -1,0 +1,697 @@
+{
+  "site": "idol-maker-care",
+  "template": "demo-html",
+  "version": 1,
+  "name": "Pal Pratima Shilpalaya",
+  "sections": [
+    {
+      "id": "header",
+      "label": {
+        "en": "Top bar",
+        "bn": "উপরের বার"
+      },
+      "fields": [
+        {
+          "key": "mark",
+          "type": "text",
+          "label": {
+            "en": "Line under the name",
+            "bn": "নামের নিচের লাইন"
+          }
+        },
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Business name",
+            "bn": "ব্যবসার নাম"
+          }
+        },
+        {
+          "key": "small",
+          "type": "text",
+          "label": {
+            "en": "Line under the name",
+            "bn": "নামের নিচের লাইন"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "home",
+      "label": {
+        "en": "Top banner",
+        "bn": "উপরের ব্যানার"
+      },
+      "fields": [
+        {
+          "key": "photo",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "photo2",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "photo3",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "eyebrow",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h1",
+          "type": "text",
+          "label": {
+            "en": "Main heading",
+            "bn": "মূল শিরোনাম"
+          }
+        },
+        {
+          "key": "hero-p",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "span",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "about",
+      "label": {
+        "en": "A workshop in the lane where idols are made",
+        "bn": "A workshop in the lane where idols are made"
+      },
+      "fields": [
+        {
+          "key": "photo",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "900:900"
+        },
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "list",
+          "label": {
+            "en": "A workshop in the lane where idols are made",
+            "bn": "A workshop in the lane where idols are made"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "p",
+              "type": "textarea",
+              "label": {
+                "en": "Paragraph",
+                "bn": "অনুচ্ছেদ"
+              }
+            }
+          ]
+        },
+        {
+          "key": "facts",
+          "label": {
+            "en": "A workshop in the lane where idols are made",
+            "bn": "A workshop in the lane where idols are made"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "b",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "span",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "services",
+      "label": {
+        "en": "Idols we make",
+        "bn": "Idols we make"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "p",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "v4",
+          "label": {
+            "en": "Idols we make",
+            "bn": "Idols we make"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "photo",
+              "type": "image",
+              "label": {
+                "en": "Photo",
+                "bn": "ছবি"
+              },
+              "aspect": "800:600"
+            },
+            {
+              "key": "n",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "h3",
+              "type": "text",
+              "label": {
+                "en": "Sub heading",
+                "bn": "উপ-শিরোনাম"
+              }
+            },
+            {
+              "key": "p",
+              "type": "textarea",
+              "label": {
+                "en": "Paragraph",
+                "bn": "অনুচ্ছেদ"
+              }
+            },
+            {
+              "key": "price",
+              "type": "text",
+              "label": {
+                "en": "Price",
+                "bn": "দাম"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visit",
+      "label": {
+        "en": "Come and see her before she is painted",
+        "bn": "Come and see her before she is painted"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "b2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "b3",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span3",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span4",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span5",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "hours",
+          "label": {
+            "en": "Items in this list",
+            "bn": "এই তালিকার আইটেম"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "span",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "b",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "footer",
+      "label": {
+        "en": "Bottom of the page",
+        "bn": "পাতার নিচের অংশ"
+      },
+      "fields": [
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "p",
+          "type": "text",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "link",
+          "type": "link",
+          "label": {
+            "en": "Button and link",
+            "bn": "বোতাম ও লিংক"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "contact",
+      "label": {
+        "en": "Phone, WhatsApp, map and social links",
+        "bn": "ফোন, হোয়াটসঅ্যাপ, মানচিত্র ও সোশ্যাল লিংক"
+      },
+      "fields": [
+        {
+          "key": "phone",
+          "type": "phone",
+          "label": {
+            "en": "Phone number for calls",
+            "bn": "কল করার ফোন নম্বর"
+          },
+          "help": {
+            "en": "Every call button on the website uses this number.",
+            "bn": "ওয়েবসাইটের সব কল বোতামে এই নম্বর ব্যবহার হয়।"
+          }
+        },
+        {
+          "key": "whatsapp",
+          "type": "whatsapp",
+          "label": {
+            "en": "WhatsApp number",
+            "bn": "হোয়াটসঅ্যাপ নম্বর"
+          },
+          "help": {
+            "en": "Every WhatsApp button on the website opens a chat with this number.",
+            "bn": "ওয়েবসাইটের সব হোয়াটসঅ্যাপ বোতাম এই নম্বরে চ্যাট খোলে।"
+          }
+        },
+        {
+          "key": "whatsappText",
+          "type": "textarea",
+          "label": {
+            "en": "Ready-made WhatsApp message",
+            "bn": "আগে থেকে লেখা হোয়াটসঅ্যাপ বার্তা"
+          },
+          "help": {
+            "en": "The message a customer sees typed out when they tap a WhatsApp button.",
+            "bn": "গ্রাহক হোয়াটসঅ্যাপ বোতামে চাপ দিলে এই বার্তা লেখা থাকবে।"
+          }
+        },
+        {
+          "key": "maps",
+          "type": "map",
+          "label": {
+            "en": "Google Maps link",
+            "bn": "গুগল ম্যাপ লিংক"
+          },
+          "help": {
+            "en": "Open Google Maps, find your shop, tap Share and paste the link here.",
+            "bn": "গুগল ম্যাপে আপনার দোকান খুঁজে Share চেপে লিংকটি এখানে বসান।"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "seo",
+      "label": {
+        "en": "Google title and description",
+        "bn": "গুগলের শিরোনাম ও বিবরণ"
+      },
+      "fields": [
+        {
+          "key": "title",
+          "type": "text",
+          "max": 70,
+          "label": {
+            "en": "Title shown in Google",
+            "bn": "গুগলে দেখানো শিরোনাম"
+          }
+        },
+        {
+          "key": "description",
+          "type": "textarea",
+          "max": 170,
+          "label": {
+            "en": "Short description shown in Google",
+            "bn": "গুগলে দেখানো ছোট বিবরণ"
+          }
+        }
+      ],
+      "lists": []
+    }
+  ],
+  "defaults": {
+    "header": {
+      "mark": "PP",
+      "b": "Pal Pratima Shilpalaya",
+      "small": "Idol makers · Kumartuli"
+    },
+    "home": {
+      "photo": {
+        "src": "/demo/idol-maker/images/hero.jpg",
+        "alt": "An artisan in a checked shirt looks up at unpainted clay idols in a Kumartuli workshop"
+      },
+      "photo2": {
+        "src": "/demo/idol-maker/images/workshop-bw.jpg",
+        "alt": "Unpainted Durga idols with lions and demons crowd a bamboo-roofed workshop"
+      },
+      "photo3": {
+        "src": "/demo/idol-maker/images/clay-head.jpg",
+        "alt": "A freshly moulded clay face of the goddess resting on a cloth ring"
+      },
+      "eyebrow": "Kumartuli · Since 1952",
+      "h1": "Clay from the Ganga. Three generations of hands.",
+      "hero-p": "We make Durga, Saraswati, Kali and Lakshmi pratimas for family pujos, club pandals and Bengali associations abroad. Every idol starts as bamboo and straw in this lane.",
+      "span": "WhatsApp us",
+      "span2": "Call now"
+    },
+    "about": {
+      "photo": {
+        "src": "/demo/idol-maker/images/sculpting-a.jpg",
+        "alt": "An artisan's muddy hands shape the eyelid of a clay face with a bamboo tool"
+      },
+      "kicker": "About us",
+      "h2": "A workshop in the lane where idols are made",
+      "list": {
+        "items": [
+          {
+            "p": "Nabakumar Pal came to Kumartuli in 1952 with one helper and a rented shed. Today his grandsons Sujit and Ranjit run the studio with twelve artisans."
+          },
+          {
+            "p": "We still use Ganga clay, rice straw and bamboo, and we still paint the eyes on Mahalaya morning. Orders now come by WhatsApp."
+          }
+        ]
+      },
+      "facts": {
+        "items": [
+          {
+            "b": "1952",
+            "span": "Studio founded"
+          },
+          {
+            "b": "12",
+            "span": "Artisans in the studio"
+          },
+          {
+            "b": "60+",
+            "span": "Idols made every Durga Puja"
+          }
+        ]
+      }
+    },
+    "services": {
+      "kicker": "Services",
+      "h2": "Idols we make",
+      "p": "Prices are for standard clay idols with basic sholar saaj. Half is paid at booking and the rest on delivery.",
+      "v4": {
+        "items": [
+          {
+            "photo": {
+              "src": "/demo/idol-maker/images/unfinished-durga.jpg",
+              "alt": "A tall unpainted Durga with her family and lion, set against a wooden arch"
+            },
+            "n": "1",
+            "h3": "Durga, family pujo",
+            "p": "Ek-chala, 5 to 7 ft, with Lakshmi, Saraswati, Kartik and Ganesh. Delivered to your thakur dalan by Panchami.",
+            "price": "From ₹38,000"
+          },
+          {
+            "photo": {
+              "src": "/demo/idol-maker/images/pandal-night.jpg",
+              "alt": "A lit Durga Puja pandal at night with a thatched tower and painted walls"
+            },
+            "n": "2",
+            "h3": "Durga, club and barowari",
+            "p": "Panch-chala or theme, 9 to 14 ft, with a fibreglass option for open pandals.",
+            "price": "From ₹1,40,000"
+          },
+          {
+            "photo": {
+              "src": "/demo/idol-maker/images/saraswati-finished.jpg",
+              "alt": "A grey clay Saraswati seated with a veena, before painting, with a carved arch behind"
+            },
+            "n": "3",
+            "h3": "Saraswati",
+            "p": "1.5 to 6 ft, for homes, schools and clubs. Book by 15 December.",
+            "price": "From ₹1,500"
+          },
+          {
+            "photo": {
+              "src": "/demo/idol-maker/images/kali-finished.jpg",
+              "alt": "Rows of small painted Kali idols with garlands of heads lined up on a shelf"
+            },
+            "n": "4",
+            "h3": "Kali",
+            "p": "2 to 10 ft, Shyama and Dakshina Kali forms. Small idols are kept in stock from October.",
+            "price": "From ₹2,500"
+          },
+          {
+            "photo": {
+              "src": "/demo/idol-maker/images/durga-finished.jpg",
+              "alt": "Close-up of a painted Durga face with yellow skin, three eyes and a green sari"
+            },
+            "n": "5",
+            "h3": "Lakshmi, Ganesh and more",
+            "p": "Lakshmi, Ganesh, Viswakarma and Jagaddhatri, 1 to 6 ft. Book three weeks ahead.",
+            "price": "From ₹1,200"
+          },
+          {
+            "photo": {
+              "src": "/demo/idol-maker/images/carrying-idols.jpg",
+              "alt": "Two young artisans carry a small unfinished Ganesh idol down the Kumartuli lane"
+            },
+            "n": "6",
+            "h3": "Fibreglass idols for abroad",
+            "p": "3 to 8 ft, light and weather-proof, crated for sea or air freight. Shipped to 14 countries since 2008.",
+            "price": "From ₹2,20,000 plus freight"
+          }
+        ]
+      }
+    },
+    "visit": {
+      "kicker": "Contact",
+      "h2": "Come and see her before she is painted",
+      "b": "Address",
+      "span": "41 Banamali Sarkar Street, Kumartuli, Kolkata 700005",
+      "b2": "Opening hours",
+      "b3": "Phone and WhatsApp",
+      "span2": "+91 12345 67890",
+      "span3": "WhatsApp us",
+      "span4": "Call now",
+      "span5": "Get directions",
+      "hours": {
+        "items": [
+          {
+            "span": "Every day",
+            "b": "8 am – 7 pm"
+          },
+          {
+            "span": "Bijoya Dashami and the day after",
+            "b": "Closed"
+          }
+        ]
+      }
+    },
+    "footer": {
+      "b": "Pal Pratima Shilpalaya",
+      "p": "41 Banamali Sarkar Street, Kumartuli, Kolkata 700005",
+      "link": {
+        "text": "See the Grow plan version",
+        "href": "/demo/idol-maker"
+      }
+    },
+    "contact": {
+      "phone": "1234567890",
+      "whatsapp": "1234567890",
+      "whatsappText": "Hello, I saw the Pal Pratima Shilpalaya Care plan sample website and want one like it for my business.",
+      "maps": "https://www.google.com/maps/dir/?api=1&destination=Banamali%20Sarkar%20Street%2C%20Kumartuli%2C%20Kolkata%20700005"
+    },
+    "seo": {
+      "title": "Pal Pratima Shilpalaya | Durga and Saraswati Idols, Kumartuli",
+      "description": "Third-generation clay idol makers in Kumartuli, Kolkata. Durga, Saraswati, Kali and Lakshmi idols for homes, clubs and pujos abroad."
+    }
+  }
+}

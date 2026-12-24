@@ -181,6 +181,23 @@
     });
   }
 
+  // What to show in the page's map for a Google Maps link: the exact pin
+  // (@lat,lng or !3d..!4d..), else the place's name, else the search words.
+  function mapQuery(link) {
+    var s = String(link || "");
+    var m;
+    try {
+      s = decodeURIComponent(s);
+    } catch (e) {}
+    if ((m = s.match(/!3d(-?\d+\.\d+)!4d(-?\d+\.\d+)/))) return m[1] + "," + m[2];
+    var place = s.match(/\/maps\/place\/([^/@?]+)/);
+    if (place) return place[1].replace(/\+/g, " ");
+    if ((m = s.match(/@(-?\d+\.\d+),(-?\d+\.\d+)/))) return m[1] + "," + m[2];
+    if ((m = s.match(/[?&](?:q|query|destination|daddr)=([^&]+)/))) return m[1].replace(/\+/g, " ");
+    if (/^https?:/i.test(s)) return "";
+    return s;
+  }
+
   function applyContact(content) {
     var c = content.contact;
     if (!c) return;
@@ -206,10 +223,8 @@
         a.href = c.maps;
       });
       Array.prototype.forEach.call(document.querySelectorAll('iframe[src*="google.com/maps"]'), function (f) {
-        var src = c.maps;
-        if (/google\.[a-z.]+\/maps\?q=/.test(src)) src = src.replace(/&output=embed/, "") + "&output=embed";
-        else if (!/output=embed|\/embed/.test(src)) src = "https://www.google.com/maps?q=" + encodeURIComponent(src) + "&output=embed";
-        f.src = src;
+        var q = mapQuery(c.maps);
+        if (q) f.src = "https://www.google.com/maps?q=" + encodeURIComponent(q) + "&output=embed";
       });
     }
     [
@@ -235,8 +250,90 @@
     }
   }
 
+  // Inside the free builder's live preview (?nx-frame=1, in an iframe on the
+  // same site) there is no banner; the builder asks the page to reload after
+  // each save and the page keeps its scroll position across the reload.
+  var framed = params.get("nx-frame") === "1" && window.parent !== window;
+  var restoreScroll = function () {};
+  if (framed) {
+    var SCROLL_KEY = "nx:scroll:" + site;
+    window.addEventListener("message", function (e) {
+      if (e.origin !== location.origin || !e.data || e.data.type !== "nx:reload") return;
+      try {
+        sessionStorage.setItem(SCROLL_KEY, String(window.scrollY));
+      } catch (err) {}
+      location.reload();
+    });
+    // Every part of the page shows an "Edit" mark and an outline on hover;
+    // a click anywhere tells the builder which part to open on the left.
+    var bn = false;
+    try {
+      bn = localStorage.getItem("nx:lang") === "bn";
+    } catch (err) {}
+    var css = document.createElement("style");
+    css.textContent =
+      "[data-nx-section]{cursor:pointer}" +
+      "[data-nx-section].nx-hover{outline:3px dashed #2f4ac0!important;outline-offset:-3px}" +
+      ".nx-edit{position:absolute;top:10px;right:10px;z-index:60;display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;background:#2f4ac0;color:#fff;font:700 13px/1 system-ui,-apple-system,sans-serif;box-shadow:0 6px 16px rgba(10,17,40,.3);pointer-events:none;opacity:.92}" +
+      "[data-nx-section].nx-hover>.nx-edit{opacity:1;background:#1f3596}" +
+      "header[data-nx-section]>.nx-edit,[data-nx-section=header]>.nx-edit{top:auto;bottom:-14px;right:50%;transform:translateX(50%)}";
+    document.head.appendChild(css);
+    var marks = function () {
+      Array.prototype.forEach.call(document.querySelectorAll("[data-nx-section]"), function (sec) {
+        if (sec.querySelector(":scope > .nx-edit") || sec.hidden) return;
+        var cs = getComputedStyle(sec);
+        if (cs.position === "static") sec.style.position = "relative";
+        var m = document.createElement("span");
+        m.className = "nx-edit";
+        m.setAttribute("aria-hidden", "true");
+        m.textContent = "\u270E " + (bn ? "\u09AC\u09A6\u09B2\u09BE\u09A8" : "Edit");
+        sec.appendChild(m);
+      });
+    };
+    var sectionOf = function (el) {
+      if (!el || !el.closest) return null;
+      if (el.closest('a[href^="tel:"], a[href*="wa.me/"], iframe[src*="google.com/maps"], a[href*="maps"]')) return "contact";
+      var s = el.closest("[data-nx-section]");
+      return s ? s.getAttribute("data-nx-section") : null;
+    };
+    var hovered = null;
+    document.addEventListener("mouseover", function (e) {
+      var s = e.target && e.target.closest ? e.target.closest("[data-nx-section]") : null;
+      if (s === hovered) return;
+      if (hovered) hovered.classList.remove("nx-hover");
+      hovered = s;
+      if (s) s.classList.add("nx-hover");
+    });
+    document.addEventListener(
+      "click",
+      function (e) {
+        var id = sectionOf(e.target);
+        // Links do not leave the preview; they open that part for editing.
+        if (e.target.closest && e.target.closest("a")) e.preventDefault();
+        if (!id) return;
+        var f = e.target.closest && e.target.closest("[data-nx], [data-nx-list]");
+        window.parent.postMessage({ type: "nx:pick", section: id, field: f ? f.getAttribute("data-nx") || f.getAttribute("data-nx-list") : "" }, location.origin);
+      },
+      true,
+    );
+    var prevFinish = function () {
+      marks();
+    };
+    window.addEventListener("load", prevFinish);
+    restoreScroll = function () {
+      marks();
+      try {
+        var y = sessionStorage.getItem(SCROLL_KEY);
+        if (y) {
+          sessionStorage.removeItem(SCROLL_KEY);
+          window.scrollTo(0, Number(y) || 0);
+        }
+      } catch (err) {}
+    };
+  }
+
   function banner() {
-    if (!preview) return;
+    if (!preview || framed) return;
     var b = document.createElement("div");
     b.setAttribute("role", "status");
     b.style.cssText = "position:fixed;left:0;right:0;bottom:0;z-index:99999;background:#0a1128;color:#fff;font:600 14px/1.4 system-ui,sans-serif;padding:10px 14px;text-align:center;box-shadow:0 -6px 20px rgba(0,0,0,.25)";
@@ -244,11 +341,40 @@
     document.body.appendChild(b);
   }
 
+  // header.logo (free-builder sites): the customer's own logo takes the place
+  // of the round initials badge or the drawn brand icon in the top bar.
+  function applyLogo(content) {
+    var logo = content.header && content.header.logo;
+    var src = logo && typeof logo === "object" ? logo.src : "";
+    var head = document.querySelector('[data-nx-section="header"]') || document.querySelector("header");
+    if (!head) return;
+    var brand = head.querySelector(".brand") || head.querySelector('a[class*="brand"]') || head.querySelector("a");
+    if (!brand) return;
+    var old = brand.querySelector("img.nx-logo");
+    var mark = brand.querySelector('[data-nx$=".mark"], .mark, .brand__mark, [class*="brand__mark"], svg, img:not(.nx-logo)');
+    if (!src) {
+      if (old) old.remove();
+      if (mark) mark.style.display = "";
+      return;
+    }
+    if (!old) {
+      old = document.createElement("img");
+      old.className = "nx-logo";
+      old.style.cssText = "display:block;flex:none;height:48px;width:auto;max-width:150px;object-fit:contain;border-radius:8px";
+      if (mark && mark.parentNode) mark.parentNode.insertBefore(old, mark);
+      else brand.insertBefore(old, brand.firstChild);
+    }
+    old.src = src;
+    old.alt = (logo.alt || "").trim() || "Logo";
+    if (mark) mark.style.display = "none";
+  }
+
   function apply(content) {
     if (!content) return;
     try {
       applyLists(content);
       applyFields(content);
+      applyLogo(content);
       applyContact(content);
       applySeo(content);
       applyHidden(content);
@@ -265,6 +391,7 @@
       apply(content);
       reveal();
       banner();
+      restoreScroll();
     };
     var fromServer = fetch(API + "/api/nx/content/" + encodeURIComponent(site) + "?state=" + state, { credentials: "same-origin" })
       .then(function (r) {

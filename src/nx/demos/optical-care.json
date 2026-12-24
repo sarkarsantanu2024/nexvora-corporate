@@ -1,0 +1,869 @@
+{
+  "site": "optical-care",
+  "template": "demo-html",
+  "version": 1,
+  "name": "Nayan Opticals",
+  "sections": [
+    {
+      "id": "header",
+      "label": {
+        "en": "Top bar",
+        "bn": "উপরের বার"
+      },
+      "fields": [
+        {
+          "key": "mark",
+          "type": "text",
+          "label": {
+            "en": "Line under the name",
+            "bn": "নামের নিচের লাইন"
+          }
+        },
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Business name",
+            "bn": "ব্যবসার নাম"
+          }
+        },
+        {
+          "key": "small",
+          "type": "text",
+          "label": {
+            "en": "Line under the name",
+            "bn": "নামের নিচের লাইন"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "home",
+      "label": {
+        "en": "Top banner",
+        "bn": "উপরের ব্যানার"
+      },
+      "fields": [
+        {
+          "key": "photo",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "photo2",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "photo3",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "eyebrow",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h1",
+          "type": "text",
+          "label": {
+            "en": "Main heading",
+            "bn": "মূল শিরোনাম"
+          }
+        },
+        {
+          "key": "hero-p",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "span",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "about",
+      "label": {
+        "en": "One shop on Rashbehari Avenue, open since 2004",
+        "bn": "One shop on Rashbehari Avenue, open since 2004"
+      },
+      "fields": [
+        {
+          "key": "photo",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "900:900"
+        },
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "list",
+          "label": {
+            "en": "One shop on Rashbehari Avenue, open since 2004",
+            "bn": "One shop on Rashbehari Avenue, open since 2004"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "p",
+              "type": "textarea",
+              "label": {
+                "en": "Paragraph",
+                "bn": "অনুচ্ছেদ"
+              }
+            }
+          ]
+        },
+        {
+          "key": "facts",
+          "label": {
+            "en": "One shop on Rashbehari Avenue, open since 2004",
+            "bn": "One shop on Rashbehari Avenue, open since 2004"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "b",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "span",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "services",
+      "label": {
+        "en": "What we do",
+        "bn": "What we do"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "p",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "photo",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "800:600"
+        },
+        {
+          "key": "n",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "h3",
+          "type": "text",
+          "label": {
+            "en": "Sub heading",
+            "bn": "উপ-শিরোনাম"
+          }
+        },
+        {
+          "key": "p2",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "price",
+          "type": "text",
+          "label": {
+            "en": "Price",
+            "bn": "দাম"
+          }
+        },
+        {
+          "key": "photo2",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "800:600"
+        },
+        {
+          "key": "n2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "h32",
+          "type": "text",
+          "label": {
+            "en": "Sub heading",
+            "bn": "উপ-শিরোনাম"
+          }
+        },
+        {
+          "key": "p3",
+          "type": "text",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "price2",
+          "type": "text",
+          "label": {
+            "en": "Price",
+            "bn": "দাম"
+          }
+        },
+        {
+          "key": "photo3",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "800:600"
+        },
+        {
+          "key": "n3",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "h33",
+          "type": "text",
+          "label": {
+            "en": "Sub heading",
+            "bn": "উপ-শিরোনাম"
+          }
+        },
+        {
+          "key": "p4",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "price3",
+          "type": "text",
+          "label": {
+            "en": "Price",
+            "bn": "দাম"
+          }
+        },
+        {
+          "key": "photo4",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "800:600"
+        },
+        {
+          "key": "n4",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "h34",
+          "type": "text",
+          "label": {
+            "en": "Sub heading",
+            "bn": "উপ-শিরোনাম"
+          }
+        },
+        {
+          "key": "p5",
+          "type": "text",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "price4",
+          "type": "text",
+          "label": {
+            "en": "Price",
+            "bn": "দাম"
+          }
+        },
+        {
+          "key": "photo5",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "800:600"
+        },
+        {
+          "key": "n5",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "h35",
+          "type": "text",
+          "label": {
+            "en": "Sub heading",
+            "bn": "উপ-শিরোনাম"
+          }
+        },
+        {
+          "key": "p6",
+          "type": "text",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "price5",
+          "type": "text",
+          "label": {
+            "en": "Price",
+            "bn": "দাম"
+          }
+        },
+        {
+          "key": "photo6",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "800:600"
+        },
+        {
+          "key": "n6",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "h36",
+          "type": "text",
+          "label": {
+            "en": "Sub heading",
+            "bn": "উপ-শিরোনাম"
+          }
+        },
+        {
+          "key": "p7",
+          "type": "text",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "visit",
+      "label": {
+        "en": "On Rashbehari Avenue, opposite Gariahat market",
+        "bn": "On Rashbehari Avenue, opposite Gariahat market"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "b2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "b3",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span3",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span4",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span5",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "hours",
+          "label": {
+            "en": "Items in this list",
+            "bn": "এই তালিকার আইটেম"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "span",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "b",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "footer",
+      "label": {
+        "en": "Bottom of the page",
+        "bn": "পাতার নিচের অংশ"
+      },
+      "fields": [
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "p",
+          "type": "text",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "link",
+          "type": "link",
+          "label": {
+            "en": "Button and link",
+            "bn": "বোতাম ও লিংক"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "contact",
+      "label": {
+        "en": "Phone, WhatsApp, map and social links",
+        "bn": "ফোন, হোয়াটসঅ্যাপ, মানচিত্র ও সোশ্যাল লিংক"
+      },
+      "fields": [
+        {
+          "key": "phone",
+          "type": "phone",
+          "label": {
+            "en": "Phone number for calls",
+            "bn": "কল করার ফোন নম্বর"
+          },
+          "help": {
+            "en": "Every call button on the website uses this number.",
+            "bn": "ওয়েবসাইটের সব কল বোতামে এই নম্বর ব্যবহার হয়।"
+          }
+        },
+        {
+          "key": "whatsapp",
+          "type": "whatsapp",
+          "label": {
+            "en": "WhatsApp number",
+            "bn": "হোয়াটসঅ্যাপ নম্বর"
+          },
+          "help": {
+            "en": "Every WhatsApp button on the website opens a chat with this number.",
+            "bn": "ওয়েবসাইটের সব হোয়াটসঅ্যাপ বোতাম এই নম্বরে চ্যাট খোলে।"
+          }
+        },
+        {
+          "key": "whatsappText",
+          "type": "textarea",
+          "label": {
+            "en": "Ready-made WhatsApp message",
+            "bn": "আগে থেকে লেখা হোয়াটসঅ্যাপ বার্তা"
+          },
+          "help": {
+            "en": "The message a customer sees typed out when they tap a WhatsApp button.",
+            "bn": "গ্রাহক হোয়াটসঅ্যাপ বোতামে চাপ দিলে এই বার্তা লেখা থাকবে।"
+          }
+        },
+        {
+          "key": "maps",
+          "type": "map",
+          "label": {
+            "en": "Google Maps link",
+            "bn": "গুগল ম্যাপ লিংক"
+          },
+          "help": {
+            "en": "Open Google Maps, find your shop, tap Share and paste the link here.",
+            "bn": "গুগল ম্যাপে আপনার দোকান খুঁজে Share চেপে লিংকটি এখানে বসান।"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "seo",
+      "label": {
+        "en": "Google title and description",
+        "bn": "গুগলের শিরোনাম ও বিবরণ"
+      },
+      "fields": [
+        {
+          "key": "title",
+          "type": "text",
+          "max": 70,
+          "label": {
+            "en": "Title shown in Google",
+            "bn": "গুগলে দেখানো শিরোনাম"
+          }
+        },
+        {
+          "key": "description",
+          "type": "textarea",
+          "max": 170,
+          "label": {
+            "en": "Short description shown in Google",
+            "bn": "গুগলে দেখানো ছোট বিবরণ"
+          }
+        }
+      ],
+      "lists": []
+    }
+  ],
+  "defaults": {
+    "header": {
+      "mark": "NO",
+      "b": "Nayan Opticals",
+      "small": "Opticals · Gariahat"
+    },
+    "home": {
+      "photo": {
+        "src": "/demo/optical/images/hero.jpg",
+        "alt": "An optometrist adjusting a trial frame on a young woman during an eye test"
+      },
+      "photo2": {
+        "src": "/demo/optical/images/frames-table.jpg",
+        "alt": "Thin metal and transparent frames laid out on a counter"
+      },
+      "photo3": {
+        "src": "/demo/optical/images/frames-showcase.jpg",
+        "alt": "Acetate and metal frames arranged on a lit display wall"
+      },
+      "eyebrow": "Gariahat · Free eye test · Since 2004",
+      "h1": "See clearly again. Glasses in 2 days.",
+      "hero-p": "Computerised eye test by a qualified optometrist, 400 frames to try on, and lenses fitted in our own lab behind the shop. The test is free, and you do not have to buy.",
+      "span": "WhatsApp us",
+      "span2": "Call now"
+    },
+    "about": {
+      "photo": {
+        "src": "/demo/optical/images/woman-glasses-saree.jpg",
+        "alt": "A young woman in a blue saree wearing round tortoise-shell glasses"
+      },
+      "kicker": "About us",
+      "h2": "One shop on Rashbehari Avenue, open since 2004",
+      "list": {
+        "items": [
+          {
+            "p": "Nayan Opticals opened in 2004 with two display cases and one trial lens box. Today the shop has a computerised testing room, a lens fitting lab at the back, and three people who have been here more than ten years each."
+          },
+          {
+            "p": "We sell what fits your face and your power, not what costs the most. Every pair leaves with a printed bill, the lens warranty card, and a cloth and case."
+          }
+        ]
+      },
+      "facts": {
+        "items": [
+          {
+            "b": "2004",
+            "span": "Year we opened"
+          },
+          {
+            "b": "400",
+            "span": "Frames on the wall"
+          },
+          {
+            "b": "Own lab",
+            "span": "Lenses fitted here"
+          }
+        ]
+      }
+    },
+    "services": {
+      "kicker": "Services",
+      "h2": "What we do",
+      "p": "Prices are for one pair, fitted. Every frame has a one-year warranty on hinges and coating.",
+      "photo": {
+        "src": "/demo/optical/images/eye-chart-glasses.jpg",
+        "alt": "Thin round metal glasses resting on an eye chart"
+      },
+      "n": "01",
+      "h3": "Free eye test",
+      "p2": "About 15 to 20 minutes, every day except Thursday. You get the power on paper, and you do not have to buy.",
+      "price": "Free",
+      "photo2": {
+        "src": "/demo/optical/images/sunglasses-display.jpg",
+        "alt": "Wall of sunglasses in many colours under tube lights"
+      },
+      "n2": "02",
+      "h32": "Frames",
+      "p3": "Metal, acetate, rimless and sunglasses. Try on as many as you like.",
+      "price2": "From ₹650",
+      "photo3": {
+        "src": "/demo/optical/images/man-eye-chart.jpg",
+        "alt": "A man reading the letters on an eye chart with one eye covered"
+      },
+      "n3": "03",
+      "h33": "Lenses",
+      "p4": "Single vision, bifocal and progressive, fitted in our own lab, with a one-year scratch warranty.",
+      "price3": "From ₹600 a pair",
+      "photo4": {
+        "src": "/demo/optical/images/contact-lens-case.jpg",
+        "alt": "Contact lens blister packs, a lens case, tweezers and a pair of glasses on a blue table"
+      },
+      "n4": "04",
+      "h34": "Contact lenses",
+      "p5": "A free first fitting. We sit with you and teach you to put them in and take them out.",
+      "price4": "From ₹650 a box",
+      "photo5": {
+        "src": "/demo/optical/images/man-glasses-delhi.jpg",
+        "alt": "A young man wearing clear acetate frames outdoors"
+      },
+      "n5": "05",
+      "h35": "Kids' glasses",
+      "p6": "Flexible, unbreakable frames for ages 3 to 14, with free re-fitting as the child grows.",
+      "price5": "From ₹700",
+      "photo6": {
+        "src": "/demo/optical/images/frames-display.jpg",
+        "alt": "Rows of small frames on the shop's display wall"
+      },
+      "n6": "06",
+      "h36": "Repairs and adjustment",
+      "p7": "Nose pads, screws and small adjustments are free, even for glasses not bought here."
+    },
+    "visit": {
+      "kicker": "Contact",
+      "h2": "On Rashbehari Avenue, opposite Gariahat market",
+      "b": "Address",
+      "span": "12A Rashbehari Avenue, Gariahat, Kolkata 700019",
+      "b2": "Opening hours",
+      "b3": "Phone and WhatsApp",
+      "span2": "+91 12345 67890",
+      "span3": "WhatsApp us",
+      "span4": "Call now",
+      "span5": "Get directions",
+      "hours": {
+        "items": [
+          {
+            "span": "Monday to Saturday",
+            "b": "10:30 am – 9 pm"
+          },
+          {
+            "span": "Sunday",
+            "b": "11 am – 3 pm"
+          },
+          {
+            "span": "Eye test",
+            "b": "All days except Thursday"
+          }
+        ]
+      }
+    },
+    "footer": {
+      "b": "Nayan Opticals",
+      "p": "12A Rashbehari Avenue, Gariahat, Kolkata 700019",
+      "link": {
+        "text": "See the Grow plan version",
+        "href": "/demo/optical"
+      }
+    },
+    "contact": {
+      "phone": "1234567890",
+      "whatsapp": "1234567890",
+      "whatsappText": "Hello, I saw the Nayan Opticals Care plan sample website and want one like it for my business.",
+      "maps": "https://www.google.com/maps/dir/?api=1&destination=Rashbehari%20Avenue%2C%20Gariahat%2C%20Kolkata%20700019"
+    },
+    "seo": {
+      "title": "Nayan Opticals | Free Eye Test and Glasses in 2 Days, Gariahat",
+      "description": "Free computerised eye test, frames from ₹650, lenses, contact lenses and kids' glasses. Glasses ready in 2 days. Gariahat, Kolkata."
+    }
+  }
+}

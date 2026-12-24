@@ -26,6 +26,28 @@ async function editingOn(store: NonNullable<ReturnType<typeof getStore>>, sessio
   return (await store.getAccess(site)).edit;
 }
 
+/**
+ * The link Google Maps' Share button gives (maps.app.goo.gl/...) cannot be
+ * shown inside the page's map. It is followed once here and the full
+ * address, which holds the place and its position, is kept instead.
+ */
+async function expandMapLink(content: unknown) {
+  const c = (content as { contact?: { maps?: unknown } } | null)?.contact;
+  if (!c || typeof c.maps !== "string" || !/^https:\/\/(maps\.app\.goo\.gl|goo\.gl\/maps)\//i.test(c.maps)) return;
+  let url = c.maps;
+  try {
+    for (let i = 0; i < 4 && !/^https:\/\/(www\.)?google\.[a-z.]+\/maps/i.test(url); i++) {
+      const r = await fetch(url, { redirect: "manual", signal: AbortSignal.timeout(4000) });
+      const next = r.headers.get("location");
+      if (!next) return;
+      url = new URL(next, url).toString();
+    }
+    if (/^https:\/\/(www\.)?google\.[a-z.]+\/maps/i.test(url) && url.length <= 2000) c.maps = url;
+  } catch {
+    // Kept as it was: the buttons still open it, the map shows the search.
+  }
+}
+
 export async function GET(req: NextRequest, { params }: { params: { site: string } }) {
   const schema = await resolveSchema(params.site);
   if (!schema) return NextResponse.json({ error: "Unknown site" }, { status: 404 });
@@ -53,6 +75,7 @@ export async function PUT(req: NextRequest, { params }: { params: { site: string
   if (!canEdit(session, params.site)) return NextResponse.json({ error: "Please log in" }, { status: 401 });
   if (!(await editingOn(store, session!, params.site))) return NextResponse.json({ error: "Website editing is not switched on for this site" }, { status: 403 });
   const body = (await req.json().catch(() => null)) as { content?: unknown } | null;
+  await expandMapLink(body?.content);
   const checked = validateContent(schema, body?.content);
   if (!checked.ok) return NextResponse.json({ error: checked.error }, { status: 400 });
   await store.saveDraft(params.site, checked.content, session!.name);

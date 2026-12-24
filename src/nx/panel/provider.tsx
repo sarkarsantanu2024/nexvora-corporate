@@ -1,5 +1,6 @@
 "use client";
 
+import { useRouter } from "next/navigation";
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import type { Lang } from "../i18n";
 import { readDemoAdmin, readDemoSession } from "./demo-session";
@@ -106,9 +107,17 @@ const local = {
   },
 };
 
+/** Messages to the free builder's studio when the panel runs inside it. */
+function tellParent(msg: Record<string, unknown>) {
+  try {
+    if (typeof window !== "undefined" && window.parent !== window) window.parent.postMessage(msg, window.location.origin);
+  } catch {}
+}
+
 export function SiteProvider({ site, children, fallback }: { site: string; children: ReactNode; fallback: (state: { loading: boolean; storage: StorageMode; session: Session | null; schema: SiteSchema | null; needsDemoLogin?: boolean }) => ReactNode }) {
   const clients = useClientSites();
   const schema = useMemo(() => (clients ? getSchema(site, clients) : null), [site, clients]);
+  const router = useRouter();
   const [lang, setLang] = useLangOnly();
   const [storage, setStorage] = useState<StorageMode>("browser");
   const [session, setSession] = useState<Session | null>(null);
@@ -118,6 +127,9 @@ export function SiteProvider({ site, children, fallback }: { site: string; child
   const [saveState, setSaveState] = useState<SaveState>("idle");
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const pending = useRef<SiteContent | null>(null);
+  // Edit history for Undo / Redo of single changes (not of publishing).
+  const past = useRef<SiteContent[]>([]);
+  const future = useRef<SiteContent[]>([]);
 
   useEffect(() => {
     let cancelled = false;
@@ -161,8 +173,10 @@ export function SiteProvider({ site, children, fallback }: { site: string; child
             if (!r.ok) throw new Error("save failed");
           }
           setSaveState("saved");
+          tellParent({ type: "nx:saved" });
         } catch {
           setSaveState("error");
+          tellParent({ type: "nx:save-error" });
         }
       }, 700);
     },
@@ -178,11 +192,48 @@ export function SiteProvider({ site, children, fallback }: { site: string; child
       if (!schema) return;
       const base = withDefaults(schema, draft);
       const next = fn(base);
+      past.current = [...past.current.slice(-49), base];
+      future.current = [];
+      tellParent({ type: "nx:edits", canUndo: true, canRedo: false });
       setDraft(next);
       persist(next);
     },
     [schema, draft, persist],
   );
+
+  const stepEdit = useCallback(
+    (dir: "undo" | "redo") => {
+      if (!schema) return;
+      const from = dir === "undo" ? past : future;
+      const to = dir === "undo" ? future : past;
+      const target = from.current[from.current.length - 1];
+      if (!target) return;
+      from.current = from.current.slice(0, -1);
+      to.current = [...to.current, withDefaults(schema, draft)];
+      tellParent({ type: "nx:edits", canUndo: past.current.length > 0, canRedo: future.current.length > 0 });
+      setDraft(target);
+      persist(target);
+    },
+    [schema, draft, persist],
+  );
+
+  // The free builder's studio holds the panel in a frame and drives Undo /
+  // Redo from its own toolbar.
+  useEffect(() => {
+    if (typeof window === "undefined" || window.parent === window) return;
+    const onMsg = (e: MessageEvent) => {
+      if (e.origin !== window.location.origin || !e.data) return;
+      if (e.data.type === "nx:undo-edit") stepEdit("undo");
+      if (e.data.type === "nx:redo-edit") stepEdit("redo");
+      // A click on the preview: open that part of the website.
+      if (e.data.type === "nx:open-section" && typeof e.data.section === "string" && schema?.sections.some((s) => s.id === e.data.section)) {
+        const to = `/panel/${schema.site}/${e.data.section}`;
+        if (window.location.pathname !== to) router.push(to);
+      }
+    };
+    window.addEventListener("message", onMsg);
+    return () => window.removeEventListener("message", onMsg);
+  }, [stepEdit, schema, router]);
 
   const setField = useCallback(
     (sectionId: string, key: string, value: FieldValue) => update((c) => ({ ...c, [sectionId]: { ...c[sectionId], [key]: value } })),
@@ -268,7 +319,8 @@ export function SiteProvider({ site, children, fallback }: { site: string; child
   // The super admin (admin / 123) opens every site.
   const demoAdmin = storage !== "neon" && !loading && readDemoAdmin();
   const demoSession = storage !== "neon" && !loading ? readDemoSession(site) ?? (demoAdmin ? { site, name: "Nexvora admin", username: "admin", at: Date.now() } : null) : null;
-  const allowed = storage === "neon" ? !!session && (session.role === "owner" || session.sites.includes(site)) : !!demoSession;
+  // A free-builder site (fb-...) in local file mode needs no demo login.
+  const allowed = storage === "neon" ? !!session && (session.role === "owner" || session.sites.includes(site)) : !!demoSession || (storage === "file" && site.startsWith("fb-"));
   const admin = storage === "neon" ? session?.role === "owner" : demoAdmin;
   // Until the client-site list arrives the schema is unknown, so keep the
   // "loading" state rather than saying "Unknown website" too early.

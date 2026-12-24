@@ -1,0 +1,687 @@
+{
+  "site": "clinic-care",
+  "template": "demo-html",
+  "version": 1,
+  "name": "Mukherjee Clinic",
+  "sections": [
+    {
+      "id": "header",
+      "label": {
+        "en": "Top bar",
+        "bn": "উপরের বার"
+      },
+      "fields": [
+        {
+          "key": "mark",
+          "type": "text",
+          "label": {
+            "en": "Line under the name",
+            "bn": "নামের নিচের লাইন"
+          }
+        },
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Business name",
+            "bn": "ব্যবসার নাম"
+          }
+        },
+        {
+          "key": "small",
+          "type": "text",
+          "label": {
+            "en": "Line under the name",
+            "bn": "নামের নিচের লাইন"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "home",
+      "label": {
+        "en": "Top banner",
+        "bn": "উপরের ব্যানার"
+      },
+      "fields": [
+        {
+          "key": "photo",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "photo2",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "photo3",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "eyebrow",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h1",
+          "type": "text",
+          "label": {
+            "en": "Main heading",
+            "bn": "মূল শিরোনাম"
+          }
+        },
+        {
+          "key": "hero-p",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "span",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "about",
+      "label": {
+        "en": "Dr. Sayan Mukherjee, general physician",
+        "bn": "Dr. Sayan Mukherjee, general physician"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "photo",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "900:900"
+        }
+      ],
+      "lists": [
+        {
+          "key": "list",
+          "label": {
+            "en": "Dr. Sayan Mukherjee, general physician",
+            "bn": "Dr. Sayan Mukherjee, general physician"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "p",
+              "type": "textarea",
+              "label": {
+                "en": "Paragraph",
+                "bn": "অনুচ্ছেদ"
+              }
+            }
+          ]
+        },
+        {
+          "key": "numstrip",
+          "label": {
+            "en": "Items in this list",
+            "bn": "এই তালিকার আইটেম"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "b",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "span",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "services",
+      "label": {
+        "en": "Everyday illness, long-term conditions and check-ups",
+        "bn": "Everyday illness, long-term conditions and check-ups"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "p",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "v2",
+          "label": {
+            "en": "Everyday illness, long-term conditions and check-ups",
+            "bn": "Everyday illness, long-term conditions and check-ups"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "photo",
+              "type": "image",
+              "label": {
+                "en": "Photo",
+                "bn": "ছবি"
+              },
+              "aspect": "800:600"
+            },
+            {
+              "key": "h3",
+              "type": "text",
+              "label": {
+                "en": "Sub heading",
+                "bn": "উপ-শিরোনাম"
+              }
+            },
+            {
+              "key": "p",
+              "type": "textarea",
+              "label": {
+                "en": "Paragraph",
+                "bn": "অনুচ্ছেদ"
+              }
+            },
+            {
+              "key": "b",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visit",
+      "label": {
+        "en": "On Rashbehari Avenue, two minutes from Kalighat metro",
+        "bn": "On Rashbehari Avenue, two minutes from Kalighat metro"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "b2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "b3",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span3",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span4",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span5",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "hours",
+          "label": {
+            "en": "On Rashbehari Avenue, two minutes from Kalighat metro",
+            "bn": "On Rashbehari Avenue, two minutes from Kalighat metro"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "span",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "b",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "footer",
+      "label": {
+        "en": "Bottom of the page",
+        "bn": "পাতার নিচের অংশ"
+      },
+      "fields": [
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "p",
+          "type": "text",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "link",
+          "type": "link",
+          "label": {
+            "en": "Button and link",
+            "bn": "বোতাম ও লিংক"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "contact",
+      "label": {
+        "en": "Phone, WhatsApp, map and social links",
+        "bn": "ফোন, হোয়াটসঅ্যাপ, মানচিত্র ও সোশ্যাল লিংক"
+      },
+      "fields": [
+        {
+          "key": "phone",
+          "type": "phone",
+          "label": {
+            "en": "Phone number for calls",
+            "bn": "কল করার ফোন নম্বর"
+          },
+          "help": {
+            "en": "Every call button on the website uses this number.",
+            "bn": "ওয়েবসাইটের সব কল বোতামে এই নম্বর ব্যবহার হয়।"
+          }
+        },
+        {
+          "key": "whatsapp",
+          "type": "whatsapp",
+          "label": {
+            "en": "WhatsApp number",
+            "bn": "হোয়াটসঅ্যাপ নম্বর"
+          },
+          "help": {
+            "en": "Every WhatsApp button on the website opens a chat with this number.",
+            "bn": "ওয়েবসাইটের সব হোয়াটসঅ্যাপ বোতাম এই নম্বরে চ্যাট খোলে।"
+          }
+        },
+        {
+          "key": "whatsappText",
+          "type": "textarea",
+          "label": {
+            "en": "Ready-made WhatsApp message",
+            "bn": "আগে থেকে লেখা হোয়াটসঅ্যাপ বার্তা"
+          },
+          "help": {
+            "en": "The message a customer sees typed out when they tap a WhatsApp button.",
+            "bn": "গ্রাহক হোয়াটসঅ্যাপ বোতামে চাপ দিলে এই বার্তা লেখা থাকবে।"
+          }
+        },
+        {
+          "key": "maps",
+          "type": "map",
+          "label": {
+            "en": "Google Maps link",
+            "bn": "গুগল ম্যাপ লিংক"
+          },
+          "help": {
+            "en": "Open Google Maps, find your shop, tap Share and paste the link here.",
+            "bn": "গুগল ম্যাপে আপনার দোকান খুঁজে Share চেপে লিংকটি এখানে বসান।"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "seo",
+      "label": {
+        "en": "Google title and description",
+        "bn": "গুগলের শিরোনাম ও বিবরণ"
+      },
+      "fields": [
+        {
+          "key": "title",
+          "type": "text",
+          "max": 70,
+          "label": {
+            "en": "Title shown in Google",
+            "bn": "গুগলে দেখানো শিরোনাম"
+          }
+        },
+        {
+          "key": "description",
+          "type": "textarea",
+          "max": 170,
+          "label": {
+            "en": "Short description shown in Google",
+            "bn": "গুগলে দেখানো ছোট বিবরণ"
+          }
+        }
+      ],
+      "lists": []
+    }
+  ],
+  "defaults": {
+    "header": {
+      "mark": "MC",
+      "b": "Mukherjee Clinic",
+      "small": "Doctor · Kalighat"
+    },
+    "home": {
+      "photo": {
+        "src": "/demo/clinic/images/hero.jpg",
+        "alt": "A doctor in a white coat with a stethoscope, arms folded"
+      },
+      "photo2": {
+        "src": "/demo/clinic/images/desk-stethoscope.jpg",
+        "alt": "A doctor's hand holding a stethoscope"
+      },
+      "photo3": {
+        "src": "/demo/clinic/images/hands-on-table.jpg",
+        "alt": "An elderly woman's hands with rings, folded as she waits her turn"
+      },
+      "eyebrow": "Kalighat · Chamber since 2009",
+      "h1": "A family doctor you can walk in to see.",
+      "hero-p": "Dr. Sayan Mukherjee, MBBS, MD (General Medicine). Fever, cough, sugar, pressure, stomach trouble, a child who is not eating. No appointment needed. Come in during chamber hours and take a token.",
+      "span": "WhatsApp us",
+      "span2": "Call now"
+    },
+    "about": {
+      "kicker": "About us",
+      "h2": "Dr. Sayan Mukherjee, general physician",
+      "photo": {
+        "src": "/demo/clinic/images/doctor-glasses.jpg",
+        "alt": "A doctor in glasses with a stethoscope around his neck"
+      },
+      "list": {
+        "items": [
+          {
+            "p": "Dr. Mukherjee finished his MBBS at Medical College Kolkata in 2006 and his MD in General Medicine at NRS Medical College in 2010. He worked in the medicine department of a government hospital from 2010 to 2016."
+          },
+          {
+            "p": "He speaks Bengali, Hindi and English, and explains your reports in whichever one you prefer. If something needs a specialist, he will say so and write a referral."
+          }
+        ]
+      },
+      "numstrip": {
+        "items": [
+          {
+            "b": "2009",
+            "span": "Chamber opened"
+          },
+          {
+            "b": "₹400",
+            "span": "First consultation"
+          },
+          {
+            "b": "2 shifts",
+            "span": "Morning and evening"
+          }
+        ]
+      }
+    },
+    "services": {
+      "kicker": "Services",
+      "h2": "Everyday illness, long-term conditions and check-ups",
+      "p": "First consultation is ₹400. A follow-up within 10 days is ₹200. Fees are printed at the desk. Pay by cash or UPI.",
+      "v2": {
+        "items": [
+          {
+            "photo": {
+              "src": "/demo/clinic/images/waiting-room.jpg",
+              "alt": "A doctor listens to a patient's chest with a stethoscope across the desk"
+            },
+            "h3": "Fever, cold and infections",
+            "p": "Viral fever, dengue and malaria season, throat and chest infections, stomach upsets.",
+            "b": "Ask us"
+          },
+          {
+            "photo": {
+              "src": "/demo/clinic/images/consult-blood-pressure.jpg",
+              "alt": "A doctor checks a patient's blood pressure at the chamber desk"
+            },
+            "h3": "Blood pressure and heart",
+            "p": "Pressure checks, medicine adjustment, cholesterol reports, and an ECG in the chamber when needed.",
+            "b": "ECG ₹250"
+          },
+          {
+            "photo": {
+              "src": "/demo/clinic/images/pulse-oximeter.jpg",
+              "alt": "An elderly patient's hands resting on her sari"
+            },
+            "h3": "Diabetes care",
+            "p": "Sugar testing, HbA1c review, diet advice in plain words, and insulin guidance for those who need it.",
+            "b": "Sugar test ₹60"
+          },
+          {
+            "photo": {
+              "src": "/demo/clinic/images/doctor-seated.jpg",
+              "alt": "Dr. Mukherjee standing with arms folded in the consultation room"
+            },
+            "h3": "Children and teenagers",
+            "p": "Fever, worms, poor appetite, growth worries, school health certificates and vaccination advice.",
+            "b": "Ask us"
+          },
+          {
+            "photo": {
+              "src": "/demo/clinic/images/otoscope-boy.jpg",
+              "alt": "A boy having his ear checked with an otoscope"
+            },
+            "h3": "Elderly care",
+            "p": "Joint pain, weakness, memory worries, and all the medicines checked together so nothing clashes.",
+            "b": "Ask us"
+          },
+          {
+            "photo": {
+              "src": "/demo/clinic/images/reception-desk.jpg",
+              "alt": "A doctor examines a patient lying on the examination bed"
+            },
+            "h3": "Reports and check-ups",
+            "p": "Blood sugar and pressure done in the chamber. Full blood tests are collected here, with reports in two days.",
+            "b": "Ask us"
+          }
+        ]
+      }
+    },
+    "visit": {
+      "kicker": "Contact",
+      "h2": "On Rashbehari Avenue, two minutes from Kalighat metro",
+      "b": "Address",
+      "span": "18B Rashbehari Avenue, Kalighat, Kolkata 700026",
+      "b2": "Opening hours",
+      "b3": "Phone and WhatsApp",
+      "span2": "+91 12345 67890",
+      "span3": "WhatsApp us",
+      "span4": "Call now",
+      "span5": "Get directions",
+      "hours": {
+        "items": [
+          {
+            "span": "Mon, Tue, Wed, Fri, Sat",
+            "b": "9 am – 1 pm, 6 pm – 9 pm"
+          },
+          {
+            "span": "Thursday",
+            "b": "9 am – 1 pm"
+          },
+          {
+            "span": "Sunday",
+            "b": "9 am – 12 noon"
+          }
+        ]
+      }
+    },
+    "footer": {
+      "b": "Mukherjee Clinic",
+      "p": "18B Rashbehari Avenue, Kalighat, Kolkata 700026",
+      "link": {
+        "text": "See the Grow plan version",
+        "href": "/demo/clinic"
+      }
+    },
+    "contact": {
+      "phone": "1234567890",
+      "whatsapp": "1234567890",
+      "whatsappText": "Hello, I saw the Mukherjee Clinic Care plan sample website and want one like it for my business.",
+      "maps": "https://www.google.com/maps/dir/?api=1&destination=Rashbehari%20Avenue%2C%20Kalighat%2C%20Kolkata%20700026"
+    },
+    "seo": {
+      "title": "Mukherjee Clinic | General Physician in Kalighat, Kolkata",
+      "description": "General physician chamber in Kalighat, Kolkata. Fever, diabetes, blood pressure, child and elderly care. No appointment needed."
+    }
+  }
+}

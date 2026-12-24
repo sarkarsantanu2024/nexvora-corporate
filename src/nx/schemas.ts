@@ -1,5 +1,5 @@
 import { DEMO_SCHEMAS, DEMO_SLUGS } from "./demos";
-import type { ClientSite, SiteContent, SiteSchema, ItemValue } from "./types";
+import type { ClientSite, FieldDef, SiteContent, SiteSchema, ItemValue } from "./types";
 import { HIDDEN_KEY, isListValue } from "./types";
 
 /**
@@ -18,7 +18,38 @@ export function canHideSection(sectionId: string): boolean {
 export function clientSchema(c: ClientSite): SiteSchema | null {
   const base = DEMO_SCHEMAS[c.template];
   if (!base) return null;
-  return { ...base, site: c.site, name: c.name, url: c.url || undefined };
+  const out: SiteSchema = { ...base, site: c.site, name: c.name, url: c.url || undefined };
+  return c.site.startsWith("fb-") ? withLogo(out) : out;
+}
+
+/** The logo a free-builder customer can upload; public/nx/nx-content.js
+ *  puts it in place of the initials badge or brand icon in the top bar. */
+export const LOGO_FIELD: FieldDef = {
+  key: "logo",
+  type: "image",
+  aspect: "1:1",
+  label: { en: "Logo (optional)", bn: "লোগো (ঐচ্ছিক)" },
+  help: { en: "Your shop's logo. It shows next to your name at the top. Leave it empty to keep the round badge.", bn: "আপনার দোকানের লোগো। ওপরে নামের পাশে দেখাবে। খালি রাখলে গোল ব্যাজটি থাকবে।" },
+};
+function withLogo(s: SiteSchema): SiteSchema {
+  return {
+    ...s,
+    sections: s.sections.map((sec) =>
+      sec.id === "header" && !sec.fields.some((f) => f.key === "logo")
+        ? {
+            ...sec,
+            // Logo first, then the name; the badge letters last.
+            fields: [
+              LOGO_FIELD,
+              ...[...sec.fields].sort((a, b) => Number(a.key === "mark") - Number(b.key === "mark")).map((f) =>
+                // The one-page designs' round badge holds the business's initials.
+                f.key === "mark" ? { ...f, label: { en: "Letters in the round badge", bn: "গোল ব্যাজের অক্ষর" }, help: { en: "Two letters, such as KK. Hidden when you add a logo.", bn: "দুটি অক্ষর, যেমন KK। লোগো দিলে এটি দেখা যাবে না।" }, max: 3 } : f,
+              ),
+            ],
+          }
+        : sec,
+    ),
+  };
 }
 
 /**
@@ -103,10 +134,17 @@ export function validateContent(schema: SiteSchema, input: unknown): { ok: true;
         const d = typeof v === "string" ? v.replace(/\D/g, "").slice(-10) : "";
         return d.length === 10 ? d : undefined;
       }
-      case "url":
-      case "map": {
+      case "url": {
         const s = str(v, 2000);
         return s && /^https?:\/\//i.test(s) ? s : s === "" ? "" : undefined;
+      }
+      case "map": {
+        // A Google Maps link, or plain words (an address, a shop name) that
+        // become a map search, so one typed address never blocks saving.
+        const s = str(v, 2000)?.trim();
+        if (s === undefined || s === null) return undefined;
+        if (s === "" || /^https?:\/\//i.test(s)) return s;
+        return "https://www.google.com/maps?q=" + encodeURIComponent(s.slice(0, 300));
       }
       case "social": {
         const s = str(v, 2000);

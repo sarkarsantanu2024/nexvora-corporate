@@ -14,6 +14,11 @@
  *    then redeploy.
  *
  * The website's /api/lead route posts here; visitors never see this URL.
+ *
+ * Three tabs: "Demo leads" (first tab), "Service requests" (/business-solutions)
+ * and "Free builder" (everyone who registers at /free). After pasting a new
+ * version of this file: Deploy > Manage deployments > edit > Version: New
+ * version > Deploy. The URL stays the same.
  */
 var TOKEN = "change-me-to-a-long-random-word";
 var NOTIFY_EMAIL = ""; // put your email here to get an email for each lead, or leave empty
@@ -25,7 +30,11 @@ var ENQ_HEAD = ["Time", "Ref", "Name", "Mobile", "Email", "Category", "Service",
 var ENQ_WIDTHS = [160, 100, 150, 150, 190, 230, 230, 360, 130, 110, 110, 130, 260];
 var LEADS_TAB = "Demo leads";
 var REQUESTS_TAB = "Service requests";
-var STYLE_VERSION = "2";
+var FREE_HEAD = ["Time", "Customer ID", "Project ID", "Name", "Mobile", "Email", "Business name", "Category", "Full address", "Road", "Locality", "Landmark", "PIN code", "Language", "Marketing OK", "Status", "Notes"];
+var FREE_WIDTHS = [160, 120, 120, 150, 150, 190, 200, 150, 320, 180, 150, 180, 90, 90, 100, 130, 260];
+var FREE_TAB = "Free builder";
+var FREE_STATUSES = ["New", "Called", "Helping", "Hosting paid", "Files bought", "Not interested"];
+var STYLE_VERSION = "3";
 var STATUSES = ["New", "Called", "Quoted", "Paid", "In progress", "Delivered", "Not interested"];
 
 function doPost(e) {
@@ -34,6 +43,7 @@ function doPost(e) {
   if (d.token !== TOKEN) return out({ ok: false });
   setup();
   if (d.kind === "enquiry") return enquiry(d);
+  if (d.kind === "free") return freeBuilder(d);
   var sh = SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
   if (sh.getLastRow() === 0) { sh.appendRow(LEAD_HEAD); styleLeads(sh); }
   sh.appendRow([new Date(), t(d.name), waLink(d.phone), t(d.demo), t(d.page), t(d.lang), t(d.from)]);
@@ -66,6 +76,36 @@ function enquiry(d) {
   return out({ ok: true });
 }
 
+/**
+ * Free website builder registrations (/free) go to the "Free builder" tab,
+ * made the first time one arrives. The chosen website and later progress are
+ * in the website's own admin (/admin/free); this row is the first contact.
+ */
+var LANG_NAMES = { en: "English", bn: "Bengali", hi: "Hindi" };
+function freeBuilder(d) {
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var sh = ss.getSheetByName(FREE_TAB) || ss.insertSheet(FREE_TAB);
+  if (sh.getLastRow() === 0) { sh.appendRow(FREE_HEAD); styleFree(sh); }
+  sh.appendRow([new Date(), t(d.customerId), t(d.projectId), t(d.name), waLink(d.phone), t(d.email), t(d.business), t(d.category),
+    t(d.address), t(d.road), t(d.locality), t(d.landmark), t(d.pincode), LANG_NAMES[d.lang] || t(d.lang), t(d.marketing), "New", ""]);
+  if (NOTIFY_EMAIL) {
+    MailApp.sendEmail(NOTIFY_EMAIL, "Free builder: " + d.business + " (" + d.name + ")",
+      d.name + "\n" + d.phone + "\nhttps://wa.me/" + digits(d.phone) + (d.email ? "\n" + d.email : "") +
+      "\n\n" + d.business + " · " + d.category + "\n" + d.address + "\n\n" + d.customerId + " / " + d.projectId);
+  }
+  return out({ ok: true });
+}
+
+function styleFree(sh) {
+  style(sh, FREE_WIDTHS);
+  var status = sh.getRange("P2:P");
+  status.setDataValidation(SpreadsheetApp.newDataValidation().requireValueInList(FREE_STATUSES, true).build());
+  var colour = { "New": "#fde68a", "Called": "#bfdbfe", "Helping": "#a5f3fc", "Hosting paid": "#bbf7d0", "Files bought": "#86efac", "Not interested": "#e5e7eb" };
+  sh.setConditionalFormatRules(FREE_STATUSES.map(function (s) {
+    return SpreadsheetApp.newConditionalFormatRule().whenTextEqualTo(s).setBackground(colour[s]).setRanges([status]).build();
+  }));
+}
+
 /** Runs by itself every time the sheet is opened. */
 function onOpen() {
   setup();
@@ -95,6 +135,8 @@ function formatSheets() {
   if (leads.getLastRow() > 0) styleLeads(leads);
   var req = ss.getSheetByName(REQUESTS_TAB);
   if (req && req.getLastRow() > 0) styleEnquiries(req);
+  var free = ss.getSheetByName(FREE_TAB);
+  if (free && free.getLastRow() > 0) styleFree(free);
 }
 
 function styleLeads(sh) { style(sh, LEAD_WIDTHS); }

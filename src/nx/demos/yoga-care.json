@@ -1,0 +1,663 @@
+{
+  "site": "yoga-care",
+  "template": "demo-html",
+  "version": 1,
+  "name": "Wellness Yoga Studio",
+  "sections": [
+    {
+      "id": "header",
+      "label": {
+        "en": "Top bar",
+        "bn": "উপরের বার"
+      },
+      "fields": [
+        {
+          "key": "mark",
+          "type": "text",
+          "label": {
+            "en": "Line under the name",
+            "bn": "নামের নিচের লাইন"
+          }
+        },
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Business name",
+            "bn": "ব্যবসার নাম"
+          }
+        },
+        {
+          "key": "small",
+          "type": "text",
+          "label": {
+            "en": "Line under the name",
+            "bn": "নামের নিচের লাইন"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "home",
+      "label": {
+        "en": "Top banner",
+        "bn": "উপরের ব্যানার"
+      },
+      "fields": [
+        {
+          "key": "photo",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "photo2",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "photo3",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "eyebrow",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h1",
+          "type": "text",
+          "label": {
+            "en": "Main heading",
+            "bn": "মূল শিরোনাম"
+          }
+        },
+        {
+          "key": "hero-p",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "span",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "about",
+      "label": {
+        "en": "A quiet place to practise",
+        "bn": "A quiet place to practise"
+      },
+      "fields": [
+        {
+          "key": "photo",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "900:900"
+        },
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "list",
+          "label": {
+            "en": "A quiet place to practise",
+            "bn": "A quiet place to practise"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "p",
+              "type": "textarea",
+              "label": {
+                "en": "Paragraph",
+                "bn": "অনুচ্ছেদ"
+              }
+            }
+          ]
+        },
+        {
+          "key": "ticks",
+          "label": {
+            "en": "A quiet place to practise",
+            "bn": "A quiet place to practise"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "span",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              },
+              "html": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "services",
+      "label": {
+        "en": "Find a practice that suits you",
+        "bn": "Find a practice that suits you"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "p",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "v3",
+          "label": {
+            "en": "Find a practice that suits you",
+            "bn": "Find a practice that suits you"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "photo",
+              "type": "image",
+              "label": {
+                "en": "Photo",
+                "bn": "ছবি"
+              },
+              "aspect": "800:600"
+            },
+            {
+              "key": "h3",
+              "type": "text",
+              "label": {
+                "en": "Sub heading",
+                "bn": "উপ-শিরোনাম"
+              }
+            },
+            {
+              "key": "p",
+              "type": "textarea",
+              "label": {
+                "en": "Paragraph",
+                "bn": "অনুচ্ছেদ"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visit",
+      "label": {
+        "en": "Find us in Gariahat",
+        "bn": "Find us in Gariahat"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "b2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "b3",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span3",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span4",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span5",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "hours",
+          "label": {
+            "en": "Items in this list",
+            "bn": "এই তালিকার আইটেম"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "span",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "b",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "footer",
+      "label": {
+        "en": "Bottom of the page",
+        "bn": "পাতার নিচের অংশ"
+      },
+      "fields": [
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "p",
+          "type": "text",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "link",
+          "type": "link",
+          "label": {
+            "en": "Button and link",
+            "bn": "বোতাম ও লিংক"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "contact",
+      "label": {
+        "en": "Phone, WhatsApp, map and social links",
+        "bn": "ফোন, হোয়াটসঅ্যাপ, মানচিত্র ও সোশ্যাল লিংক"
+      },
+      "fields": [
+        {
+          "key": "phone",
+          "type": "phone",
+          "label": {
+            "en": "Phone number for calls",
+            "bn": "কল করার ফোন নম্বর"
+          },
+          "help": {
+            "en": "Every call button on the website uses this number.",
+            "bn": "ওয়েবসাইটের সব কল বোতামে এই নম্বর ব্যবহার হয়।"
+          }
+        },
+        {
+          "key": "whatsapp",
+          "type": "whatsapp",
+          "label": {
+            "en": "WhatsApp number",
+            "bn": "হোয়াটসঅ্যাপ নম্বর"
+          },
+          "help": {
+            "en": "Every WhatsApp button on the website opens a chat with this number.",
+            "bn": "ওয়েবসাইটের সব হোয়াটসঅ্যাপ বোতাম এই নম্বরে চ্যাট খোলে।"
+          }
+        },
+        {
+          "key": "whatsappText",
+          "type": "textarea",
+          "label": {
+            "en": "Ready-made WhatsApp message",
+            "bn": "আগে থেকে লেখা হোয়াটসঅ্যাপ বার্তা"
+          },
+          "help": {
+            "en": "The message a customer sees typed out when they tap a WhatsApp button.",
+            "bn": "গ্রাহক হোয়াটসঅ্যাপ বোতামে চাপ দিলে এই বার্তা লেখা থাকবে।"
+          }
+        },
+        {
+          "key": "maps",
+          "type": "map",
+          "label": {
+            "en": "Google Maps link",
+            "bn": "গুগল ম্যাপ লিংক"
+          },
+          "help": {
+            "en": "Open Google Maps, find your shop, tap Share and paste the link here.",
+            "bn": "গুগল ম্যাপে আপনার দোকান খুঁজে Share চেপে লিংকটি এখানে বসান।"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "seo",
+      "label": {
+        "en": "Google title and description",
+        "bn": "গুগলের শিরোনাম ও বিবরণ"
+      },
+      "fields": [
+        {
+          "key": "title",
+          "type": "text",
+          "max": 70,
+          "label": {
+            "en": "Title shown in Google",
+            "bn": "গুগলে দেখানো শিরোনাম"
+          }
+        },
+        {
+          "key": "description",
+          "type": "textarea",
+          "max": 170,
+          "label": {
+            "en": "Short description shown in Google",
+            "bn": "গুগলে দেখানো ছোট বিবরণ"
+          }
+        }
+      ],
+      "lists": []
+    }
+  ],
+  "defaults": {
+    "header": {
+      "mark": "WY",
+      "b": "Wellness Yoga Studio",
+      "small": "Yoga · Gariahat"
+    },
+    "home": {
+      "photo": {
+        "src": "/demo/yoga/images/hero-balance-pose.jpg",
+        "alt": "A woman holding tree pose beside a forest stream"
+      },
+      "photo2": {
+        "src": "/demo/yoga/images/about-rolled-mats.jpg",
+        "alt": "A woman in a yellow kurta sitting on her mat on a lawn"
+      },
+      "photo3": {
+        "src": "/demo/yoga/images/program-group-lessons.jpg",
+        "alt": "An outdoor group class on a lawn with their teacher"
+      },
+      "eyebrow": "Mindfulness · Movement · Balance",
+      "h1": "Find your balance. Strengthen your mind and body.",
+      "hero-p": "Guided yoga classes for strength, flexibility and rest, in the studio in Gariahat and online. Never more than 12 students in a class.",
+      "span": "WhatsApp us",
+      "span2": "Call now"
+    },
+    "about": {
+      "photo": {
+        "src": "/demo/yoga/images/about-class-stretch.jpg",
+        "alt": "A teacher adjusting students' overhead stretch during class"
+      },
+      "kicker": "About us",
+      "h2": "A quiet place to practise",
+      "list": {
+        "items": [
+          {
+            "p": "At Wellness Yoga Studio we believe yoga is more than exercise. It is a way to move better, stay aware and keep a calmer mind."
+          },
+          {
+            "p": "New to yoga or practising for years, there is a class for you. We have taught in Gariahat since 2014."
+          }
+        ]
+      },
+      "ticks": {
+        "items": [
+          {
+            "span": "<b>2014</b> Teaching in Gariahat"
+          },
+          {
+            "span": "<b>12</b> Students in a class, at most"
+          },
+          {
+            "span": "<b>7</b> Practices, Hatha to Iyengar"
+          }
+        ]
+      }
+    },
+    "services": {
+      "kicker": "Services",
+      "h2": "Find a practice that suits you",
+      "p": "Hot yoga and family yoga are on the list too. Message us to check which practices are running now.",
+      "v3": {
+        "items": [
+          {
+            "photo": {
+              "src": "/demo/yoga/images/rating-class.jpg",
+              "alt": "A group holding their rolled mats on a hillside"
+            },
+            "h3": "Group lessons",
+            "p": "Guided group sessions for different levels, in a small and friendly class."
+          },
+          {
+            "photo": {
+              "src": "/demo/yoga/images/gallery-strength.jpg",
+              "alt": "A yoga class holding plank pose together on mats"
+            },
+            "h3": "Hatha yoga",
+            "p": "Build strength, flexibility and awareness through traditional postures worked through slowly."
+          },
+          {
+            "photo": {
+              "src": "/demo/yoga/images/program-ashtanga.jpg",
+              "alt": "A man in white holding a deep squat with hands in namaste"
+            },
+            "h3": "Ashtanga yoga",
+            "p": "A lively practice that joins movement, breath and focus."
+          },
+          {
+            "photo": {
+              "src": "/demo/yoga/images/program-hot-yoga.jpg",
+              "alt": "A woman holding a headstand on grass among pine trees"
+            },
+            "h3": "Iyengar yoga",
+            "p": "A careful approach that is all about alignment."
+          },
+          {
+            "photo": {
+              "src": "/demo/yoga/images/program-bhakti.jpg",
+              "alt": "A man in a navy kurta seated with eyes closed and hands in namaste"
+            },
+            "h3": "Bhakti yoga",
+            "p": "A quiet, seated practice built around stillness and the breath."
+          },
+          {
+            "photo": {
+              "src": "/demo/yoga/images/online-living-room.jpg",
+              "alt": "A woman practising at home on a purple mat"
+            },
+            "h3": "Online classes",
+            "p": "Follow a class from your own living room, wherever you are."
+          }
+        ]
+      }
+    },
+    "visit": {
+      "kicker": "Contact",
+      "h2": "Find us in Gariahat",
+      "b": "Address",
+      "span": "14 Hindusthan Park, Gariahat, Kolkata 700029",
+      "b2": "Opening hours",
+      "b3": "Phone and WhatsApp",
+      "span2": "+91 12345 67890",
+      "span3": "WhatsApp us",
+      "span4": "Call now",
+      "span5": "Get directions",
+      "hours": {
+        "items": [
+          {
+            "span": "Monday to Saturday",
+            "b": "6 – 9 am, 5 – 8 pm"
+          },
+          {
+            "span": "Sunday",
+            "b": "Morning only"
+          },
+          {
+            "span": "Online classes",
+            "b": "Ask on WhatsApp"
+          }
+        ]
+      }
+    },
+    "footer": {
+      "b": "Wellness Yoga Studio",
+      "p": "14 Hindusthan Park, Gariahat, Kolkata 700029",
+      "link": {
+        "text": "See the Grow plan version",
+        "href": "/demo/yoga"
+      }
+    },
+    "contact": {
+      "phone": "1234567890",
+      "whatsapp": "1234567890",
+      "whatsappText": "Hello, I saw the Wellness Yoga Studio Care plan sample website and want one like it for my business.",
+      "maps": "https://www.google.com/maps/dir/?api=1&destination=14%20Hindusthan%20Park%2C%20Gariahat%2C%20Kolkata%20700029"
+    },
+    "seo": {
+      "title": "Wellness Yoga Studio | Yoga Classes in Gariahat, Kolkata",
+      "description": "Yoga, meditation and mindful movement classes in Gariahat, Kolkata, in the studio and online. Small classes of 12 students at most."
+    }
+  }
+}

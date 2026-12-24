@@ -1,0 +1,701 @@
+{
+  "site": "drawing-care",
+  "template": "demo-html",
+  "version": 1,
+  "name": "Rong Tuli Art School",
+  "sections": [
+    {
+      "id": "header",
+      "label": {
+        "en": "Top bar",
+        "bn": "উপরের বার"
+      },
+      "fields": [
+        {
+          "key": "mark",
+          "type": "text",
+          "label": {
+            "en": "Line under the name",
+            "bn": "নামের নিচের লাইন"
+          }
+        },
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Business name",
+            "bn": "ব্যবসার নাম"
+          }
+        },
+        {
+          "key": "small",
+          "type": "text",
+          "label": {
+            "en": "Line under the name",
+            "bn": "নামের নিচের লাইন"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "home",
+      "label": {
+        "en": "Top banner",
+        "bn": "উপরের ব্যানার"
+      },
+      "fields": [
+        {
+          "key": "photo",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "photo2",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "photo3",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "eyebrow",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h1",
+          "type": "text",
+          "label": {
+            "en": "Main heading",
+            "bn": "মূল শিরোনাম"
+          }
+        },
+        {
+          "key": "hero-p",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "span",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "about",
+      "label": {
+        "en": "A two-room art school on Sarat Bose Road",
+        "bn": "A two-room art school on Sarat Bose Road"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "photo",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "900:900"
+        }
+      ],
+      "lists": [
+        {
+          "key": "list",
+          "label": {
+            "en": "A two-room art school on Sarat Bose Road",
+            "bn": "A two-room art school on Sarat Bose Road"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "p",
+              "type": "textarea",
+              "label": {
+                "en": "Paragraph",
+                "bn": "অনুচ্ছেদ"
+              }
+            }
+          ]
+        },
+        {
+          "key": "numstrip",
+          "label": {
+            "en": "Items in this list",
+            "bn": "এই তালিকার আইটেম"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "b",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "span",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "services",
+      "label": {
+        "en": "Courses and monthly fees",
+        "bn": "Courses and monthly fees"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "p",
+          "type": "text",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "v1",
+          "label": {
+            "en": "Courses and monthly fees",
+            "bn": "Courses and monthly fees"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "photo",
+              "type": "image",
+              "label": {
+                "en": "Photo",
+                "bn": "ছবি"
+              },
+              "aspect": "800:600"
+            },
+            {
+              "key": "n",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "h3",
+              "type": "text",
+              "label": {
+                "en": "Sub heading",
+                "bn": "উপ-শিরোনাম"
+              }
+            },
+            {
+              "key": "p",
+              "type": "textarea",
+              "label": {
+                "en": "Paragraph",
+                "bn": "অনুচ্ছেদ"
+              }
+            },
+            {
+              "key": "price",
+              "type": "text",
+              "label": {
+                "en": "Price",
+                "bn": "দাম"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visit",
+      "label": {
+        "en": "Near Jadubabur Bazar, Bhowanipore",
+        "bn": "Near Jadubabur Bazar, Bhowanipore"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "b2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "b3",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span3",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span4",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span5",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "hours",
+          "label": {
+            "en": "Items in this list",
+            "bn": "এই তালিকার আইটেম"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "span",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "b",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "footer",
+      "label": {
+        "en": "Bottom of the page",
+        "bn": "পাতার নিচের অংশ"
+      },
+      "fields": [
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "p",
+          "type": "text",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "link",
+          "type": "link",
+          "label": {
+            "en": "Button and link",
+            "bn": "বোতাম ও লিংক"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "contact",
+      "label": {
+        "en": "Phone, WhatsApp, map and social links",
+        "bn": "ফোন, হোয়াটসঅ্যাপ, মানচিত্র ও সোশ্যাল লিংক"
+      },
+      "fields": [
+        {
+          "key": "phone",
+          "type": "phone",
+          "label": {
+            "en": "Phone number for calls",
+            "bn": "কল করার ফোন নম্বর"
+          },
+          "help": {
+            "en": "Every call button on the website uses this number.",
+            "bn": "ওয়েবসাইটের সব কল বোতামে এই নম্বর ব্যবহার হয়।"
+          }
+        },
+        {
+          "key": "whatsapp",
+          "type": "whatsapp",
+          "label": {
+            "en": "WhatsApp number",
+            "bn": "হোয়াটসঅ্যাপ নম্বর"
+          },
+          "help": {
+            "en": "Every WhatsApp button on the website opens a chat with this number.",
+            "bn": "ওয়েবসাইটের সব হোয়াটসঅ্যাপ বোতাম এই নম্বরে চ্যাট খোলে।"
+          }
+        },
+        {
+          "key": "whatsappText",
+          "type": "textarea",
+          "label": {
+            "en": "Ready-made WhatsApp message",
+            "bn": "আগে থেকে লেখা হোয়াটসঅ্যাপ বার্তা"
+          },
+          "help": {
+            "en": "The message a customer sees typed out when they tap a WhatsApp button.",
+            "bn": "গ্রাহক হোয়াটসঅ্যাপ বোতামে চাপ দিলে এই বার্তা লেখা থাকবে।"
+          }
+        },
+        {
+          "key": "maps",
+          "type": "map",
+          "label": {
+            "en": "Google Maps link",
+            "bn": "গুগল ম্যাপ লিংক"
+          },
+          "help": {
+            "en": "Open Google Maps, find your shop, tap Share and paste the link here.",
+            "bn": "গুগল ম্যাপে আপনার দোকান খুঁজে Share চেপে লিংকটি এখানে বসান।"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "seo",
+      "label": {
+        "en": "Google title and description",
+        "bn": "গুগলের শিরোনাম ও বিবরণ"
+      },
+      "fields": [
+        {
+          "key": "title",
+          "type": "text",
+          "max": 70,
+          "label": {
+            "en": "Title shown in Google",
+            "bn": "গুগলে দেখানো শিরোনাম"
+          }
+        },
+        {
+          "key": "description",
+          "type": "textarea",
+          "max": 170,
+          "label": {
+            "en": "Short description shown in Google",
+            "bn": "গুগলে দেখানো ছোট বিবরণ"
+          }
+        }
+      ],
+      "lists": []
+    }
+  ],
+  "defaults": {
+    "header": {
+      "mark": "RT",
+      "b": "Rong Tuli Art School",
+      "small": "Art school · Bhowanipore"
+    },
+    "home": {
+      "photo": {
+        "src": "/demo/drawing/images/hero.jpg",
+        "alt": "Two girls drawing at a long table in an art class while the teacher sharpens a pencil"
+      },
+      "photo2": {
+        "src": "/demo/drawing/images/child-colour-pencils.jpg",
+        "alt": "Girl colouring a printed sheet with crayons at a low table"
+      },
+      "photo3": {
+        "src": "/demo/drawing/images/watercolour-hand.jpg",
+        "alt": "Hands painting a Pattachitra design on a tin cup with a fine brush"
+      },
+      "eyebrow": "Bhowanipore · Since 2009",
+      "h1": "Everyone can draw. We teach you how.",
+      "hero-p": "Pencil, watercolour and sketching classes for children from age 6 and adults of any age. Small batches, patient teachers, and a proper portfolio if you are aiming for an art college.",
+      "span": "WhatsApp us",
+      "span2": "Call now"
+    },
+    "about": {
+      "kicker": "About us",
+      "h2": "A two-room art school on Sarat Bose Road",
+      "photo": {
+        "src": "/demo/drawing/images/kids-art-class.jpg",
+        "alt": "A young girl in a blue shirt drawing with crayons beside her teacher"
+      },
+      "list": {
+        "items": [
+          {
+            "p": "Rong Tuli was started in 2009 by Debjani Ghosh, a Government College of Art and Craft graduate. The school has two rooms with north light and a shelf of 400 reference books."
+          },
+          {
+            "p": "We teach the old way. Look first, then draw. At the end of each term the work goes up on the wall and parents come to see it."
+          }
+        ]
+      },
+      "numstrip": {
+        "items": [
+          {
+            "b": "2009",
+            "span": "Teaching since"
+          },
+          {
+            "b": "8",
+            "span": "Students per batch, at most"
+          },
+          {
+            "b": "110",
+            "span": "Students this term"
+          }
+        ]
+      }
+    },
+    "services": {
+      "kicker": "Services",
+      "h2": "Courses and monthly fees",
+      "p": "Admission is ₹300, once, and includes a folder and a sketchbook. The trial class is free.",
+      "v1": {
+        "items": [
+          {
+            "photo": {
+              "src": "/demo/drawing/images/oil-pastels.jpg",
+              "alt": "Pattachitra scroll painting of deer, fish and birds"
+            },
+            "n": "01",
+            "h3": "Kids' drawing, age 6 to 12",
+            "p": "Shapes, shading, colour pencils and oil pastels, with one finished picture to take home each week.",
+            "price": "₹900 a month"
+          },
+          {
+            "photo": {
+              "src": "/demo/drawing/images/pencil-sketching.jpg",
+              "alt": "Artist's hand painting the eye of a clay idol with a fine brush"
+            },
+            "n": "02",
+            "h3": "Pencil and sketching",
+            "p": "Still life, perspective, light and shadow in graphite and charcoal, for age 13 and up.",
+            "price": "₹1,200 a month"
+          },
+          {
+            "photo": {
+              "src": "/demo/drawing/images/teacher-with-student.jpg",
+              "alt": "Woman in a red kurta painting an alpona design on the floor"
+            },
+            "n": "03",
+            "h3": "Watercolour",
+            "p": "Washes and wet-on-wet painting for age 14 and up, with one outdoor Sunday a month in winter.",
+            "price": "₹1,300 a month"
+          },
+          {
+            "photo": {
+              "src": "/demo/drawing/images/childrens-drawings-wall.jpg",
+              "alt": "Stack of hand-painted Pattachitra wooden plates"
+            },
+            "n": "04",
+            "h3": "Art college exam prep",
+            "p": "Timed object drawing, memory drawing, composition and a 20-sheet portfolio, with a mock test every month.",
+            "price": "₹2,500 a month"
+          },
+          {
+            "photo": {
+              "src": "/demo/drawing/images/adults-studio.jpg",
+              "alt": "Woman in a studio painting a large colourful mask"
+            },
+            "n": "05",
+            "h3": "Weekend hobby batch",
+            "p": "Saturday afternoons for adults, with no exams and no homework.",
+            "price": "₹1,000 a month"
+          },
+          {
+            "photo": {
+              "src": "/demo/drawing/images/watercolour-palette.jpg",
+              "alt": "Green alpona-style fish painted on paper with a brush beside it"
+            },
+            "n": "06",
+            "h3": "Short workshops",
+            "p": "Two-day workshops in the school holidays on alpona, charcoal portraits and urban sketching.",
+            "price": "₹600 to ₹900"
+          }
+        ]
+      }
+    },
+    "visit": {
+      "kicker": "Contact",
+      "h2": "Near Jadubabur Bazar, Bhowanipore",
+      "b": "Address",
+      "span": "45/1 Sarat Bose Road, 2nd floor, Bhowanipore, Kolkata 700025",
+      "b2": "Opening hours",
+      "b3": "Phone and WhatsApp",
+      "span2": "+91 12345 67890",
+      "span3": "WhatsApp us",
+      "span4": "Call now",
+      "span5": "Get directions",
+      "hours": {
+        "items": [
+          {
+            "span": "Monday to Friday",
+            "b": "4 pm – 9 pm"
+          },
+          {
+            "span": "Saturday",
+            "b": "10 am – 6 pm"
+          },
+          {
+            "span": "Sunday",
+            "b": "7 am – 12 noon"
+          }
+        ]
+      }
+    },
+    "footer": {
+      "b": "Rong Tuli Art School",
+      "p": "45/1 Sarat Bose Road, 2nd floor, Bhowanipore, Kolkata 700025",
+      "link": {
+        "text": "See the Grow plan version",
+        "href": "/demo/drawing"
+      }
+    },
+    "contact": {
+      "phone": "1234567890",
+      "whatsapp": "1234567890",
+      "whatsappText": "Hello, I saw the Rong Tuli Art School Care plan sample website and want one like it for my business.",
+      "maps": "https://www.google.com/maps/dir/?api=1&destination=Sarat%20Bose%20Road%2C%20Bhowanipore%2C%20Kolkata%20700025"
+    },
+    "seo": {
+      "title": "Rong Tuli Art School | Drawing Classes in Bhowanipore, Kolkata",
+      "description": "Drawing, watercolour and sketching classes for children and adults at Sarat Bose Road, Bhowanipore, Kolkata. Art college exam prep. Free trial class."
+    }
+  }
+}

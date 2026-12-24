@@ -1,0 +1,701 @@
+{
+  "site": "salon-care",
+  "template": "demo-html",
+  "version": 1,
+  "name": "Aalta Beauty Parlour",
+  "sections": [
+    {
+      "id": "header",
+      "label": {
+        "en": "Top bar",
+        "bn": "উপরের বার"
+      },
+      "fields": [
+        {
+          "key": "mark",
+          "type": "text",
+          "label": {
+            "en": "Line under the name",
+            "bn": "নামের নিচের লাইন"
+          }
+        },
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Business name",
+            "bn": "ব্যবসার নাম"
+          }
+        },
+        {
+          "key": "small",
+          "type": "text",
+          "label": {
+            "en": "Line under the name",
+            "bn": "নামের নিচের লাইন"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "home",
+      "label": {
+        "en": "Top banner",
+        "bn": "উপরের ব্যানার"
+      },
+      "fields": [
+        {
+          "key": "photo",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "photo2",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "photo3",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "eyebrow",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h1",
+          "type": "text",
+          "label": {
+            "en": "Main heading",
+            "bn": "মূল শিরোনাম"
+          }
+        },
+        {
+          "key": "hero-p",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "span",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "about",
+      "label": {
+        "en": "A ladies-only parlour in Jadavpur",
+        "bn": "A ladies-only parlour in Jadavpur"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "photo",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "900:900"
+        }
+      ],
+      "lists": [
+        {
+          "key": "list",
+          "label": {
+            "en": "A ladies-only parlour in Jadavpur",
+            "bn": "A ladies-only parlour in Jadavpur"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "p",
+              "type": "textarea",
+              "label": {
+                "en": "Paragraph",
+                "bn": "অনুচ্ছেদ"
+              }
+            }
+          ]
+        },
+        {
+          "key": "numstrip",
+          "label": {
+            "en": "Items in this list",
+            "bn": "এই তালিকার আইটেম"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "b",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "span",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "services",
+      "label": {
+        "en": "Six things, done properly",
+        "bn": "Six things, done properly"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "p",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "v1",
+          "label": {
+            "en": "Six things, done properly",
+            "bn": "Six things, done properly"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "photo",
+              "type": "image",
+              "label": {
+                "en": "Photo",
+                "bn": "ছবি"
+              },
+              "aspect": "800:600"
+            },
+            {
+              "key": "n",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "h3",
+              "type": "text",
+              "label": {
+                "en": "Sub heading",
+                "bn": "উপ-শিরোনাম"
+              }
+            },
+            {
+              "key": "p",
+              "type": "textarea",
+              "label": {
+                "en": "Paragraph",
+                "bn": "অনুচ্ছেদ"
+              }
+            },
+            {
+              "key": "price",
+              "type": "text",
+              "label": {
+                "en": "Price",
+                "bn": "দাম"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visit",
+      "label": {
+        "en": "Two minutes from Jadavpur 8B bus stand",
+        "bn": "Two minutes from Jadavpur 8B bus stand"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span",
+          "type": "textarea",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "b2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "b3",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span3",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span4",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span5",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "hours",
+          "label": {
+            "en": "Items in this list",
+            "bn": "এই তালিকার আইটেম"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "span",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "b",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "footer",
+      "label": {
+        "en": "Bottom of the page",
+        "bn": "পাতার নিচের অংশ"
+      },
+      "fields": [
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "p",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "link",
+          "type": "link",
+          "label": {
+            "en": "Button and link",
+            "bn": "বোতাম ও লিংক"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "contact",
+      "label": {
+        "en": "Phone, WhatsApp, map and social links",
+        "bn": "ফোন, হোয়াটসঅ্যাপ, মানচিত্র ও সোশ্যাল লিংক"
+      },
+      "fields": [
+        {
+          "key": "phone",
+          "type": "phone",
+          "label": {
+            "en": "Phone number for calls",
+            "bn": "কল করার ফোন নম্বর"
+          },
+          "help": {
+            "en": "Every call button on the website uses this number.",
+            "bn": "ওয়েবসাইটের সব কল বোতামে এই নম্বর ব্যবহার হয়।"
+          }
+        },
+        {
+          "key": "whatsapp",
+          "type": "whatsapp",
+          "label": {
+            "en": "WhatsApp number",
+            "bn": "হোয়াটসঅ্যাপ নম্বর"
+          },
+          "help": {
+            "en": "Every WhatsApp button on the website opens a chat with this number.",
+            "bn": "ওয়েবসাইটের সব হোয়াটসঅ্যাপ বোতাম এই নম্বরে চ্যাট খোলে।"
+          }
+        },
+        {
+          "key": "whatsappText",
+          "type": "textarea",
+          "label": {
+            "en": "Ready-made WhatsApp message",
+            "bn": "আগে থেকে লেখা হোয়াটসঅ্যাপ বার্তা"
+          },
+          "help": {
+            "en": "The message a customer sees typed out when they tap a WhatsApp button.",
+            "bn": "গ্রাহক হোয়াটসঅ্যাপ বোতামে চাপ দিলে এই বার্তা লেখা থাকবে।"
+          }
+        },
+        {
+          "key": "maps",
+          "type": "map",
+          "label": {
+            "en": "Google Maps link",
+            "bn": "গুগল ম্যাপ লিংক"
+          },
+          "help": {
+            "en": "Open Google Maps, find your shop, tap Share and paste the link here.",
+            "bn": "গুগল ম্যাপে আপনার দোকান খুঁজে Share চেপে লিংকটি এখানে বসান।"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "seo",
+      "label": {
+        "en": "Google title and description",
+        "bn": "গুগলের শিরোনাম ও বিবরণ"
+      },
+      "fields": [
+        {
+          "key": "title",
+          "type": "text",
+          "max": 70,
+          "label": {
+            "en": "Title shown in Google",
+            "bn": "গুগলে দেখানো শিরোনাম"
+          }
+        },
+        {
+          "key": "description",
+          "type": "textarea",
+          "max": 170,
+          "label": {
+            "en": "Short description shown in Google",
+            "bn": "গুগলে দেখানো ছোট বিবরণ"
+          }
+        }
+      ],
+      "lists": []
+    }
+  ],
+  "defaults": {
+    "header": {
+      "mark": "AB",
+      "b": "Aalta Beauty Parlour",
+      "small": "Ladies' salon · Jadavpur"
+    },
+    "home": {
+      "photo": {
+        "src": "/demo/salon/images/hero.jpg",
+        "alt": "A young woman with a fresh layered haircut, smiling in the salon chair"
+      },
+      "photo2": {
+        "src": "/demo/salon/images/bridal-eyeliner.jpg",
+        "alt": "Our make-up artist shaping a bride's eyebrow with a fine brush"
+      },
+      "photo3": {
+        "src": "/demo/salon/images/bengali-bride.jpg",
+        "alt": "A Bengali bride in red Benarasi with mukut, chandan on the forehead and gold jewellery"
+      },
+      "eyebrow": "Ladies only · Jadavpur · Since 2011",
+      "h1": "Look your best, for every occasion.",
+      "hero-p": "Haircuts, facials, threading, hair spa, mehendi and bridal make-up, at prices written on the wall. Send a WhatsApp message and we will hold a chair for you.",
+      "span": "WhatsApp us",
+      "span2": "Call now"
+    },
+    "about": {
+      "kicker": "About us",
+      "h2": "A ladies-only parlour in Jadavpur",
+      "photo": {
+        "src": "/demo/salon/images/bridal-makeup-artist.jpg",
+        "alt": "Our artist brushing blush on a bride in a blue and red silk saree"
+      },
+      "list": {
+        "items": [
+          {
+            "p": "Aalta Beauty Parlour has been in Jadavpur since 2011. Our staff and our customers are all ladies, and the door is curtained from the street."
+          },
+          {
+            "p": "We take two brides a day, no more, so nobody is rushed. The same artist does your trial and your wedding."
+          }
+        ]
+      },
+      "numstrip": {
+        "items": [
+          {
+            "b": "2011",
+            "span": "Open in Jadavpur"
+          },
+          {
+            "b": "7 days",
+            "span": "Open every day"
+          },
+          {
+            "b": "2 brides",
+            "span": "A day, no more"
+          }
+        ]
+      }
+    },
+    "services": {
+      "kicker": "Services",
+      "h2": "Six things, done properly",
+      "p": "The price is the same as on our wall, with GST included. Hair prices are for shoulder length.",
+      "v1": {
+        "items": [
+          {
+            "photo": {
+              "src": "/demo/salon/images/hair-curls.jpg",
+              "alt": "Soft brown curls after a blow-dry"
+            },
+            "n": "01",
+            "h3": "Haircut and styling",
+            "p": "Trims, layers, step cuts, kids' cuts, blow-dry and ironing.",
+            "price": "From ₹250"
+          },
+          {
+            "photo": {
+              "src": "/demo/salon/images/makeup-station.jpg",
+              "alt": "Our make-up artist working at a client's eye with a clean brush, the station laid out behind"
+            },
+            "n": "02",
+            "h3": "Facial and clean-up",
+            "p": "Fruit, gold, de-tan and oxygen facials, or a clean-up when you only have half an hour.",
+            "price": "From ₹450"
+          },
+          {
+            "photo": {
+              "src": "/demo/salon/images/mehendi-bridal-arms.jpg",
+              "alt": "A bride holding mehendi-covered arms across her face, the design running to the elbow"
+            },
+            "n": "03",
+            "h3": "Bridal make-up",
+            "p": "HD or airbrush make-up with saree draping and hair, and one full trial before the wedding.",
+            "price": "From ₹8,500"
+          },
+          {
+            "photo": {
+              "src": "/demo/salon/images/mehendi-bangles.jpg",
+              "alt": "Mehendi on a hand wearing gold and blue bangles"
+            },
+            "n": "04",
+            "h3": "Mehendi",
+            "p": "Natural cone mehendi for both hands, hands and feet, and full bridal designs.",
+            "price": "From ₹300"
+          },
+          {
+            "photo": {
+              "src": "/demo/salon/images/haldi-bride.jpg",
+              "alt": "A bride laughing at her haldi ceremony in yellow and pink"
+            },
+            "n": "05",
+            "h3": "Threading and waxing",
+            "p": "Eyebrows, upper lip and full face threading, and honey or rica wax for arms and legs.",
+            "price": "From ₹99"
+          },
+          {
+            "photo": {
+              "src": "/demo/salon/images/hair-highlights.jpg",
+              "alt": "Caramel highlights on long dark hair"
+            },
+            "n": "06",
+            "h3": "Hair spa and colour",
+            "p": "Deep-conditioning spa, keratin, global colour and highlights, with a patch test the day before any colour.",
+            "price": "From ₹900"
+          }
+        ]
+      }
+    },
+    "visit": {
+      "kicker": "Contact",
+      "h2": "Two minutes from Jadavpur 8B bus stand",
+      "b": "Address",
+      "span": "41A Raja Subodh Mullick Road, Jadavpur, Kolkata 700032. First floor, above the pharmacy. Lift available.",
+      "b2": "Opening hours",
+      "b3": "Phone and WhatsApp",
+      "span2": "+91 12345 67890",
+      "span3": "WhatsApp us",
+      "span4": "Call now",
+      "span5": "Get directions",
+      "hours": {
+        "items": [
+          {
+            "span": "Monday to Saturday",
+            "b": "10:00 am – 8:00 pm"
+          },
+          {
+            "span": "Sunday",
+            "b": "10:00 am – 5:00 pm"
+          },
+          {
+            "span": "Bridal appointments",
+            "b": "From 5:00 am, by booking"
+          }
+        ]
+      }
+    },
+    "footer": {
+      "b": "Aalta Beauty Parlour",
+      "p": "41A Raja Subodh Mullick Road, Jadavpur, Kolkata 700032. First floor, above the pharmacy. Lift available.",
+      "link": {
+        "text": "See the Grow plan version",
+        "href": "/demo/salon"
+      }
+    },
+    "contact": {
+      "phone": "1234567890",
+      "whatsapp": "1234567890",
+      "whatsappText": "Hello, I saw the Aalta Beauty Parlour Care plan sample website and want one like it for my business.",
+      "maps": "https://www.google.com/maps/dir/?api=1&destination=41A%20Raja%20Subodh%20Mullick%20Road%2C%20Jadavpur%2C%20Kolkata%20700032"
+    },
+    "seo": {
+      "title": "Aalta Beauty Parlour | Ladies' Salon in Jadavpur, Kolkata",
+      "description": "Ladies-only salon in Jadavpur, Kolkata. Haircut, facial, threading, hair spa, mehendi and bridal make-up at fixed prices. Book on WhatsApp."
+    }
+  }
+}

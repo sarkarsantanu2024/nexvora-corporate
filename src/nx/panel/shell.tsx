@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import type { ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { b } from "../biz/i18n";
 import { sectorForSite } from "../biz/sectors";
 import { t } from "../i18n";
@@ -47,17 +47,28 @@ export function moduleHref(site: string, key: ModuleKey) {
   return key === "website" ? `/panel/${site}` : `/panel/${site}/app/${key}`;
 }
 
+/** True inside the free builder's studio, which has its own toolbar and help. */
+export function useEmbedded(site: string): boolean {
+  const [on, setOn] = useState(false);
+  useEffect(() => {
+    setOn(site.startsWith("fb-") && window.parent !== window);
+  }, [site]);
+  return on;
+}
+
 export function PanelShell({ active, title, back, children, wide = true }: { active: ModuleKey; title?: ReactNode; back?: string; children: ReactNode; wide?: boolean }) {
   const { schema, lang, setLang, site, siteHref, storage, admin } = useSite();
   const { access, loaded } = useAccess(site);
   const open = admin || access.dashboard;
   // A client with the dashboard but no editing does not see "My website".
   const menu = menuFor(site, lang).filter((m) => m.key !== "website" || admin || !loaded || access.edit || !access.dashboard);
+  const embedded = useEmbedded(site);
   const logout = async () => {
     if (storage === "neon") await fetch("/api/nx/session", { method: "DELETE" });
     else clearDemoSession(site);
     window.location.href = siteHref;
   };
+  if (embedded) return <main className="px-3 py-4 pb-16 sm:px-4">{children}</main>;
   return (
     <>
       <TopBar
