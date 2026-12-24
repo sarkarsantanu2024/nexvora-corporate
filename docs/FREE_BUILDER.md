@@ -15,12 +15,24 @@ Written 2026-12-24. For whoever maintains the site next.
      Marketing consent is a separate box and optional.
 4. Gets a **private link** once (`/free/open/<secret>`). It logs them in on any
    device without the PIN.
-5. Lands on **/free/designs** (40 ready websites in 14 groups). Their own kind of
-   business opens first. Each card can be previewed at computer, tablet or phone
-   width. "Use this website" fills it with their business name, phone, WhatsApp
-   and a Google Maps link, then opens the studio.
+5. Lands on **/free/designs**: 32 ready websites in 14 groups. They are the **Care
+   plan one-page websites** (`/demo/<business>/care/`: top banner, about,
+   services, address with map, footer), not the bigger Grow plan demos. Their
+   own kind of business opens first. Each card can be previewed at computer,
+   tablet or phone width. "Use this website" fills in their business name, the
+   initials in the round badge, their address, phone, WhatsApp and a Google Maps
+   link, then opens the studio.
 6. **/free/studio**: the edit panel on the left and the live website on the right.
    - Device switch: computer, tablet or phone.
+   - Every part of the website shows an **Edit** mark and an outline on hover.
+     Clicking anywhere on the right opens that part on the left; links in the
+     preview do not navigate.
+   - **Logo:** the Top bar has a "Logo (optional)" photo field. The logo takes the
+     place of the round initials badge.
+   - The address section also holds the **Google Maps link**, phone and WhatsApp.
+     A full Google Maps place link puts the exact pin on the map. A Share link
+     (`maps.app.goo.gl`) is followed once when saving to get the full link.
+     Typed words become a map search, so they never block saving.
    - Every change saves by itself, and the preview reloads in place.
    - Undo and Redo work on single changes.
    - Photo upload works as in the client panel.
@@ -41,11 +53,13 @@ The builder reuses the existing edit-panel ("nx") system rather than adding a
 second editor.
 
 - **Each customer's website is an nx client site.** It has a row in `nx_sites`
-  with `template = <demo slug>`, a random site id `fb-xxxxxxxxxxxx` and
+  with `template = <business>-care` (schema `src/nx/demos/<business>-care.json`,
+  made by `node scripts/nx-annotate.mjs <business>-care`), a random site id `fb-xxxxxxxxxxxx` and
   `url = /w/<site>`. The content lives in `nx_content` like every client's.
-- **`/w/<site>`** (`src/app/w/[site]/route.ts`) serves the template demo's own
+- **`/w/<site>`** (`src/app/w/[site]/route.ts`) serves the Care page's own
   HTML with the customer's site id in `<meta name="nx-site">`. It removes the
-  "sample website" strip and script, and `public/nx/nx-content.js` fills in the
+  "Care plan sample" strip, its script and the "this is a sample" footer line,
+  and `public/nx/nx-content.js` fills in the
   customer's content.
   - Before going live, only the customer and Nexvora can open it, it always
     shows the draft, and it is noindex.
@@ -55,7 +69,14 @@ second editor.
   - `src/nx/panel/provider.tsx` posts `nx:saved` and `nx:edits` to the studio,
     and accepts `nx:undo-edit` and `nx:redo-edit`.
   - `nx-content.js` reloads on `nx:reload` when opened with `?nx-frame=1`, keeping
-    the scroll position.
+    the scroll position. In that mode it adds the Edit marks and posts
+    `nx:pick {section}` on a click. The studio passes it to the panel as
+    `nx:open-section`, and the panel goes to `/panel/<site>/<section>`.
+  - Free-builder sites get the extra `header.logo` field in `clientSchema`
+    (`src/nx/schemas.ts`).
+  - Accounts made while the builder used the full demos are moved to the
+    one-page version of their design the next time the studio opens. Their old
+    work is kept under "Saved copies".
   - In the frame, the panel's top bar, business menu and Publish buttons are
     hidden (`useEmbedded`).
 - **Customers and projects** are in `src/free/store.ts`. The Neon tables are made
@@ -97,6 +118,11 @@ second editor.
 - **Home page:** a new section after the hero shows sample websites turning over
   on a laptop and a phone. It plays by itself, stops on hover, focus or reduced
   motion, has arrows, dots and swipe, and links to /free.
+- **Care pages are wider** to match the full demos: 1560px content, a bigger
+  hero, a wider banner card and wider text. The change is in
+  `scripts/care-demos/build.mjs`; rebuild with `node scripts/care-demos/build.mjs`,
+  then re-annotate with `node scripts/nx-annotate.mjs <all>-care`.
+- **Terms and privacy** in the form open as a normal new browser tab.
 - **Leads sheet:** `scripts/leads/google-sheet.gs` adds a **"Free builder"** tab
   with one row per registration and a status dropdown.
 

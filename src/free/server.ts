@@ -6,7 +6,7 @@ import { DEMO_SCHEMAS } from "@/nx/demos";
 import { getStore } from "@/nx/store";
 import type { SiteContent, SiteSchema, ItemValue } from "@/nx/types";
 import { isListValue } from "@/nx/types";
-import { validateContent } from "@/nx/schemas";
+import { clientSchema, validateContent } from "@/nx/schemas";
 import { getCustomer, latestVersionFor, projectForCustomer, saveVersion, setProjectTemplate, type Customer, type Project } from "./store";
 
 const FB_PREFIX = "fb:";
@@ -55,11 +55,32 @@ export function addressLine(c: Customer): string {
  * WhatsApp and map point at them. Everything else stays as the demo wrote it,
  * so the design is untouched and the customer edits from a full page.
  */
+/** "Kahi Khai Restaurant" -> "KK"; one word -> its first two letters. */
+export function initials(name: string): string {
+  // Words that hold a letter or digit (Latin, Bengali or Devanagari).
+  const word = new RegExp("[A-Za-z0-9\u0980-\u09FF\u0900-\u097F]");
+  const words = name.trim().split(/\s+/).filter((w) => word.test(w));
+  const first = (w: string) => Array.from(w).find((ch) => word.test(ch)) ?? "";
+  const s = words.length > 1 ? first(words[0]) + first(words[1]) : Array.from(words[0] ?? "").slice(0, 2).join("");
+  return s.toUpperCase() || "•";
+}
+
 export function prefill(schema: SiteSchema, c: Customer): SiteContent {
   const demoName = DEMO_SCHEMAS[schema.site]?.name ?? schema.name;
   const out: SiteContent = {};
+  // The one-page designs print the sample's address (also the footer line)
+  // and phone number as text: those become the customer's too.
+  const demoDefaults = DEMO_SCHEMAS[schema.site]?.defaults ?? {};
+  const demoAddress = schema.site.endsWith("-care") ? String((demoDefaults.footer as Record<string, unknown> | undefined)?.p ?? "") : "";
+  const demoPhone = String((demoDefaults.contact as Record<string, unknown> | undefined)?.phone ?? "").replace(/\D/g, "").slice(-10);
+  const show = (d: string) => `+91 ${d.slice(0, 5)} ${d.slice(5)}`;
+  const pairs: [string, string][] = [
+    [demoName, c.businessName],
+    [demoAddress, addressLine(c)],
+    ...(demoPhone.length === 10 ? ([[show(demoPhone), show(c.phone)]] as [string, string][]) : []),
+  ];
   const swap = (v: unknown): unknown => {
-    if (typeof v === "string") return replaceAll(v, demoName, c.businessName);
+    if (typeof v === "string") return pairs.reduce((s, [from, to]) => (from.length > 6 ? replaceAll(s, from, to) : s), v);
     if (v && typeof v === "object" && !Array.isArray(v)) {
       const o = v as Record<string, unknown>;
       if ("text" in o || "alt" in o) return Object.fromEntries(Object.entries(o).map(([k, x]) => [k, k === "src" || k === "href" ? x : swap(x)]));
@@ -82,6 +103,9 @@ export function prefill(schema: SiteSchema, c: Customer): SiteContent {
     }
     if (Object.keys(o).length) out[sec.id] = { ...(out[sec.id] ?? {}), ...o } as SiteContent[string];
   }
+  // The round badge in the top bar shows the business's initials.
+  const header = schema.sections.find((s) => s.id === "header");
+  if (header?.fields.some((f) => f.key === "mark")) out.header = { ...(out.header ?? {}), mark: initials(c.businessName) } as SiteContent[string];
   const contact = schema.sections.find((s) => s.id === "contact" && s.fields.some((f) => f.type === "phone"));
   if (contact) {
     const has = (k: string) => contact.fields.some((f) => f.key === k);
@@ -106,7 +130,8 @@ export function prefill(schema: SiteSchema, c: Customer): SiteContent {
 export async function applyTemplate(customer: Customer, project: Project, template: string) {
   const store = getStore();
   if (!store) throw new Error("No storage configured");
-  const schema = { ...DEMO_SCHEMAS[template], site: project.site, name: customer.businessName, url: `/w/${project.site}` };
+  const schema = clientSchema({ site: project.site, name: customer.businessName, template, url: `/w/${project.site}`, phone: customer.phone, createdAt: project.createdAt });
+  if (!schema) throw new Error(`Unknown template ${template}`);
   if (project.template && project.template !== template) {
     const current = await store.get(project.site, "draft");
     if (current) await saveVersion(project.site, project.template, current, "Before switching design");

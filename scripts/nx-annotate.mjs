@@ -25,6 +25,14 @@
 //
 // Running it again is safe: ids that already exist are kept, and only new
 // content gets a new id.
+//
+// The Care plan one-page samples (public/demo/<slug>/care/index.html, built
+// by scripts/care-demos/build.mjs) are sites of their own, named
+// "<slug>-care": the free website builder (/free) starts from them.
+//
+//   npm run nx:annotate restaurant-care   one Care page
+//
+// After rebuilding Care pages with build.mjs, run this again for them.
 
 import fs from "node:fs";
 import path from "node:path";
@@ -356,8 +364,22 @@ function sectionLabel(sec, index) {
   return [`Section ${index}`, `অংশ ${index}`];
 }
 
+/** Where a site's page is: the demo itself, or its Care one-pager for "<slug>-care". */
+function siteFile(slug) {
+  return slug.endsWith("-care") ? path.join(DEMO_DIR, slug.slice(0, -5), "care", "index.html") : path.join(DEMO_DIR, slug, "index.html");
+}
+/** Every demo, and every Care one-pager, that has a page. */
+function allSites() {
+  const out = [];
+  for (const d of fs.readdirSync(DEMO_DIR)) {
+    if (fs.existsSync(path.join(DEMO_DIR, d, "index.html"))) out.push(d);
+    if (fs.existsSync(path.join(DEMO_DIR, d, "care", "index.html"))) out.push(`${d}-care`);
+  }
+  return out.sort();
+}
+
 function annotate(slug) {
-  const file = path.join(DEMO_DIR, slug, "index.html");
+  const file = siteFile(slug);
   if (!fs.existsSync(file)) return null;
   const html = fs.readFileSync(file, "utf8");
   const root = parse(html, { comment: true, blockTextElements: { script: true, style: true, noscript: true, pre: true } });
@@ -392,6 +414,12 @@ function annotate(slug) {
     const existingId = sec.getAttribute("data-nx-section");
     let id = existingId || sec.getAttribute("id") || (sec.rawTagName === "header" ? "header" : sec.rawTagName === "footer" ? "footer" : `section-${i + 1}`);
     id = slugify(id);
+    // "contact" and "seo" belong to the page-wide sections added at the end
+    // (phone / WhatsApp / map, Google text). A page section of the same name
+    // gets another id, so the panel never shows two sections with one id.
+    // Ids already written into a page are kept as they are.
+    if (!existingId && id === "contact") id = "visit";
+    if (!existingId && id === "seo") id = "seo-section";
     let n = 2;
     const base = id;
     while (usedSectionIds.has(id)) id = `${base}-${n++}`;
@@ -571,12 +599,12 @@ function writeIndex(slugs) {
 }
 
 const args = process.argv.slice(2);
-const slugs = (args.length ? args : fs.readdirSync(DEMO_DIR)).filter((s) => fs.existsSync(path.join(DEMO_DIR, s, "index.html"))).sort();
+const slugs = (args.length ? args : allSites()).filter((s) => fs.existsSync(siteFile(s))).sort();
 const results = [];
 for (const slug of slugs) {
   const r = annotate(slug);
   if (r) results.push(r);
 }
-const all = fs.readdirSync(DEMO_DIR).filter((s) => fs.existsSync(path.join(DEMO_DIR, s, "index.html"))).sort();
+const all = allSites();
 writeIndex(all.filter((s) => fs.existsSync(path.join(OUT_DIR, `${s}.json`))));
 console.table(results);

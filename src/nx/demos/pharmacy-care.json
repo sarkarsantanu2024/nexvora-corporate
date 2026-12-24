@@ -1,0 +1,677 @@
+{
+  "site": "pharmacy-care",
+  "template": "demo-html",
+  "version": 1,
+  "name": "Bhattacharya Medical Hall",
+  "sections": [
+    {
+      "id": "header",
+      "label": {
+        "en": "Top bar",
+        "bn": "উপরের বার"
+      },
+      "fields": [
+        {
+          "key": "mark",
+          "type": "text",
+          "label": {
+            "en": "Line under the name",
+            "bn": "নামের নিচের লাইন"
+          }
+        },
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Business name",
+            "bn": "ব্যবসার নাম"
+          }
+        },
+        {
+          "key": "small",
+          "type": "text",
+          "label": {
+            "en": "Line under the name",
+            "bn": "নামের নিচের লাইন"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "home",
+      "label": {
+        "en": "Top banner",
+        "bn": "উপরের ব্যানার"
+      },
+      "fields": [
+        {
+          "key": "photo",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "photo2",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "photo3",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "eyebrow",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h1",
+          "type": "text",
+          "label": {
+            "en": "Main heading",
+            "bn": "মূল শিরোনাম"
+          }
+        },
+        {
+          "key": "hero-p",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "span",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "about",
+      "label": {
+        "en": "One counter on Diamond Harbour Road since 1989",
+        "bn": "One counter on Diamond Harbour Road since 1989"
+      },
+      "fields": [
+        {
+          "key": "photo",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "900:900"
+        },
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "list",
+          "label": {
+            "en": "One counter on Diamond Harbour Road since 1989",
+            "bn": "One counter on Diamond Harbour Road since 1989"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "p",
+              "type": "textarea",
+              "label": {
+                "en": "Paragraph",
+                "bn": "অনুচ্ছেদ"
+              }
+            }
+          ]
+        },
+        {
+          "key": "ticks",
+          "label": {
+            "en": "One counter on Diamond Harbour Road since 1989",
+            "bn": "One counter on Diamond Harbour Road since 1989"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "span",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              },
+              "html": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "services",
+      "label": {
+        "en": "More than handing over a strip",
+        "bn": "More than handing over a strip"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "p",
+          "type": "text",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "v2",
+          "label": {
+            "en": "More than handing over a strip",
+            "bn": "More than handing over a strip"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "photo",
+              "type": "image",
+              "label": {
+                "en": "Photo",
+                "bn": "ছবি"
+              },
+              "aspect": "800:600"
+            },
+            {
+              "key": "h3",
+              "type": "text",
+              "label": {
+                "en": "Sub heading",
+                "bn": "উপ-শিরোনাম"
+              }
+            },
+            {
+              "key": "p",
+              "type": "textarea",
+              "label": {
+                "en": "Paragraph",
+                "bn": "অনুচ্ছেদ"
+              }
+            },
+            {
+              "key": "b",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visit",
+      "label": {
+        "en": "On Diamond Harbour Road, at the Behala Chowrasta bus stop",
+        "bn": "On Diamond Harbour Road, at the Behala Chowrasta bus stop"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "b2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "b3",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span3",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span4",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span5",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "hours",
+          "label": {
+            "en": "Items in this list",
+            "bn": "এই তালিকার আইটেম"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "span",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "b",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "footer",
+      "label": {
+        "en": "Bottom of the page",
+        "bn": "পাতার নিচের অংশ"
+      },
+      "fields": [
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "p",
+          "type": "text",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "link",
+          "type": "link",
+          "label": {
+            "en": "Button and link",
+            "bn": "বোতাম ও লিংক"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "contact",
+      "label": {
+        "en": "Phone, WhatsApp, map and social links",
+        "bn": "ফোন, হোয়াটসঅ্যাপ, মানচিত্র ও সোশ্যাল লিংক"
+      },
+      "fields": [
+        {
+          "key": "phone",
+          "type": "phone",
+          "label": {
+            "en": "Phone number for calls",
+            "bn": "কল করার ফোন নম্বর"
+          },
+          "help": {
+            "en": "Every call button on the website uses this number.",
+            "bn": "ওয়েবসাইটের সব কল বোতামে এই নম্বর ব্যবহার হয়।"
+          }
+        },
+        {
+          "key": "whatsapp",
+          "type": "whatsapp",
+          "label": {
+            "en": "WhatsApp number",
+            "bn": "হোয়াটসঅ্যাপ নম্বর"
+          },
+          "help": {
+            "en": "Every WhatsApp button on the website opens a chat with this number.",
+            "bn": "ওয়েবসাইটের সব হোয়াটসঅ্যাপ বোতাম এই নম্বরে চ্যাট খোলে।"
+          }
+        },
+        {
+          "key": "whatsappText",
+          "type": "textarea",
+          "label": {
+            "en": "Ready-made WhatsApp message",
+            "bn": "আগে থেকে লেখা হোয়াটসঅ্যাপ বার্তা"
+          },
+          "help": {
+            "en": "The message a customer sees typed out when they tap a WhatsApp button.",
+            "bn": "গ্রাহক হোয়াটসঅ্যাপ বোতামে চাপ দিলে এই বার্তা লেখা থাকবে।"
+          }
+        },
+        {
+          "key": "maps",
+          "type": "map",
+          "label": {
+            "en": "Google Maps link",
+            "bn": "গুগল ম্যাপ লিংক"
+          },
+          "help": {
+            "en": "Open Google Maps, find your shop, tap Share and paste the link here.",
+            "bn": "গুগল ম্যাপে আপনার দোকান খুঁজে Share চেপে লিংকটি এখানে বসান।"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "seo",
+      "label": {
+        "en": "Google title and description",
+        "bn": "গুগলের শিরোনাম ও বিবরণ"
+      },
+      "fields": [
+        {
+          "key": "title",
+          "type": "text",
+          "max": 70,
+          "label": {
+            "en": "Title shown in Google",
+            "bn": "গুগলে দেখানো শিরোনাম"
+          }
+        },
+        {
+          "key": "description",
+          "type": "textarea",
+          "max": 170,
+          "label": {
+            "en": "Short description shown in Google",
+            "bn": "গুগলে দেখানো ছোট বিবরণ"
+          }
+        }
+      ],
+      "lists": []
+    }
+  ],
+  "defaults": {
+    "header": {
+      "mark": "BM",
+      "b": "Bhattacharya Medical Hall",
+      "small": "Medicines · Behala"
+    },
+    "home": {
+      "photo": {
+        "src": "/demo/pharmacy/images/hero.jpg",
+        "alt": "A pharmacist standing behind the counter with shelves of medicine boxes behind him"
+      },
+      "photo2": {
+        "src": "/demo/pharmacy/images/shelves-stock.jpg",
+        "alt": "The pharmacist reaches for a medicine box on a high shelf"
+      },
+      "photo3": {
+        "src": "/demo/pharmacy/images/counter-computer.jpg",
+        "alt": "A pharmacist checks stock on the computer at the counter"
+      },
+      "eyebrow": "Behala · Open 7:30 am to midnight",
+      "h1": "Your prescription, at your door in under two hours.",
+      "hero-p": "A medicine shop on Diamond Harbour Road since 1989. Send a photo of the prescription on WhatsApp and we deliver across Behala. Generic options, baby products, and BP and sugar check at the counter.",
+      "span": "WhatsApp us",
+      "span2": "Call now"
+    },
+    "about": {
+      "photo": {
+        "src": "/demo/pharmacy/images/pharmacist-shelf.jpg",
+        "alt": "The pharmacist reading a label in front of the medicine shelves"
+      },
+      "kicker": "About us",
+      "h2": "One counter on Diamond Harbour Road since 1989",
+      "list": {
+        "items": [
+          {
+            "p": "Bhattacharya Medical Hall is run by the same family, on the same corner. A registered pharmacist is at the counter during all hours, so you can ask about doses, timings and what goes with food."
+          },
+          {
+            "p": "We are open late every night, including Sundays and pujo. After 11 the shutter is half down, but someone is inside till midnight."
+          }
+        ]
+      },
+      "ticks": {
+        "items": [
+          {
+            "span": "<b>1989</b> Same family, same corner"
+          },
+          {
+            "span": "<b>2 hrs</b> Delivery inside Behala"
+          },
+          {
+            "span": "<b>Midnight</b> Open every night"
+          }
+        ]
+      }
+    },
+    "services": {
+      "kicker": "Services",
+      "h2": "More than handing over a strip",
+      "p": "Send a photo of the prescription on WhatsApp. We confirm the bill before we send anything.",
+      "v2": {
+        "items": [
+          {
+            "photo": {
+              "src": "/demo/pharmacy/images/blister-packs.jpg",
+              "alt": "Colourful tablet strips in a row"
+            },
+            "h3": "Prescription medicines",
+            "p": "Allopathic medicines of all the usual companies. If something is not in stock, we get it by the evening or the next morning.",
+            "b": "Ask us"
+          },
+          {
+            "photo": {
+              "src": "/demo/pharmacy/images/bp-reading.jpg",
+              "alt": "A finger presses the button on a digital blood pressure monitor on the counter"
+            },
+            "h3": "Home delivery",
+            "p": "Inside Behala in two hours, in a sealed bag with the printed bill. Pay by cash or UPI at the door.",
+            "b": "Free above ₹500"
+          },
+          {
+            "photo": {
+              "src": "/demo/pharmacy/images/sugar-check.jpg",
+              "alt": "A gloved hand pricks a fingertip with a lancet pen for a sugar test"
+            },
+            "h3": "Generic medicines",
+            "p": "Same salt, lower price. We show you both options side by side, and the choice is yours and your doctor's.",
+            "b": "Ask us"
+          },
+          {
+            "photo": {
+              "src": "/demo/pharmacy/images/bp-monitor.jpg",
+              "alt": "A digital blood pressure monitor on a white table"
+            },
+            "h3": "BP and sugar check",
+            "p": "Digital blood pressure and finger-prick sugar at the counter, with the reading written on a card for your doctor.",
+            "b": "BP free, sugar ₹30"
+          },
+          {
+            "photo": {
+              "src": "/demo/pharmacy/images/formula-scoop.jpg",
+              "alt": "A scoop of baby formula powder beside a feeding bottle"
+            },
+            "h3": "Baby and mother care",
+            "p": "Formula, diapers, wipes, feeding bottles, gripe water and the vitamin drops paediatricians prescribe.",
+            "b": "Ask us"
+          },
+          {
+            "photo": {
+              "src": "/demo/pharmacy/images/capsules.jpg",
+              "alt": "Capsules in a blister strip, close up"
+            },
+            "h3": "Monthly medicine box",
+            "p": "For parents who take the same medicines every month. We pack, label by time of day and deliver before the old strip runs out.",
+            "b": "From ₹99 a month"
+          }
+        ]
+      }
+    },
+    "visit": {
+      "kicker": "Contact",
+      "h2": "On Diamond Harbour Road, at the Behala Chowrasta bus stop",
+      "b": "Address",
+      "span": "118 Diamond Harbour Road, Behala, Kolkata 700034",
+      "b2": "Opening hours",
+      "b3": "Phone and WhatsApp",
+      "span2": "+91 12345 67890",
+      "span3": "WhatsApp us",
+      "span4": "Call now",
+      "span5": "Get directions",
+      "hours": {
+        "items": [
+          {
+            "span": "Shop, every day",
+            "b": "7:30 am – 12 midnight"
+          },
+          {
+            "span": "Home delivery",
+            "b": "7:30 am – 11 pm"
+          },
+          {
+            "span": "Injections, Mon to Sat",
+            "b": "10 am – 1 pm, 6 – 8 pm"
+          }
+        ]
+      }
+    },
+    "footer": {
+      "b": "Bhattacharya Medical Hall",
+      "p": "118 Diamond Harbour Road, Behala, Kolkata 700034",
+      "link": {
+        "text": "See the Grow plan version",
+        "href": "/demo/pharmacy"
+      }
+    },
+    "contact": {
+      "phone": "1234567890",
+      "whatsapp": "1234567890",
+      "whatsappText": "Hello, I saw the Bhattacharya Medical Hall Care plan sample website and want one like it for my business.",
+      "maps": "https://www.google.com/maps/dir/?api=1&destination=Diamond%20Harbour%20Road%2C%20Behala%2C%20Kolkata%20700034"
+    },
+    "seo": {
+      "title": "Bhattacharya Medical Hall | Medicine Shop in Behala, Kolkata",
+      "description": "Medicine shop on Diamond Harbour Road, Behala, open till midnight. Send a prescription on WhatsApp for home delivery."
+    }
+  }
+}

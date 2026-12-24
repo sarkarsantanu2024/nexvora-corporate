@@ -1,0 +1,701 @@
+{
+  "site": "event-decorator-care",
+  "template": "demo-html",
+  "version": 1,
+  "name": "Sanyal Decorators & Tent House",
+  "sections": [
+    {
+      "id": "header",
+      "label": {
+        "en": "Top bar",
+        "bn": "উপরের বার"
+      },
+      "fields": [
+        {
+          "key": "mark",
+          "type": "text",
+          "label": {
+            "en": "Line under the name",
+            "bn": "নামের নিচের লাইন"
+          }
+        },
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Business name",
+            "bn": "ব্যবসার নাম"
+          }
+        },
+        {
+          "key": "small",
+          "type": "text",
+          "label": {
+            "en": "Line under the name",
+            "bn": "নামের নিচের লাইন"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "home",
+      "label": {
+        "en": "Top banner",
+        "bn": "উপরের ব্যানার"
+      },
+      "fields": [
+        {
+          "key": "photo",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "photo2",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "photo3",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "eyebrow",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h1",
+          "type": "text",
+          "label": {
+            "en": "Main heading",
+            "bn": "মূল শিরোনাম"
+          }
+        },
+        {
+          "key": "hero-p",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "span",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "about",
+      "label": {
+        "en": "One team from the first flower to the last chair",
+        "bn": "One team from the first flower to the last chair"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "photo",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "900:900"
+        }
+      ],
+      "lists": [
+        {
+          "key": "list",
+          "label": {
+            "en": "One team from the first flower to the last chair",
+            "bn": "One team from the first flower to the last chair"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "p",
+              "type": "textarea",
+              "label": {
+                "en": "Paragraph",
+                "bn": "অনুচ্ছেদ"
+              }
+            }
+          ]
+        },
+        {
+          "key": "numstrip",
+          "label": {
+            "en": "Items in this list",
+            "bn": "এই তালিকার আইটেম"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "b",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "span",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "services",
+      "label": {
+        "en": "What we do",
+        "bn": "What we do"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "p",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "v4",
+          "label": {
+            "en": "What we do",
+            "bn": "What we do"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "photo",
+              "type": "image",
+              "label": {
+                "en": "Photo",
+                "bn": "ছবি"
+              },
+              "aspect": "800:600"
+            },
+            {
+              "key": "n",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "h3",
+              "type": "text",
+              "label": {
+                "en": "Sub heading",
+                "bn": "উপ-শিরোনাম"
+              }
+            },
+            {
+              "key": "p",
+              "type": "textarea",
+              "label": {
+                "en": "Paragraph",
+                "bn": "অনুচ্ছেদ"
+              }
+            },
+            {
+              "key": "price",
+              "type": "text",
+              "label": {
+                "en": "Price",
+                "bn": "দাম"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visit",
+      "label": {
+        "en": "On Deshapran Sasmal Road, near Tollygunge metro",
+        "bn": "On Deshapran Sasmal Road, near Tollygunge metro"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "b2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "b3",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span3",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span4",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span5",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "hours",
+          "label": {
+            "en": "On Deshapran Sasmal Road, near Tollygunge metro",
+            "bn": "On Deshapran Sasmal Road, near Tollygunge metro"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "span",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "b",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "footer",
+      "label": {
+        "en": "Bottom of the page",
+        "bn": "পাতার নিচের অংশ"
+      },
+      "fields": [
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "p",
+          "type": "text",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "link",
+          "type": "link",
+          "label": {
+            "en": "Button and link",
+            "bn": "বোতাম ও লিংক"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "contact",
+      "label": {
+        "en": "Phone, WhatsApp, map and social links",
+        "bn": "ফোন, হোয়াটসঅ্যাপ, মানচিত্র ও সোশ্যাল লিংক"
+      },
+      "fields": [
+        {
+          "key": "phone",
+          "type": "phone",
+          "label": {
+            "en": "Phone number for calls",
+            "bn": "কল করার ফোন নম্বর"
+          },
+          "help": {
+            "en": "Every call button on the website uses this number.",
+            "bn": "ওয়েবসাইটের সব কল বোতামে এই নম্বর ব্যবহার হয়।"
+          }
+        },
+        {
+          "key": "whatsapp",
+          "type": "whatsapp",
+          "label": {
+            "en": "WhatsApp number",
+            "bn": "হোয়াটসঅ্যাপ নম্বর"
+          },
+          "help": {
+            "en": "Every WhatsApp button on the website opens a chat with this number.",
+            "bn": "ওয়েবসাইটের সব হোয়াটসঅ্যাপ বোতাম এই নম্বরে চ্যাট খোলে।"
+          }
+        },
+        {
+          "key": "whatsappText",
+          "type": "textarea",
+          "label": {
+            "en": "Ready-made WhatsApp message",
+            "bn": "আগে থেকে লেখা হোয়াটসঅ্যাপ বার্তা"
+          },
+          "help": {
+            "en": "The message a customer sees typed out when they tap a WhatsApp button.",
+            "bn": "গ্রাহক হোয়াটসঅ্যাপ বোতামে চাপ দিলে এই বার্তা লেখা থাকবে।"
+          }
+        },
+        {
+          "key": "maps",
+          "type": "map",
+          "label": {
+            "en": "Google Maps link",
+            "bn": "গুগল ম্যাপ লিংক"
+          },
+          "help": {
+            "en": "Open Google Maps, find your shop, tap Share and paste the link here.",
+            "bn": "গুগল ম্যাপে আপনার দোকান খুঁজে Share চেপে লিংকটি এখানে বসান।"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "seo",
+      "label": {
+        "en": "Google title and description",
+        "bn": "গুগলের শিরোনাম ও বিবরণ"
+      },
+      "fields": [
+        {
+          "key": "title",
+          "type": "text",
+          "max": 70,
+          "label": {
+            "en": "Title shown in Google",
+            "bn": "গুগলে দেখানো শিরোনাম"
+          }
+        },
+        {
+          "key": "description",
+          "type": "textarea",
+          "max": 170,
+          "label": {
+            "en": "Short description shown in Google",
+            "bn": "গুগলে দেখানো ছোট বিবরণ"
+          }
+        }
+      ],
+      "lists": []
+    }
+  ],
+  "defaults": {
+    "header": {
+      "mark": "SD",
+      "b": "Sanyal Decorators & Tent House",
+      "small": "Decoration · Tollygunge"
+    },
+    "home": {
+      "photo": {
+        "src": "/demo/event-decorator/images/hero.jpg",
+        "alt": "A haldi stage in yellow and orange drapes with marigold strings and a brass lamp"
+      },
+      "photo2": {
+        "src": "/demo/event-decorator/images/stage-flowers.jpg",
+        "alt": "Wedding stage with tall flower arrangements and draped cloth"
+      },
+      "photo3": {
+        "src": "/demo/event-decorator/images/balloon-kids.jpg",
+        "alt": "Birthday table with a number balloon, bunting and pastel balloons"
+      },
+      "eyebrow": "Tollygunge · Since 1998",
+      "h1": "The stage, the flowers, the tent. One phone call.",
+      "hero-p": "We decorate weddings, haldi and mehendi, receptions, birthdays and annaprashans across South Kolkata. Our own pandal, chairs, lights and sound, so you deal with one team.",
+      "span": "WhatsApp us",
+      "span2": "Call now"
+    },
+    "about": {
+      "kicker": "About us",
+      "h2": "One team from the first flower to the last chair",
+      "photo": {
+        "src": "/demo/event-decorator/images/mandap-chandelier.jpg",
+        "alt": "A flower-covered mandap with chandeliers hanging above"
+      },
+      "list": {
+        "items": [
+          {
+            "p": "We have decorated weddings and family events in South Kolkata since 1998. The flowers come fresh from Mullick Ghat, and the cloth, lights and pandal frames are our own."
+          },
+          {
+            "p": "Our men set everything up the day before and take it all away after the event. You get the price in writing before you pay anything."
+          }
+        ]
+      },
+      "numstrip": {
+        "items": [
+          {
+            "b": "1998",
+            "span": "Open in Tollygunge"
+          },
+          {
+            "b": "400+",
+            "span": "Weddings decorated"
+          },
+          {
+            "b": "2,000",
+            "span": "Chairs in our godown"
+          }
+        ]
+      }
+    },
+    "services": {
+      "kicker": "Services",
+      "h2": "What we do",
+      "p": "Starting prices are for a normal Kolkata hall or rooftop. The final price is written down before you pay.",
+      "v4": {
+        "items": [
+          {
+            "photo": {
+              "src": "/demo/event-decorator/images/mandap.jpg",
+              "alt": "Wedding mandap decorated with red and white flowers"
+            },
+            "n": "1",
+            "h3": "Wedding stage and mandap",
+            "p": "A fresh flower stage with backdrop, sofa and side pillars, or a mandap built to your purohit's measurements.",
+            "price": "From ₹45,000"
+          },
+          {
+            "photo": {
+              "src": "/demo/event-decorator/images/entrance.jpg",
+              "alt": "Colourful flower entrance gate for a wedding"
+            },
+            "n": "2",
+            "h3": "Flower decoration",
+            "p": "Gate, staircase, car, bed and table flowers, bought the same morning.",
+            "price": "From ₹8,000"
+          },
+          {
+            "photo": {
+              "src": "/demo/event-decorator/images/marigold-wall.jpg",
+              "alt": "A yellow flower wall for a haldi photo corner"
+            },
+            "n": "3",
+            "h3": "Haldi and mehendi",
+            "p": "Yellow and orange drapes, marigold strings, brass lamps and a photo corner.",
+            "price": "From ₹12,000"
+          },
+          {
+            "photo": {
+              "src": "/demo/event-decorator/images/balloon-setup.jpg",
+              "alt": "Gold balloon letter and a small cake table for a birthday"
+            },
+            "n": "4",
+            "h3": "Birthday and annaprashan",
+            "p": "Balloon arch, number balloons, name board and a cake table, set up in two hours.",
+            "price": "From ₹3,500"
+          },
+          {
+            "photo": {
+              "src": "/demo/event-decorator/images/stage-columns.jpg",
+              "alt": "Stage with golden pillars and multicolour flower garlands"
+            },
+            "n": "5",
+            "h3": "Lights",
+            "p": "Fairy lights, chandeliers and pillar lights for the hall or the whole building front.",
+            "price": "From ₹6,000"
+          },
+          {
+            "photo": {
+              "src": "/demo/event-decorator/images/outdoor-tent.jpg",
+              "alt": "Outdoor ceremony under a white tent with rows of draped chairs"
+            },
+            "n": "6",
+            "h3": "Pandal, chairs and sound",
+            "p": "Waterproof pandal, carpet, chairs, tables, generator and a sound system on hire, rates per day.",
+            "price": "Chairs from ₹18 each"
+          }
+        ]
+      }
+    },
+    "visit": {
+      "kicker": "Contact",
+      "h2": "On Deshapran Sasmal Road, near Tollygunge metro",
+      "b": "Address",
+      "span": "14B Deshapran Sasmal Road, Tollygunge, Kolkata 700033",
+      "b2": "Opening hours",
+      "b3": "Phone and WhatsApp",
+      "span2": "+91 12345 67890",
+      "span3": "WhatsApp us",
+      "span4": "Call now",
+      "span5": "Get directions",
+      "hours": {
+        "items": [
+          {
+            "span": "Monday to Saturday",
+            "b": "9 am – 9 pm"
+          },
+          {
+            "span": "Sunday",
+            "b": "10 am – 6 pm"
+          },
+          {
+            "span": "Event days",
+            "b": "Team on site from 5 am"
+          }
+        ]
+      }
+    },
+    "footer": {
+      "b": "Sanyal Decorators & Tent House",
+      "p": "14B Deshapran Sasmal Road, Tollygunge, Kolkata 700033",
+      "link": {
+        "text": "See the Grow plan version",
+        "href": "/demo/event-decorator"
+      }
+    },
+    "contact": {
+      "phone": "1234567890",
+      "whatsapp": "1234567890",
+      "whatsappText": "Hello, I saw the Sanyal Decorators & Tent House Care plan sample website and want one like it for my business.",
+      "maps": "https://www.google.com/maps/dir/?api=1&destination=Deshapran%20Sasmal%20Road%2C%20Tollygunge%2C%20Kolkata%20700033"
+    },
+    "seo": {
+      "title": "Sanyal Decorators & Tent House | Wedding Decoration, Tollygunge",
+      "description": "Wedding stage, haldi, flower and balloon decoration, plus pandal, chairs and sound on hire in Tollygunge, Kolkata. Prices shown."
+    }
+  }
+}

@@ -1,0 +1,687 @@
+{
+  "site": "play-school-care",
+  "template": "demo-html",
+  "version": 1,
+  "name": "Chotto Pakhi Play School",
+  "sections": [
+    {
+      "id": "header",
+      "label": {
+        "en": "Top bar",
+        "bn": "উপরের বার"
+      },
+      "fields": [
+        {
+          "key": "mark",
+          "type": "text",
+          "label": {
+            "en": "Line under the name",
+            "bn": "নামের নিচের লাইন"
+          }
+        },
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Business name",
+            "bn": "ব্যবসার নাম"
+          }
+        },
+        {
+          "key": "small",
+          "type": "text",
+          "label": {
+            "en": "Line under the name",
+            "bn": "নামের নিচের লাইন"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "home",
+      "label": {
+        "en": "Top banner",
+        "bn": "উপরের ব্যানার"
+      },
+      "fields": [
+        {
+          "key": "photo",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "photo2",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "photo3",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "eyebrow",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h1",
+          "type": "text",
+          "label": {
+            "en": "Main heading",
+            "bn": "মূল শিরোনাম"
+          }
+        },
+        {
+          "key": "hero-p",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "span",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "about",
+      "label": {
+        "en": "A ground-floor house with a garden, run by two sisters",
+        "bn": "A ground-floor house with a garden, run by two sisters"
+      },
+      "fields": [
+        {
+          "key": "photo",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "900:900"
+        },
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "list",
+          "label": {
+            "en": "A ground-floor house with a garden, run by two sisters",
+            "bn": "A ground-floor house with a garden, run by two sisters"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "p",
+              "type": "textarea",
+              "label": {
+                "en": "Paragraph",
+                "bn": "অনুচ্ছেদ"
+              }
+            }
+          ]
+        },
+        {
+          "key": "facts",
+          "label": {
+            "en": "A ground-floor house with a garden, run by two sisters",
+            "bn": "A ground-floor house with a garden, run by two sisters"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "b",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "span",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "services",
+      "label": {
+        "en": "Classes and fees",
+        "bn": "Classes and fees"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "p",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "v2",
+          "label": {
+            "en": "Classes and fees",
+            "bn": "Classes and fees"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "photo",
+              "type": "image",
+              "label": {
+                "en": "Photo",
+                "bn": "ছবি"
+              },
+              "aspect": "800:600"
+            },
+            {
+              "key": "h3",
+              "type": "text",
+              "label": {
+                "en": "Sub heading",
+                "bn": "উপ-শিরোনাম"
+              }
+            },
+            {
+              "key": "p",
+              "type": "textarea",
+              "label": {
+                "en": "Paragraph",
+                "bn": "অনুচ্ছেদ"
+              }
+            },
+            {
+              "key": "b",
+              "type": "text",
+              "label": {
+                "en": "Price",
+                "bn": "দাম"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visit",
+      "label": {
+        "en": "Behind Jodhpur Park market",
+        "bn": "Behind Jodhpur Park market"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span",
+          "type": "textarea",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "b2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "b3",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span3",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span4",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span5",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "hours",
+          "label": {
+            "en": "Behind Jodhpur Park market",
+            "bn": "Behind Jodhpur Park market"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "span",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "b",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "footer",
+      "label": {
+        "en": "Bottom of the page",
+        "bn": "পাতার নিচের অংশ"
+      },
+      "fields": [
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "p",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "link",
+          "type": "link",
+          "label": {
+            "en": "Button and link",
+            "bn": "বোতাম ও লিংক"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "contact",
+      "label": {
+        "en": "Phone, WhatsApp, map and social links",
+        "bn": "ফোন, হোয়াটসঅ্যাপ, মানচিত্র ও সোশ্যাল লিংক"
+      },
+      "fields": [
+        {
+          "key": "phone",
+          "type": "phone",
+          "label": {
+            "en": "Phone number for calls",
+            "bn": "কল করার ফোন নম্বর"
+          },
+          "help": {
+            "en": "Every call button on the website uses this number.",
+            "bn": "ওয়েবসাইটের সব কল বোতামে এই নম্বর ব্যবহার হয়।"
+          }
+        },
+        {
+          "key": "whatsapp",
+          "type": "whatsapp",
+          "label": {
+            "en": "WhatsApp number",
+            "bn": "হোয়াটসঅ্যাপ নম্বর"
+          },
+          "help": {
+            "en": "Every WhatsApp button on the website opens a chat with this number.",
+            "bn": "ওয়েবসাইটের সব হোয়াটসঅ্যাপ বোতাম এই নম্বরে চ্যাট খোলে।"
+          }
+        },
+        {
+          "key": "whatsappText",
+          "type": "textarea",
+          "label": {
+            "en": "Ready-made WhatsApp message",
+            "bn": "আগে থেকে লেখা হোয়াটসঅ্যাপ বার্তা"
+          },
+          "help": {
+            "en": "The message a customer sees typed out when they tap a WhatsApp button.",
+            "bn": "গ্রাহক হোয়াটসঅ্যাপ বোতামে চাপ দিলে এই বার্তা লেখা থাকবে।"
+          }
+        },
+        {
+          "key": "maps",
+          "type": "map",
+          "label": {
+            "en": "Google Maps link",
+            "bn": "গুগল ম্যাপ লিংক"
+          },
+          "help": {
+            "en": "Open Google Maps, find your shop, tap Share and paste the link here.",
+            "bn": "গুগল ম্যাপে আপনার দোকান খুঁজে Share চেপে লিংকটি এখানে বসান।"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "seo",
+      "label": {
+        "en": "Google title and description",
+        "bn": "গুগলের শিরোনাম ও বিবরণ"
+      },
+      "fields": [
+        {
+          "key": "title",
+          "type": "text",
+          "max": 70,
+          "label": {
+            "en": "Title shown in Google",
+            "bn": "গুগলে দেখানো শিরোনাম"
+          }
+        },
+        {
+          "key": "description",
+          "type": "textarea",
+          "max": 170,
+          "label": {
+            "en": "Short description shown in Google",
+            "bn": "গুগলে দেখানো ছোট বিবরণ"
+          }
+        }
+      ],
+      "lists": []
+    }
+  ],
+  "defaults": {
+    "header": {
+      "mark": "CP",
+      "b": "Chotto Pakhi Play School",
+      "small": "Ages 2 to 5 · Jodhpur Park"
+    },
+    "home": {
+      "photo": {
+        "src": "/demo/play-school/images/hero.jpg",
+        "alt": "Three small girls in checked school uniforms sitting in a row in class"
+      },
+      "photo2": {
+        "src": "/demo/play-school/images/story-time.jpg",
+        "alt": "Young boy reading a notebook sitting cross-legged on temple steps"
+      },
+      "photo3": {
+        "src": "/demo/play-school/images/clay-dough.jpg",
+        "alt": "Two small children working with a wooden board together on a red mat"
+      },
+      "eyebrow": "Jodhpur Park · Since 2014 · Admissions open",
+      "h1": "A small school where little ones learn by playing.",
+      "hero-p": "Playgroup, Nursery and KG for children aged 2 to 5. Eight children to one teacher, a garden to run in, and a day that ends with a story.",
+      "span": "WhatsApp us",
+      "span2": "Call now"
+    },
+    "about": {
+      "photo": {
+        "src": "/demo/play-school/images/wooden-blocks.jpg",
+        "alt": "A smiling boy building a tall tower of pink blocks on a mat"
+      },
+      "kicker": "About us",
+      "h2": "A ground-floor house with a garden, run by two sisters",
+      "list": {
+        "items": [
+          {
+            "p": "Chotto Pakhi means little bird. We opened in 2014 in our family house on Jodhpur Park with eleven children. Today there are sixty, in three small classes, taught by six teachers and two helpers who have been with us for more than four years."
+          },
+          {
+            "p": "Every week has a theme, and every lesson is a game, a song or something to make with your hands. We speak English and Bengali in class, and a little Hindi where a child needs it."
+          }
+        ]
+      },
+      "facts": {
+        "items": [
+          {
+            "b": "2014",
+            "span": "Open since"
+          },
+          {
+            "b": "60",
+            "span": "Children, three classes"
+          },
+          {
+            "b": "1 : 8",
+            "span": "Teacher to child"
+          }
+        ]
+      }
+    },
+    "services": {
+      "kicker": "Services",
+      "h2": "Classes and fees",
+      "p": "Children move up by age each April. Fees are paid quarterly, with no donation and no hidden charges.",
+      "v2": {
+        "items": [
+          {
+            "photo": {
+              "src": "/demo/play-school/images/art-table.jpg",
+              "alt": "Girl pouring water from a jug into glasses on a wooden tray"
+            },
+            "h3": "Playgroup",
+            "p": "Ages 2 to 3. Sand, water and clay play, rhymes in English and Bengali, and parents may sit in the garden for the first two weeks.",
+            "b": "₹2,200 a month"
+          },
+          {
+            "photo": {
+              "src": "/demo/play-school/images/letters-wall.jpg",
+              "alt": "Smiling children sitting by a wall painted with big colourful letters"
+            },
+            "h3": "Nursery",
+            "p": "Ages 3 to 4. Letters and numbers through songs, stories and the weekly theme, with lots of cutting, sticking and painting.",
+            "b": "₹2,500 a month"
+          },
+          {
+            "photo": {
+              "src": "/demo/play-school/images/group-photo.jpg",
+              "alt": "Children sitting on the floor writing letters on slates"
+            },
+            "h3": "KG",
+            "p": "Ages 4 to 5. Reading three-letter words, writing their name and simple sums, with practice for Class 1 interviews.",
+            "b": "₹2,800 a month"
+          },
+          {
+            "photo": {
+              "src": "/demo/play-school/images/exercise-time.jpg",
+              "alt": "Children holding hands in a big circle in a school courtyard"
+            },
+            "h3": "Day-care",
+            "p": "Children stay on till 4 pm with lunch from home, a nap on their own mat and quiet play.",
+            "b": "₹1,800 a month"
+          },
+          {
+            "photo": {
+              "src": "/demo/play-school/images/toy-shelves.jpg",
+              "alt": "Smiling girl in a yellow top reading a book outdoors"
+            },
+            "h3": "Admission",
+            "p": "No test and no interview, only a visit, plus ₹4,500 a year for books, craft material and two uniforms.",
+            "b": "₹5,000 once"
+          },
+          {
+            "photo": {
+              "src": "/demo/play-school/images/hand-painting.jpg",
+              "alt": "Two small children peeking round a doorway and laughing"
+            },
+            "h3": "A safe building",
+            "p": "Ground floor only, CCTV in every room, and children go home only with the person on their pick-up card.",
+            "b": "Ask us"
+          }
+        ]
+      }
+    },
+    "visit": {
+      "kicker": "Contact",
+      "h2": "Behind Jodhpur Park market",
+      "b": "Address",
+      "span": "8B Jodhpur Park, ground floor, Lake Gardens, Kolkata 700068. Yellow gate, two houses from the post office.",
+      "b2": "Opening hours",
+      "b3": "Phone and WhatsApp",
+      "span2": "+91 12345 67890",
+      "span3": "WhatsApp us",
+      "span4": "Call now",
+      "span5": "Get directions",
+      "hours": {
+        "items": [
+          {
+            "span": "Monday to Friday",
+            "b": "9:00 am – 12:30 pm"
+          },
+          {
+            "span": "Day-care",
+            "b": "Till 4:00 pm"
+          },
+          {
+            "span": "Visits, Monday to Saturday",
+            "b": "10:00 – 11:30 am"
+          }
+        ]
+      }
+    },
+    "footer": {
+      "b": "Chotto Pakhi Play School",
+      "p": "8B Jodhpur Park, ground floor, Lake Gardens, Kolkata 700068. Yellow gate, two houses from the post office.",
+      "link": {
+        "text": "See the Grow plan version",
+        "href": "/demo/play-school"
+      }
+    },
+    "contact": {
+      "phone": "1234567890",
+      "whatsapp": "1234567890",
+      "whatsappText": "Hello, I saw the Chotto Pakhi Play School Care plan sample website and want one like it for my business.",
+      "maps": "https://www.google.com/maps/dir/?api=1&destination=8B%20Jodhpur%20Park%2C%20Lake%20Gardens%2C%20Kolkata%20700068"
+    },
+    "seo": {
+      "title": "Chotto Pakhi Play School | Playgroup, Nursery, KG, Jodhpur Park",
+      "description": "Play school for ages 2 to 5 in Jodhpur Park, Kolkata. Playgroup, Nursery and KG with small classes and a safe ground-floor building."
+    }
+  }
+}

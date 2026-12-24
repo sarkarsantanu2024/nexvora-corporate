@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { templatePage } from "./catalog";
 import type { FreeText } from "./i18n";
 
 /* A website shown at computer, tablet or phone width, in a frame.
@@ -124,7 +125,7 @@ export function PreviewModal({
         </button>
       </div>
       <div className="min-h-0 flex-1 px-2 pb-2 sm:px-4 sm:pb-4">
-        <DeviceFrame src={`/demo/${slug}/`} device={device} title={name} />
+        <DeviceFrame src={templatePage(slug)} device={device} title={name} />
       </div>
     </div>
   );

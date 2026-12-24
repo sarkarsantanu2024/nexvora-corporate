@@ -1,0 +1,687 @@
+{
+  "site": "toy-shop-care",
+  "template": "demo-html",
+  "version": 1,
+  "name": "Khelna Bari",
+  "sections": [
+    {
+      "id": "header",
+      "label": {
+        "en": "Top bar",
+        "bn": "উপরের বার"
+      },
+      "fields": [
+        {
+          "key": "mark",
+          "type": "text",
+          "label": {
+            "en": "Line under the name",
+            "bn": "নামের নিচের লাইন"
+          }
+        },
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Business name",
+            "bn": "ব্যবসার নাম"
+          }
+        },
+        {
+          "key": "small",
+          "type": "text",
+          "label": {
+            "en": "Line under the name",
+            "bn": "নামের নিচের লাইন"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "home",
+      "label": {
+        "en": "Top banner",
+        "bn": "উপরের ব্যানার"
+      },
+      "fields": [
+        {
+          "key": "photo",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "photo2",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "photo3",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "eyebrow",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h1",
+          "type": "text",
+          "label": {
+            "en": "Main heading",
+            "bn": "মূল শিরোনাম"
+          }
+        },
+        {
+          "key": "hero-p",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "span",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "about",
+      "label": {
+        "en": "Seven shelves, and a toy for every age",
+        "bn": "Seven shelves, and a toy for every age"
+      },
+      "fields": [
+        {
+          "key": "photo",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "900:900"
+        },
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "list",
+          "label": {
+            "en": "Seven shelves, and a toy for every age",
+            "bn": "Seven shelves, and a toy for every age"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "p",
+              "type": "textarea",
+              "label": {
+                "en": "Paragraph",
+                "bn": "অনুচ্ছেদ"
+              }
+            }
+          ]
+        },
+        {
+          "key": "facts",
+          "label": {
+            "en": "Seven shelves, and a toy for every age",
+            "bn": "Seven shelves, and a toy for every age"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "b",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "span",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "services",
+      "label": {
+        "en": "What is on the shelves",
+        "bn": "What is on the shelves"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "p",
+          "type": "text",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "v2",
+          "label": {
+            "en": "What is on the shelves",
+            "bn": "What is on the shelves"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "photo",
+              "type": "image",
+              "label": {
+                "en": "Photo",
+                "bn": "ছবি"
+              },
+              "aspect": "800:600"
+            },
+            {
+              "key": "h3",
+              "type": "text",
+              "label": {
+                "en": "Sub heading",
+                "bn": "উপ-শিরোনাম"
+              }
+            },
+            {
+              "key": "p",
+              "type": "textarea",
+              "label": {
+                "en": "Paragraph",
+                "bn": "অনুচ্ছেদ"
+              }
+            },
+            {
+              "key": "b",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visit",
+      "label": {
+        "en": "On Rajdanga Main Road, two minutes from Kasba bus stand",
+        "bn": "On Rajdanga Main Road, two minutes from Kasba bus stand"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "b2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "b3",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span3",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span4",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span5",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "hours",
+          "label": {
+            "en": "Items in this list",
+            "bn": "এই তালিকার আইটেম"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "span",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "b",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "footer",
+      "label": {
+        "en": "Bottom of the page",
+        "bn": "পাতার নিচের অংশ"
+      },
+      "fields": [
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "p",
+          "type": "text",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "link",
+          "type": "link",
+          "label": {
+            "en": "Button and link",
+            "bn": "বোতাম ও লিংক"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "contact",
+      "label": {
+        "en": "Phone, WhatsApp, map and social links",
+        "bn": "ফোন, হোয়াটসঅ্যাপ, মানচিত্র ও সোশ্যাল লিংক"
+      },
+      "fields": [
+        {
+          "key": "phone",
+          "type": "phone",
+          "label": {
+            "en": "Phone number for calls",
+            "bn": "কল করার ফোন নম্বর"
+          },
+          "help": {
+            "en": "Every call button on the website uses this number.",
+            "bn": "ওয়েবসাইটের সব কল বোতামে এই নম্বর ব্যবহার হয়।"
+          }
+        },
+        {
+          "key": "whatsapp",
+          "type": "whatsapp",
+          "label": {
+            "en": "WhatsApp number",
+            "bn": "হোয়াটসঅ্যাপ নম্বর"
+          },
+          "help": {
+            "en": "Every WhatsApp button on the website opens a chat with this number.",
+            "bn": "ওয়েবসাইটের সব হোয়াটসঅ্যাপ বোতাম এই নম্বরে চ্যাট খোলে।"
+          }
+        },
+        {
+          "key": "whatsappText",
+          "type": "textarea",
+          "label": {
+            "en": "Ready-made WhatsApp message",
+            "bn": "আগে থেকে লেখা হোয়াটসঅ্যাপ বার্তা"
+          },
+          "help": {
+            "en": "The message a customer sees typed out when they tap a WhatsApp button.",
+            "bn": "গ্রাহক হোয়াটসঅ্যাপ বোতামে চাপ দিলে এই বার্তা লেখা থাকবে।"
+          }
+        },
+        {
+          "key": "maps",
+          "type": "map",
+          "label": {
+            "en": "Google Maps link",
+            "bn": "গুগল ম্যাপ লিংক"
+          },
+          "help": {
+            "en": "Open Google Maps, find your shop, tap Share and paste the link here.",
+            "bn": "গুগল ম্যাপে আপনার দোকান খুঁজে Share চেপে লিংকটি এখানে বসান।"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "seo",
+      "label": {
+        "en": "Google title and description",
+        "bn": "গুগলের শিরোনাম ও বিবরণ"
+      },
+      "fields": [
+        {
+          "key": "title",
+          "type": "text",
+          "max": 70,
+          "label": {
+            "en": "Title shown in Google",
+            "bn": "গুগলে দেখানো শিরোনাম"
+          }
+        },
+        {
+          "key": "description",
+          "type": "textarea",
+          "max": 170,
+          "label": {
+            "en": "Short description shown in Google",
+            "bn": "গুগলে দেখানো ছোট বিবরণ"
+          }
+        }
+      ],
+      "lists": []
+    }
+  ],
+  "defaults": {
+    "header": {
+      "mark": "KB",
+      "b": "Khelna Bari",
+      "small": "Toy shop · Kasba"
+    },
+    "home": {
+      "photo": {
+        "src": "/demo/toy-shop/images/hero.jpg",
+        "alt": "Inside a toy shop, with shelves of soft toys, elephants and teddy bears under warm lights"
+      },
+      "photo2": {
+        "src": "/demo/toy-shop/images/baby-play.jpg",
+        "alt": "A baby in a red and orange dress sitting on a mat in a park with a green ball, a toy auto and a blue ride-on car"
+      },
+      "photo3": {
+        "src": "/demo/toy-shop/images/tricycle.jpg",
+        "alt": "A small child in grey dungarees riding a red tricycle on a road"
+      },
+      "eyebrow": "Kasba · Since 2009",
+      "h1": "Tell us the age and the budget. We find the toy.",
+      "hero-p": "Khelna Bari is a toy shop on Rajdanga Main Road. Toys for babies to 12 year olds, return gifts, cycles, school and art things. Every gift wrapped free.",
+      "span": "WhatsApp us",
+      "span2": "Call now"
+    },
+    "about": {
+      "photo": {
+        "src": "/demo/toy-shop/images/girl-soft-toy.jpg",
+        "alt": "A smiling girl holding a white soft toy dog"
+      },
+      "kicker": "About us",
+      "h2": "Seven shelves, and a toy for every age",
+      "list": {
+        "items": [
+          {
+            "p": "Khelna Bari has been on Rajdanga Main Road in Kasba since 2009. We stock toys for babies up to 12 year olds, plus return gifts, cycles, and school and art things."
+          },
+          {
+            "p": "We only stock toys with the BIS (ISI) mark. We put the batteries in and test the toy before it is billed, and every gift is wrapped free."
+          }
+        ]
+      },
+      "facts": {
+        "items": [
+          {
+            "b": "2009",
+            "span": "Open in Kasba"
+          },
+          {
+            "b": "7",
+            "span": "Shelves, floor to ceiling"
+          },
+          {
+            "b": "7 days",
+            "span": "Exchange with the bill"
+          }
+        ]
+      }
+    },
+    "services": {
+      "kicker": "Services",
+      "h2": "What is on the shelves",
+      "p": "Send the child's age and your budget on WhatsApp. We send three photos with prices.",
+      "v2": {
+        "items": [
+          {
+            "photo": {
+              "src": "/demo/toy-shop/images/soft-toys.jpg",
+              "alt": "Orange monkey soft toys hanging on hooks beside a row of small giraffe soft toys"
+            },
+            "h3": "Soft toys and dolls",
+            "p": "Teddy bears, elephants, cloth dolls, fashion dolls and doll houses, from 6 inch to 4 feet.",
+            "b": "From ₹149"
+          },
+          {
+            "photo": {
+              "src": "/demo/toy-shop/images/blocks.jpg",
+              "alt": "A heap of plastic building blocks in red, blue, yellow and green"
+            },
+            "h3": "Cars, blocks and games",
+            "p": "Pull-back and remote-control cars, building blocks, ludo, carrom, chess and jigsaws.",
+            "b": "From ₹49"
+          },
+          {
+            "photo": {
+              "src": "/demo/toy-shop/images/kids-cycle.jpg",
+              "alt": "A child's tricycle with a duck-shaped front standing on an empty road"
+            },
+            "h3": "Cycles and ride-ons",
+            "p": "Tricycles, ride-on cars and cycles of 12 to 20 inch. Our mechanic fits them and tests the brakes.",
+            "b": "From ₹1,499"
+          },
+          {
+            "photo": {
+              "src": "/demo/toy-shop/images/art-kit.jpg",
+              "alt": "An open art case with rows of crayons, sketch pens and water colour cakes"
+            },
+            "h3": "School and art things",
+            "p": "Crayons, sketch pens, water colours, clay, pencil boxes, bottles and tiffin boxes.",
+            "b": "From ₹20"
+          },
+          {
+            "photo": {
+              "src": "/demo/toy-shop/images/ludo.jpg",
+              "alt": "A Ludo board with red, blue, green and yellow pieces on a wooden floor, a hand reaching for the box"
+            },
+            "h3": "Birthday return gifts",
+            "p": "Buy 10 or more of the same thing and the price per piece drops. Order 3 days before the party.",
+            "b": "From ₹35 a piece"
+          },
+          {
+            "photo": {
+              "src": "/demo/toy-shop/images/gift-wrap.jpg",
+              "alt": "Two hands tying a red ribbon on a small wrapped gift box on a wooden table"
+            },
+            "h3": "Free gift wrapping and delivery",
+            "p": "One gift or eighty, wrapped free. Same day delivery within 3 km for ₹30, free above ₹799.",
+            "b": "Ask us"
+          }
+        ]
+      }
+    },
+    "visit": {
+      "kicker": "Contact",
+      "h2": "On Rajdanga Main Road, two minutes from Kasba bus stand",
+      "b": "Address",
+      "span": "41 Rajdanga Main Road, Kasba, Kolkata 700107",
+      "b2": "Opening hours",
+      "b3": "Phone and WhatsApp",
+      "span2": "+91 12345 67890",
+      "span3": "WhatsApp us",
+      "span4": "Call now",
+      "span5": "Get directions",
+      "hours": {
+        "items": [
+          {
+            "span": "Monday to Saturday",
+            "b": "10:30 am – 9:30 pm"
+          },
+          {
+            "span": "Sunday",
+            "b": "10:30 am – 10 pm"
+          },
+          {
+            "span": "Home delivery",
+            "b": "11 am – 8:30 pm"
+          }
+        ]
+      }
+    },
+    "footer": {
+      "b": "Khelna Bari",
+      "p": "41 Rajdanga Main Road, Kasba, Kolkata 700107",
+      "link": {
+        "text": "See the Grow plan version",
+        "href": "/demo/toy-shop"
+      }
+    },
+    "contact": {
+      "phone": "1234567890",
+      "whatsapp": "1234567890",
+      "whatsappText": "Hello, I saw the Khelna Bari Care plan sample website and want one like it for my business.",
+      "maps": "https://www.google.com/maps/dir/?api=1&destination=Rajdanga%20Main%20Road%2C%20Kasba%2C%20Kolkata%20700107"
+    },
+    "seo": {
+      "title": "Khelna Bari | Toy Shop in Kasba, Kolkata",
+      "description": "Toys by age and budget, birthday return gifts in bulk, cycles, free gift wrapping and home delivery near Kasba. Order on WhatsApp."
+    }
+  }
+}

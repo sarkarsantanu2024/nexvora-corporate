@@ -69,54 +69,49 @@ export const GALLERY_GROUPS = [
 ] as const;
 export type GalleryGroup = (typeof GALLERY_GROUPS)[number];
 
-export type Template = { slug: string; group: GalleryGroup };
+export type Template = { slug: string; base: string; group: GalleryGroup };
 
 /**
- * The demos offered in the free builder. The online stores (craft-store,
- * stationery-store, mishti-store) are custom, quoted work and stay out.
+ * The designs offered in the free builder: the Care plan one-page websites
+ * (public/demo/<base>/care/), one simple page with a banner, about, services
+ * and contact. The bigger Grow plan demos are paid work and stay out.
+ * A template slug is "<base>-care"; its schema is src/nx/demos/<base>-care.json.
  */
-export const TEMPLATES: Template[] = [
-  { slug: "restaurant", group: "food" },
-  { slug: "bakery", group: "food" },
-  { slug: "sweets", group: "food" },
-  { slug: "caterer", group: "food" },
-  { slug: "mobile-shop", group: "retail" },
-  { slug: "hardware-paint", group: "retail" },
-  { slug: "toy-shop", group: "retail" },
-  { slug: "furniture", group: "retail" },
-  { slug: "optical", group: "retail" },
-  { slug: "pharmacy", group: "retail" },
-  { slug: "saree", group: "fashion" },
-  { slug: "tailor", group: "fashion" },
-  { slug: "jewellery", group: "fashion" },
-  { slug: "fashion-jewellery", group: "fashion" },
-  { slug: "coaching", group: "coaching" },
-  { slug: "abacus", group: "coaching" },
-  { slug: "spoken-english", group: "coaching" },
-  { slug: "computer-center", group: "coaching" },
-  { slug: "play-school", group: "school" },
-  { slug: "activity-center", group: "school" },
-  { slug: "dance", group: "school" },
-  { slug: "music-school", group: "school" },
-  { slug: "drawing", group: "school" },
-  { slug: "yoga", group: "fitness" },
-  { slug: "gym", group: "fitness" },
-  { slug: "clinic", group: "clinic" },
-  { slug: "dental", group: "clinic" },
-  { slug: "pathology-lab", group: "clinic" },
-  { slug: "homeopathy", group: "clinic" },
-  { slug: "salon", group: "beauty" },
-  { slug: "photo-studio", group: "photo" },
-  { slug: "travel-agent", group: "travel" },
-  { slug: "real-estate", group: "realestate" },
-  { slug: "advocate", group: "portfolio" },
-  { slug: "tax-consultant", group: "portfolio" },
-  { slug: "garage", group: "local" },
-  { slug: "printing-press", group: "local" },
-  { slug: "idol-maker", group: "local" },
-  { slug: "banquet-hall", group: "services" },
-  { slug: "event-decorator", group: "services" },
+const CARE: [string, GalleryGroup][] = [
+  ["restaurant", "food"],
+  ["caterer", "food"],
+  ["mobile-shop", "retail"],
+  ["toy-shop", "retail"],
+  ["furniture", "retail"],
+  ["optical", "retail"],
+  ["pharmacy", "retail"],
+  ["saree", "fashion"],
+  ["jewellery", "fashion"],
+  ["fashion-jewellery", "fashion"],
+  ["coaching", "coaching"],
+  ["abacus", "coaching"],
+  ["spoken-english", "coaching"],
+  ["computer-center", "coaching"],
+  ["play-school", "school"],
+  ["activity-center", "school"],
+  ["dance", "school"],
+  ["music-school", "school"],
+  ["drawing", "school"],
+  ["yoga", "fitness"],
+  ["gym", "fitness"],
+  ["clinic", "clinic"],
+  ["dental", "clinic"],
+  ["salon", "beauty"],
+  ["photo-studio", "photo"],
+  ["travel-agent", "travel"],
+  ["real-estate", "realestate"],
+  ["advocate", "portfolio"],
+  ["tax-consultant", "portfolio"],
+  ["idol-maker", "local"],
+  ["banquet-hall", "services"],
+  ["event-decorator", "services"],
 ];
+export const TEMPLATES: Template[] = CARE.map(([base, group]) => ({ slug: `${base}-care`, base, group }));
 
 export const TEMPLATE_SLUGS: ReadonlySet<string> = new Set(TEMPLATES.map((t) => t.slug));
 
@@ -141,3 +136,13 @@ export const CATEGORY_GROUP: Record<BusinessCategory, GalleryGroup> = {
 
 export const isCategory = (v: unknown): v is BusinessCategory => typeof v === "string" && (BUSINESS_CATEGORIES as readonly string[]).includes(v);
 export const isTemplate = (v: unknown): v is string => typeof v === "string" && TEMPLATE_SLUGS.has(v);
+
+/** The demo folder a template comes from: "restaurant-care" -> "restaurant". */
+export const templateBase = (slug: string) => slug.replace(/-care$/, "");
+/** Where a template's page is served: the Care one-pager for a Care template. */
+export const templatePage = (slug: string) => (slug.endsWith("-care") ? `/demo/${templateBase(slug)}/care/` : `/demo/${slug}/`);
+/**
+ * Accounts made before the builder moved to the one-page designs have a full
+ * demo as their template. Its one-page version, if there is one.
+ */
+export const onePageFor = (slug: string): string | null => (isTemplate(slug) ? null : isTemplate(`${slug}-care`) ? `${slug}-care` : null);

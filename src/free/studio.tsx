@@ -58,7 +58,14 @@ export function Studio() {
 
   useEffect(() => {
     const onMsg = (e: MessageEvent) => {
-      if (e.origin !== window.location.origin || !e.data || e.source !== panel.current?.contentWindow) return;
+      if (e.origin !== window.location.origin || !e.data) return;
+      // A click on the website on the right opens that part on the left.
+      if (e.data.type === "nx:pick" && e.source === preview.current?.contentWindow && typeof e.data.section === "string") {
+        panel.current?.contentWindow?.postMessage({ type: "nx:open-section", section: e.data.section }, window.location.origin);
+        setPane("edit");
+        return;
+      }
+      if (e.source !== panel.current?.contentWindow) return;
       if (e.data.type === "nx:saved") {
         setSaveState("saved");
         setSavedAt(new Date());

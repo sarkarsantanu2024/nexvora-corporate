@@ -1,0 +1,701 @@
+{
+  "site": "tax-consultant-care",
+  "template": "demo-html",
+  "version": 1,
+  "name": "Mukherjee Tax & Accounts",
+  "sections": [
+    {
+      "id": "header",
+      "label": {
+        "en": "Top bar",
+        "bn": "উপরের বার"
+      },
+      "fields": [
+        {
+          "key": "mark",
+          "type": "text",
+          "label": {
+            "en": "Line under the name",
+            "bn": "নামের নিচের লাইন"
+          }
+        },
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Business name",
+            "bn": "ব্যবসার নাম"
+          }
+        },
+        {
+          "key": "small",
+          "type": "text",
+          "label": {
+            "en": "Line under the name",
+            "bn": "নামের নিচের লাইন"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "home",
+      "label": {
+        "en": "Top banner",
+        "bn": "উপরের ব্যানার"
+      },
+      "fields": [
+        {
+          "key": "photo",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "photo2",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "photo3",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "eyebrow",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h1",
+          "type": "text",
+          "label": {
+            "en": "Main heading",
+            "bn": "মূল শিরোনাম"
+          }
+        },
+        {
+          "key": "hero-p",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "span",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "about",
+      "label": {
+        "en": "A chartered accountant's office for families and shops",
+        "bn": "A chartered accountant's office for families and shops"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "photo",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "900:900"
+        }
+      ],
+      "lists": [
+        {
+          "key": "list",
+          "label": {
+            "en": "A chartered accountant's office for families and shops",
+            "bn": "A chartered accountant's office for families and shops"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "p",
+              "type": "textarea",
+              "label": {
+                "en": "Paragraph",
+                "bn": "অনুচ্ছেদ"
+              }
+            }
+          ]
+        },
+        {
+          "key": "numstrip",
+          "label": {
+            "en": "Items in this list",
+            "bn": "এই তালিকার আইটেম"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "b",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "span",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "services",
+      "label": {
+        "en": "What we do",
+        "bn": "What we do"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "p",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "v1",
+          "label": {
+            "en": "What we do",
+            "bn": "What we do"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "photo",
+              "type": "image",
+              "label": {
+                "en": "Photo",
+                "bn": "ছবি"
+              },
+              "aspect": "800:600"
+            },
+            {
+              "key": "n",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "h3",
+              "type": "text",
+              "label": {
+                "en": "Sub heading",
+                "bn": "উপ-শিরোনাম"
+              }
+            },
+            {
+              "key": "p",
+              "type": "textarea",
+              "label": {
+                "en": "Paragraph",
+                "bn": "অনুচ্ছেদ"
+              }
+            },
+            {
+              "key": "price",
+              "type": "text",
+              "label": {
+                "en": "Price",
+                "bn": "দাম"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visit",
+      "label": {
+        "en": "BD Block, Sector I, five minutes from Karunamoyee",
+        "bn": "BD Block, Sector I, five minutes from Karunamoyee"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "b2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "b3",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span3",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span4",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span5",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "hours",
+          "label": {
+            "en": "Items in this list",
+            "bn": "এই তালিকার আইটেম"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "span",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "b",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "footer",
+      "label": {
+        "en": "Bottom of the page",
+        "bn": "পাতার নিচের অংশ"
+      },
+      "fields": [
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "p",
+          "type": "text",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "link",
+          "type": "link",
+          "label": {
+            "en": "Button and link",
+            "bn": "বোতাম ও লিংক"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "contact",
+      "label": {
+        "en": "Phone, WhatsApp, map and social links",
+        "bn": "ফোন, হোয়াটসঅ্যাপ, মানচিত্র ও সোশ্যাল লিংক"
+      },
+      "fields": [
+        {
+          "key": "phone",
+          "type": "phone",
+          "label": {
+            "en": "Phone number for calls",
+            "bn": "কল করার ফোন নম্বর"
+          },
+          "help": {
+            "en": "Every call button on the website uses this number.",
+            "bn": "ওয়েবসাইটের সব কল বোতামে এই নম্বর ব্যবহার হয়।"
+          }
+        },
+        {
+          "key": "whatsapp",
+          "type": "whatsapp",
+          "label": {
+            "en": "WhatsApp number",
+            "bn": "হোয়াটসঅ্যাপ নম্বর"
+          },
+          "help": {
+            "en": "Every WhatsApp button on the website opens a chat with this number.",
+            "bn": "ওয়েবসাইটের সব হোয়াটসঅ্যাপ বোতাম এই নম্বরে চ্যাট খোলে।"
+          }
+        },
+        {
+          "key": "whatsappText",
+          "type": "textarea",
+          "label": {
+            "en": "Ready-made WhatsApp message",
+            "bn": "আগে থেকে লেখা হোয়াটসঅ্যাপ বার্তা"
+          },
+          "help": {
+            "en": "The message a customer sees typed out when they tap a WhatsApp button.",
+            "bn": "গ্রাহক হোয়াটসঅ্যাপ বোতামে চাপ দিলে এই বার্তা লেখা থাকবে।"
+          }
+        },
+        {
+          "key": "maps",
+          "type": "map",
+          "label": {
+            "en": "Google Maps link",
+            "bn": "গুগল ম্যাপ লিংক"
+          },
+          "help": {
+            "en": "Open Google Maps, find your shop, tap Share and paste the link here.",
+            "bn": "গুগল ম্যাপে আপনার দোকান খুঁজে Share চেপে লিংকটি এখানে বসান।"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "seo",
+      "label": {
+        "en": "Google title and description",
+        "bn": "গুগলের শিরোনাম ও বিবরণ"
+      },
+      "fields": [
+        {
+          "key": "title",
+          "type": "text",
+          "max": 70,
+          "label": {
+            "en": "Title shown in Google",
+            "bn": "গুগলে দেখানো শিরোনাম"
+          }
+        },
+        {
+          "key": "description",
+          "type": "textarea",
+          "max": 170,
+          "label": {
+            "en": "Short description shown in Google",
+            "bn": "গুগলে দেখানো ছোট বিবরণ"
+          }
+        }
+      ],
+      "lists": []
+    }
+  ],
+  "defaults": {
+    "header": {
+      "mark": "MT",
+      "b": "Mukherjee Tax & Accounts",
+      "small": "Tax consultant · Salt Lake"
+    },
+    "home": {
+      "photo": {
+        "src": "/demo/tax-consultant/images/hero.jpg",
+        "alt": "A consultant in a blue suit holding a client file, seated at the office desk"
+      },
+      "photo2": {
+        "src": "/demo/tax-consultant/images/documents.jpg",
+        "alt": "Hands going through a file of bank statements and receipts with a calculator"
+      },
+      "photo3": {
+        "src": "/demo/tax-consultant/images/grocery-shop.jpg",
+        "alt": "The owner of a packed grocery shop checking stock on the shelves"
+      },
+      "eyebrow": "Chartered accountant office · Since 2011",
+      "h1": "Your taxes filed on time, your books kept clean.",
+      "hero-p": "Income tax returns, GST, company and shop registrations, TDS and audit for families and small businesses in Salt Lake and the rest of Kolkata. Send your papers on WhatsApp and we do the rest.",
+      "span": "WhatsApp us",
+      "span2": "Call now"
+    },
+    "about": {
+      "kicker": "About us",
+      "h2": "A chartered accountant's office for families and shops",
+      "photo": {
+        "src": "/demo/tax-consultant/images/meeting.jpg",
+        "alt": "Two colleagues going over figures on a laptop at the office"
+      },
+      "list": {
+        "items": [
+          {
+            "p": "We have worked from Salt Lake Sector I since 2011. Every piece of work is checked by a qualified chartered accountant before it is filed."
+          },
+          {
+            "p": "Photograph your papers and send them on WhatsApp. We reply with the fee and anything else we need, and you approve the draft before it goes."
+          }
+        ]
+      },
+      "numstrip": {
+        "items": [
+          {
+            "b": "2011",
+            "span": "Open in Salt Lake"
+          },
+          {
+            "b": "1,400+",
+            "span": "Returns filed last year"
+          },
+          {
+            "b": "320",
+            "span": "GST clients on monthly filing"
+          }
+        ]
+      }
+    },
+    "services": {
+      "kicker": "Services",
+      "h2": "What we do",
+      "p": "These are starting prices. Government fees and late fees are shown separately, and our fee is quoted before we start.",
+      "v1": {
+        "items": [
+          {
+            "photo": {
+              "src": "/demo/tax-consultant/images/laptop-man.jpg",
+              "alt": "A team member reviewing a return on a laptop"
+            },
+            "n": "01",
+            "h3": "Income tax return",
+            "p": "Salaried, pension, rent, shares, freelancers and business income. We pick the right form and file it.",
+            "price": "From ₹999"
+          },
+          {
+            "photo": {
+              "src": "/demo/tax-consultant/images/shopkeeper.jpg",
+              "alt": "A shopkeeper sitting at the counter of his small shop"
+            },
+            "n": "02",
+            "h3": "GST registration and returns",
+            "p": "A new GSTIN in a week, then GSTR-1 and GSTR-3B every month.",
+            "price": "From ₹1,999"
+          },
+          {
+            "photo": {
+              "src": "/demo/tax-consultant/images/invoice-check.jpg",
+              "alt": "A finger pointing at a line on an invoice on a clipboard"
+            },
+            "n": "03",
+            "h3": "Company, LLP and partnership",
+            "p": "We tell you which one suits your size, then register it from start to finish.",
+            "price": "From ₹7,999"
+          },
+          {
+            "photo": {
+              "src": "/demo/tax-consultant/images/ledger.jpg",
+              "alt": "Hands working through a ledger with a calculator"
+            },
+            "n": "04",
+            "h3": "Udyam and trade licence",
+            "p": "The free government certificate for small businesses, and new or renewed trade licences.",
+            "price": "Udyam ₹499, trade licence ₹1,499"
+          },
+          {
+            "photo": {
+              "src": "/demo/tax-consultant/images/consultant-standing.jpg",
+              "alt": "A consultant standing in the office corridor with arms folded"
+            },
+            "n": "05",
+            "h3": "Bookkeeping and TDS",
+            "p": "Monthly books for shops, clinics and small factories, and quarterly TDS returns.",
+            "price": "From ₹2,500 a month"
+          },
+          {
+            "photo": {
+              "src": "/demo/tax-consultant/images/office-work.jpg",
+              "alt": "An accounts executive working at a desktop computer"
+            },
+            "n": "06",
+            "h3": "Audit and notices",
+            "p": "Tax audit, company audit, and replies to income tax or GST notices. Most notices are routine mismatches.",
+            "price": "Notice replies from ₹2,000"
+          }
+        ]
+      }
+    },
+    "visit": {
+      "kicker": "Contact",
+      "h2": "BD Block, Sector I, five minutes from Karunamoyee",
+      "b": "Address",
+      "span": "BD-27, Sector I, Salt Lake, Kolkata 700064 (ground floor)",
+      "b2": "Opening hours",
+      "b3": "Phone and WhatsApp",
+      "span2": "+91 12345 67890",
+      "span3": "WhatsApp us",
+      "span4": "Call now",
+      "span5": "Get directions",
+      "hours": {
+        "items": [
+          {
+            "span": "Monday to Friday",
+            "b": "10:30 am – 7 pm"
+          },
+          {
+            "span": "Saturday",
+            "b": "10:30 am – 3 pm"
+          },
+          {
+            "span": "Sunday",
+            "b": "Closed"
+          }
+        ]
+      }
+    },
+    "footer": {
+      "b": "Mukherjee Tax & Accounts",
+      "p": "BD-27, Sector I, Salt Lake, Kolkata 700064 (ground floor)",
+      "link": {
+        "text": "See the Grow plan version",
+        "href": "/demo/tax-consultant"
+      }
+    },
+    "contact": {
+      "phone": "1234567890",
+      "whatsapp": "1234567890",
+      "whatsappText": "Hello, I saw the Mukherjee Tax & Accounts Care plan sample website and want one like it for my business.",
+      "maps": "https://www.google.com/maps/dir/?api=1&destination=BD%20Block%2C%20Sector%20I%2C%20Salt%20Lake%2C%20Kolkata%20700064"
+    },
+    "seo": {
+      "title": "Mukherjee Tax & Accounts | Tax Consultant in Salt Lake, Kolkata",
+      "description": "Income tax returns, GST, company registration, TDS, audit and bookkeeping in Salt Lake, Kolkata. Every filing checked by a chartered accountant."
+    }
+  }
+}

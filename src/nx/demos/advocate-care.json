@@ -1,0 +1,701 @@
+{
+  "site": "advocate-care",
+  "template": "demo-html",
+  "version": 1,
+  "name": "Bhattacharya Law Chamber",
+  "sections": [
+    {
+      "id": "header",
+      "label": {
+        "en": "Top bar",
+        "bn": "উপরের বার"
+      },
+      "fields": [
+        {
+          "key": "mark",
+          "type": "text",
+          "label": {
+            "en": "Line under the name",
+            "bn": "নামের নিচের লাইন"
+          }
+        },
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Business name",
+            "bn": "ব্যবসার নাম"
+          }
+        },
+        {
+          "key": "small",
+          "type": "text",
+          "label": {
+            "en": "Line under the name",
+            "bn": "নামের নিচের লাইন"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "home",
+      "label": {
+        "en": "Top banner",
+        "bn": "উপরের ব্যানার"
+      },
+      "fields": [
+        {
+          "key": "photo",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "photo2",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "photo3",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "eyebrow",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h1",
+          "type": "text",
+          "label": {
+            "en": "Main heading",
+            "bn": "মূল শিরোনাম"
+          }
+        },
+        {
+          "key": "hero-p",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "span",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "about",
+      "label": {
+        "en": "One advocate, who argues your matter himself",
+        "bn": "One advocate, who argues your matter himself"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "photo",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "900:900"
+        }
+      ],
+      "lists": [
+        {
+          "key": "list",
+          "label": {
+            "en": "One advocate, who argues your matter himself",
+            "bn": "One advocate, who argues your matter himself"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "p",
+              "type": "textarea",
+              "label": {
+                "en": "Paragraph",
+                "bn": "অনুচ্ছেদ"
+              }
+            }
+          ]
+        },
+        {
+          "key": "numstrip",
+          "label": {
+            "en": "Items in this list",
+            "bn": "এই তালিকার আইটেম"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "b",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "span",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "services",
+      "label": {
+        "en": "Matters this chamber handles",
+        "bn": "Matters this chamber handles"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "p",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "v4",
+          "label": {
+            "en": "Matters this chamber handles",
+            "bn": "Matters this chamber handles"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "photo",
+              "type": "image",
+              "label": {
+                "en": "Photo",
+                "bn": "ছবি"
+              },
+              "aspect": "800:600"
+            },
+            {
+              "key": "n",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "h3",
+              "type": "text",
+              "label": {
+                "en": "Sub heading",
+                "bn": "উপ-শিরোনাম"
+              }
+            },
+            {
+              "key": "p",
+              "type": "textarea",
+              "label": {
+                "en": "Paragraph",
+                "bn": "অনুচ্ছেদ"
+              }
+            },
+            {
+              "key": "price",
+              "type": "text",
+              "label": {
+                "en": "Price",
+                "bn": "দাম"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visit",
+      "label": {
+        "en": "Hindustan Park, three minutes from Gariahat crossing",
+        "bn": "Hindustan Park, three minutes from Gariahat crossing"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "b2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "b3",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span3",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span4",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span5",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "hours",
+          "label": {
+            "en": "Items in this list",
+            "bn": "এই তালিকার আইটেম"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "span",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "b",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "footer",
+      "label": {
+        "en": "Bottom of the page",
+        "bn": "পাতার নিচের অংশ"
+      },
+      "fields": [
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "p",
+          "type": "text",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "link",
+          "type": "link",
+          "label": {
+            "en": "Button and link",
+            "bn": "বোতাম ও লিংক"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "contact",
+      "label": {
+        "en": "Phone, WhatsApp, map and social links",
+        "bn": "ফোন, হোয়াটসঅ্যাপ, মানচিত্র ও সোশ্যাল লিংক"
+      },
+      "fields": [
+        {
+          "key": "phone",
+          "type": "phone",
+          "label": {
+            "en": "Phone number for calls",
+            "bn": "কল করার ফোন নম্বর"
+          },
+          "help": {
+            "en": "Every call button on the website uses this number.",
+            "bn": "ওয়েবসাইটের সব কল বোতামে এই নম্বর ব্যবহার হয়।"
+          }
+        },
+        {
+          "key": "whatsapp",
+          "type": "whatsapp",
+          "label": {
+            "en": "WhatsApp number",
+            "bn": "হোয়াটসঅ্যাপ নম্বর"
+          },
+          "help": {
+            "en": "Every WhatsApp button on the website opens a chat with this number.",
+            "bn": "ওয়েবসাইটের সব হোয়াটসঅ্যাপ বোতাম এই নম্বরে চ্যাট খোলে।"
+          }
+        },
+        {
+          "key": "whatsappText",
+          "type": "textarea",
+          "label": {
+            "en": "Ready-made WhatsApp message",
+            "bn": "আগে থেকে লেখা হোয়াটসঅ্যাপ বার্তা"
+          },
+          "help": {
+            "en": "The message a customer sees typed out when they tap a WhatsApp button.",
+            "bn": "গ্রাহক হোয়াটসঅ্যাপ বোতামে চাপ দিলে এই বার্তা লেখা থাকবে।"
+          }
+        },
+        {
+          "key": "maps",
+          "type": "map",
+          "label": {
+            "en": "Google Maps link",
+            "bn": "গুগল ম্যাপ লিংক"
+          },
+          "help": {
+            "en": "Open Google Maps, find your shop, tap Share and paste the link here.",
+            "bn": "গুগল ম্যাপে আপনার দোকান খুঁজে Share চেপে লিংকটি এখানে বসান।"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "seo",
+      "label": {
+        "en": "Google title and description",
+        "bn": "গুগলের শিরোনাম ও বিবরণ"
+      },
+      "fields": [
+        {
+          "key": "title",
+          "type": "text",
+          "max": 70,
+          "label": {
+            "en": "Title shown in Google",
+            "bn": "গুগলে দেখানো শিরোনাম"
+          }
+        },
+        {
+          "key": "description",
+          "type": "textarea",
+          "max": 170,
+          "label": {
+            "en": "Short description shown in Google",
+            "bn": "গুগলে দেখানো ছোট বিবরণ"
+          }
+        }
+      ],
+      "lists": []
+    }
+  ],
+  "defaults": {
+    "header": {
+      "mark": "BL",
+      "b": "Bhattacharya Law Chamber",
+      "small": "Advocate · Gariahat"
+    },
+    "home": {
+      "photo": {
+        "src": "/demo/advocate/images/hero.jpg",
+        "alt": "The advocate at his chamber desk, writing notes beside a framed enrolment certificate"
+      },
+      "photo2": {
+        "src": "/demo/advocate/images/signing-agreement.jpg",
+        "alt": "A client signing an agreement at the chamber table"
+      },
+      "photo3": {
+        "src": "/demo/advocate/images/court-buildings.jpg",
+        "alt": "Red brick colonial court buildings in central Kolkata on a misty morning"
+      },
+      "eyebrow": "Alipore Court · Calcutta High Court",
+      "h1": "Legal help explained in plain words, at a fee you know in advance.",
+      "hero-p": "One advocate, one chamber in Gariahat, eighteen years at the bar. Sit down, tell us the problem, and leave knowing your options and the cost.",
+      "span": "WhatsApp us",
+      "span2": "Call now"
+    },
+    "about": {
+      "kicker": "About us",
+      "h2": "One advocate, who argues your matter himself",
+      "photo": {
+        "src": "/demo/advocate/images/advocate-papers.jpg",
+        "alt": "The advocate standing in the chamber corridor, holding case papers and smiling"
+      },
+      "list": {
+        "items": [
+          {
+            "p": "Sudipta Bhattacharya has been enrolled with the Bar Council of West Bengal since 2008. He runs this chamber alone, with one clerk, so the person you meet on the first day is the person who argues your matter."
+          },
+          {
+            "p": "He does not promise outcomes. You will understand what is happening in your case, you will know the cost before any work begins, and you will get a call back the same day."
+          }
+        ]
+      },
+      "numstrip": {
+        "items": [
+          {
+            "b": "18 years",
+            "span": "At the bar"
+          },
+          {
+            "b": "₹500",
+            "span": "First consultation, 30 minutes"
+          },
+          {
+            "b": "5 to 9 pm",
+            "span": "Chamber hours, Monday to Saturday"
+          }
+        ]
+      }
+    },
+    "services": {
+      "kicker": "Services",
+      "h2": "Matters this chamber handles",
+      "p": "Court fees and stamp duty are paid to the government and are extra. Our fee is told to you in writing before any work starts.",
+      "v4": {
+        "items": [
+          {
+            "photo": {
+              "src": "/demo/advocate/images/desk-work.jpg",
+              "alt": "The advocate going through a case diary at his desk"
+            },
+            "n": "1",
+            "h3": "Property and registration",
+            "p": "Title search, sale deed, gift deed, partition, and sitting with you at the registry office on the day.",
+            "price": "Title search from ₹4,000"
+          },
+          {
+            "photo": {
+              "src": "/demo/advocate/images/scales-gavel.jpg",
+              "alt": "Brass scales of justice and a gavel on a wooden table"
+            },
+            "n": "2",
+            "h3": "Family and divorce",
+            "p": "Mutual consent divorce, maintenance and child custody, handled quietly and with patience.",
+            "price": "Mutual consent divorce from ₹25,000"
+          },
+          {
+            "photo": {
+              "src": "/demo/advocate/images/library.jpg",
+              "alt": "Law reports lined up on the chamber bookshelf behind a leather sofa"
+            },
+            "n": "3",
+            "h3": "Cheque bounce and consumer cases",
+            "p": "A legal notice within the time limit, then the complaint. Consumer complaints for faulty goods, builder delays and refused claims.",
+            "price": "Cheque bounce case from ₹8,000"
+          },
+          {
+            "photo": {
+              "src": "/demo/advocate/images/high-court-brick.jpg",
+              "alt": "Red brick colonial building with arched windows in Kolkata"
+            },
+            "n": "4",
+            "h3": "Civil suits",
+            "p": "Money recovery, eviction of tenants, injunction, and execution of decrees already passed.",
+            "price": "From ₹20,000"
+          },
+          {
+            "photo": {
+              "src": "/demo/advocate/images/pillars.jpg",
+              "alt": "Tall stone pillars along a court corridor"
+            },
+            "n": "5",
+            "h3": "Criminal bail",
+            "p": "Bail and anticipatory bail applications at Alipore Court and the High Court. Family is kept informed at every step.",
+            "price": "Bail from ₹5,000"
+          },
+          {
+            "photo": {
+              "src": "/demo/advocate/images/pen-paper.jpg",
+              "alt": "A hand holding a pen over a document ready for signature"
+            },
+            "n": "6",
+            "h3": "Agreements, wills and affidavits",
+            "p": "Rent agreements, deeds, wills, affidavits and notary. Affidavits and notary work are usually done the same day.",
+            "price": "Rent agreement ₹1,500"
+          }
+        ]
+      }
+    },
+    "visit": {
+      "kicker": "Contact",
+      "h2": "Hindustan Park, three minutes from Gariahat crossing",
+      "b": "Address",
+      "span": "38/2 Hindustan Park, Gariahat, Kolkata 700029 (first floor, above the pharmacy)",
+      "b2": "Opening hours",
+      "b3": "Phone and WhatsApp",
+      "span2": "+91 12345 67890",
+      "span3": "WhatsApp us",
+      "span4": "Call now",
+      "span5": "Get directions",
+      "hours": {
+        "items": [
+          {
+            "span": "Monday to Saturday",
+            "b": "5 pm – 9 pm"
+          },
+          {
+            "span": "Sunday",
+            "b": "10 am – 1 pm, by appointment"
+          },
+          {
+            "span": "Court days",
+            "b": "At court 10:30 am – 4:30 pm"
+          }
+        ]
+      }
+    },
+    "footer": {
+      "b": "Bhattacharya Law Chamber",
+      "p": "38/2 Hindustan Park, Gariahat, Kolkata 700029 (first floor, above the pharmacy)",
+      "link": {
+        "text": "See the Grow plan version",
+        "href": "/demo/advocate"
+      }
+    },
+    "contact": {
+      "phone": "1234567890",
+      "whatsapp": "1234567890",
+      "whatsappText": "Hello, I saw the Bhattacharya Law Chamber Care plan sample website and want one like it for my business.",
+      "maps": "https://www.google.com/maps/dir/?api=1&destination=Hindustan%20Park%2C%20Gariahat%2C%20Kolkata%20700029"
+    },
+    "seo": {
+      "title": "Bhattacharya Law Chamber | Advocate in Gariahat, Kolkata",
+      "description": "Advocate at Alipore Court and the Calcutta High Court. Property, family, cheque bounce, bail, agreements and notary. Chamber in Gariahat, Kolkata."
+    }
+  }
+}

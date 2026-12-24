@@ -1,13 +1,13 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { decodeSession } from "@/nx/auth";
 import { getStore, storageMode } from "@/nx/store";
-import { isTemplate } from "@/free/catalog";
+import { isTemplate, onePageFor, templatePage } from "@/free/catalog";
 import { publishStatusFor } from "@/free/store";
 
 export const dynamic = "force-dynamic";
 
 /* GET /w/<site>: a free-builder customer's website.
-   The page is the template demo's own HTML with the customer's site name in
+   The page is the template's own HTML (a Care plan one-pager) with the customer's site name in
    <meta name="nx-site">, so nx-content.js fills it with their content. The
    "this is a sample" strip is left out.
    While it is being built only the customer (and Nexvora) can open it, and
@@ -19,7 +19,9 @@ export async function GET(req: NextRequest, { params }: { params: { site: string
   const store = getStore();
   if (!store) return notFound();
   const entry = (await store.listSites()).find((s) => s.site === site);
-  if (!entry || !isTemplate(entry.template)) return notFound();
+  // An older account may still point at a full demo until its studio opens
+  // and moves it to the one-page design (see /api/free/me).
+  if (!entry || !(isTemplate(entry.template) || onePageFor(entry.template))) return notFound();
 
   const session = decodeSession(req.cookies.get("nx_session")?.value);
   const mine = storageMode() === "file" || session?.role === "owner" || !!session?.sites.includes(site);
@@ -34,13 +36,18 @@ export async function GET(req: NextRequest, { params }: { params: { site: string
     return NextResponse.redirect(u);
   }
 
-  const res = await fetch(new URL(`/demo/${entry.template}/index.html`, req.url), { cache: "force-cache" });
+  const res = await fetch(new URL(`${templatePage(entry.template)}index.html`, req.url), { cache: "force-cache" });
   if (!res.ok) return notFound();
   const html = (await res.text())
     .replace(/<meta name="nx-site" content="[^"]*">/, `<meta name="nx-site" content="${site}">`)
     .replace(/<script src="\/nx\/nx-sample\.js"[^>]*><\/script>\s*/g, "")
     // The demo's "Sample website by Nexvora" strip: this is the customer's own site.
     .replace(/<div class="nx-strip">[\s\S]*?<span>All samples<\/span><\/a><\/div><\/div>\s*/, "")
+    // The Care page's sample bits: the plan strip at the top, its script, and
+    // the "this is a sample website" line in the footer.
+    .replace(/<div class="plan-strip">[\s\S]*?<\/nav>\s*<\/div><\/div>\s*/, "")
+    .replace(/<script>\s*\/\/ Opened from Nexvora's services page[\s\S]*?<\/script>\s*/, "")
+    .replace(/<p class="footer__note">[\s\S]*?<\/p>/, "")
     // The panel login on demos is for Nexvora clients; free-builder
     // customers sign in at /free with their mobile and PIN.
     .replace("</head>", "<style>.nx-login{display:none!important}</style></head>");

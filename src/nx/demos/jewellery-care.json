@@ -1,0 +1,806 @@
+{
+  "site": "jewellery-care",
+  "template": "demo-html",
+  "version": 1,
+  "name": "Swarnalata Jewellers",
+  "sections": [
+    {
+      "id": "header",
+      "label": {
+        "en": "Top bar",
+        "bn": "উপরের বার"
+      },
+      "fields": [
+        {
+          "key": "mark",
+          "type": "text",
+          "label": {
+            "en": "Line under the name",
+            "bn": "নামের নিচের লাইন"
+          }
+        },
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Business name",
+            "bn": "ব্যবসার নাম"
+          }
+        },
+        {
+          "key": "small",
+          "type": "text",
+          "label": {
+            "en": "Line under the name",
+            "bn": "নামের নিচের লাইন"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "home",
+      "label": {
+        "en": "Top banner",
+        "bn": "উপরের ব্যানার"
+      },
+      "fields": [
+        {
+          "key": "photo",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "photo2",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "photo3",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "eyebrow",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h1",
+          "type": "text",
+          "label": {
+            "en": "Main heading",
+            "bn": "মূল শিরোনাম"
+          }
+        },
+        {
+          "key": "hero-p",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "span",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "about",
+      "label": {
+        "en": "Same family, same counter, since 1984",
+        "bn": "Same family, same counter, since 1984"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "photo",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "900:900"
+        }
+      ],
+      "lists": [
+        {
+          "key": "list",
+          "label": {
+            "en": "Same family, same counter, since 1984",
+            "bn": "Same family, same counter, since 1984"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "p",
+              "type": "textarea",
+              "label": {
+                "en": "Paragraph",
+                "bn": "অনুচ্ছেদ"
+              }
+            }
+          ]
+        },
+        {
+          "key": "numstrip",
+          "label": {
+            "en": "Items in this list",
+            "bn": "এই তালিকার আইটেম"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "b",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "span",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "services",
+      "label": {
+        "en": "Gold and silver for every occasion",
+        "bn": "Gold and silver for every occasion"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "p",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "photo",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "800:600"
+        },
+        {
+          "key": "h3",
+          "type": "text",
+          "label": {
+            "en": "Sub heading",
+            "bn": "উপ-শিরোনাম"
+          }
+        },
+        {
+          "key": "p2",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "price",
+          "type": "text",
+          "label": {
+            "en": "Price",
+            "bn": "দাম"
+          }
+        },
+        {
+          "key": "photo2",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "800:600"
+        },
+        {
+          "key": "h32",
+          "type": "text",
+          "label": {
+            "en": "Sub heading",
+            "bn": "উপ-শিরোনাম"
+          }
+        },
+        {
+          "key": "p3",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "price2",
+          "type": "text",
+          "label": {
+            "en": "Price",
+            "bn": "দাম"
+          }
+        },
+        {
+          "key": "photo3",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "800:600"
+        },
+        {
+          "key": "h33",
+          "type": "text",
+          "label": {
+            "en": "Sub heading",
+            "bn": "উপ-শিরোনাম"
+          }
+        },
+        {
+          "key": "p4",
+          "type": "text",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "price3",
+          "type": "text",
+          "label": {
+            "en": "Price",
+            "bn": "দাম"
+          }
+        },
+        {
+          "key": "photo4",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "800:600"
+        },
+        {
+          "key": "h34",
+          "type": "text",
+          "label": {
+            "en": "Sub heading",
+            "bn": "উপ-শিরোনাম"
+          }
+        },
+        {
+          "key": "p5",
+          "type": "text",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "price4",
+          "type": "text",
+          "label": {
+            "en": "Price",
+            "bn": "দাম"
+          }
+        },
+        {
+          "key": "photo5",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "800:600"
+        },
+        {
+          "key": "h35",
+          "type": "text",
+          "label": {
+            "en": "Sub heading",
+            "bn": "উপ-শিরোনাম"
+          }
+        },
+        {
+          "key": "p6",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "photo6",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "800:600"
+        },
+        {
+          "key": "h36",
+          "type": "text",
+          "label": {
+            "en": "Sub heading",
+            "bn": "উপ-শিরোনাম"
+          }
+        },
+        {
+          "key": "p7",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "visit",
+      "label": {
+        "en": "On Rash Behari Avenue, a short walk from Gariahat crossing",
+        "bn": "On Rash Behari Avenue, a short walk from Gariahat crossing"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "b2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "b3",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span3",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span4",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span5",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "hours",
+          "label": {
+            "en": "On Rash Behari Avenue, a short walk from Gariahat crossing",
+            "bn": "On Rash Behari Avenue, a short walk from Gariahat crossing"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "span",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "b",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "footer",
+      "label": {
+        "en": "Bottom of the page",
+        "bn": "পাতার নিচের অংশ"
+      },
+      "fields": [
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "p",
+          "type": "text",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "link",
+          "type": "link",
+          "label": {
+            "en": "Button and link",
+            "bn": "বোতাম ও লিংক"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "contact",
+      "label": {
+        "en": "Phone, WhatsApp, map and social links",
+        "bn": "ফোন, হোয়াটসঅ্যাপ, মানচিত্র ও সোশ্যাল লিংক"
+      },
+      "fields": [
+        {
+          "key": "phone",
+          "type": "phone",
+          "label": {
+            "en": "Phone number for calls",
+            "bn": "কল করার ফোন নম্বর"
+          },
+          "help": {
+            "en": "Every call button on the website uses this number.",
+            "bn": "ওয়েবসাইটের সব কল বোতামে এই নম্বর ব্যবহার হয়।"
+          }
+        },
+        {
+          "key": "whatsapp",
+          "type": "whatsapp",
+          "label": {
+            "en": "WhatsApp number",
+            "bn": "হোয়াটসঅ্যাপ নম্বর"
+          },
+          "help": {
+            "en": "Every WhatsApp button on the website opens a chat with this number.",
+            "bn": "ওয়েবসাইটের সব হোয়াটসঅ্যাপ বোতাম এই নম্বরে চ্যাট খোলে।"
+          }
+        },
+        {
+          "key": "whatsappText",
+          "type": "textarea",
+          "label": {
+            "en": "Ready-made WhatsApp message",
+            "bn": "আগে থেকে লেখা হোয়াটসঅ্যাপ বার্তা"
+          },
+          "help": {
+            "en": "The message a customer sees typed out when they tap a WhatsApp button.",
+            "bn": "গ্রাহক হোয়াটসঅ্যাপ বোতামে চাপ দিলে এই বার্তা লেখা থাকবে।"
+          }
+        },
+        {
+          "key": "maps",
+          "type": "map",
+          "label": {
+            "en": "Google Maps link",
+            "bn": "গুগল ম্যাপ লিংক"
+          },
+          "help": {
+            "en": "Open Google Maps, find your shop, tap Share and paste the link here.",
+            "bn": "গুগল ম্যাপে আপনার দোকান খুঁজে Share চেপে লিংকটি এখানে বসান।"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "seo",
+      "label": {
+        "en": "Google title and description",
+        "bn": "গুগলের শিরোনাম ও বিবরণ"
+      },
+      "fields": [
+        {
+          "key": "title",
+          "type": "text",
+          "max": 70,
+          "label": {
+            "en": "Title shown in Google",
+            "bn": "গুগলে দেখানো শিরোনাম"
+          }
+        },
+        {
+          "key": "description",
+          "type": "textarea",
+          "max": 170,
+          "label": {
+            "en": "Short description shown in Google",
+            "bn": "গুগলে দেখানো ছোট বিবরণ"
+          }
+        }
+      ],
+      "lists": []
+    }
+  ],
+  "defaults": {
+    "header": {
+      "mark": "SJ",
+      "b": "Swarnalata Jewellers",
+      "small": "Jewellers · Gariahat"
+    },
+    "home": {
+      "photo": {
+        "src": "/demo/jewellery/images/hero.jpg",
+        "alt": "A gold bridal jewellery set laid out on a red saree"
+      },
+      "photo2": {
+        "src": "/demo/jewellery/images/bridal-set.jpg",
+        "alt": "A heavy gold bridal set with two long necklaces, a choker and jhumkas on a display bust"
+      },
+      "photo3": {
+        "src": "/demo/jewellery/images/jhumka.jpg",
+        "alt": "A gold jhumka earring with pearl drops on a woman's ear"
+      },
+      "eyebrow": "Gariahat · BIS hallmarked · Since 1984",
+      "h1": "Gold you can weigh, check and trust.",
+      "hero-p": "Every piece is 22K or 18K BIS hallmarked, weighed in front of you, and billed with the rate, the making charge and the GST on separate lines. Bridal sets, everyday gold and silver for puja.",
+      "span": "WhatsApp us",
+      "span2": "Call now"
+    },
+    "about": {
+      "kicker": "About us",
+      "h2": "Same family, same counter, since 1984",
+      "photo": {
+        "src": "/demo/jewellery/images/crafting.jpg",
+        "alt": "A karigar's hands working on a gold piece under a lamp"
+      },
+      "list": {
+        "items": [
+          {
+            "p": "Swarnalata Jewellers was opened in 1984 by Nirmal Chandra Dutta, a goldsmith from Sinthee. His son and daughter-in-law run the shop today, and four of our karigars have been with us for more than fifteen years."
+          },
+          {
+            "p": "You sit, you are shown pieces one at a time, and nobody hurries you. Every price is worked out on paper in front of you: weight, rate, making charge and GST."
+          }
+        ]
+      },
+      "numstrip": {
+        "items": [
+          {
+            "b": "1984",
+            "span": "Open in Gariahat"
+          },
+          {
+            "b": "6",
+            "span": "Karigars in our own workshop"
+          },
+          {
+            "b": "11 + 1",
+            "span": "Months in the savings scheme"
+          }
+        ]
+      }
+    },
+    "services": {
+      "kicker": "Services",
+      "h2": "Gold and silver for every occasion",
+      "p": "Starting prices use an example 22K rate of ₹9,800 per gram, with making charge and GST. The real price follows the day's rate.",
+      "photo": {
+        "src": "/demo/jewellery/images/wedding-display.jpg",
+        "alt": "A bridal choker, bangles, tikli and earrings laid out on a red tray with flowers"
+      },
+      "h3": "Bridal sets",
+      "p2": "Haar, choker, kaan, tikli and chur made as one matched set. Order 6 to 8 weeks before the wedding.",
+      "price": "From ₹4,50,000",
+      "photo2": {
+        "src": "/demo/jewellery/images/bangles-display.jpg",
+        "alt": "Four carved gold bangles with stone work stacked on a dark cloth"
+      },
+      "h32": "Bangles and chur",
+      "p3": "Plain, carved and stone-set, sold in pairs. We also make shankha-pola with gold caps for brides.",
+      "price2": "From ₹88,000",
+      "photo3": {
+        "src": "/demo/jewellery/images/pendant-saree.jpg",
+        "alt": "A gold pendant with a red stone on a thin chain, worn with a yellow saree"
+      },
+      "h33": "Everyday gold",
+      "p4": "Studs from 1.5 g, chains from 3 g and rings from 2 g, all with a weight slip.",
+      "price3": "From ₹16,500",
+      "photo4": {
+        "src": "/demo/jewellery/images/mehendi-bracelets.jpg",
+        "alt": "A bride's hand with mehendi wearing gold bangles and two rings"
+      },
+      "h34": "Silver for puja and gifts",
+      "p5": "Payel, toe rings, pradeep and baby bowls in 92.5 silver, sold by weight.",
+      "price4": "From ₹2,800",
+      "photo5": {
+        "src": "/demo/jewellery/images/mehndi-bangles.jpg",
+        "alt": "Old carved gold bangles on a bride's hands with mehndi"
+      },
+      "h35": "Old gold exchange",
+      "p6": "We weigh and test it on the XRF machine in front of you, and the value goes on your bill at the day's rate.",
+      "photo6": {
+        "src": "/demo/jewellery/images/kundan-set.jpg",
+        "alt": "A kundan necklace set with matching earrings and maang tikka on white cloth"
+      },
+      "h36": "Savings scheme",
+      "p7": "Pay 11 months of ₹2,000 to ₹25,000. We add the 12th instalment, and you spend the total on jewellery."
+    },
+    "visit": {
+      "kicker": "Contact",
+      "h2": "On Rash Behari Avenue, a short walk from Gariahat crossing",
+      "b": "Address",
+      "span": "212 Rash Behari Avenue, Gariahat, Kolkata 700019",
+      "b2": "Opening hours",
+      "b3": "Phone and WhatsApp",
+      "span2": "+91 12345 67890",
+      "span3": "WhatsApp us",
+      "span4": "Call now",
+      "span5": "Get directions",
+      "hours": {
+        "items": [
+          {
+            "span": "Monday to Saturday",
+            "b": "11 am – 8:30 pm"
+          },
+          {
+            "span": "Sunday",
+            "b": "11 am – 3 pm"
+          },
+          {
+            "span": "Dhanteras and Pujo week",
+            "b": "Open till 10 pm"
+          }
+        ]
+      }
+    },
+    "footer": {
+      "b": "Swarnalata Jewellers",
+      "p": "212 Rash Behari Avenue, Gariahat, Kolkata 700019",
+      "link": {
+        "text": "See the Grow plan version",
+        "href": "/demo/jewellery"
+      }
+    },
+    "contact": {
+      "phone": "1234567890",
+      "whatsapp": "1234567890",
+      "whatsappText": "Hello, I saw the Swarnalata Jewellers Care plan sample website and want one like it for my business.",
+      "maps": "https://www.google.com/maps/dir/?api=1&destination=Rash%20Behari%20Avenue%2C%20Gariahat%2C%20Kolkata%20700019"
+    },
+    "seo": {
+      "title": "Swarnalata Jewellers | BIS Hallmarked Gold, Gariahat",
+      "description": "BIS hallmarked gold and silver jewellery in Gariahat, Kolkata. Bridal sets, old gold exchange and an 11-month savings scheme."
+    }
+  }
+}

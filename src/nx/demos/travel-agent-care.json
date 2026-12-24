@@ -1,0 +1,687 @@
+{
+  "site": "travel-agent-care",
+  "template": "demo-html",
+  "version": 1,
+  "name": "Bhraman Bilash Tours & Travels",
+  "sections": [
+    {
+      "id": "header",
+      "label": {
+        "en": "Top bar",
+        "bn": "উপরের বার"
+      },
+      "fields": [
+        {
+          "key": "mark",
+          "type": "text",
+          "label": {
+            "en": "Line under the name",
+            "bn": "নামের নিচের লাইন"
+          }
+        },
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Business name",
+            "bn": "ব্যবসার নাম"
+          }
+        },
+        {
+          "key": "small",
+          "type": "text",
+          "label": {
+            "en": "Line under the name",
+            "bn": "নামের নিচের লাইন"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "home",
+      "label": {
+        "en": "Top banner",
+        "bn": "উপরের ব্যানার"
+      },
+      "fields": [
+        {
+          "key": "photo",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "photo2",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "photo3",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "1400:1000"
+        },
+        {
+          "key": "eyebrow",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h1",
+          "type": "text",
+          "label": {
+            "en": "Main heading",
+            "bn": "মূল শিরোনাম"
+          }
+        },
+        {
+          "key": "hero-p",
+          "type": "textarea",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "span",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "about",
+      "label": {
+        "en": "Family tours from one office in Gariahat",
+        "bn": "Family tours from one office in Gariahat"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "photo",
+          "type": "image",
+          "label": {
+            "en": "Photo",
+            "bn": "ছবি"
+          },
+          "aspect": "900:900"
+        }
+      ],
+      "lists": [
+        {
+          "key": "list",
+          "label": {
+            "en": "Family tours from one office in Gariahat",
+            "bn": "Family tours from one office in Gariahat"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "p",
+              "type": "textarea",
+              "label": {
+                "en": "Paragraph",
+                "bn": "অনুচ্ছেদ"
+              }
+            }
+          ]
+        },
+        {
+          "key": "numstrip",
+          "label": {
+            "en": "Items in this list",
+            "bn": "এই তালিকার আইটেম"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "b",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "span",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "services",
+      "label": {
+        "en": "Our trips and tickets",
+        "bn": "Our trips and tickets"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "p",
+          "type": "text",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "v0",
+          "label": {
+            "en": "Our trips and tickets",
+            "bn": "Our trips and tickets"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "photo",
+              "type": "image",
+              "label": {
+                "en": "Photo",
+                "bn": "ছবি"
+              },
+              "aspect": "800:600"
+            },
+            {
+              "key": "h3",
+              "type": "text",
+              "label": {
+                "en": "Sub heading",
+                "bn": "উপ-শিরোনাম"
+              }
+            },
+            {
+              "key": "p",
+              "type": "textarea",
+              "label": {
+                "en": "Paragraph",
+                "bn": "অনুচ্ছেদ"
+              }
+            },
+            {
+              "key": "price",
+              "type": "text",
+              "label": {
+                "en": "Price",
+                "bn": "দাম"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visit",
+      "label": {
+        "en": "On Rashbehari Avenue, opposite Gariahat market",
+        "bn": "On Rashbehari Avenue, opposite Gariahat market"
+      },
+      "fields": [
+        {
+          "key": "kicker",
+          "type": "text",
+          "label": {
+            "en": "Small label",
+            "bn": "ছোট লেবেল"
+          }
+        },
+        {
+          "key": "h2",
+          "type": "text",
+          "label": {
+            "en": "Heading",
+            "bn": "শিরোনাম"
+          }
+        },
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "b2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "b3",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span2",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span3",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span4",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "span5",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "key": "hours",
+          "label": {
+            "en": "Items in this list",
+            "bn": "এই তালিকার আইটেম"
+          },
+          "min": 1,
+          "max": 12,
+          "fields": [
+            {
+              "key": "span",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            },
+            {
+              "key": "b",
+              "type": "text",
+              "label": {
+                "en": "Text",
+                "bn": "লেখা"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "footer",
+      "label": {
+        "en": "Bottom of the page",
+        "bn": "পাতার নিচের অংশ"
+      },
+      "fields": [
+        {
+          "key": "b",
+          "type": "text",
+          "label": {
+            "en": "Text",
+            "bn": "লেখা"
+          }
+        },
+        {
+          "key": "p",
+          "type": "text",
+          "label": {
+            "en": "Paragraph",
+            "bn": "অনুচ্ছেদ"
+          }
+        },
+        {
+          "key": "link",
+          "type": "link",
+          "label": {
+            "en": "Button and link",
+            "bn": "বোতাম ও লিংক"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "contact",
+      "label": {
+        "en": "Phone, WhatsApp, map and social links",
+        "bn": "ফোন, হোয়াটসঅ্যাপ, মানচিত্র ও সোশ্যাল লিংক"
+      },
+      "fields": [
+        {
+          "key": "phone",
+          "type": "phone",
+          "label": {
+            "en": "Phone number for calls",
+            "bn": "কল করার ফোন নম্বর"
+          },
+          "help": {
+            "en": "Every call button on the website uses this number.",
+            "bn": "ওয়েবসাইটের সব কল বোতামে এই নম্বর ব্যবহার হয়।"
+          }
+        },
+        {
+          "key": "whatsapp",
+          "type": "whatsapp",
+          "label": {
+            "en": "WhatsApp number",
+            "bn": "হোয়াটসঅ্যাপ নম্বর"
+          },
+          "help": {
+            "en": "Every WhatsApp button on the website opens a chat with this number.",
+            "bn": "ওয়েবসাইটের সব হোয়াটসঅ্যাপ বোতাম এই নম্বরে চ্যাট খোলে।"
+          }
+        },
+        {
+          "key": "whatsappText",
+          "type": "textarea",
+          "label": {
+            "en": "Ready-made WhatsApp message",
+            "bn": "আগে থেকে লেখা হোয়াটসঅ্যাপ বার্তা"
+          },
+          "help": {
+            "en": "The message a customer sees typed out when they tap a WhatsApp button.",
+            "bn": "গ্রাহক হোয়াটসঅ্যাপ বোতামে চাপ দিলে এই বার্তা লেখা থাকবে।"
+          }
+        },
+        {
+          "key": "maps",
+          "type": "map",
+          "label": {
+            "en": "Google Maps link",
+            "bn": "গুগল ম্যাপ লিংক"
+          },
+          "help": {
+            "en": "Open Google Maps, find your shop, tap Share and paste the link here.",
+            "bn": "গুগল ম্যাপে আপনার দোকান খুঁজে Share চেপে লিংকটি এখানে বসান।"
+          }
+        }
+      ],
+      "lists": []
+    },
+    {
+      "id": "seo",
+      "label": {
+        "en": "Google title and description",
+        "bn": "গুগলের শিরোনাম ও বিবরণ"
+      },
+      "fields": [
+        {
+          "key": "title",
+          "type": "text",
+          "max": 70,
+          "label": {
+            "en": "Title shown in Google",
+            "bn": "গুগলে দেখানো শিরোনাম"
+          }
+        },
+        {
+          "key": "description",
+          "type": "textarea",
+          "max": 170,
+          "label": {
+            "en": "Short description shown in Google",
+            "bn": "গুগলে দেখানো ছোট বিবরণ"
+          }
+        }
+      ],
+      "lists": []
+    }
+  ],
+  "defaults": {
+    "header": {
+      "mark": "BB",
+      "b": "Bhraman Bilash Tours & Travels",
+      "small": "Tours and travels · Gariahat"
+    },
+    "home": {
+      "photo": {
+        "src": "/demo/travel-agent/images/hero.jpg",
+        "alt": "Tea gardens on rolling hills near Darjeeling at sunset, with a family walking along the ridge"
+      },
+      "photo2": {
+        "src": "/demo/travel-agent/images/digha.jpg",
+        "alt": "Digha beach at sunset"
+      },
+      "photo3": {
+        "src": "/demo/travel-agent/images/puri.jpg",
+        "alt": "Puri beach at sunset"
+      },
+      "eyebrow": "Gariahat · Family tours since 2009",
+      "h1": "Digha to Darjeeling, Puri to Port Blair. One office, one price.",
+      "hero-p": "We plan the whole trip: train or flight, hotel, car and sightseeing. You get one written quote per person before you pay anything.",
+      "span": "WhatsApp us",
+      "span2": "Call now"
+    },
+    "about": {
+      "kicker": "About us",
+      "h2": "Family tours from one office in Gariahat",
+      "photo": {
+        "src": "/demo/travel-agent/images/family-beach.jpg",
+        "alt": "A father and two children by a fishing boat on the beach"
+      },
+      "list": {
+        "items": [
+          {
+            "p": "We have planned family trips from Kolkata since 2009, to the sea and to the hills. Prices are shown per person on twin sharing in a standard hotel."
+          },
+          {
+            "p": "A 50% advance confirms the booking and the rest is paid before you travel. A phone number answers any hour while you are on the trip."
+          }
+        ]
+      },
+      "numstrip": {
+        "items": [
+          {
+            "b": "2009",
+            "span": "Open in Gariahat"
+          },
+          {
+            "b": "5",
+            "span": "Fixed packages with prices"
+          },
+          {
+            "b": "50%",
+            "span": "Advance, rest before travel"
+          }
+        ]
+      }
+    },
+    "services": {
+      "kicker": "Services",
+      "h2": "Our trips and tickets",
+      "p": "Prices are per person on twin sharing in a standard hotel. Children under 5 travel free.",
+      "v0": {
+        "items": [
+          {
+            "photo": {
+              "src": "/demo/travel-agent/images/toy-train.jpg",
+              "alt": "Darjeeling toy train on the hill track"
+            },
+            "h3": "Digha, 2 nights 3 days",
+            "p": "AC bus or train, a sea-facing hotel with breakfast, and a half-day trip to Mandarmani and Talsari.",
+            "price": "₹4,500 per person"
+          },
+          {
+            "photo": {
+              "src": "/demo/travel-agent/images/puri-pilgrims.jpg",
+              "alt": "Two pilgrims in orange walking along Puri beach"
+            },
+            "h3": "Puri, 3 nights 4 days",
+            "p": "Train both ways, a hotel near the beach, and Konark, Chandrabhaga and the Jagannath temple.",
+            "price": "₹7,500 per person"
+          },
+          {
+            "photo": {
+              "src": "/demo/travel-agent/images/darjeeling.jpg",
+              "alt": "Colourful houses on the Darjeeling hillside"
+            },
+            "h3": "Darjeeling, 3 nights 4 days",
+            "p": "Train to NJP, shared car to the hills, Tiger Hill sunrise and a toy train ride.",
+            "price": "₹11,500 per person"
+          },
+          {
+            "photo": {
+              "src": "/demo/travel-agent/images/gangtok.jpg",
+              "alt": "Gangtok town on the hillside seen from above"
+            },
+            "h3": "Gangtok, 4 nights 5 days",
+            "p": "Tsomgo Lake, Rumtek monastery and MG Marg. We arrange the permits.",
+            "price": "₹16,500 per person"
+          },
+          {
+            "photo": {
+              "src": "/demo/travel-agent/images/andaman.jpg",
+              "alt": "Quiet beach with clear water in the Andaman Islands"
+            },
+            "h3": "Andaman, 5 nights 6 days",
+            "p": "Port Blair, Havelock and Neil Island, with ferry tickets and all transfers.",
+            "price": "₹28,000 per person, flights extra"
+          },
+          {
+            "photo": {
+              "src": "/demo/travel-agent/images/kedarnath.jpg",
+              "alt": "Kedarnath temple with snow-covered Himalayan peaks behind it"
+            },
+            "h3": "Tickets, hotels and cars",
+            "p": "Train and flight tickets, hotel booking, and car hire with driver. Walk in with your ID and dates.",
+            "price": "₹40 per train ticket, ₹200 per flight ticket"
+          }
+        ]
+      }
+    },
+    "visit": {
+      "kicker": "Contact",
+      "h2": "On Rashbehari Avenue, opposite Gariahat market",
+      "b": "Address",
+      "span": "14B Rashbehari Avenue, 1st floor, Gariahat, Kolkata 700019",
+      "b2": "Opening hours",
+      "b3": "Phone and WhatsApp",
+      "span2": "+91 12345 67890",
+      "span3": "WhatsApp us",
+      "span4": "Call now",
+      "span5": "Get directions",
+      "hours": {
+        "items": [
+          {
+            "span": "Monday to Saturday",
+            "b": "10 am – 8 pm"
+          },
+          {
+            "span": "Sunday",
+            "b": "11 am – 3 pm"
+          },
+          {
+            "span": "Tatkal booking",
+            "b": "From 9:45 am, every day"
+          }
+        ]
+      }
+    },
+    "footer": {
+      "b": "Bhraman Bilash Tours & Travels",
+      "p": "14B Rashbehari Avenue, 1st floor, Gariahat, Kolkata 700019",
+      "link": {
+        "text": "See the Grow plan version",
+        "href": "/demo/travel-agent"
+      }
+    },
+    "contact": {
+      "phone": "1234567890",
+      "whatsapp": "1234567890",
+      "whatsappText": "Hello, I saw the Bhraman Bilash Tours & Travels Care plan sample website and want one like it for my business.",
+      "maps": "https://www.google.com/maps/dir/?api=1&destination=Rashbehari%20Avenue%2C%20Gariahat%2C%20Kolkata%20700019"
+    },
+    "seo": {
+      "title": "Bhraman Bilash Tours & Travels | Family Tour Packages, Gariahat",
+      "description": "Family tour packages to Digha, Puri, Darjeeling, Gangtok and Andaman with per-person prices. Tickets, hotels and car hire from Gariahat, Kolkata."
+    }
+  }
+}

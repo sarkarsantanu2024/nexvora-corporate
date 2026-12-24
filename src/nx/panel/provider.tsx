@@ -1,5 +1,6 @@
 "use client";
 
+import { useRouter } from "next/navigation";
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import type { Lang } from "../i18n";
 import { readDemoAdmin, readDemoSession } from "./demo-session";
@@ -116,6 +117,7 @@ function tellParent(msg: Record<string, unknown>) {
 export function SiteProvider({ site, children, fallback }: { site: string; children: ReactNode; fallback: (state: { loading: boolean; storage: StorageMode; session: Session | null; schema: SiteSchema | null; needsDemoLogin?: boolean }) => ReactNode }) {
   const clients = useClientSites();
   const schema = useMemo(() => (clients ? getSchema(site, clients) : null), [site, clients]);
+  const router = useRouter();
   const [lang, setLang] = useLangOnly();
   const [storage, setStorage] = useState<StorageMode>("browser");
   const [session, setSession] = useState<Session | null>(null);
@@ -223,10 +225,15 @@ export function SiteProvider({ site, children, fallback }: { site: string; child
       if (e.origin !== window.location.origin || !e.data) return;
       if (e.data.type === "nx:undo-edit") stepEdit("undo");
       if (e.data.type === "nx:redo-edit") stepEdit("redo");
+      // A click on the preview: open that part of the website.
+      if (e.data.type === "nx:open-section" && typeof e.data.section === "string" && schema?.sections.some((s) => s.id === e.data.section)) {
+        const to = `/panel/${schema.site}/${e.data.section}`;
+        if (window.location.pathname !== to) router.push(to);
+      }
     };
     window.addEventListener("message", onMsg);
     return () => window.removeEventListener("message", onMsg);
-  }, [stepEdit]);
+  }, [stepEdit, schema, router]);
 
   const setField = useCallback(
     (sectionId: string, key: string, value: FieldValue) => update((c) => ({ ...c, [sectionId]: { ...c[sectionId], [key]: value } })),

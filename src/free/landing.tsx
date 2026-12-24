@@ -138,18 +138,18 @@ export function FreeLanding({ badLink = false }: { badLink?: boolean }) {
           <p className="mt-2 max-w-2xl text-base text-slate-600">{t.page.gallerySub}</p>
           <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {SHOWCASE.map((slug) => {
-              const c = TEMPLATE_CARDS.find((x) => x.slug === slug);
+              const c = TEMPLATE_CARDS.find((x) => x.base === slug);
               if (!c) return null;
               return (
                 <article key={slug} className="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
-                  <button type="button" onClick={() => setPeek({ slug, name: c.name })} className="block w-full text-left">
+                  <button type="button" onClick={() => setPeek({ slug: c.slug, name: c.name })} className="block w-full text-left">
                     <Image src={c.image} alt={c.alt} width={600} height={400} className="aspect-[3/2] w-full object-cover transition group-hover:scale-[1.02]" />
                   </button>
                   <div className="p-4">
                     <div className="text-xs font-semibold uppercase tracking-wide text-brand-700">{t.groups[c.group]}</div>
                     <h3 className="mt-1 font-semibold text-ink">{c.name}</h3>
                     <div className="mt-3 flex gap-2">
-                      <button type="button" onClick={() => setPeek({ slug, name: c.name })} className="min-h-[40px] flex-1 rounded-full border border-slate-300 text-sm font-semibold text-slate-700 hover:bg-slate-50">
+                      <button type="button" onClick={() => setPeek({ slug: c.slug, name: c.name })} className="min-h-[40px] flex-1 rounded-full border border-slate-300 text-sm font-semibold text-slate-700 hover:bg-slate-50">
                         {t.gallery.preview}
                       </button>
                       <button type="button" onClick={start} className="min-h-[40px] flex-1 rounded-full bg-brand-600 text-sm font-semibold text-white hover:bg-brand-700">
