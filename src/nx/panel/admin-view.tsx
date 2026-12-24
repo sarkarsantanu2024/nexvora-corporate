@@ -183,6 +183,12 @@ export function AdminView({ mode, sites, sessionName }: { mode: StorageMode; sit
             <span className="hidden sm:inline">Projects</span>
           </a>
         ) : null}
+        {ok ? (
+          <a href="/admin/free" className="inline-flex min-h-[44px] items-center gap-1.5 rounded-xl border border-white/25 px-3 text-base font-semibold hover:bg-white/10">
+            <Icon name="person_add" className="text-[20px]" />
+            <span className="hidden sm:inline">Free builder</span>
+          </a>
+        ) : null}
         <a href="/demos" className={`${ok ? "" : "ml-auto "}inline-flex min-h-[44px] items-center gap-1.5 rounded-xl border border-white/25 px-3 text-base font-semibold hover:bg-white/10`}>
           <Icon name="grid_view" className="text-[20px]" />
           <span className="hidden sm:inline">Demos</span>

@@ -23,9 +23,20 @@ const nextConfig = {
       // (/demo/<slug>/card) on 2026-11-29. Links already sent still open a card.
       { source: "/demo/vcard", destination: "/demo/salon/card", permanent: false },
       // Nexvora's own offer page lived at /demo/nexvora for one day
-      // (2026-12-07). Links and posts already shared land on /offer.
-      { source: "/demo/nexvora", destination: "/offer", permanent: true },
-      { source: "/demo/nexvora/:path*", destination: "/offer/:path*", permanent: true },
+      // (2026-12-07), then at /offer until 2026-12-24. It is now the free
+      // website builder at /free. Links and posts already shared land there,
+      // in the language they were in. The offer's pictures (/offer/img/...)
+      // are still served, because other pages and old posts use them.
+      { source: "/demo/nexvora", destination: "/free", statusCode: 301 },
+      { source: "/demo/nexvora/:path*", destination: "/free", statusCode: 301 },
+      { source: "/offer", destination: "/free", statusCode: 301 },
+      { source: "/offer/index.html", destination: "/free", statusCode: 301 },
+      { source: "/offer/:lang(bn|hi)", destination: "/free?lang=:lang", statusCode: 301 },
+      { source: "/offer/:lang(bn|hi)/index.html", destination: "/free?lang=:lang", statusCode: 301 },
+      { source: "/offer/:page(website-for-[a-z-]+)", destination: "/free", statusCode: 301 },
+      { source: "/offer/:page(website-for-[a-z-]+)/index.html", destination: "/free", statusCode: 301 },
+      { source: "/offer/:lang(bn|hi)/:page(website-for-[a-z-]+)", destination: "/free?lang=:lang", statusCode: 301 },
+      { source: "/offer/:lang(bn|hi)/:page(website-for-[a-z-]+)/index.html", destination: "/free?lang=:lang", statusCode: 301 },
     ];
   },
 
@@ -50,14 +61,6 @@ const nextConfig = {
     return [
       // Santanu's own digital visiting card, the link he sends customers.
       { source: "/santanu", destination: "/santanu/index.html" },
-      // Nexvora's own offer page (public/offer, built by
-      // scripts/nexvora-page/build.mjs) in English, Bengali and Hindi, and one
-      // landing page per business type, e.g. /offer/website-for-gym and
-      // /offer/bn/website-for-gym.
-      { source: "/offer", destination: "/offer/index.html" },
-      { source: "/offer/:lang(bn|hi)", destination: "/offer/:lang/index.html" },
-      { source: "/offer/:page(website-for-[a-z-]+)", destination: "/offer/:page/index.html" },
-      { source: "/offer/:lang(bn|hi)/:page(website-for-[a-z-]+)", destination: "/offer/:lang/:page/index.html" },
       { source: "/demo/:slug", destination: "/demo/:slug/index.html" },
       // The Care plan sample of each demo: a one-page site built by
       // scripts/care-demos/build.mjs into public/demo/<slug>/care/.
@@ -93,6 +96,12 @@ const nextConfig = {
         headers: [
           { key: "X-Robots-Tag", value: "noindex, nofollow" },
         ],
+      },
+      {
+        // The free builder's private screens and customers' websites while
+        // they are being built (/w/<site> sets its own header once live).
+        source: "/free/:path(designs|studio|open)/:rest*",
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
       },
     ];
   },

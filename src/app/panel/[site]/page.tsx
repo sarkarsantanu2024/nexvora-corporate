@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 import { t } from "@/nx/i18n";
 import { useAccess } from "@/nx/panel/access";
 import { useSite } from "@/nx/panel/provider";
-import { LockedScreen, PageTitle, PanelShell } from "@/nx/panel/shell";
+import { LockedScreen, PageTitle, PanelShell, useEmbedded } from "@/nx/panel/shell";
 import { Button, Card, Icon, Notice, plain } from "@/nx/panel/ui";
 import type { SectionDef, SiteContent } from "@/nx/types";
 import { isHidden, isListValue } from "@/nx/types";
@@ -57,6 +57,9 @@ export default function SiteHome() {
   const [msg, setMsg] = useState<{ tone: "good" | "info" | "bad"; text: string } | null>(null);
   const [busy, setBusy] = useState(false);
   const itemsWord = t(lang, "items");
+  // Inside the free builder's studio, saving, preview and going live are the
+  // studio's own buttons; only the list of parts is shown here.
+  const embedded = useEmbedded(site);
 
   // A client who pays for the dashboard but not for editing (Get my
   // business online with the add-on) has nothing to do on this screen.
@@ -86,6 +89,8 @@ export default function SiteHome() {
         </div>
       ) : null}
 
+      {embedded ? null : (
+      <>
       <Card className="flex flex-wrap items-center gap-3">
         <Button href={siteHref} target="_blank" variant="secondary" icon="open_in_new">
           {t(lang, "viewSite")}
@@ -127,6 +132,8 @@ export default function SiteHome() {
           <Notice tone="warn">{t(lang, "unpublished")}</Notice>
         </div>
       ) : null}
+      </>
+      )}
 
       <h2 className="indic mt-8 text-xl font-bold">{t(lang, "sections")}</h2>
       <p className="indic mt-1 text-base text-slate-600">{t(lang, "sectionHelp")}</p>

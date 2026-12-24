@@ -1,3 +1,4 @@
+import { FreeBuilderPromo } from "@/components/free-builder-promo";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Reveal } from "@/components/reveal";
@@ -59,6 +60,7 @@ export default function Home() {
   return (
     <>
       <Hero />
+      <FreeBuilderPromo />
       <PuttingOff />
       <WhoIsItFor />
 

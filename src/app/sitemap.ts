@@ -1,7 +1,6 @@
 import type { MetadataRoute } from "next";
 import { LEGAL_LINKS, LEGAL_UPDATED_AT } from "@/lib/legal";
 import { NAV_LINKS, SITE_URL, SUB_LINKS } from "@/lib/site";
-import NEXVORA_PAGES from "@/nx/nexvora-pages.json";
 import { BS_ALL_SERVICES } from "@/lib/business-solutions";
 import { BS_LANGS, bsPath } from "@/lib/bs-i18n";
 
@@ -64,16 +63,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
         priority: lang === "en" ? 0.7 : 0.6,
       })),
     ),
-    // Nexvora's own services page, in three languages (public/offer,
-    // built by scripts/nexvora-page/build.mjs). The only indexed demo.
-    // Plus one landing page per business type and language; the list is
-    // written by that builder.
-    ...NEXVORA_PAGES.map((p) => ({
-      url: `${SITE}${p}`,
-      lastModified: new Date("2026-12-07"),
+    // The free website builder. It replaced the /offer pages on
+    // 2026-12-24, which now 301 here and are no longer listed.
+    {
+      url: `${SITE}/free`,
+      lastModified: new Date("2026-12-24"),
       changeFrequency: "monthly" as const,
-      priority: /website-for-/.test(p) ? 0.8 : 0.9,
-    })),
+      priority: 0.9,
+    },
     // The legal pages. Listed so they are indexed and can be produced when
     // somebody asks whether the business has them, but priced at the bottom
     // of the crawl budget — nobody searches their way to a refund policy.

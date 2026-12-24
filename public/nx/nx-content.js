@@ -235,8 +235,33 @@
     }
   }
 
+  // Inside the free builder's live preview (?nx-frame=1, in an iframe on the
+  // same site) there is no banner; the builder asks the page to reload after
+  // each save and the page keeps its scroll position across the reload.
+  var framed = params.get("nx-frame") === "1" && window.parent !== window;
+  var restoreScroll = function () {};
+  if (framed) {
+    var SCROLL_KEY = "nx:scroll:" + site;
+    window.addEventListener("message", function (e) {
+      if (e.origin !== location.origin || !e.data || e.data.type !== "nx:reload") return;
+      try {
+        sessionStorage.setItem(SCROLL_KEY, String(window.scrollY));
+      } catch (err) {}
+      location.reload();
+    });
+    restoreScroll = function () {
+      try {
+        var y = sessionStorage.getItem(SCROLL_KEY);
+        if (y) {
+          sessionStorage.removeItem(SCROLL_KEY);
+          window.scrollTo(0, Number(y) || 0);
+        }
+      } catch (err) {}
+    };
+  }
+
   function banner() {
-    if (!preview) return;
+    if (!preview || framed) return;
     var b = document.createElement("div");
     b.setAttribute("role", "status");
     b.style.cssText = "position:fixed;left:0;right:0;bottom:0;z-index:99999;background:#0a1128;color:#fff;font:600 14px/1.4 system-ui,sans-serif;padding:10px 14px;text-align:center;box-shadow:0 -6px 20px rgba(0,0,0,.25)";
@@ -265,6 +290,7 @@
       apply(content);
       reveal();
       banner();
+      restoreScroll();
     };
     var fromServer = fetch(API + "/api/nx/content/" + encodeURIComponent(site) + "?state=" + state, { credentials: "same-origin" })
       .then(function (r) {
