@@ -1,7 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { CONTACT } from "@/lib/site";
 import { BUSINESS_CATEGORIES, type BusinessCategory } from "./catalog";
@@ -302,13 +301,13 @@ export function RegisterModal({
                           .split(/(\u0000|\u0001)/)
                           .map((part, i) =>
                             part === "\u0000" ? (
-                              <Link key={i} href="/terms" target="_blank" className="font-semibold text-brand-700 underline">
+                              <a key={i} href="/terms" target="_blank" rel="noopener" onClick={openWindow} className="font-semibold text-brand-700 underline">
                                 {t.fields.terms}
-                              </Link>
+                              </a>
                             ) : part === "\u0001" ? (
-                              <Link key={i} href="/privacy" target="_blank" className="font-semibold text-brand-700 underline">
+                              <a key={i} href="/privacy" target="_blank" rel="noopener" onClick={openWindow} className="font-semibold text-brand-700 underline">
                                 {t.fields.privacy}
-                              </Link>
+                              </a>
                             ) : (
                               part
                             ),
@@ -444,6 +443,21 @@ function Success({ t, link }: { t: FreeText; link: string }) {
       </a>
     </div>
   );
+}
+
+/**
+ * The terms and privacy pages open in their own window, so the half-filled
+ * form stays exactly where it is. If the browser blocks the window, the link
+ * still opens in a new tab.
+ */
+function openWindow(e: React.MouseEvent<HTMLAnchorElement>) {
+  const w = Math.min(760, window.screen.availWidth - 40);
+  const h = Math.min(900, window.screen.availHeight - 60);
+  const win = window.open(e.currentTarget.href, "nx-legal", `popup=yes,width=${w},height=${h},left=${Math.max(0, (window.screen.availWidth - w) / 2)},top=30`);
+  if (win) {
+    e.preventDefault();
+    win.focus();
+  }
 }
 
 function Field({ label, help, error, children }: { label: string; help?: string; error?: string; children: ReactNode }) {

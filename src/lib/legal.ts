@@ -13,11 +13,12 @@ import { CONTACT, OG_IMAGE, SITE_URL } from "@/lib/site";
  *
  * Two rules held while writing them:
  *
- * 1. Nothing here may say something the site does not actually do. The site is
- *    static, there is no server, the enquiry form hands the message to
- *    WhatsApp, and Google Analytics is the only thing that sets a cookie. The
- *    privacy and cookie pages say precisely that, so a reader who opens the
- *    page source finds it agrees with them.
+ * 1. Nothing here may say something the site does not actually do. The
+ *    marketing pages store nothing, the enquiry form hands the message to
+ *    WhatsApp, and Google Analytics is the only tracking cookie. The parts that
+ *    do store things are the client edit panel and the free website builder
+ *    (/free, src/free), and the privacy, terms and cookie pages describe
+ *    exactly what those keep. Change the code, change these pages.
  * 2. Nothing here may quietly take back a promise made on the sales pages. The
  *    price, payment, ownership and third-party-cost wording is the same
  *    wording as /price and /faq, because a terms page that contradicts the
@@ -25,10 +26,10 @@ import { CONTACT, OG_IMAGE, SITE_URL } from "@/lib/site";
  */
 
 /** Shown at the top of every legal page and in the footer. */
-export const LEGAL_UPDATED = "30 November 2026";
+export const LEGAL_UPDATED = "24 December 2026";
 
 /** The same date, for the sitemap. */
-export const LEGAL_UPDATED_AT = new Date("2026-11-30");
+export const LEGAL_UPDATED_AT = new Date("2026-12-24");
 
 export type LegalBlock =
   | { p: string }
@@ -68,7 +69,7 @@ export const LEGAL_DOCS: LegalDoc[] = [
     eyebrow: "Privacy",
     title: "What I know about you, and what I do with it.",
     intro:
-      "The public pages of this website have no login and collect nothing. Only clients log in, to their own edit panel and business software. The only things I ever hold about you are the messages you choose to send me and the bills for work you have paid for. This page says that properly, and says what the few outside services involved can see.",
+      "Reading this website collects nothing about you. Two parts keep information because they cannot work otherwise: the free website builder, if you register for it, and the edit panel of a paying client. Apart from those, the only things I hold are the messages you choose to send me and the bills for work you have paid for. This page says exactly what each part keeps, why, and what the few outside services involved can see.",
     icon: "lock",
     motif: ["shield", "visibility_off", "chat", "receipt_long", "delete"],
     metaTitle: "Privacy Policy",
@@ -85,10 +86,10 @@ export const LEGAL_DOCS: LegalDoc[] = [
         ],
       },
       {
-        heading: "The website itself collects nothing",
+        heading: "Reading the website collects nothing",
         blocks: [
           {
-            p: "The public pages are files, served as they are, and there is no place on them for anything you type to be stored. The only part that stores anything is the client login: a client's edit panel and business software keep what that client saves there. The sample panel on the demo websites saves only in your own browser.",
+            p: "The public pages are files, served as they are, and reading them stores nothing about you. Only two parts store what you type: the free website builder, described in the next section, and a paying client's edit panel and business software, which keep what that client saves there. The sample panel on the demo websites saves only in your own browser.",
           },
           {
             p: "The enquiry form on the contact page does not send anything anywhere. As you fill it in, it writes a WhatsApp or email message for you in your own browser. When you press the button, your phone or computer opens WhatsApp or your email app with that message ready. You can read it, change it, or close it and send nothing. Nothing leaves your device until you send it yourself.",
@@ -96,7 +97,37 @@ export const LEGAL_DOCS: LegalDoc[] = [
           {
             p: "The price calculator works the same way. The choices you make and the total it shows stay in your browser. They are not saved, and I never see them unless you send them to me.",
           },
-          { callout: "If you never message me, I do not know you were here." },
+          { callout: "If you never message me and never register for the free builder, I do not know you were here." },
+        ],
+      },
+      {
+        heading: "The free website builder",
+        blocks: [
+          {
+            p: "If you register at /free to make a website, I keep what you type in the form, because your website and your login are made from it:",
+          },
+          {
+            list: [
+              "Your name and mobile number. The mobile number is how you log back in, and how I reach you if you ask for help.",
+              "Your business name and the kind of business you picked",
+              "The road name, locality, landmark and PIN code of the business, which go on your website and its map link",
+              "The language you chose, and whether you ticked the box for tips and offers on WhatsApp",
+              "The date and time you registered, the design you picked, and when you last saved",
+              "Everything you put into your website: text, prices, timings, photos",
+            ],
+          },
+          {
+            p: "Your 6-digit PIN is never stored as it is. Only a scrambled version is kept (a bcrypt hash), which lets the site check the PIN you type but does not let anyone, including me, read it back. Your private link is kept the same way. If you forget the PIN, I can set a new one for you, but I cannot tell you the old one.",
+          },
+          {
+            p: "I use this to run your website, to log you in, and to help you when you ask. I may message you once to ask whether you need help finishing your website. I send tips and offers only if you ticked that box, and you can tell me to stop at any time. Your mobile number is not checked by SMS, so please give your own.",
+          },
+          {
+            p: "Your website is private while you make it. Only you, and I when you ask for help, can open it. It becomes public only when you choose to put it online.",
+          },
+          {
+            p: "You can ask me to delete your free builder account at any time. That deletes your details and the website you made, and it cannot be undone.",
+          },
         ],
       },
       {
@@ -152,6 +183,8 @@ export const LEGAL_DOCS: LegalDoc[] = [
               "Google Fonts supplies the three typefaces this site uses. Your browser fetches them from Google, which means Google sees the request. No cookie is set by it.",
               "WhatsApp, which is Meta, carries the messages you send me there. Their terms apply to that conversation as much as mine do.",
               "Gmail, which is Google, holds email you send me.",
+              "Neon, a database company, stores free builder accounts and websites, and clients' edit panel content, on its servers, which may be outside India.",
+              "Google Sheets, in my own Google account, keeps a copy of each free builder registration (name, mobile, business, address, language and the tips choice) so I can keep track of who needs help.",
               "Where a job needs one, the domain registrar, the hosting company, or a payment gateway such as Razorpay. These are set up in your name wherever that is possible, and you deal with them directly.",
             ],
           },
@@ -172,6 +205,9 @@ export const LEGAL_DOCS: LegalDoc[] = [
           {
             p: "Files you sent for a job (photographs, logos, documents) I keep while the work is live and for a reasonable time after, in case you need something rebuilt. Ask me to delete them and I will.",
           },
+          {
+            p: "A free builder account and the website in it stay until you ask me to delete them. If you put the website online with Nexvora hosting, it stays as long as the hosting does.",
+          },
         ],
       },
       {
@@ -179,6 +215,9 @@ export const LEGAL_DOCS: LegalDoc[] = [
         blocks: [
           {
             p: "Honestly: this is a one-person business, not a bank. Your messages sit in WhatsApp and Gmail, both of which are locked with a password and two-step verification. Files sit on my own machine and its backup. Nobody else has access to any of it.",
+          },
+          {
+            p: "Free builder accounts are kept in a database that only the website and I can reach. The connection is encrypted, PINs and private links are stored scrambled, five wrong PINs lock the account for 15 minutes, and a logged-in customer can open only their own website.",
           },
           {
             p: "If something ever went wrong and your information was exposed, I would tell you, and tell you what had happened, rather than hope you did not notice.",
@@ -230,7 +269,7 @@ export const LEGAL_DOCS: LegalDoc[] = [
     eyebrow: "Terms",
     title: "The rules, in the same plain words as everything else.",
     intro:
-      "Two different things are covered here: using this website, which is free and open to anyone, and buying work from me, which is not. The second one matters more. Nothing on this page takes back a promise made anywhere else on this site. If you ever find a place where it seems to, the promise wins.",
+      "Three things are covered here: using this website, which is free and open to anyone; making a website with the free website builder; and buying work from me. The last one matters most. Nothing on this page takes back a promise made anywhere else on this site. If you ever find a place where it seems to, the promise wins.",
     icon: "gavel",
     motif: ["handshake", "description", "payments", "schedule", "balance"],
     metaTitle: "Terms of Use",
@@ -269,6 +308,9 @@ export const LEGAL_DOCS: LegalDoc[] = [
           },
           {
             p: "Websites are one of three plans with fixed prices. Anything bigger than that, like an online shop or an app, is quoted on its own after we have talked. The price calculator on this site gives an estimate, not a bill.",
+          },
+          {
+            p: "The free website builder has its own prices, set out in its own section below. It is separate from the three plans.",
           },
           {
             p: "Once a price is agreed for your job, that is the price. Nothing gets added later because the work turned out harder than I expected. If you ask for something that was not in what we agreed, that is a separate thing. I tell you what it costs before I build it, and you decide.",
@@ -373,6 +415,34 @@ export const LEGAL_DOCS: LegalDoc[] = [
           },
           {
             p: "You can stop a plan whenever you like with one WhatsApp message. See the refunds page for what happens to money already paid. If I ever have to stop offering a plan, you get a month's notice.",
+          },
+        ],
+      },
+      {
+        heading: "The free website builder",
+        blocks: [
+          {
+            p: "At /free you can make a website yourself from one of the ready designs, change it as often as you like and see it on a phone and a computer. Registering, making and previewing cost nothing, and you never pay for anything you did not ask for.",
+          },
+          {
+            list: [
+              "Making and previewing: free, with no time limit set today",
+              "Putting it online with Nexvora hosting: ₹499 a month, starting the day it goes live",
+              "Downloading the finished website as files, to host anywhere: ₹3,000, once",
+              "Special features, such as online orders, bookings or payments: quoted first, built only if you agree to the price",
+            ],
+          },
+          {
+            p: "Your website is private until it goes online. It goes online only when you ask for it and the first month of hosting is paid. After that the rules for monthly payments in the next section apply to it as well.",
+          },
+          {
+            p: "What you put in is yours: your text, your photos, your prices. You are responsible for it being true and yours to use, exactly as in \"What you need to give me\" above. The designs themselves stay Nexvora's. You may use your design for as long as it is hosted by Nexvora, and for good once you have bought the files.",
+          },
+          {
+            p: "Keep your PIN and your private link to yourself. Anyone who has either can open and change your website. If you think someone else has them, message me and I will change them.",
+          },
+          {
+            p: "I may take down a free builder website that is illegal, misleading, or pretends to be a business it is not, and I may close an account registered with someone else's mobile number. The builder itself may change or gain features over time. If I ever stop offering it, you get a month's notice to put your website online or take the files.",
           },
         ],
       },
@@ -596,7 +666,7 @@ export const LEGAL_DOCS: LegalDoc[] = [
     eyebrow: "Cookies",
     title: "One cookie, and it is Google counting visits.",
     intro:
-      "Most cookie pages are long because most sites carry a dozen trackers. This one is short. On the public pages, Google Analytics is the only cookie. There are no advertising pixels and no chat widget. If a client logs in to their edit panel, one sign-in cookie is set. This page tells you how to stop Analytics.",
+      "Most cookie pages are long because most sites carry a dozen trackers. This one is short. On the public pages, Google Analytics is the only cookie. There are no advertising pixels and no chat widget. If you log in, to the free website builder or to a client's edit panel, one sign-in cookie is set. This page tells you how to stop Analytics.",
     icon: "cookie",
     motif: ["analytics", "toggle_off", "visibility", "font_download", "block"],
     metaTitle: "Cookie Policy",
@@ -622,7 +692,7 @@ export const LEGAL_DOCS: LegalDoc[] = [
           },
           {
             callout:
-              "No advertising pixels. No Facebook pixel. No chat widget. The only cookie from Nexvora itself is the sign-in cookie, set only when a client logs in to their edit panel.",
+              "No advertising pixels. No Facebook pixel. No chat widget. The only cookie from Nexvora itself is the sign-in cookie (nx_session), set only when you register or log in to the free website builder or a client edit panel. It keeps you logged in for up to 30 days and is removed when you log out.",
           },
         ],
       },
@@ -634,6 +704,7 @@ export const LEGAL_DOCS: LegalDoc[] = [
               "The three typefaces on this site load from Google Fonts. That sets no cookie, but your browser does ask Google for the files, so Google sees the request.",
               "The web host, Vercel, keeps ordinary request logs the way every web host does. That is not a cookie either.",
               "The WhatsApp and phone buttons are plain links. Nothing happens until you press one, and then you are in WhatsApp or your phone app, under their terms.",
+              "The free website builder remembers the language you picked, and whether you have registered, in your browser's own storage, so the registration box does not keep popping up. That stays on your device and is not sent anywhere.",
             ],
           },
         ],
@@ -649,7 +720,7 @@ export const LEGAL_DOCS: LegalDoc[] = [
             ],
           },
           {
-            p: "Nothing on this site is behind a cookie. Refuse all of them and every page, the price calculator and the enquiry form work exactly as they do now.",
+            p: "Refuse all cookies and every page, the price calculator and the enquiry form work exactly as they do now. Only logging in needs the sign-in cookie: without it, the free website builder and the edit panel cannot remember that you are logged in.",
           },
         ],
       },
