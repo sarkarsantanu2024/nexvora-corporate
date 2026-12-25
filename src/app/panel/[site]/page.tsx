@@ -52,7 +52,7 @@ function previewLine(sec: SectionDef, content: SiteContent, itemsWord: string): 
 }
 
 export default function SiteHome() {
-  const { schema, lang, content, dirty, saveState, publish, undo, siteHref, previewHref, storage, admin, site } = useSite();
+  const { schema, lang, content, dirty, saveState, saveMessage, publish, undo, siteHref, previewHref, storage, admin, site } = useSite();
   const { access, loaded } = useAccess(site);
   const [msg, setMsg] = useState<{ tone: "good" | "info" | "bad"; text: string } | null>(null);
   const [busy, setBusy] = useState(false);
@@ -121,7 +121,7 @@ export default function SiteHome() {
           <Icon name="undo" className="text-[20px]" />
           {t(lang, "undo")}
         </button>
-        <span className="indic ml-auto text-sm text-slate-500">{saveState === "saving" ? t(lang, "saving") : saveState === "error" ? t(lang, "saveError") : saveState === "saved" ? t(lang, "saved") : ""}</span>
+        <span className="indic ml-auto text-sm text-slate-500">{saveState === "saving" ? t(lang, "saving") : saveState === "error" ? saveMessage : saveState === "saved" ? t(lang, "saved") : ""}</span>
       </Card>
       {msg ? (
         <div className="mt-3">

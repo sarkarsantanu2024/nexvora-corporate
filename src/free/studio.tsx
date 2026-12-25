@@ -23,6 +23,7 @@ export function Studio() {
   const [device, setDevice] = useState<Device>("desktop");
   const [pane, setPane] = useState<"edit" | "preview">("edit");
   const [saveState, setSaveState] = useState<"idle" | "saving" | "saved" | "error">("idle");
+  const [saveWhy, setSaveWhy] = useState("");
   const [savedAt, setSavedAt] = useState<Date | null>(null);
   const [edits, setEdits] = useState({ canUndo: false, canRedo: false });
   const [sheet, setSheet] = useState<null | "link" | "versions" | "live">(null);
@@ -70,7 +71,10 @@ export function Studio() {
         setSaveState("saved");
         setSavedAt(new Date());
         reloadPreview();
-      } else if (e.data.type === "nx:save-error") setSaveState("error");
+      } else if (e.data.type === "nx:save-error") {
+        setSaveState("error");
+        setSaveWhy(typeof e.data.message === "string" ? e.data.message : "");
+      }
       else if (e.data.type === "nx:edits") {
         setSaveState("saving");
         setEdits({ canUndo: !!e.data.canUndo, canRedo: !!e.data.canRedo });
@@ -97,14 +101,14 @@ export function Studio() {
   return (
     <div className="flex h-[100dvh] flex-col bg-slate-100">
       {/* Toolbar */}
-      <header className="flex flex-wrap items-center gap-2 bg-ink px-3 py-2 text-white sm:px-4">
-        <a href="/free" className="font-display text-base font-bold" aria-label="Nexvora free builder">
+      <header className="flex items-center gap-1.5 bg-ink px-2 py-2 text-white sm:flex-wrap sm:gap-2 sm:px-4">
+        <a href="/free" className="hidden font-display text-base font-bold sm:inline" aria-label="Nexvora free builder">
           Nexvora
         </a>
-        <div className="min-w-0 flex-1 px-2">
+        <div className="min-w-0 flex-1 px-1 sm:px-2">
           <div className="truncate text-sm font-semibold">{me.customer.businessName}</div>
           <div className="truncate text-xs text-white/65" aria-live="polite">
-            {saveState === "saving" ? t.studio.saving : saveState === "error" ? t.errors.server : savedAt ? fmt(t.studio.lastSaved, { time: timeText }) : cardFor(template)?.name}
+            {saveState === "saving" ? t.studio.saving : saveState === "error" ? saveWhy || t.errors.server : savedAt ? fmt(t.studio.lastSaved, { time: timeText }) : cardFor(template)?.name}
           </div>
         </div>
         <div className="flex items-center gap-1">
@@ -117,10 +121,10 @@ export function Studio() {
         <a href={previewSrc.replace("&nx-frame=1", "")} target="_blank" rel="noopener" className="hidden min-h-[40px] items-center rounded-full border border-white/25 px-3 text-sm font-semibold hover:bg-white/10 md:inline-flex">
           {t.studio.preview}
         </a>
-        <button type="button" onClick={() => setSheet("live")} className="min-h-[40px] rounded-full bg-gradient-to-r from-brand-600 to-violet-600 px-4 text-sm font-bold">
+        <button type="button" onClick={() => setSheet("live")} className="min-h-[40px] shrink-0 whitespace-nowrap rounded-full bg-gradient-to-r from-brand-600 to-violet-600 px-3 text-sm font-bold sm:px-4">
           {t.studio.goLive}
         </button>
-        <details className="relative">
+        <details className="relative shrink-0">
           <summary className="grid h-10 w-10 cursor-pointer list-none place-items-center rounded-full border border-white/25 text-lg hover:bg-white/10" aria-label={t.studio.menu}>
             <Glyph name="more" className="h-5 w-5" />
           </summary>
@@ -138,9 +142,19 @@ export function Studio() {
             <div className="px-2 py-1">
               <LangPicker lang={lang} setLang={setLang} t={t} />
             </div>
-            <MenuBtn onClick={logout}>{t.studio.logout}</MenuBtn>
           </div>
         </details>
+        {/* Always in sight, not only in the menu. */}
+        <button
+          type="button"
+          onClick={logout}
+          title={t.studio.logout}
+          aria-label={t.studio.logout}
+          className="inline-flex h-10 shrink-0 items-center gap-1.5 rounded-full border border-white/25 px-2.5 text-sm font-semibold hover:bg-white/10 sm:px-3"
+        >
+          <Glyph name="logout" className="h-[18px] w-[18px]" />
+          <span className="hidden sm:inline">{t.studio.logout}</span>
+        </button>
       </header>
 
       {/* Phone: Edit / Preview tabs */}
@@ -189,7 +203,7 @@ export function Studio() {
 
 function ToolBtn({ onClick, disabled, label, icon }: { onClick: () => void; disabled: boolean; label: string; icon: GlyphName }) {
   return (
-    <button type="button" onClick={onClick} disabled={disabled} title={label} aria-label={label} className="grid h-10 w-10 place-items-center rounded-full hover:bg-white/10 disabled:opacity-35">
+    <button type="button" onClick={onClick} disabled={disabled} title={label} aria-label={label} className="grid h-10 w-9 shrink-0 place-items-center sm:w-10 rounded-full hover:bg-white/10 disabled:opacity-35">
       <Glyph name={icon} className="h-5 w-5" />
     </button>
   );

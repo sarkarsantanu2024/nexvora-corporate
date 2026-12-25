@@ -199,6 +199,15 @@ export default function RootLayout({
   return (
     <html lang="en-IN">
       <head>
+        {/* This site has no service worker. One left on the same address by
+            another project (see public/sw.js) would keep serving old pages
+            and open the site as an app, so any found is removed. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "if('serviceWorker' in navigator)navigator.serviceWorker.getRegistrations().then(function(r){r.forEach(function(x){x.unregister()});if(r.length&&window.caches)caches.keys().then(function(k){k.forEach(function(n){caches.delete(n)})})}).catch(function(){});",
+          }}
+        />
         {/* One stylesheet for all three faces: Poppins for headings, Inter for
             reading text, and Material Symbols for the icons. Linked rather than
             fetched through next/font because the build machine cannot reach

@@ -1,3 +1,6 @@
+/* No service worker belongs to this site; remove any left by another
+   project on the same address (see /sw.js). */
+if ("serviceWorker" in navigator) navigator.serviceWorker.getRegistrations().then(function (r) { r.forEach(function (x) { x.unregister(); }); }).catch(function () {});
 /* Nexvora Edit Panel: applies saved content to a demo or client page.
  *
  * The page carries <meta name="nx-site"> with its slug and data-nx attributes
