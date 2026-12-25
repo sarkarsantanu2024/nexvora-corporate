@@ -16,7 +16,8 @@ export const dynamic = "force-dynamic";
    form looks up in its own language. */
 export async function POST(req: Request) {
   if (overLimit("free-register", 8)) return NextResponse.json({ ok: false, error: "tooMany" }, { status: 429 });
-  if (!getStore()) return NextResponse.json({ ok: false, error: "server" }, { status: 503 });
+  // No database on this server (DATABASE_URL unset): say so plainly.
+  if (!getStore()) return NextResponse.json({ ok: false, error: "noStore" }, { status: 503 });
   const b = (await req.json().catch(() => null)) as Record<string, unknown> | null;
   if (!b) return NextResponse.json({ ok: false, error: "server" }, { status: 400 });
   if (clip(b.website, 50)) return NextResponse.json({ ok: true, bot: true }); // hidden trap field

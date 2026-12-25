@@ -110,6 +110,7 @@ export const en = {
     locked: "Too many wrong tries. Please wait 15 minutes and try again.",
     tooMany: "Too many tries from here. Please wait a few minutes.",
     server: "Something went wrong on our side. Please try again in a minute.",
+    noStore: "Free websites are switched off on this server for now. Please call or WhatsApp us and we will set yours up.",
     offline: "No internet connection. Please check and try again.",
   },
   loginBox: {
