@@ -16,6 +16,14 @@ export const en = {
     h1b: "Make it yourself, free.",
     lede: "Pick a website made for your kind of business. Change the name, photos, prices and phone number yourself, and see it on a phone and a computer. Making it and seeing it costs nothing.",
     start: "Start building free",
+    signedIn: "You are signed in",
+    openSite: "Open my website",
+    pickSite: "Pick my website",
+    notYou: "Not you?",
+    catTitle: "Your account is for {current}",
+    catBody: "You are signed in for {business}, a {current} website. One account makes one website. You can look at {picked} designs and switch your website to one of them; your work so far is kept as a copy. For a separate business, log out and start a new free website.",
+    catSee: "See {picked} designs",
+    catKeep: "Keep my website",
     browse: "See the websites first",
     howTitle: "How it works",
     how: [
@@ -149,6 +157,7 @@ export const en = {
   gallery: {
     title: "Pick a website to start with",
     sub: "Hello {name}. These are ready websites. Open one to look around, then press “Use this website”. Your business name goes in by itself.",
+    subGuest: "These are ready websites, free to make. Open one to look around, then press “Use this website”. You give your name and mobile number once, and your business name goes in by itself.",
     suggested: "Suggested for {category}",
     preview: "Preview",
     use: "Use this website",
