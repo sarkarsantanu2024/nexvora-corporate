@@ -3,6 +3,7 @@
   "name": "Anondo Kids Activity Hub",
   "short": "Kids classes · Behala",
   "variant": "split",
+  "layout": {"h": 0, "s": 0, "a": 0, "v": 3, "c": 0},
   "theme": {
     "accent": "#0B7A80",
     "accentDark": "#085A5F",

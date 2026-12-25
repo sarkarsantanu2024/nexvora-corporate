@@ -3,6 +3,7 @@
   "name": "Bhattacharya Medical Hall",
   "short": "Medicines · Behala",
   "variant": "overlay",
+  "layout": {"h": 0, "s": 0, "a": 3, "v": 2, "c": 1},
   "theme": {
     "accent": "#1F5E3A",
     "accentDark": "#154228",

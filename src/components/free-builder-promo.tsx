@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { DEMOS } from "@/lib/demos";
+import { TEMPLATES } from "@/free/catalog";
 
 /* The home page's way into the free website builder (/free): real sample
    websites turning over on a laptop and a phone, with one button to start.
@@ -54,7 +55,7 @@ export function FreeBuilderPromo() {
             Pick a ready website for your kind of business, put in your own name, photos, prices and phone number, and see it on a phone and a computer. Making and previewing costs nothing.
           </p>
           <ul className="mt-6 space-y-2 text-base text-white/85">
-            {["32 ready one-page websites: shops, food, clinics, classes and more", "English, বাংলা and हिन्दी", "Online with Nexvora hosting for ₹499 a month, only when you are ready"].map((x) => (
+            {[`${TEMPLATES.length} ready one-page websites: shops, food, clinics, classes and more`, "English, বাংলা and हिन्दी", "Online with Nexvora hosting for ₹499 a month, only when you are ready"].map((x) => (
               <li key={x} className="flex gap-2.5">
                 <svg viewBox="0 0 24 24" className="mt-1 h-5 w-5 shrink-0 text-emerald-300" fill="none" stroke="currentColor" strokeWidth={2.5} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <path d="M20 6 9 17l-5-5" />

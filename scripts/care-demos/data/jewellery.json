@@ -3,6 +3,7 @@
   "name": "Swarnalata Jewellers",
   "short": "Jewellers · Gariahat",
   "variant": "overlay",
+  "layout": {"h": 0, "s": 2, "a": 2, "v": 0, "c": 2},
   "theme": {
     "accent": "#0F3D2E",
     "accentDark": "#082A1F",

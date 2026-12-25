@@ -3,6 +3,7 @@
   "name": "Ghosh Mobile World",
   "short": "Mobiles · Behala",
   "variant": "overlay",
+  "layout": {"h": 0, "s": 3, "a": 1, "v": 2, "c": 2},
   "theme": {
     "accent": "#C8480B",
     "accentDark": "#9C3507",

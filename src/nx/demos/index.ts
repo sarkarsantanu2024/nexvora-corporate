@@ -7,74 +7,77 @@ import d3 from "./activity-center-care.json";
 import d4 from "./advocate.json";
 import d5 from "./advocate-care.json";
 import d6 from "./bakery.json";
-import d7 from "./banquet-hall.json";
-import d8 from "./banquet-hall-care.json";
-import d9 from "./caterer.json";
-import d10 from "./caterer-care.json";
-import d11 from "./clinic.json";
-import d12 from "./clinic-care.json";
-import d13 from "./coaching.json";
-import d14 from "./coaching-care.json";
-import d15 from "./computer-center.json";
-import d16 from "./computer-center-care.json";
-import d17 from "./craft-store.json";
-import d18 from "./dance.json";
-import d19 from "./dance-care.json";
-import d20 from "./dental.json";
-import d21 from "./dental-care.json";
-import d22 from "./drawing.json";
-import d23 from "./drawing-care.json";
-import d24 from "./event-decorator.json";
-import d25 from "./event-decorator-care.json";
-import d26 from "./fashion-jewellery.json";
-import d27 from "./fashion-jewellery-care.json";
-import d28 from "./furniture.json";
-import d29 from "./furniture-care.json";
-import d30 from "./garage.json";
-import d31 from "./gym.json";
-import d32 from "./gym-care.json";
-import d33 from "./hardware-paint.json";
-import d34 from "./homeopathy.json";
-import d35 from "./idol-maker.json";
-import d36 from "./idol-maker-care.json";
-import d37 from "./jewellery.json";
-import d38 from "./jewellery-care.json";
-import d39 from "./mishti-store.json";
-import d40 from "./mobile-shop.json";
-import d41 from "./mobile-shop-care.json";
-import d42 from "./music-school.json";
-import d43 from "./music-school-care.json";
-import d44 from "./optical.json";
-import d45 from "./optical-care.json";
-import d46 from "./pathology-lab.json";
-import d47 from "./pharmacy.json";
-import d48 from "./pharmacy-care.json";
-import d49 from "./photo-studio.json";
-import d50 from "./photo-studio-care.json";
-import d51 from "./play-school.json";
-import d52 from "./play-school-care.json";
-import d53 from "./printing-press.json";
-import d54 from "./real-estate.json";
-import d55 from "./real-estate-care.json";
-import d56 from "./restaurant.json";
-import d57 from "./restaurant-care.json";
-import d58 from "./salon.json";
-import d59 from "./salon-care.json";
-import d60 from "./saree.json";
-import d61 from "./saree-care.json";
-import d62 from "./spoken-english.json";
-import d63 from "./spoken-english-care.json";
-import d64 from "./stationery-store.json";
-import d65 from "./sweets.json";
-import d66 from "./tailor.json";
-import d67 from "./tax-consultant.json";
-import d68 from "./tax-consultant-care.json";
-import d69 from "./toy-shop.json";
-import d70 from "./toy-shop-care.json";
-import d71 from "./travel-agent.json";
-import d72 from "./travel-agent-care.json";
-import d73 from "./yoga.json";
-import d74 from "./yoga-care.json";
+import d7 from "./bakery-care.json";
+import d8 from "./banquet-hall.json";
+import d9 from "./banquet-hall-care.json";
+import d10 from "./caterer.json";
+import d11 from "./caterer-care.json";
+import d12 from "./clinic.json";
+import d13 from "./clinic-care.json";
+import d14 from "./coaching.json";
+import d15 from "./coaching-care.json";
+import d16 from "./computer-center.json";
+import d17 from "./computer-center-care.json";
+import d18 from "./craft-store.json";
+import d19 from "./dance.json";
+import d20 from "./dance-care.json";
+import d21 from "./dental.json";
+import d22 from "./dental-care.json";
+import d23 from "./drawing.json";
+import d24 from "./drawing-care.json";
+import d25 from "./event-decorator.json";
+import d26 from "./event-decorator-care.json";
+import d27 from "./fashion-jewellery.json";
+import d28 from "./fashion-jewellery-care.json";
+import d29 from "./furniture.json";
+import d30 from "./furniture-care.json";
+import d31 from "./garage.json";
+import d32 from "./gym.json";
+import d33 from "./gym-care.json";
+import d34 from "./hardware-paint.json";
+import d35 from "./homeopathy.json";
+import d36 from "./idol-maker.json";
+import d37 from "./idol-maker-care.json";
+import d38 from "./jewellery.json";
+import d39 from "./jewellery-care.json";
+import d40 from "./mishti-store.json";
+import d41 from "./mobile-shop.json";
+import d42 from "./mobile-shop-care.json";
+import d43 from "./music-school.json";
+import d44 from "./music-school-care.json";
+import d45 from "./optical.json";
+import d46 from "./optical-care.json";
+import d47 from "./pathology-lab.json";
+import d48 from "./pharmacy.json";
+import d49 from "./pharmacy-care.json";
+import d50 from "./photo-studio.json";
+import d51 from "./photo-studio-care.json";
+import d52 from "./play-school.json";
+import d53 from "./play-school-care.json";
+import d54 from "./printing-press.json";
+import d55 from "./real-estate.json";
+import d56 from "./real-estate-care.json";
+import d57 from "./restaurant.json";
+import d58 from "./restaurant-care.json";
+import d59 from "./salon.json";
+import d60 from "./salon-care.json";
+import d61 from "./saree.json";
+import d62 from "./saree-care.json";
+import d63 from "./spoken-english.json";
+import d64 from "./spoken-english-care.json";
+import d65 from "./stationery-store.json";
+import d66 from "./sweets.json";
+import d67 from "./sweets-care.json";
+import d68 from "./tailor.json";
+import d69 from "./tailor-care.json";
+import d70 from "./tax-consultant.json";
+import d71 from "./tax-consultant-care.json";
+import d72 from "./toy-shop.json";
+import d73 from "./toy-shop-care.json";
+import d74 from "./travel-agent.json";
+import d75 from "./travel-agent-care.json";
+import d76 from "./yoga.json";
+import d77 from "./yoga-care.json";
 
 export const DEMO_SCHEMAS: Record<string, SiteSchema> = {
   "abacus": d0 as unknown as SiteSchema,
@@ -84,74 +87,77 @@ export const DEMO_SCHEMAS: Record<string, SiteSchema> = {
   "advocate": d4 as unknown as SiteSchema,
   "advocate-care": d5 as unknown as SiteSchema,
   "bakery": d6 as unknown as SiteSchema,
-  "banquet-hall": d7 as unknown as SiteSchema,
-  "banquet-hall-care": d8 as unknown as SiteSchema,
-  "caterer": d9 as unknown as SiteSchema,
-  "caterer-care": d10 as unknown as SiteSchema,
-  "clinic": d11 as unknown as SiteSchema,
-  "clinic-care": d12 as unknown as SiteSchema,
-  "coaching": d13 as unknown as SiteSchema,
-  "coaching-care": d14 as unknown as SiteSchema,
-  "computer-center": d15 as unknown as SiteSchema,
-  "computer-center-care": d16 as unknown as SiteSchema,
-  "craft-store": d17 as unknown as SiteSchema,
-  "dance": d18 as unknown as SiteSchema,
-  "dance-care": d19 as unknown as SiteSchema,
-  "dental": d20 as unknown as SiteSchema,
-  "dental-care": d21 as unknown as SiteSchema,
-  "drawing": d22 as unknown as SiteSchema,
-  "drawing-care": d23 as unknown as SiteSchema,
-  "event-decorator": d24 as unknown as SiteSchema,
-  "event-decorator-care": d25 as unknown as SiteSchema,
-  "fashion-jewellery": d26 as unknown as SiteSchema,
-  "fashion-jewellery-care": d27 as unknown as SiteSchema,
-  "furniture": d28 as unknown as SiteSchema,
-  "furniture-care": d29 as unknown as SiteSchema,
-  "garage": d30 as unknown as SiteSchema,
-  "gym": d31 as unknown as SiteSchema,
-  "gym-care": d32 as unknown as SiteSchema,
-  "hardware-paint": d33 as unknown as SiteSchema,
-  "homeopathy": d34 as unknown as SiteSchema,
-  "idol-maker": d35 as unknown as SiteSchema,
-  "idol-maker-care": d36 as unknown as SiteSchema,
-  "jewellery": d37 as unknown as SiteSchema,
-  "jewellery-care": d38 as unknown as SiteSchema,
-  "mishti-store": d39 as unknown as SiteSchema,
-  "mobile-shop": d40 as unknown as SiteSchema,
-  "mobile-shop-care": d41 as unknown as SiteSchema,
-  "music-school": d42 as unknown as SiteSchema,
-  "music-school-care": d43 as unknown as SiteSchema,
-  "optical": d44 as unknown as SiteSchema,
-  "optical-care": d45 as unknown as SiteSchema,
-  "pathology-lab": d46 as unknown as SiteSchema,
-  "pharmacy": d47 as unknown as SiteSchema,
-  "pharmacy-care": d48 as unknown as SiteSchema,
-  "photo-studio": d49 as unknown as SiteSchema,
-  "photo-studio-care": d50 as unknown as SiteSchema,
-  "play-school": d51 as unknown as SiteSchema,
-  "play-school-care": d52 as unknown as SiteSchema,
-  "printing-press": d53 as unknown as SiteSchema,
-  "real-estate": d54 as unknown as SiteSchema,
-  "real-estate-care": d55 as unknown as SiteSchema,
-  "restaurant": d56 as unknown as SiteSchema,
-  "restaurant-care": d57 as unknown as SiteSchema,
-  "salon": d58 as unknown as SiteSchema,
-  "salon-care": d59 as unknown as SiteSchema,
-  "saree": d60 as unknown as SiteSchema,
-  "saree-care": d61 as unknown as SiteSchema,
-  "spoken-english": d62 as unknown as SiteSchema,
-  "spoken-english-care": d63 as unknown as SiteSchema,
-  "stationery-store": d64 as unknown as SiteSchema,
-  "sweets": d65 as unknown as SiteSchema,
-  "tailor": d66 as unknown as SiteSchema,
-  "tax-consultant": d67 as unknown as SiteSchema,
-  "tax-consultant-care": d68 as unknown as SiteSchema,
-  "toy-shop": d69 as unknown as SiteSchema,
-  "toy-shop-care": d70 as unknown as SiteSchema,
-  "travel-agent": d71 as unknown as SiteSchema,
-  "travel-agent-care": d72 as unknown as SiteSchema,
-  "yoga": d73 as unknown as SiteSchema,
-  "yoga-care": d74 as unknown as SiteSchema,
+  "bakery-care": d7 as unknown as SiteSchema,
+  "banquet-hall": d8 as unknown as SiteSchema,
+  "banquet-hall-care": d9 as unknown as SiteSchema,
+  "caterer": d10 as unknown as SiteSchema,
+  "caterer-care": d11 as unknown as SiteSchema,
+  "clinic": d12 as unknown as SiteSchema,
+  "clinic-care": d13 as unknown as SiteSchema,
+  "coaching": d14 as unknown as SiteSchema,
+  "coaching-care": d15 as unknown as SiteSchema,
+  "computer-center": d16 as unknown as SiteSchema,
+  "computer-center-care": d17 as unknown as SiteSchema,
+  "craft-store": d18 as unknown as SiteSchema,
+  "dance": d19 as unknown as SiteSchema,
+  "dance-care": d20 as unknown as SiteSchema,
+  "dental": d21 as unknown as SiteSchema,
+  "dental-care": d22 as unknown as SiteSchema,
+  "drawing": d23 as unknown as SiteSchema,
+  "drawing-care": d24 as unknown as SiteSchema,
+  "event-decorator": d25 as unknown as SiteSchema,
+  "event-decorator-care": d26 as unknown as SiteSchema,
+  "fashion-jewellery": d27 as unknown as SiteSchema,
+  "fashion-jewellery-care": d28 as unknown as SiteSchema,
+  "furniture": d29 as unknown as SiteSchema,
+  "furniture-care": d30 as unknown as SiteSchema,
+  "garage": d31 as unknown as SiteSchema,
+  "gym": d32 as unknown as SiteSchema,
+  "gym-care": d33 as unknown as SiteSchema,
+  "hardware-paint": d34 as unknown as SiteSchema,
+  "homeopathy": d35 as unknown as SiteSchema,
+  "idol-maker": d36 as unknown as SiteSchema,
+  "idol-maker-care": d37 as unknown as SiteSchema,
+  "jewellery": d38 as unknown as SiteSchema,
+  "jewellery-care": d39 as unknown as SiteSchema,
+  "mishti-store": d40 as unknown as SiteSchema,
+  "mobile-shop": d41 as unknown as SiteSchema,
+  "mobile-shop-care": d42 as unknown as SiteSchema,
+  "music-school": d43 as unknown as SiteSchema,
+  "music-school-care": d44 as unknown as SiteSchema,
+  "optical": d45 as unknown as SiteSchema,
+  "optical-care": d46 as unknown as SiteSchema,
+  "pathology-lab": d47 as unknown as SiteSchema,
+  "pharmacy": d48 as unknown as SiteSchema,
+  "pharmacy-care": d49 as unknown as SiteSchema,
+  "photo-studio": d50 as unknown as SiteSchema,
+  "photo-studio-care": d51 as unknown as SiteSchema,
+  "play-school": d52 as unknown as SiteSchema,
+  "play-school-care": d53 as unknown as SiteSchema,
+  "printing-press": d54 as unknown as SiteSchema,
+  "real-estate": d55 as unknown as SiteSchema,
+  "real-estate-care": d56 as unknown as SiteSchema,
+  "restaurant": d57 as unknown as SiteSchema,
+  "restaurant-care": d58 as unknown as SiteSchema,
+  "salon": d59 as unknown as SiteSchema,
+  "salon-care": d60 as unknown as SiteSchema,
+  "saree": d61 as unknown as SiteSchema,
+  "saree-care": d62 as unknown as SiteSchema,
+  "spoken-english": d63 as unknown as SiteSchema,
+  "spoken-english-care": d64 as unknown as SiteSchema,
+  "stationery-store": d65 as unknown as SiteSchema,
+  "sweets": d66 as unknown as SiteSchema,
+  "sweets-care": d67 as unknown as SiteSchema,
+  "tailor": d68 as unknown as SiteSchema,
+  "tailor-care": d69 as unknown as SiteSchema,
+  "tax-consultant": d70 as unknown as SiteSchema,
+  "tax-consultant-care": d71 as unknown as SiteSchema,
+  "toy-shop": d72 as unknown as SiteSchema,
+  "toy-shop-care": d73 as unknown as SiteSchema,
+  "travel-agent": d74 as unknown as SiteSchema,
+  "travel-agent-care": d75 as unknown as SiteSchema,
+  "yoga": d76 as unknown as SiteSchema,
+  "yoga-care": d77 as unknown as SiteSchema,
 };
 
 export const DEMO_SLUGS = Object.keys(DEMO_SCHEMAS);

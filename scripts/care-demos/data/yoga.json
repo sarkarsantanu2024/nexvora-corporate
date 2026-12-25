@@ -3,6 +3,7 @@
   "name": "Wellness Yoga Studio",
   "short": "Yoga · Gariahat",
   "variant": "stack",
+  "layout": {"h": 0, "s": 2, "a": 3, "v": 3, "c": 0},
   "theme": {
     "accent": "#22402F",
     "accentDark": "#16281D",

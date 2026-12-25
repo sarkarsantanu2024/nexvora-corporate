@@ -3,6 +3,7 @@
   "name": "Sur Sadhana Sangeet Vidyalaya",
   "short": "Music school · Tollygunge",
   "variant": "split",
+  "layout": {"h": 0, "s": 1, "a": 2, "v": 4, "c": 0},
   "theme": {
     "accent": "#312E81",
     "accentDark": "#1E1B4B",

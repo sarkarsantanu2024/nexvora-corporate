@@ -3,6 +3,7 @@
   "name": "Sankhya Abacus Academy",
   "short": "Abacus · Lake Town",
   "variant": "stack",
+  "layout": {"h": 0, "s": 2, "a": 3, "v": 0, "c": 2},
   "theme": {
     "accent": "#C2410C",
     "accentDark": "#9A3412",

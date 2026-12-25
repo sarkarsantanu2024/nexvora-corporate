@@ -1,0 +1,125 @@
+{
+  "slug": "bakery",
+  "name": "Anjali Cake House",
+  "short": "Cakes and bakery · Dum Dum",
+  "variant": "overlay",
+  "layout": {
+    "h": 0,
+    "s": 0,
+    "a": 0,
+    "v": 0,
+    "c": 0
+  },
+  "theme": {
+    "accent": "#C94B7E",
+    "accentDark": "#A3365F",
+    "soft": "#FBDDE8",
+    "bg": "#FFF7F0",
+    "ink": "#2E1A13",
+    "muted": "#75605A",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700;800&display=swap",
+    "display": "\"Fraunces\",Georgia,serif",
+    "body": "\"Nunito\",\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Dum Dum · Since 2011 · Order one day ahead",
+    "h1": "The cake you have in your head, ready by tomorrow evening.",
+    "p": "Birthday, photo, eggless and wedding cakes made to order. Send the design and the weight on WhatsApp today, and pick it up or get it delivered tomorrow.",
+    "photo": "/demo/bakery/images/hero.jpg",
+    "alt": "Pink buttercream cake with piped roses and gold edges"
+  },
+  "about": {
+    "h2": "A home oven that became a cake house",
+    "p": [
+      "Anjali Saha started baking birthday cakes for neighbours in her Dum Dum kitchen in 2011. The orders outgrew the kitchen in three years, and the shop on Jessore Road opened in 2014.",
+      "Every cake is still baked to order. Bread, pastries and cookies come out of the oven by 8 every morning, and what is not sold by night goes to the shelter down the road."
+    ],
+    "photo": "/demo/bakery/images/display.jpg",
+    "alt": "Cakes on the shelves of the display counter",
+    "facts": [
+      {
+        "b": "2011",
+        "span": "Baking since"
+      },
+      {
+        "b": "₹450",
+        "span": "Half kg birthday cake"
+      },
+      {
+        "b": "5 km",
+        "span": "Home delivery"
+      }
+    ]
+  },
+  "services": {
+    "h2": "What we bake",
+    "lead": "Prices are for a round cake with a plain cream finish and a name on top. Order by 6 pm for the next day.",
+    "items": [
+      {
+        "t": "Birthday cakes",
+        "d": "Chocolate truffle, black forest, butterscotch, red velvet and fresh fruit, with the name and age written in cream.",
+        "price": "From ₹450 for half kg",
+        "photo": "/demo/bakery/images/birthday-choc.jpg",
+        "alt": "Chocolate birthday cakes with candles"
+      },
+      {
+        "t": "Photo cakes",
+        "d": "Your photo printed on an edible sheet and set on top. Send a clear picture on WhatsApp.",
+        "price": "From ₹650 for half kg",
+        "photo": "/demo/bakery/images/birthday-gold.jpg",
+        "alt": "Birthday cake with gold lettering"
+      },
+      {
+        "t": "Eggless cakes",
+        "d": "Every flavour in eggless, baked in a separate oven. Same price as the egg version.",
+        "price": "Same price as regular",
+        "photo": "/demo/bakery/images/fruit-cake.jpg",
+        "alt": "Pink cake being decorated with fresh fruit"
+      },
+      {
+        "t": "Wedding cakes",
+        "d": "Two and three tier cakes, 3 kg to 10 kg, with fresh or sugar flowers. We set it up at the venue.",
+        "price": "From ₹4,500 for 3 kg",
+        "photo": "/demo/bakery/images/wedding-cake.jpg",
+        "alt": "White wedding cake with red roses"
+      },
+      {
+        "t": "Pastries",
+        "d": "Chocolate, pineapple, black forest and red velvet pastries, fresh on the counter every morning.",
+        "price": "From ₹45 each",
+        "photo": "/demo/bakery/images/pastries.jpg",
+        "alt": "Tray of freshly baked pastries"
+      },
+      {
+        "t": "Bread and cookies",
+        "d": "Milk bread, brown bread, coconut cookies and jam cookies baked before 8 every morning.",
+        "price": "From ₹40",
+        "photo": "/demo/bakery/images/cookies.jpg",
+        "alt": "Coconut cookies in a glass jar"
+      }
+    ]
+  },
+  "contact": {
+    "h2": "On Jessore Road, near Dum Dum station",
+    "address": "27 Jessore Road, Dum Dum, Kolkata 700028",
+    "mapQuery": "27 Jessore Road, Dum Dum, Kolkata 700028",
+    "hours": [
+      {
+        "d": "Every day",
+        "t": "8:00 am – 9:30 pm"
+      },
+      {
+        "d": "Cake orders",
+        "t": "By 6 pm for the next day"
+      },
+      {
+        "d": "Delivery",
+        "t": "Within 5 km, ₹50"
+      }
+    ]
+  },
+  "seo": {
+    "title": "Anjali Cake House | Custom Cakes and Bakery in Dum Dum, Kolkata",
+    "description": "Birthday, photo, eggless and wedding cakes in Dum Dum, Kolkata. Order one day ahead on WhatsApp. Pastries, bread and cookies fresh every morning."
+  }
+}

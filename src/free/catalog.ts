@@ -80,6 +80,8 @@ export type Template = { slug: string; base: string; group: GalleryGroup };
 const CARE: [string, GalleryGroup][] = [
   ["restaurant", "food"],
   ["caterer", "food"],
+  ["bakery", "food"],
+  ["sweets", "food"],
   ["mobile-shop", "retail"],
   ["toy-shop", "retail"],
   ["furniture", "retail"],
@@ -88,6 +90,7 @@ const CARE: [string, GalleryGroup][] = [
   ["saree", "fashion"],
   ["jewellery", "fashion"],
   ["fashion-jewellery", "fashion"],
+  ["tailor", "fashion"],
   ["coaching", "coaching"],
   ["abacus", "coaching"],
   ["spoken-english", "coaching"],

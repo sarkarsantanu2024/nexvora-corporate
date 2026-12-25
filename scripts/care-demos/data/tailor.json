@@ -1,0 +1,125 @@
+{
+  "slug": "tailor",
+  "name": "Rupashree Ladies Tailors",
+  "short": "Ladies' tailor · Behala",
+  "variant": "stack",
+  "layout": {
+    "h": 0,
+    "s": 1,
+    "a": 2,
+    "v": 0,
+    "c": 1
+  },
+  "theme": {
+    "accent": "#A3465F",
+    "accentDark": "#5B2A4A",
+    "soft": "#F4DEE4",
+    "bg": "#FBF6F0",
+    "ink": "#2B1F27",
+    "muted": "#6F5A66",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Gilda+Display&family=Mulish:wght@400;600;700;800&display=swap",
+    "display": "\"Gilda Display\",Georgia,serif",
+    "body": "\"Mulish\",\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Behala · Since 1998 · Trial fitting on every order",
+    "h1": "Stitched to your measurement, not a size chart.",
+    "p": "Blouse, salwar kameez, lehenga, kurti and alterations. Bring the cloth, we take the measurements, and you try it on before you pay the balance.",
+    "photo": "/demo/tailor/images/hero.jpg",
+    "alt": "A woman in a saree stitching at a sewing machine by a sunlit window"
+  },
+  "about": {
+    "h2": "Twenty-seven years of blouses in Behala",
+    "p": [
+      "Rupa Mondal started Rupashree in 1998 with one machine in the front room of her house in Sahapur Colony. Today four tailors work beside her, and the bridal blouses still go through her hands.",
+      "Every order gets a trial fitting, and any change after the trial is free. Saree fall and pico are done while you wait."
+    ],
+    "photo": "/demo/tailor/images/tailor-shop.jpg",
+    "alt": "The masterji at his sewing machine with a pink fabric on the cutting table",
+    "facts": [
+      {
+        "b": "27",
+        "span": "Years in Behala"
+      },
+      {
+        "b": "5 days",
+        "span": "Blouse ready, with trial"
+      },
+      {
+        "b": "₹400",
+        "span": "Plain blouse, lining included"
+      }
+    ]
+  },
+  "services": {
+    "h2": "What we stitch",
+    "lead": "Stitching charge only. Bring your own cloth, or pick from the lining, astar and canvas we keep in the shop.",
+    "items": [
+      {
+        "t": "Blouse",
+        "d": "Plain, princess cut, boat neck, back-open and padded. Bridal blouses with hand embroidery on request.",
+        "price": "₹400 to ₹1,500",
+        "photo": "/demo/tailor/images/red-fabric.jpg",
+        "alt": "A hand holding the hem of a red embroidered blouse piece"
+      },
+      {
+        "t": "Salwar kameez",
+        "d": "Straight cut, A-line and Anarkali, with churidar, palazzo or straight pant. Dupatta edging free.",
+        "price": "₹750 to ₹1,800",
+        "photo": "/demo/tailor/images/salwar.jpg",
+        "alt": "A woman seated in a floral printed salwar kameez"
+      },
+      {
+        "t": "Lehenga",
+        "d": "Can-can, flared or A-line skirt with a matching blouse, from your fabric. Book a month before the wedding.",
+        "price": "From ₹3,500 for the set",
+        "photo": "/demo/tailor/images/pink-lehenga.jpg",
+        "alt": "A young woman in a pink embroidered lehenga"
+      },
+      {
+        "t": "Kurti, gown and kids' wear",
+        "d": "Office kurtis, long gowns for Pujo and reception, and frocks for little girls.",
+        "price": "Kurti ₹450 · Gown from ₹1,200",
+        "photo": "/demo/tailor/images/blue-salwar.jpg",
+        "alt": "A woman seated in a blue printed kurta set"
+      },
+      {
+        "t": "Alterations",
+        "d": "Loosening, tightening, sleeve change, length and zip change, readymade clothes too. Same day before 1 pm.",
+        "price": "₹100 to ₹350",
+        "photo": "/demo/tailor/images/needle.jpg",
+        "alt": "Close-up of a sewing machine needle stitching a seam"
+      },
+      {
+        "t": "Saree fall and pico",
+        "d": "Fall, pico and tassels done while you wait, usually within the hour.",
+        "price": "₹120",
+        "photo": "/demo/tailor/images/hand-sewing.jpg",
+        "alt": "A woman's hands hand-stitching a blue fabric"
+      }
+    ]
+  },
+  "contact": {
+    "h2": "In Sahapur Colony, behind the Behala tram depot",
+    "address": "37 Sahapur Colony, Behala, Kolkata 700038",
+    "mapQuery": "37 Sahapur Colony, Behala, Kolkata 700038",
+    "hours": [
+      {
+        "d": "Monday to Saturday",
+        "t": "10:00 am – 8:30 pm"
+      },
+      {
+        "d": "Sunday",
+        "t": "10:00 am – 2:00 pm"
+      },
+      {
+        "d": "Urgent blouse",
+        "t": "2 days, ₹200 extra"
+      }
+    ]
+  },
+  "seo": {
+    "title": "Rupashree Ladies Tailors | Blouse, Salwar and Lehenga Stitching in Behala",
+    "description": "Ladies' tailor in Behala, Kolkata. Blouse, salwar kameez and lehenga stitching, alterations and fall-pico. Blouse ready in 5 days, trial fitting on every order."
+  }
+}

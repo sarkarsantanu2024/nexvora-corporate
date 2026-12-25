@@ -3,6 +3,7 @@
   "name": "Dishari Coaching Centre",
   "short": "Coaching · Shyambazar",
   "variant": "overlay",
+  "layout": {"h": 0, "s": 3, "a": 3, "v": 4, "c": 1},
   "theme": {
     "accent": "#85690F",
     "accentDark": "#5C4709",

@@ -3,6 +3,7 @@
   "name": "Sreemoyee Sarees",
   "short": "Sarees · Gariahat",
   "variant": "split",
+  "layout": {"h": 0, "s": 3, "a": 3, "v": 3, "c": 1},
   "theme": {
     "accent": "#B5176B",
     "accentDark": "#7E0F4A",

@@ -3,6 +3,7 @@
   "name": "Sen Dental Care",
   "short": "Dentist · Gariahat",
   "variant": "split",
+  "layout": {"h": 0, "s": 2, "a": 0, "v": 4, "c": 2},
   "theme": {
     "accent": "#0B6E99",
     "accentDark": "#084F6E",

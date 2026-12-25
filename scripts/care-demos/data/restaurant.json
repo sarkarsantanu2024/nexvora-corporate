@@ -3,6 +3,7 @@
   "name": "Kutum Bari Bhojonaloy",
   "short": "Bengali restaurant · Gariahat",
   "variant": "overlay",
+  "layout": {"h": 0, "s": 3, "a": 2, "v": 2, "c": 2},
   "theme": {
     "accent": "#C8371E",
     "accentDark": "#9E2612",

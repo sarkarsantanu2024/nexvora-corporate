@@ -27,6 +27,8 @@ import { HeroChat } from "@/components/hero-chat";
 import { BsCatalog, type CatalogCategory } from "@/components/bs-catalog";
 import { HeroHeading } from "@/components/hero-heading";
 import { HeroSlider } from "@/components/hero-slider";
+import { QuestionWall } from "@/components/question-wall";
+import { TEMPLATES } from "@/free/catalog";
 import { CAPABILITIES, CONTACT } from "@/lib/site";
 import { WORK } from "@/lib/work";
 import { BS_AI_POINTS, BS_CATEGORIES, BS_PAYMENT, BS_STEPS, bsPhoto } from "@/lib/business-solutions";
@@ -40,21 +42,13 @@ const WHATSAPP_PATH =
 // website never happened again. Set as speech bubbles rather than bullets,
 // because that is how they were said.
 //
+// The quoted lines on the question wall (WALL_QUOTES in lib/questions).
 // These are complaints about how the work was done, not about the work
 // itself. An earlier version of this list used "you will need hosting" and
 // "you will need a domain" as scare lines, which was dishonest twice over:
 // both are genuinely needed, and both are things I charge for. Every line
 // here is answered by something stated elsewhere on this site — one price
 // told first, everything in your own name, a reply the same working day.
-const EXCUSES = [
-  "Website will cost ₹30,000.",
-  "The price went up after the work started.",
-  "Nobody told me what I was actually paying for.",
-  "They stopped replying once the payment was made.",
-  "The domain is in their company's name, not mine.",
-  "I still cannot change my own phone number on it.",
-  "It has been 4 months and it is still not live.",
-];
 
 // Who this is actually for, said as the person rather than the industry.
 const WHO = [
@@ -348,7 +342,7 @@ function FreeBuilderSlide() {
           Making it and seeing it costs nothing. Put it online for ₹499 a month, only when you are ready.
         </p>
         <SlideButtons primary={{ href: "/free", title: "Build my website free", sub: "No payment to start" }} secondary={{ href: "/free#designs", title: "See the designs", sub: "Shops, food, clinics, classes", icon: "web" }} />
-        <SlideChecks items={["32 ready designs", "English, বাংলা and हिन्दी", "Change it from your phone"]} />
+        <SlideChecks items={[`${TEMPLATES.length} ready designs`, "English, বাংলা and हिन्दी", "Change it from your phone"]} />
       </div>
       {/* The builder itself: the form on the left, the website on the right. */}
       <div className="relative mx-auto w-full max-w-xl">
@@ -697,20 +691,7 @@ export function PuttingOff() {
       </Reveal>
 
       <Reveal delay={120}>
-        <ul className="space-y-3">
-          {EXCUSES.map((line, i) => (
-            <li
-              key={line}
-              className={
-                i % 2 === 0
-                  ? "max-w-md rounded-2xl rounded-tl-sm border border-slate-200 bg-white px-5 py-3.5 text-slate-700 shadow-sm"
-                  : "ml-auto max-w-md rounded-2xl rounded-tr-sm border border-slate-200 bg-white px-5 py-3.5 text-slate-700 shadow-sm"
-              }
-            >
-              &ldquo;{line}&rdquo;
-            </li>
-          ))}
-        </ul>
+        <QuestionWall />
       </Reveal>
     </div>
   </section>

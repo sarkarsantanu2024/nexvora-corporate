@@ -3,6 +3,7 @@
   "name": "Sanyal Decorators & Tent House",
   "short": "Decoration · Tollygunge",
   "variant": "overlay",
+  "layout": {"h": 0, "s": 3, "a": 2, "v": 4, "c": 2},
   "theme": {
     "accent": "#7A1F3D",
     "accentDark": "#55132A",

@@ -508,3 +508,28 @@ h6 {
 @media (prefers-reduced-motion: reduce) {
   .free-cta, .free-cta::after { animation: none; }
 }
+
+/* The home page's question wall (QuestionWall in components/sections). */
+.qwall-track {
+  animation: qwall-up 200s linear infinite;
+}
+.qwall-down {
+  animation-name: qwall-down;
+}
+.qwall:hover .qwall-track,
+.qwall:focus-within .qwall-track {
+  animation-play-state: paused;
+}
+@keyframes qwall-up {
+  from { transform: translateY(0); }
+  to { transform: translateY(-50%); }
+}
+@keyframes qwall-down {
+  from { transform: translateY(-50%); }
+  to { transform: translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .qwall { overflow-y: auto; -webkit-mask-image: none; mask-image: none; }
+  .qwall-track { animation: none; }
+  .qwall-track > ul[aria-hidden] { display: none; }
+}

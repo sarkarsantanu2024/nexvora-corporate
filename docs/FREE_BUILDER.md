@@ -15,7 +15,7 @@ Written 2026-12-24. For whoever maintains the site next.
      Marketing consent is a separate box and optional.
 4. Gets a **private link** once (`/free/open/<secret>`). It logs them in on any
    device without the PIN.
-5. Lands on **/free/designs**: 32 ready websites in 14 groups. They are the **Care
+5. Lands on **/free/designs**: 35 ready websites in 14 groups. They are the **Care
    plan one-page websites** (`/demo/<business>/care/`: top banner, about,
    services, address with map, footer), not the bigger Grow plan demos. Their
    own kind of business opens first. Each card can be previewed at computer,

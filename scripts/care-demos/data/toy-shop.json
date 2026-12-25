@@ -3,6 +3,7 @@
   "name": "Khelna Bari",
   "short": "Toy shop · Kasba",
   "variant": "stack",
+  "layout": {"h": 0, "s": 2, "a": 0, "v": 2, "c": 1},
   "theme": {
     "accent": "#5B3FE4",
     "accentDark": "#4129BD",

@@ -3,6 +3,7 @@
   "name": "Bhattacharya Property Consultants",
   "short": "Property · New Town",
   "variant": "split",
+  "layout": {"h": 0, "s": 1, "a": 1, "v": 1, "c": 2},
   "theme": {
     "accent": "#0F2A4A",
     "accentDark": "#091B33",
