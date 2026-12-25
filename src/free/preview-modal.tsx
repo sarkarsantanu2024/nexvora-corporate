@@ -9,7 +9,7 @@ import type { FreeText } from "./i18n";
 
 export type Device = "desktop" | "tablet" | "mobile";
 
-export type GlyphName = "desktop" | "tablet" | "mobile" | "undo" | "redo" | "more" | "close";
+export type GlyphName = "desktop" | "tablet" | "mobile" | "undo" | "redo" | "more" | "close" | "logout";
 const GLYPHS: Record<GlyphName, string> = {
   desktop: "M3 5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM8 21h8M12 17v4",
   tablet: "M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zM11 18h2",
@@ -18,6 +18,7 @@ const GLYPHS: Record<GlyphName, string> = {
   redo: "m15 14 5-5-5-5M20 9H9.5a5.5 5.5 0 0 0 0 11H13",
   more: "M5 12h.01M12 12h.01M19 12h.01",
   close: "M18 6 6 18M6 6l12 12",
+  logout: "M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9",
 };
 /** A small line icon (same stroke style as the rest of the site). */
 export function Glyph({ name, className = "h-[18px] w-[18px]" }: { name: GlyphName; className?: string }) {

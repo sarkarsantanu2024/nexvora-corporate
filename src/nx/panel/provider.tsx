@@ -2,7 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
-import type { Lang } from "../i18n";
+import { t, type Lang } from "../i18n";
 import { readDemoAdmin, readDemoSession } from "./demo-session";
 import { getSchema, siteUrl, withDefaults } from "../schemas";
 import type { ClientSite, FieldValue, ItemValue, SiteContent, SiteSchema, StorageMode } from "../types";
@@ -49,6 +49,8 @@ type Ctx = {
   published: SiteContent;
   dirty: boolean;
   saveState: SaveState;
+  /** The reason to show when saveState is "error". */
+  saveMessage: string;
   setField: (sectionId: string, key: string, value: FieldValue) => void;
   setList: (sectionId: string, key: string, items: ItemValue[]) => void;
   /** Hides a section on the live site (no content yet), or brings it back. */
@@ -125,6 +127,8 @@ export function SiteProvider({ site, children, fallback }: { site: string; child
   const [draft, setDraft] = useState<SiteContent | null>(null);
   const [publishedRaw, setPublishedRaw] = useState<SiteContent | null>(null);
   const [saveState, setSaveState] = useState<SaveState>("idle");
+  // Why the last save was refused, when the server said.
+  const [saveProblem, setSaveProblem] = useState<{ key: "saveSignedOut" | "saveEditOff" | "saveTooBig" | "saveRejected" | "saveServer"; detail?: string } | null>(null);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const pending = useRef<SiteContent | null>(null);
   // Edit history for Undo / Redo of single changes (not of publishing).
@@ -169,18 +173,36 @@ export function SiteProvider({ site, children, fallback }: { site: string; child
           if (storage === "browser") {
             local.write(`nx:draft:${site}`, toSave);
           } else {
-            const r = await fetch(`/api/nx/content/${site}`, { method: "PUT", headers: { "content-type": "application/json" }, body: JSON.stringify({ content: toSave }) });
-            if (!r.ok) throw new Error("save failed");
+            const body = JSON.stringify({ content: toSave });
+            const r = await fetch(`/api/nx/content/${site}`, { method: "PUT", headers: { "content-type": "application/json" }, body });
+            if (!r.ok) {
+              // Say why, not just that it failed: the server names the reason.
+              const why = (await r.json().catch(() => null)) as { error?: string } | null;
+              console.error("[nx] save refused", r.status, why?.error ?? "", `${Math.round(body.length / 1024)} KB`);
+              const problem =
+                r.status === 401 ? ({ key: "saveSignedOut" } as const)
+                : r.status === 403 ? ({ key: "saveEditOff" } as const)
+                : r.status === 413 ? ({ key: "saveTooBig" } as const)
+                : r.status === 400 ? ({ key: "saveRejected", detail: why?.error } as const)
+                : ({ key: "saveServer" } as const);
+              setSaveProblem(problem);
+              setSaveState("error");
+              tellParent({ type: "nx:save-error", message: `${t(lang, problem.key)}${"detail" in problem && problem.detail ? " " + problem.detail : ""}` });
+              return;
+            }
           }
+          setSaveProblem(null);
           setSaveState("saved");
           tellParent({ type: "nx:saved" });
-        } catch {
+        } catch (e) {
+          console.error("[nx] save failed", e);
+          setSaveProblem(null);
           setSaveState("error");
-          tellParent({ type: "nx:save-error" });
+          tellParent({ type: "nx:save-error", message: t(lang, "saveError") });
         }
       }, 700);
     },
-    [site, storage],
+    [site, storage, lang],
   );
 
   const content = useMemo(() => (schema ? withDefaults(schema, draft) : {}), [schema, draft]);
@@ -342,6 +364,7 @@ export function SiteProvider({ site, children, fallback }: { site: string; child
     published,
     dirty,
     saveState,
+    saveMessage: saveProblem ? `${t(lang, saveProblem.key)}${saveProblem.detail ? " " + saveProblem.detail : ""}` : t(lang, "saveError"),
     setField,
     setList,
     setHidden,

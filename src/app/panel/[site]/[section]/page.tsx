@@ -17,7 +17,7 @@ import { isHidden, isListValue } from "@/nx/types";
    as a draft by itself; the Publish button is on the home screen. */
 
 export default function SectionPage({ params }: { params: { section: string } }) {
-  const { schema, lang, setLang, content, setField, setList, setHidden, saveState, dirty, previewHref, site, admin } = useSite();
+  const { schema, lang, setLang, content, setField, setList, setHidden, saveState, saveMessage, dirty, previewHref, site, admin } = useSite();
   const { access, loaded } = useAccess(site);
   const sec = schema.sections.find((s) => s.id === params.section);
 
@@ -56,7 +56,7 @@ export default function SectionPage({ params }: { params: { section: string } })
   const hidden = isHidden(values);
   const hideable = canHideSection(sec.id);
   const contactHere = sec.id === "visit" || /^contact-\d+$/.test(sec.id) ? schema.sections.find((s) => s.id === "contact" && s.fields.length) ?? null : null;
-  const saveWord = saveState === "saving" ? t(lang, "saving") : saveState === "error" ? t(lang, "saveError") : saveState === "saved" ? t(lang, "saved") : "";
+  const saveWord = saveState === "saving" ? t(lang, "saving") : saveState === "error" ? saveMessage : saveState === "saved" ? t(lang, "saved") : "";
 
   return (
     <>

@@ -72,7 +72,21 @@ async function readFile(site: string): Promise<FileRecord> {
 }
 async function writeFile(site: string, rec: FileRecord) {
   await fs.mkdir(DATA_DIR, { recursive: true });
-  await fs.writeFile(path.join(DATA_DIR, `${safe(site)}.json`), JSON.stringify(rec, null, 2));
+  const file = path.join(DATA_DIR, `${safe(site)}.json`);
+  const text = JSON.stringify(rec, null, 2);
+  // On Windows a file another program has open for a moment (antivirus,
+  // OneDrive, an editor) refuses the write with EBUSY or EPERM. Wait and try
+  // again rather than losing the customer's change.
+  for (let attempt = 0; ; attempt++) {
+    try {
+      await fs.writeFile(file, text);
+      return;
+    } catch (e) {
+      const code = (e as NodeJS.ErrnoException).code;
+      if (attempt >= 5 || (code !== "EBUSY" && code !== "EPERM" && code !== "EACCES")) throw e;
+      await new Promise((r) => setTimeout(r, 120 * (attempt + 1)));
+    }
+  }
 }
 function safe(site: string) {
   return site.replace(/[^a-z0-9-]/g, "");
