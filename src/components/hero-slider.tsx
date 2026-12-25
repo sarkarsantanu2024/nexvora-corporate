@@ -92,7 +92,7 @@ export function HeroSlider({ labels, durations, children }: { labels: string[]; 
               <path d="m15 18-6-6 6-6" />
             </svg>
           </button>
-          <div className="flex min-w-0 flex-1 items-center justify-center gap-2 sm:flex-none sm:justify-start">
+          <div className="flex min-w-0 flex-1 items-center justify-center gap-2 lg:flex-none lg:justify-start">
             {labels.map((l, k) => (
               <button
                 key={l}
@@ -101,17 +101,17 @@ export function HeroSlider({ labels, durations, children }: { labels: string[]; 
                 aria-label={`Show ${l}`}
                 aria-current={k === i}
                 // A dot on a phone, a named tab on a wider screen.
-                className={`group relative h-2.5 shrink-0 overflow-hidden rounded-full border text-left text-sm font-semibold transition-all sm:h-11 sm:w-40 sm:px-4 ${
-                  k === i ? "w-10 border-brand-300 bg-brand-100 text-brand-800 shadow-sm sm:bg-white" : "w-2.5 border-transparent bg-slate-300 text-slate-500 hover:bg-white hover:text-slate-800 sm:bg-white/60"
+                className={`group relative h-2.5 shrink-0 overflow-hidden rounded-full border text-left text-sm font-semibold transition-all lg:h-11 lg:w-44 lg:px-4 ${
+                  k === i ? "w-10 border-brand-300 bg-brand-100 text-brand-800 shadow-sm lg:bg-white" : "w-2.5 border-transparent bg-slate-300 text-slate-500 hover:bg-white hover:text-slate-800 lg:bg-white/60"
                 }`}
               >
-                <span className="relative z-10 hidden truncate sm:block">{l}</span>
+                <span className="relative z-10 hidden truncate lg:block">{l}</span>
                 {/* How long until the next slide. */}
                 {k === i ? (
                   <span
                     key={`${i}-${playing}`}
                     aria-hidden="true"
-                    className="absolute inset-0 origin-left opacity-60 sm:inset-x-0 sm:top-auto sm:h-1 sm:opacity-100 bg-gradient-to-r from-brand-500 to-violet-500"
+                    className="absolute inset-0 origin-left opacity-60 lg:inset-x-0 lg:top-auto lg:h-1 lg:opacity-100 bg-gradient-to-r from-brand-500 to-violet-500"
                     style={playing ? { animation: `hero-progress ${wait}ms linear forwards` } : { transform: "scaleX(1)", opacity: 0.35 }}
                   />
                 ) : null}
