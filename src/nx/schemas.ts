@@ -19,7 +19,17 @@ export function clientSchema(c: ClientSite): SiteSchema | null {
   const base = DEMO_SCHEMAS[c.template];
   if (!base) return null;
   const out: SiteSchema = { ...base, site: c.site, name: c.name, url: c.url || undefined };
-  return c.site.startsWith("fb-") ? withLogo(out) : out;
+  return c.site.startsWith("fb-") ? withoutSampleNote(withLogo(out)) : out;
+}
+
+/** The sample note at the foot of every one-page design ("See the Grow plan
+ *  version") is taken off a customer's website (app/w/[site]), so its link is
+ *  not theirs to edit, and its sample address must not stop their saves. */
+function withoutSampleNote(s: SiteSchema): SiteSchema {
+  return {
+    ...s,
+    sections: s.sections.map((sec) => (sec.id === "footer" ? { ...sec, fields: sec.fields.filter((f) => f.key !== "link") } : sec)),
+  };
 }
 
 /** The logo a free-builder customer can upload; public/nx/nx-content.js
@@ -168,7 +178,8 @@ export function validateContent(schema: SiteSchema, input: unknown): { ok: true;
         const o = v as { text?: unknown; href?: unknown };
         if (!o || typeof o !== "object") return undefined;
         const href = str(o.href, 2000);
-        if (href === null || !(href === "" || /^(https?:\/\/|mailto:|tel:|#)/i.test(href))) return undefined;
+        // Same-site paths ("/offer") are fine; "//host" would leave the site.
+        if (href === null || !(href === "" || /^(https?:\/\/|mailto:|tel:|#|\/(?!\/))/i.test(href))) return undefined;
         return { text: str(o.text, 400) ?? "", href };
       }
       default:
