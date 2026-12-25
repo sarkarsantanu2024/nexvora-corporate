@@ -53,7 +53,7 @@ export function SiteHeader() {
           <div className="flex items-center gap-5 text-sm xl:gap-7">
             <a
               href={CONTACT.phoneHref}
-              className="group flex items-center gap-2 font-semibold text-white transition hover:text-white"
+              className="group flex shrink-0 items-center gap-2 whitespace-nowrap font-semibold text-white transition hover:text-white"
             >
               <span
                 aria-hidden="true"
@@ -67,11 +67,11 @@ export function SiteHeader() {
                 number, an address or an email address — and this bar is where
                 someone checks whether the business is near them before they
                 read anything else. They drop out by width, not by preference:
-                the email below sm, the address below 2xl (it makes room for
-                the free website builder button). */}
+                the email below xl, the address below 2xl (they make room for
+                the free website builder button on a tablet). */}
             <a
               href={CONTACT.emailHref}
-              className="hidden items-center gap-2 transition hover:text-white sm:flex"
+              className="hidden items-center gap-2 whitespace-nowrap transition hover:text-white xl:flex"
             >
               <span
                 aria-hidden="true"
@@ -97,13 +97,13 @@ export function SiteHeader() {
             {/* The free website builder is the news; it is on every page. */}
             <Link
               href="/free"
-              className="free-cta mr-1 hidden h-8 items-center gap-1.5 rounded-full bg-amber-400 px-4 text-xs font-bold text-ink transition hover:scale-[1.04] hover:bg-amber-300 sm:inline-flex"
+              className="free-cta mr-1 hidden h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-amber-400 px-4 text-xs font-bold text-ink transition hover:scale-[1.04] hover:bg-amber-300 sm:inline-flex"
             >
               Make your website free
             </Link>
             <a
               href="#book-visit"
-              className="mr-1 hidden h-8 items-center gap-1.5 rounded-full bg-white px-3 text-xs font-semibold text-ink transition hover:bg-brand-50 sm:inline-flex"
+              className="mr-1 hidden h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-white px-3 text-xs font-semibold text-ink transition hover:bg-brand-50 lg:inline-flex"
             >
               <span aria-hidden="true" className="material-symbols-rounded text-[17px]">home_work</span>
               Book a site visit
@@ -116,7 +116,7 @@ export function SiteHeader() {
               href="/admin"
               aria-label="Nexvora admin"
               title="Admin"
-              className="ml-2 hidden h-9 items-center gap-1.5 rounded-full border border-white/30 px-2.5 text-xs font-semibold text-white/85 transition hover:border-white hover:bg-white/10 hover:text-white md:inline-flex"
+              className="ml-2 hidden h-9 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border border-white/30 px-2.5 text-xs font-semibold text-white/85 transition hover:border-white hover:bg-white/10 hover:text-white md:inline-flex"
             >
               <span aria-hidden="true" className="material-symbols-rounded text-[18px]">
                 admin_panel_settings
@@ -294,40 +294,30 @@ export function SiteHeader() {
                 </Link>
                 ),
               )}
-              <a
-                href={CONTACT.whatsappHref}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="my-3 flex items-center justify-center gap-2 rounded-xl bg-[#25D366] py-3.5 text-sm font-semibold text-white"
-              >
-                <svg
-                  viewBox="0 0 24 24"
-                  aria-hidden="true"
-                  className="h-5 w-5"
-                  fill="currentColor"
-                >
-                  <path d={WHATSAPP_PATH} />
-                </svg>
-                Message us on WhatsApp
-              </a>
+              {/* Only what the bars above do not already show at this width:
+                  WhatsApp is always in the header or the phone's bottom bar,
+                  the free builder is in the top strip from sm, the site visit
+                  is in the header on a phone and in the strip from lg, and
+                  the admin door is in the strip from md. */}
+              <div className="mt-3" />
               <Link
                 href="/free"
                 onClick={() => setOpen(false)}
-                className="free-cta mb-3 flex min-h-[48px] items-center justify-center gap-2 rounded-xl bg-amber-400 text-sm font-bold text-ink"
+                className="free-cta mb-3 flex min-h-[48px] sm:hidden items-center justify-center gap-2 rounded-xl bg-amber-400 text-sm font-bold text-ink"
               >
                 Make your website free
               </Link>
               <a
                 href="#book-visit"
                 onClick={() => setOpen(false)}
-                className="mb-3 flex min-h-[48px] items-center justify-center gap-2 rounded-xl bg-ink text-sm font-semibold text-white"
+                className="mb-3 hidden min-h-[48px] items-center justify-center gap-2 rounded-xl bg-ink sm:flex lg:hidden text-sm font-semibold text-white"
               >
                 <span aria-hidden="true" className="material-symbols-rounded text-[20px]">home_work</span>
                 Book a site visit
               </a>
               <a
                 href="/admin"
-                className="mb-2 flex min-h-[44px] items-center justify-center gap-2 rounded-xl border border-slate-200 text-sm font-semibold text-slate-600"
+                className="mb-2 flex min-h-[44px] items-center justify-center gap-2 rounded-xl border border-slate-200 md:hidden text-sm font-semibold text-slate-600"
               >
                 <span aria-hidden="true" className="material-symbols-rounded text-[20px]">
                   admin_panel_settings

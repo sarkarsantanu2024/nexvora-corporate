@@ -257,7 +257,7 @@ const CAPABILITY_ROWS = [
 --------------------------------------------------------------------------- */
 
 function HeroSlide({ children }: { children: ReactNode }) {
-  return <div className="shell grid grid-cols-1 items-center gap-10 pb-4 pt-8 sm:pt-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,42%)] lg:gap-14 lg:pt-10 2xl:pt-12 max-lg:[&>*:nth-child(2)]:hidden">{children}</div>;
+  return <div className="shell grid h-full grid-cols-1 content-center items-center gap-10 pb-4 pt-8 sm:pt-10 xl:grid-cols-[minmax(0,1fr)_minmax(0,42%)] xl:gap-14 lg:pt-10 2xl:pt-12 max-xl:[&>*:nth-child(2)]:hidden">{children}</div>;
 }
 
 function SlideBadge({ children, tone = "brand" }: { children: ReactNode; tone?: "brand" | "green" }) {
@@ -482,7 +482,7 @@ export function Hero() {
           shops, tutors, teachers, photographers, clinics, freelancers,
           small businesses and people starting something new.
         </p>
-        <p className="mt-3 hidden max-w-xl text-base font-medium leading-relaxed text-slate-800 sm:block lg:text-lg">
+        <p className="mt-3 hidden max-w-xl text-base font-medium leading-relaxed text-slate-800 xl:block lg:text-lg">
           You can tell me on WhatsApp what you need, and I will tell you what is
           possible and what it will cost.
         </p>
@@ -539,7 +539,7 @@ export function Hero() {
         </div>
 
         {/* The four terms a first-time buyer is quietly checking for. */}
-        <ul className="mt-6 hidden flex-wrap gap-x-5 gap-y-2.5 text-sm font-medium text-slate-700 sm:flex">
+        <ul className="mt-6 hidden flex-wrap gap-x-5 gap-y-2.5 text-sm font-medium text-slate-700 xl:flex">
           {[
             "One agreed price for the agreed work",
             "Small jobs from ₹299, websites from ₹6,999",
@@ -1092,7 +1092,7 @@ export function Pricing() {
             {PACKAGES.map((p) => (
               <div
                 key={p.id}
-                className={`flex h-full flex-col rounded-2xl border p-6 shadow-sm sm:p-7 ${
+                className={`flex h-full flex-col rounded-2xl border p-6 shadow-sm sm:p-7 md:max-xl:last:col-span-2 ${
                   p.featured
                     ? "border-brand-500 bg-white ring-1 ring-brand-500"
                     : "border-slate-200 bg-white"
@@ -1284,20 +1284,20 @@ export function Pricing() {
           {/* The same three plans as a table, for the reader who wants to
               compare rather than read. */}
           <div className="mt-6 overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
-            <table className="w-full min-w-[760px] text-sm">
+            <table className="w-full min-w-[620px] text-sm">
               <caption className="sr-only">
                 What each website plan includes
               </caption>
               <thead>
                 <tr className="border-b border-slate-200 bg-slate-50 text-left">
-                  <th scope="col" className="px-4 py-3 font-semibold text-slate-700">
+                  <th scope="col" className="px-3 py-3 sm:px-4 font-semibold text-slate-700">
                     What you get
                   </th>
                   {PACKAGES.map((p) => (
                     <th
                       key={p.id}
                       scope="col"
-                      className="px-4 py-3 text-center font-semibold text-slate-900"
+                      className="px-3 py-3 sm:px-4 text-center font-semibold text-slate-900"
                     >
                       <span className="block">{p.name}</span>
                       <span className="block text-xs font-medium text-slate-500">
@@ -1312,14 +1312,14 @@ export function Pricing() {
                   <tr key={r.row} className="border-b border-slate-100 last:border-0">
                     <th
                       scope="row"
-                      className="px-4 py-3 text-left font-medium text-slate-700"
+                      className="px-3 py-3 sm:px-4 text-left font-medium text-slate-700"
                     >
                       {r.row}
                     </th>
                     {r.values.map((v, i) => (
                       <td
                         key={PACKAGES[i].id}
-                        className={`px-4 py-3 text-center ${
+                        className={`px-3 py-3 sm:px-4 text-center ${
                           v === "No" || v === "None" ? "text-slate-400" : "font-semibold text-slate-900"
                         }`}
                       >

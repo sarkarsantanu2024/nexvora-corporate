@@ -26,7 +26,7 @@ export function SiteFooter() {
       </div>
     </div>
 
-    <div className="shell relative grid gap-10 py-14 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.7fr)_minmax(0,1fr)_minmax(0,1fr)] lg:gap-12">
+    <div className="shell relative grid gap-10 py-14 sm:grid-cols-2 md:grid-cols-3 max-lg:[&>*:first-child]:col-span-full lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.7fr)_minmax(0,1fr)_minmax(0,1fr)] lg:gap-12">
       <div>
         <Image
           src="/logo-wordmark-white.png"
