@@ -3,6 +3,7 @@
   "name": "Bosu Kaath Ghar",
   "short": "Furniture · Behala",
   "variant": "split",
+  "layout": {"h": 0, "s": 3, "a": 0, "v": 4, "c": 1},
   "theme": {
     "accent": "#5A3A22",
     "accentDark": "#3E2816",

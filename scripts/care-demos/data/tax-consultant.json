@@ -3,6 +3,7 @@
   "name": "Mukherjee Tax & Accounts",
   "short": "Tax consultant · Salt Lake",
   "variant": "stack",
+  "layout": {"h": 0, "s": 3, "a": 1, "v": 1, "c": 0},
   "theme": {
     "accent": "#3B4F7A",
     "accentDark": "#263654",

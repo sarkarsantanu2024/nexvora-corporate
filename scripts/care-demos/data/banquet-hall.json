@@ -3,6 +3,7 @@
   "name": "Rajbari Banquets",
   "short": "Banquet hall · Baguiati",
   "variant": "split",
+  "layout": {"h": 0, "s": 3, "a": 3, "v": 2, "c": 0},
   "theme": {
     "accent": "#4B2A6B",
     "accentDark": "#33194C",

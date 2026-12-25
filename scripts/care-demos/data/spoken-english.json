@@ -3,6 +3,7 @@
   "name": "Uttaran Spoken English Centre",
   "short": "Spoken English · Baguiati",
   "variant": "overlay",
+  "layout": {"h": 0, "s": 1, "a": 2, "v": 0, "c": 0},
   "theme": {
     "accent": "#2447B5",
     "accentDark": "#1F3A93",

@@ -3,6 +3,7 @@
   "name": "Iron Para Gym",
   "short": "Gym · Jodhpur Park",
   "variant": "overlay",
+  "layout": {"h": 0, "s": 2, "a": 2, "v": 1, "c": 0},
   "theme": {
     "accent": "#8F6300",
     "accentDark": "#5E4100",

@@ -3,6 +3,7 @@
   "name": "Chotto Pakhi Play School",
   "short": "Ages 2 to 5 · Jodhpur Park",
   "variant": "stack",
+  "layout": {"h": 0, "s": 3, "a": 0, "v": 2, "c": 2},
   "theme": {
     "accent": "#1A77B1",
     "accentDark": "#135A87",

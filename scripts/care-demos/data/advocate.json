@@ -3,6 +3,7 @@
   "name": "Bhattacharya Law Chamber",
   "short": "Advocate · Gariahat",
   "variant": "split",
+  "layout": {"h": 0, "s": 2, "a": 1, "v": 4, "c": 1},
   "theme": {
     "accent": "#4A0E14",
     "accentDark": "#2E070B",

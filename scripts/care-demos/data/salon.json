@@ -3,6 +3,7 @@
   "name": "Aalta Beauty Parlour",
   "short": "Ladies' salon · Jadavpur",
   "variant": "split",
+  "layout": {"h": 0, "s": 0, "a": 1, "v": 1, "c": 1},
   "theme": {
     "accent": "#876629",
     "accentDark": "#5E4519",

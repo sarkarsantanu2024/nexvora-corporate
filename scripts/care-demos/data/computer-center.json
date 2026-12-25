@@ -3,6 +3,7 @@
   "name": "Digital Disha Computer Centre",
   "short": "Computer classes · Behala",
   "variant": "split",
+  "layout": {"h": 0, "s": 2, "a": 0, "v": 0, "c": 2},
   "theme": {
     "accent": "#1F4BFF",
     "accentDark": "#1434C4",

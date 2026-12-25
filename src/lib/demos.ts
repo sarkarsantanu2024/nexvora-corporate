@@ -518,7 +518,7 @@ export const DEMOS: Demo[] = [
  * a store is custom work, not a Care website.
  */
 export const CARE_DEMO_SLUGS: ReadonlySet<string> = new Set(
-  ["abacus","activity-center","advocate","banquet-hall","caterer","clinic","coaching","computer-center","dance","dental","drawing","event-decorator","fashion-jewellery","furniture","gym","idol-maker","jewellery","mobile-shop","music-school","optical","pharmacy","photo-studio","play-school","real-estate","restaurant","salon","saree","spoken-english","tax-consultant","toy-shop","travel-agent","yoga"],
+  ["abacus","activity-center","advocate","bakery","banquet-hall","caterer","clinic","coaching","computer-center","dance","dental","drawing","event-decorator","fashion-jewellery","furniture","gym","idol-maker","jewellery","mobile-shop","music-school","optical","pharmacy","photo-studio","play-school","real-estate","restaurant","salon","saree","spoken-english","sweets","tailor","tax-consultant","toy-shop","travel-agent","yoga"],
 );
 
 /** The demos that get a card on /demos. Look-ups by slug should use DEMOS. */

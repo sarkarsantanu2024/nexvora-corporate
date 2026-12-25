@@ -3,6 +3,7 @@
   "name": "Rong Tuli Art School",
   "short": "Art school · Bhowanipore",
   "variant": "overlay",
+  "layout": {"h": 0, "s": 1, "a": 1, "v": 1, "c": 0},
   "theme": {
     "accent": "#D62839",
     "accentDark": "#9F1D2A",

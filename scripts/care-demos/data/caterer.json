@@ -3,6 +3,7 @@
   "name": "Sreemoyee Caterers",
   "short": "Catering · Behala",
   "variant": "stack",
+  "layout": {"h": 0, "s": 0, "a": 0, "v": 1, "c": 2},
   "theme": {
     "accent": "#6B1F2E",
     "accentDark": "#4A1320",

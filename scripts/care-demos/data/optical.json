@@ -3,6 +3,7 @@
   "name": "Nayan Opticals",
   "short": "Opticals · Gariahat",
   "variant": "split",
+  "layout": {"h": 0, "s": 3, "a": 0, "v": 1, "c": 0},
   "theme": {
     "accent": "#0B3FC2",
     "accentDark": "#072A85",

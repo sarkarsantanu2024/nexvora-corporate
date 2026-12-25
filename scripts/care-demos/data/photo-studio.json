@@ -3,6 +3,7 @@
   "name": "Chhobighar Studio",
   "short": "Photo studio · Behala",
   "variant": "stack",
+  "layout": {"h": 0, "s": 2, "a": 1, "v": 4, "c": 0},
   "theme": {
     "accent": "#82600A",
     "accentDark": "#5A4207",

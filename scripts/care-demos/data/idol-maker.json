@@ -3,6 +3,7 @@
   "name": "Pal Pratima Shilpalaya",
   "short": "Idol makers · Kumartuli",
   "variant": "overlay",
+  "layout": {"h": 0, "s": 0, "a": 0, "v": 4, "c": 1},
   "theme": {
     "accent": "#A94A30",
     "accentDark": "#7F3623",

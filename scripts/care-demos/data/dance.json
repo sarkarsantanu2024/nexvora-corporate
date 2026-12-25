@@ -3,6 +3,7 @@
   "name": "Nupur Nritya Academy",
   "short": "Dance · Lake Market",
   "variant": "stack",
+  "layout": {"h": 0, "s": 0, "a": 3, "v": 3, "c": 0},
   "theme": {
     "accent": "#7A2D52",
     "accentDark": "#3B0F2E",

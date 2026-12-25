@@ -3,6 +3,7 @@
   "name": "Chumki Fashion Jewellery",
   "short": "Fashion jewellery · New Market",
   "variant": "stack",
+  "layout": {"h": 0, "s": 1, "a": 3, "v": 2, "c": 2},
   "theme": {
     "accent": "#C4175A",
     "accentDark": "#9B0F45",

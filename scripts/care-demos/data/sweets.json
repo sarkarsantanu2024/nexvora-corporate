@@ -1,0 +1,125 @@
+{
+  "slug": "sweets",
+  "name": "Mohini Mishtanna Bhandar",
+  "short": "Bengali sweets · Shyambazar",
+  "variant": "split",
+  "layout": {
+    "h": 0,
+    "s": 0,
+    "a": 0,
+    "v": 1,
+    "c": 0
+  },
+  "theme": {
+    "accent": "#C96A12",
+    "accentDark": "#5C1A1B",
+    "soft": "#FBE3C7",
+    "bg": "#FFF6E8",
+    "ink": "#2E1A12",
+    "muted": "#6E5548",
+    "fontsHref": "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700;800&display=swap",
+    "display": "\"Fraunces\",Georgia,serif",
+    "body": "\"Nunito\",\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif"
+  },
+  "hero": {
+    "eyebrow": "Shyambazar · Since 1962 · Open from 7 am",
+    "h1": "Mishti the way Shyambazar has always liked it.",
+    "p": "Rasgulla, sandesh, mishti doi and seventy other sweets from one kitchen, three generations old. Walk in from 7 am, or send a message and your box will be ready when you arrive.",
+    "photo": "/demo/sweets/images/hero.jpg",
+    "alt": "Trays of gulab jamun, rasgulla and sandesh on the shop counter"
+  },
+  "about": {
+    "h2": "Three generations behind one counter",
+    "p": [
+      "Mohini Mohan Das opened this shop in 1962 with a single karai and a rasgulla recipe he learnt in Nadia. His son added sandesh and mishti doi in the eighties, and his grandson runs the kitchen today.",
+      "There are no preservatives and no colour. Whatever is on the counter was made today, with the morning milk from Barasat."
+    ],
+    "photo": "/demo/sweets/images/serving-sweets.jpg",
+    "alt": "A woman's hands serving sweets from a brass bowl",
+    "facts": [
+      {
+        "b": "1962",
+        "span": "Same family, same shop"
+      },
+      {
+        "b": "70+",
+        "span": "Sweets on the counter"
+      },
+      {
+        "b": "7 am",
+        "span": "First batch every day"
+      }
+    ]
+  },
+  "services": {
+    "h2": "What people cross the city for",
+    "lead": "Prices are per piece unless marked. Everything is made in our own kitchen behind the shop.",
+    "items": [
+      {
+        "t": "Rasgulla",
+        "d": "Spongy and light, in thin syrup. Our oldest recipe, also sold in tins for travel.",
+        "price": "₹12 each · tin of 20 ₹260",
+        "photo": "/demo/sweets/images/rasgulla.jpg",
+        "alt": "Soft white rasgulla in syrup on a clay plate"
+      },
+      {
+        "t": "Sandesh",
+        "d": "Kora pak and norom pak. Nolen gur sandesh from November to February only.",
+        "price": "₹15 to ₹25 each",
+        "photo": "/demo/sweets/images/sandesh.jpg",
+        "alt": "Sandesh topped with pistachio"
+      },
+      {
+        "t": "Mishti doi",
+        "d": "Set overnight in clay bhaar. Caramel coloured and not too sweet.",
+        "price": "₹40 small · ₹120 for 500 g",
+        "photo": "/demo/sweets/images/mishti-doi-clay-pot.jpg",
+        "alt": "Mishti doi set in a traditional clay pot"
+      },
+      {
+        "t": "Chamcham and kalakand",
+        "d": "Long chewy chamcham rolled in khoya, and soft kalakand with silver foil.",
+        "price": "₹20 each",
+        "photo": "/demo/sweets/images/kalakand.jpg",
+        "alt": "Kalakand squares with silver foil"
+      },
+      {
+        "t": "Festival boxes",
+        "d": "Pujo, Bhai Phonta and Diwali boxes of 12, 24 or 36 sweets. Book a day ahead on WhatsApp.",
+        "price": "From ₹250 a box",
+        "photo": "/demo/sweets/images/gift-box.jpg",
+        "alt": "Assorted sweets arranged in a decorative gift box"
+      },
+      {
+        "t": "Weddings and pujas",
+        "d": "Sweets for 50 to 1,000 guests, delivered to the venue on the morning of the event.",
+        "price": "Quoted per guest",
+        "photo": "/demo/sweets/images/festival-table.jpg",
+        "alt": "Women in traditional dress laying out sweets for a celebration"
+      }
+    ]
+  },
+  "contact": {
+    "h2": "At the Shyambazar five-point crossing",
+    "address": "1 Bidhan Sarani, Shyambazar, Kolkata 700004",
+    "mapQuery": "1 Bidhan Sarani, Shyambazar, Kolkata 700004",
+    "hours": [
+      {
+        "d": "Every day",
+        "t": "7:00 am – 10:00 pm"
+      },
+      {
+        "d": "Festival boxes",
+        "t": "Book one day ahead"
+      },
+      {
+        "d": "Closed",
+        "t": "Never, not even on Pujo"
+      }
+    ]
+  },
+  "seo": {
+    "title": "Mohini Mishtanna Bhandar | Bengali Sweets in Shyambazar since 1962",
+    "description": "Rasgulla, sandesh, mishti doi and festival boxes made fresh every morning in Shyambazar, Kolkata. Order a box on WhatsApp or walk in from 7 am."
+  }
+}

@@ -3,6 +3,7 @@
   "name": "Bhraman Bilash Tours & Travels",
   "short": "Tours and travels · Gariahat",
   "variant": "overlay",
+  "layout": {"h": 0, "s": 1, "a": 1, "v": 0, "c": 0},
   "theme": {
     "accent": "#0E6E74",
     "accentDark": "#084D52",
