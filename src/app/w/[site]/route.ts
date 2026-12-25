@@ -36,7 +36,10 @@ export async function GET(req: NextRequest, { params }: { params: { site: string
     return NextResponse.redirect(u);
   }
 
-  const res = await fetch(new URL(`${templatePage(entry.template)}index.html`, req.url), { cache: "force-cache" });
+  // Always the design as it is now. "force-cache" kept the first copy ever
+  // fetched (through restarts and deploys), so later design fixes, such as
+  // the transparent banner box, never reached customers' websites.
+  const res = await fetch(new URL(`${templatePage(entry.template)}index.html`, req.url), { cache: "no-store" });
   if (!res.ok) return notFound();
   const html = (await res.text())
     .replace(/<meta name="nx-site" content="[^"]*">/, `<meta name="nx-site" content="${site}">`)
