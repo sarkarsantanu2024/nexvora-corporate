@@ -6,12 +6,18 @@ import { CATEGORY_GROUP, GALLERY_GROUPS, isCategory, type GalleryGroup } from ".
 import { LangPicker, postJson, useFreeLang, useMe } from "./client";
 import { fmt } from "./i18n";
 import { PreviewModal } from "./preview-modal";
+import { RegisterModal } from "./register-modal";
 import { TEMPLATE_CARDS, type TemplateCard } from "./templates";
 
-/* /free/designs: pick the website to start from. The group for the
-   customer's kind of business opens first. Choosing one fills it with their
-   business and opens the studio; changing later asks first and keeps a copy
-   of the old work. */
+/* /free/designs: pick the website to start from. Anyone can look through
+   the gallery and preview the designs. For a customer, the group for their
+   kind of business opens first; choosing one fills it with their business
+   and opens the studio, and changing later asks first and keeps a copy of
+   the old work. A visitor who is not signed in gets the sign-up form when
+   they choose one; the pick is kept (PICK_KEY) and used as soon as they come
+   back here signed in. */
+
+const PICK_KEY = "nx-free-pick";
 
 export function Gallery() {
   const { lang, t, setLang } = useFreeLang();
@@ -21,12 +27,15 @@ export function Gallery() {
   const [confirm, setConfirm] = useState<TemplateCard | null>(null);
   const [busy, setBusy] = useState<string | null>(null);
   const [err, setErr] = useState<string | null>(null);
+  const [signUp, setSignUp] = useState(false);
 
   const suggested = me?.customer && isCategory(me.customer.category) ? CATEGORY_GROUP[me.customer.category] : null;
   useEffect(() => {
     if (me === undefined) return;
-    if (!me.customer) window.location.replace("/free");
-    else if (suggested) setGroup(suggested);
+    // ?group= (from the kind-of-business tiles on /free) wins over the suggestion.
+    const asked = new URLSearchParams(window.location.search).get("group");
+    if (asked && (GALLERY_GROUPS as readonly string[]).includes(asked)) setGroup(asked as GalleryGroup);
+    else if (me.customer && suggested) setGroup(suggested);
   }, [me, suggested]);
 
   const current = me?.project?.template || "";
@@ -36,6 +45,13 @@ export function Gallery() {
   }, [group, current]);
 
   const choose = async (c: TemplateCard) => {
+    if (!me?.customer) {
+      try {
+        sessionStorage.setItem(PICK_KEY, c.slug);
+      } catch {}
+      setSignUp(true);
+      return;
+    }
     if (c.slug === current) {
       window.location.href = "/free/studio";
       return;
@@ -57,14 +73,29 @@ export function Gallery() {
     else setErr((t.errors as Record<string, string>)[data.error ?? "server"] ?? t.errors.server);
   };
 
-  if (!me?.customer) return <div className="grid min-h-[60vh] place-items-center text-slate-500">{t.studio.loading}</div>;
+  // Back here signed in, with a design picked before signing up: use it, if
+  // the account has none yet.
+  useEffect(() => {
+    if (!me?.customer || current) return;
+    let pick: string | null = null;
+    try {
+      pick = sessionStorage.getItem(PICK_KEY);
+      sessionStorage.removeItem(PICK_KEY);
+    } catch {}
+    const card = pick ? TEMPLATE_CARDS.find((c) => c.slug === pick) : undefined;
+    if (card) void choose(card);
+    // Only once the account is known.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [me]);
+
+  if (me === undefined) return <div className="grid min-h-[60vh] place-items-center text-slate-500">{t.studio.loading}</div>;
 
   return (
     <div className="shell py-10">
       <div className="flex flex-wrap items-start justify-between gap-4">
         <div>
           <h1 className="font-display text-3xl font-bold text-ink sm:text-4xl">{t.gallery.title}</h1>
-          <p className="mt-2 max-w-2xl text-base text-slate-600">{fmt(t.gallery.sub, { name: me.customer.name.split(" ")[0] })}</p>
+          <p className="mt-2 max-w-2xl text-base text-slate-600">{me.customer ? fmt(t.gallery.sub, { name: me.customer.name.split(" ")[0] }) : t.gallery.subGuest}</p>
         </div>
         <LangPicker lang={lang} setLang={setLang} t={t} />
       </div>
@@ -94,7 +125,7 @@ export function Gallery() {
         </div>
       </div>
       {suggested && group === suggested ? (
-        <p className="mt-2 text-sm font-medium text-emerald-700">{fmt(t.gallery.suggested, { category: t.categories[me.customer.category as keyof typeof t.categories] ?? "" })}</p>
+        <p className="mt-2 text-sm font-medium text-emerald-700">{fmt(t.gallery.suggested, { category: t.categories[me.customer?.category as keyof typeof t.categories] ?? "" })}</p>
       ) : null}
 
       <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -121,6 +152,8 @@ export function Gallery() {
       </div>
 
       {peek ? <PreviewModal slug={peek.slug} name={peek.name} t={t} onClose={() => setPeek(null)} onUse={() => (setPeek(null), choose(peek))} busy={busy === peek.slug} /> : null}
+
+      <RegisterModal open={signUp} onClose={() => setSignUp(false)} t={t} lang={lang} setLang={setLang} />
 
       {confirm ? (
         <div className="fixed inset-0 z-[95] grid place-items-center bg-ink/70 p-4" role="alertdialog" aria-modal="true" aria-labelledby="switch-title">

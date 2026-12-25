@@ -3,9 +3,10 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
-import { BUSINESS_CATEGORIES } from "./catalog";
+import { BUSINESS_CATEGORIES, CATEGORY_GROUP, isCategory, type BusinessCategory } from "./catalog";
 import { LangPicker, REGISTERED_KEY, useFreeLang, useMe } from "./client";
 import { PreviewModal } from "./preview-modal";
+import { fmt } from "./i18n";
 import { RegisterModal } from "./register-modal";
 import { TEMPLATE_CARDS, categoryPhoto } from "./templates";
 
@@ -22,6 +23,8 @@ export function FreeLanding({ badLink = false }: { badLink?: boolean }) {
   const [loginFirst, setLoginFirst] = useState(false);
   const [peek, setPeek] = useState<{ slug: string; name: string } | null>(null);
   const loggedIn = !!me?.customer;
+  // A signed-in customer who taps a different kind of business than theirs.
+  const [otherKind, setOtherKind] = useState<BusinessCategory | null>(null);
 
   useEffect(() => {
     if (me === undefined) return;
@@ -49,6 +52,17 @@ export function FreeLanding({ badLink = false }: { badLink?: boolean }) {
 
   const continueHref = me?.project?.template ? "/free/studio" : "/free/designs";
 
+  const pickKind = (c: BusinessCategory) => {
+    const mine = me?.customer?.category;
+    if (loggedIn && isCategory(mine) && mine !== c) setOtherKind(c);
+    else start();
+  };
+
+  const logout = async () => {
+    await fetch("/api/free/logout", { method: "POST" });
+    window.location.reload();
+  };
+
   return (
     <>
     <div aria-hidden={open || peek ? true : undefined}>
@@ -65,13 +79,31 @@ export function FreeLanding({ badLink = false }: { badLink?: boolean }) {
             <h1 className="mt-5 font-display text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl 2xl:text-[4.2rem]">
               {t.page.h1a}
               <br />
-              <span className="bg-gradient-to-r from-violet-300 to-brand-200 bg-clip-text text-transparent">{t.page.h1b}</span>
+              <span className="text-violet-300">{t.page.h1b}</span>
             </h1>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-white/80">{t.page.lede}</p>
-            <div className="mt-8 flex flex-wrap gap-3">
+            {/* Signed in: say so, whose account it is, and how to leave it. */}
+            {loggedIn ? (
+              <div className="mt-7 flex max-w-xl flex-wrap items-center gap-x-4 gap-y-2 rounded-2xl border border-emerald-300/30 bg-emerald-400/10 px-4 py-3">
+                <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-emerald-400 text-sm font-bold text-ink">
+                  {(me?.customer?.name || "?").trim().split(/\s+/).slice(0, 2).map((w) => w[0]).join("").toUpperCase()}
+                </span>
+                <div className="min-w-0 flex-1">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-emerald-300">{t.page.signedIn}</p>
+                  <p className="truncate font-semibold text-white">
+                    {me?.customer?.name}
+                    {me?.customer?.businessName ? <span className="font-normal text-white/70"> · {me.customer.businessName}</span> : null}
+                  </p>
+                </div>
+                <button type="button" onClick={logout} className="text-sm text-white/70">
+                  {t.page.notYou} <span className="font-semibold text-white underline">{t.studio.logout}</span>
+                </button>
+              </div>
+            ) : null}
+            <div className="mt-6 flex flex-wrap gap-3">
               {loggedIn ? (
                 <Link href={continueHref} className="inline-flex min-h-[52px] items-center rounded-full bg-white px-7 text-base font-bold text-ink shadow-lg hover:bg-brand-50">
-                  {me?.customer?.businessName} →
+                  {me?.project?.template ? t.page.openSite : t.page.pickSite} →
                 </Link>
               ) : (
                 <button type="button" onClick={start} className="inline-flex min-h-[52px] items-center rounded-full bg-white px-7 text-base font-bold text-ink shadow-lg hover:bg-brand-50">
@@ -121,7 +153,7 @@ export function FreeLanding({ badLink = false }: { badLink?: boolean }) {
           {BUSINESS_CATEGORIES.map((c) => {
             const photo = categoryPhoto(c);
             return (
-              <button key={c} type="button" onClick={start} className="group relative overflow-hidden rounded-2xl bg-slate-200 text-left shadow-sm transition hover:-translate-y-0.5 hover:shadow-lg">
+              <button key={c} type="button" onClick={() => pickKind(c)} className="group relative overflow-hidden rounded-2xl bg-slate-200 text-left shadow-sm transition hover:-translate-y-0.5 hover:shadow-lg">
                 <Image src={photo.src} alt="" width={320} height={200} sizes="(min-width: 1024px) 220px, (min-width: 640px) 33vw, 50vw" className="aspect-[16/10] w-full object-cover transition duration-300 group-hover:scale-105" style={{ objectPosition: photo.pos }} />
                 <span className="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/20 to-transparent" aria-hidden="true" />
                 <span className="absolute inset-x-0 bottom-0 px-3 pb-2.5 text-sm font-bold text-white drop-shadow">{t.categories[c]}</span>
@@ -212,6 +244,30 @@ export function FreeLanding({ badLink = false }: { badLink?: boolean }) {
       </section>
     </div>
 
+      {otherKind && me?.customer ? (
+        <div className="fixed inset-0 z-[95] grid place-items-center bg-ink/70 p-4" role="alertdialog" aria-modal="true" aria-labelledby="kind-title" onClick={(e) => e.target === e.currentTarget && setOtherKind(null)}>
+          <div className="w-full max-w-md rounded-3xl bg-white p-6 shadow-2xl">
+            <h2 id="kind-title" className="font-display text-xl font-bold text-ink">
+              {fmt(t.page.catTitle, { current: t.categories[me.customer.category as BusinessCategory] ?? "" })}
+            </h2>
+            <p className="mt-3 text-sm leading-relaxed text-slate-600">
+              {fmt(t.page.catBody, {
+                business: me.customer.businessName,
+                current: t.categories[me.customer.category as BusinessCategory] ?? "",
+                picked: t.categories[otherKind],
+              })}
+            </p>
+            <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+              <a href={continueHref} className="inline-flex min-h-[48px] flex-1 items-center justify-center rounded-full border border-slate-300 px-4 font-semibold text-slate-700">
+                {t.page.catKeep}
+              </a>
+              <a href={`/free/designs?group=${CATEGORY_GROUP[otherKind]}`} className="inline-flex min-h-[48px] flex-1 items-center justify-center rounded-full bg-brand-600 px-4 text-center font-bold text-white">
+                {fmt(t.page.catSee, { picked: t.categories[otherKind] })}
+              </a>
+            </div>
+          </div>
+        </div>
+      ) : null}
       <RegisterModal open={open} onClose={() => setOpen(false)} t={t} lang={lang} setLang={setLang} startWithLogin={loginFirst} />
       {peek ? <PreviewModal slug={peek.slug} name={peek.name} t={t} onClose={() => setPeek(null)} onUse={() => (setPeek(null), start())} /> : null}
     </>
